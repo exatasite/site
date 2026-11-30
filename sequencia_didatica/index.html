@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sequência Didática - Exata Site (teste)</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#F4F7F6;color:#2C3E50}
+header{background:#003366;color:#fff;padding:16px;text-align:center;border-bottom:5px solid #D35400}
+h1,h2{font-family:Oswald,Arial,sans-serif;text-transform:uppercase;margin:0}
+h2{color:#003366;font-size:1.15em;margin-bottom:10px}
+main{display:flex;flex-wrap:wrap;gap:16px;max-width:1100px;margin:16px auto;padding:0 12px}
+section{flex:1 1 320px;background:#fff;border-radius:8px;padding:14px;box-shadow:0 0 10px rgba(0,0,0,.06)}
+input,select{width:100%;padding:10px;font-size:1em;border:1px solid #ccc;border-radius:6px;margin-bottom:10px}
+ul,ol{list-style:none;margin:0;padding:0}
+li{display:flex;align-items:center;gap:6px;padding:7px 0;border-bottom:1px solid #eee}
+li span,li a{flex:1;color:#2C3E50}
+li b{color:#D35400;min-width:62px}
+button{border:0;border-radius:6px;background:#003366;color:#fff;min-width:38px;min-height:38px;padding:0 10px;cursor:pointer}
+button.x{background:#D35400}
+button:disabled{opacity:.3}
+.vazio{color:#777}
+</style>
+</head>
+<body>
+<header><h1>Monte sua sequência didática</h1><p>Matemática · Ensino Médio · versão de teste</p></header>
+<main>
+<section>
+  <h2>Minha sequência (<span id="n">0</span>)</h2>
+  <input id="nome" placeholder="Nome da turma (ex.: 1º ano A - 2027)">
+  <ol id="seq"></ol>
+  <p><button id="limpar" class="x">Limpar sequência</button></p>
+  <p id="aviso" class="vazio">Salva automaticamente neste aparelho.</p>
+</section>
+<section>
+  <h2>Aulas disponíveis</h2>
+  <select id="ano" aria-label="Ano"><option value="1">1º Ano</option><option value="2">2º Ano</option><option value="3">3º Ano</option><option value="0">Todos os anos</option></select>
+  <input id="busca" placeholder="Buscar assunto">
+  <p><button id="todas">Adicionar todas da lista</button></p>
+  <ul id="disp"></ul>
+</section>
+</main>
+<script>
+const AULAS = [{"id": "matematica/aula1_01_conjuntos.html", "t": "Conjuntos", "ano": 1}, {"id": "matematica/aula1_02_conjuntos_numericos.html", "t": "Conjuntos Numéricos", "ano": 1}, {"id": "matematica/aula1_03_nocao_funcao.html", "t": "Noção de Função", "ano": 1}, {"id": "matematica/aula1_04_funcaodo1grau.html", "t": "Função do 1º Grau", "ano": 1}, {"id": "matematica/aula1_05_equacao1grau.html", "t": "Equação do 1° Grau", "ano": 1}, {"id": "matematica/aula1_06_funcaodo2grau.html", "t": "Função do 2º Grau (Quadrática)", "ano": 1}, {"id": "matematica/aula1_07_equacaodo2grau.html", "t": "Equação do 2° Grau", "ano": 1}, {"id": "matematica/aula1_08_inequacoes.html", "t": "Inequações de 1º e 2º Grau", "ano": 1}, {"id": "matematica/aula1_09_funcaomodular.html", "t": "Função Modular", "ano": 1}, {"id": "matematica/aula1_10_exponenciacao.html", "t": "Potenciação e Radiciação", "ano": 1}, {"id": "matematica/aula1_11_funcaoexponencial.html", "t": "Função Exponencial", "ano": 1}, {"id": "matematica/aula1_12_logaritmos_conceito.html", "t": "Logaritmos: Definição e Propriedades", "ano": 1}, {"id": "matematica/aula1_13_funcaologaritmica.html", "t": "Função Logarítmica", "ano": 1}, {"id": "matematica/aula1_14_progressao_aritmetica.html", "t": "Progressão Aritmética (PA)", "ano": 1}, {"id": "matematica/aula1_15_progressao_geometrica.html", "t": "Progressão Geométrica (PG)", "ano": 1}, {"id": "matematica/aula1_16_teorema_tales.html", "t": "Teorema de Tales, Congruência e Semelhança de Triângulos", "ano": 1}, {"id": "matematica/aula1_17_teorema_pitagoras.html", "t": "Teorema de Pitágoras e suas Aplicações", "ano": 1}, {"id": "matematica/aula1_18_relacoes_metricas_triangulo.html", "t": "Relações Métricas no Triângulo Retângulo", "ano": 1}, {"id": "matematica/aula1_19_razoes_trigonometricas.html", "t": "Razões Trigonométricas e Ângulos Notáveis (30°, 45°, 60°)", "ano": 1}, {"id": "matematica/aula1_20_lei_senos_cossenos.html", "t": "Lei dos Senos e Lei dos Cossenos", "ano": 1}, {"id": "matematica/aula1_21_circunferencia_circulo.html", "t": "Circunferência, Círculo e Relações Métricas", "ano": 1}, {"id": "matematica/aula1_22_ciclo_trigonometrico.html", "t": "Ciclo Trigonométrico e Equações Trigonométricas", "ano": 1}, {"id": "matematica/aula1_23_funcoes_trigonometricas.html", "t": "Funções Trigonométricas: Seno, Cosseno e Tangente", "ano": 1}, {"id": "matematica/aula1_24_estatistica_descritiva.html", "t": "Estatística Descritiva: Gráficos e Medidas de Centralidade", "ano": 1}, {"id": "matematica/aula1_25_medidas_dispersao.html", "t": "Medidas de Dispersão (Variância e Desvio Padrão)", "ano": 1}, {"id": "matematica/aula1_26_razoes_proporcoes.html", "t": "Razões, Proporções, Escalas e Regra de Três", "ano": 1}, {"id": "matematica/aula1_27_porcentagem_juros.html", "t": "Porcentagem, Juros Simples e Compostos", "ano": 1}, {"id": "matematica/aula1_28_areas_figuras_planas.html", "t": "Áreas de Figuras Planas e Quadriláteros", "ano": 1}, {"id": "matematica/aula1_29_funcoes_compostas.html", "t": "Funções Compostas e Inversas", "ano": 1}, {"id": "matematica/aula1_30_modelagem_matematica.html", "t": "Modelagem de Problemas Reais", "ano": 1}, {"id": "matematica/aula1_31_notacao_cientifica.html", "t": "Notação Científica e Ordem de Grandeza", "ano": 1}, {"id": "matematica/aula1_32_simetrias.html", "t": "Simetrias no Plano Cartesiano", "ano": 1}, {"id": "matematica/aula1_33_logica_matematica.html", "t": "Introdução à Lógica Matemática", "ano": 1}, {"id": "matematica/aula1_34_figuras_inscritas_circunferencia.html", "t": "Figuras Inscritas na Circunferência", "ano": 1}, {"id": "matematica/aula1_35_revisao_funcoes_progressoes.html", "t": "Revisão: Funções e Progressões", "ano": 1}, {"id": "matematica/aula1_36_revisao_geometria_trigonometria.html", "t": "Revisão: Geometria Plana e Trigonometria", "ano": 1}, {"id": "matematica/aula2_01_matrizes_intro.html", "t": "Matrizes: Conceitos e Tipos", "ano": 2}, {"id": "matematica/aula2_02_operacoes_matrizes.html", "t": "Operações com Matrizes", "ano": 2}, {"id": "matematica/aula2_03_determinantes.html", "t": "Determinantes", "ano": 2}, {"id": "matematica/aula2_04_sistemas_lineares.html", "t": "Sistemas Lineares e Escalonamento", "ano": 2}, {"id": "matematica/aula2_05_analise_combinatoria.html", "t": "PFC e Fatorial", "ano": 2}, {"id": "matematica/aula2_06_arranjos_permutacoes.html", "t": "Arranjos e Permutações Simples", "ano": 2}, {"id": "matematica/aula2_07_combinacoes.html", "t": "Combinações Simples e Permutações com Repetição", "ano": 2}, {"id": "matematica/aula2_10_probabilidade_intro.html", "t": "Probabilidade: Conceitos e União/Intersecção", "ano": 2}, {"id": "matematica/aula2_12_probabilidade_condicional.html", "t": "Probabilidade Condicional", "ano": 2}, {"id": "matematica/aula2_11_circunferencia_posicoes_relativas.html", "t": "Circunferência, Círculo e Posições Relativas", "ano": 2}, {"id": "matematica/aula2_12_angulos_associados_poligonos.html", "t": "Ângulos Associados e Polígonos", "ano": 2}, {"id": "matematica/aula2_13_poligonos_regulares.html", "t": "Polígonos Regulares e Relações Métricas", "ano": 2}, {"id": "matematica/aula2_14_perimetro_area_quadrilateros.html", "t": "Perímetro e Área de Quadriláteros e Triângulos", "ano": 2}, {"id": "matematica/aula2_15_setor_circular_arcos_areas.html", "t": "Setor Circular, Arcos e Soma/Subtração de Áreas", "ano": 2}, {"id": "matematica/aula2_16_area_perimetro_semelhanca.html", "t": "Área, Perímetro e Semelhança de Figuras", "ano": 2}, {"id": "matematica/aula2_17_geometria_posicao.html", "t": "Geometria de Posição e Projeções Ortogonais", "ano": 2}, {"id": "matematica/aula2_18_poliedros.html", "t": "Poliedros e Relação de Euler", "ano": 2}, {"id": "matematica/aula2_19_prisma_cubo.html", "t": "Prisma, Cubo e Paralelepípedo", "ano": 2}, {"id": "matematica/aula2_20_areas_volume_prisma.html", "t": "Áreas e Volume no Prisma", "ano": 2}, {"id": "matematica/aula2_21_piramide.html", "t": "Pirâmide: Áreas e Volume", "ano": 2}, {"id": "matematica/aula2_22_semelhanca_solidos.html", "t": "Semelhança de Sólidos e Tronco de Pirâmide", "ano": 2}, {"id": "matematica/aula2_23_cilindros.html", "t": "Cilindros: Área e Volume", "ano": 2}, {"id": "matematica/aula2_24_cones.html", "t": "Cones e Tronco de Cone", "ano": 2}, {"id": "matematica/aula2_25_esferas.html", "t": "Esferas", "ano": 2}, {"id": "matematica/aula2_26_inscricao_solidos.html", "t": "Inscrição e Circunscrição de Sólidos", "ano": 2}, {"id": "matematica/aula2_27_trig_arco_soma.html", "t": "Adição e Subtração de Arcos", "ano": 2}, {"id": "matematica/aula2_28_trig_arco_duplo.html", "t": "Arco Duplo, Arco Metade e Transformação em Produto", "ano": 2}, {"id": "matematica/aula2_29_funcoes_periodicas.html", "t": "Funções Periódicas", "ano": 2}, {"id": "matematica/aula2_30_revisao_estatistica.html", "t": "Revisão: Centralidade e Dispersão", "ano": 2}, {"id": "matematica/aula2_40_poligonos_inscritos_circunscrito_circunfencia.html", "t": "Polígonos inscritos na circunfência", "ano": 2}, {"id": "matematica/aula2_41_plano_ponto_reta_posicao_relativa_retas.html", "t": "Espaço posição relativa entre reta", "ano": 2}, {"id": "matematica/aula3_01_ponto_distancia.html", "t": "GA: Ponto e Distância no Plano", "ano": 3}, {"id": "matematica/aula3_02_equacoes_reta.html", "t": "Equações da Reta", "ano": 3}, {"id": "matematica/aula3_03_posicoes_retas.html", "t": "Posições Relativas, Paralelismo e Perpendicularismo", "ano": 3}, {"id": "matematica/aula3_04_distancia_ponto_reta.html", "t": "Distância de Ponto a Reta e Área do Triângulo", "ano": 3}, {"id": "matematica/aula3_05_circunferencia_plano.html", "t": "Estudo da Circunferência no Plano Cartesiano", "ano": 3}, {"id": "matematica/aula3_06_reta_circunferencia.html", "t": "Reta e Circunferência no Plano", "ano": 3}, {"id": "matematica/aula3_07_conicas_elipse.html", "t": "Cônicas: Elipse", "ano": 3}, {"id": "matematica/aula3_08_conicas_hiperbole.html", "t": "Cônicas: Hipérbole", "ano": 3}, {"id": "matematica/aula3_09_conicas_parabola.html", "t": "Cônicas: Parábola", "ano": 3}, {"id": "matematica/aula3_10_ga_espaco.html", "t": "Geometria Analítica no Espaço (R³)", "ano": 3}, {"id": "matematica/aula3_11_complexos_algebrica.html", "t": "Números Complexos: Forma Algébrica", "ano": 3}, {"id": "matematica/aula3_12_complexos_argand.html", "t": "Plano de Argand-Gauss, Módulo e Argumento", "ano": 3}, {"id": "matematica/aula3_13_complexos_trigonométrica.html", "t": "Forma Trigonométrica dos Complexos", "ano": 3}, {"id": "matematica/aula3_14_complexos_operacoes.html", "t": "Operações na Forma Trigonométrica (Fórmulas de Moivre)", "ano": 3}, {"id": "matematica/aula3_15_polinomios_intro.html", "t": "Introdução aos Polinômios e Valor Numérico", "ano": 3}, {"id": "matematica/aula3_16_polinomios_operacoes.html", "t": "Operações com Polinômios", "ano": 3}, {"id": "matematica/aula3_17_polinomios_divisao.html", "t": "Divisão de Polinômios e Briot-Ruffini", "ano": 3}, {"id": "matematica/aula3_18_equacoes_algebricas.html", "t": "Equações Algébricas e Teorema do Resto", "ano": 3}, {"id": "matematica/aula3_19_teorema_fundamental.html", "t": "Teorema Fundamental da Álgebra", "ano": 3}, {"id": "matematica/aula3_20_relacoes_girard.html", "t": "Relações de Girard e Raízes Complexas", "ano": 3}, {"id": "matematica/aula3_21_topicos_avancados.html", "t": "Tópicos Avançados de Álgebra", "ano": 3}, {"id": "matematica/aula3_22_limites_intro.html", "t": "Noções de Limites: Conceito Intuitivo", "ano": 3}];
+const BASE = "https://exatasite.github.io/site/";
+const CHAVE = "exata_sequencia_1ano";
+const $ = id => document.getElementById(id);
+let estado = {nome:"", ids:[]};
+try {
+  const s = JSON.parse(localStorage.getItem(CHAVE));
+  if (s) estado = {nome: s.nome || "", ids: (s.ids || []).filter(i => AULAS.some(a => a.id === i))};
+} catch(e) {}
+
+function salvar(){
+  try { localStorage.setItem(CHAVE, JSON.stringify(estado)); }
+  catch(e) { $("aviso").textContent = "Este navegador não permitiu salvar."; }
+}
+function el(tag, texto){ const e = document.createElement(tag); if (texto) e.textContent = texto; return e; }
+function botao(texto, rotulo, acao, desligado){
+  const b = el("button", texto);
+  b.title = rotulo; b.setAttribute("aria-label", rotulo); b.disabled = !!desligado;
+  b.onclick = () => { acao(); salvar(); desenhar(); };
+  return b;
+}
+function mover(i, d){ const v = estado.ids; [v[i], v[i+d]] = [v[i+d], v[i]]; }
+const semAcento = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+
+function visiveis(){
+  const termo = semAcento($("busca").value), ano = Number($("ano").value);
+  return AULAS.filter(a => !estado.ids.includes(a.id) && (!ano || a.ano === ano) && semAcento(a.t).includes(termo));
+}
+function desenhar(){
+  const seq = $("seq"), disp = $("disp");
+  seq.textContent = ""; disp.textContent = "";
+  $("n").textContent = estado.ids.length;
+  if (!estado.ids.length) { const p = el("li","Toque em + nas aulas disponíveis."); p.className = "vazio"; seq.append(p); }
+  estado.ids.forEach((id, i) => {
+    const li = el("li"), aula = AULAS.find(a => a.id === id), link = el("a", aula.t + " (" + aula.ano + "º ano)");
+    link.href = BASE + id; link.target = "_blank";
+    const tirar = botao("✕", "Remover", () => estado.ids.splice(i,1)); tirar.className = "x";
+    li.append(el("b", "Aula " + String(i+1).padStart(2,"0")), link,
+      botao("↑", "Subir", () => mover(i,-1), i === 0),
+      botao("↓", "Descer", () => mover(i,1), i === estado.ids.length-1),
+      tirar);
+    seq.append(li);
+  });
+  visiveis().forEach(a => {
+    const li = el("li");
+    li.append(el("span", a.t + " (" + a.ano + "º ano)"), botao("+", "Adicionar", () => estado.ids.push(a.id)));
+    disp.append(li);
+  });
+}
+$("nome").value = estado.nome;
+$("nome").oninput = e => { estado.nome = e.target.value; salvar(); };
+$("busca").oninput = desenhar;
+$("ano").onchange = desenhar;
+$("todas").onclick = () => { visiveis().forEach(a => estado.ids.push(a.id)); salvar(); desenhar(); };
+$("limpar").onclick = () => { if (confirm("Apagar toda a sequência?")) { estado.ids = []; salvar(); desenhar(); } };
+desenhar();
+</script>
+</body>
+</html>
