@@ -22,6 +22,8 @@ button{border:0;border-radius:6px;background:#003366;color:#fff;min-width:38px;m
 button.x{background:#D35400}
 button:disabled{opacity:.3}
 .vazio{color:#777}
+#zap{display:block;background:#1b7f3b;color:#fff;text-align:center;padding:12px;border-radius:6px;text-decoration:none;font-weight:bold}
+body.aluno #disp-sec,body.aluno #nome,body.aluno #limpar,body.aluno #aviso,body.aluno #envio,body.aluno li button{display:none}
 </style>
 </head>
 <body>
@@ -31,10 +33,14 @@ button:disabled{opacity:.3}
   <h2>Minha sequência (<span id="n">0</span>)</h2>
   <input id="nome" placeholder="Nome da turma (ex.: 1º ano A - 2027)">
   <ol id="seq"></ol>
+  <div id="envio">
+    <p><a id="zap" target="_blank" rel="noopener">Enviar aos alunos pelo WhatsApp</a></p>
+    <p><button id="copiar">Copiar link dos alunos</button></p>
+  </div>
   <p><button id="limpar" class="x">Limpar sequência</button></p>
   <p id="aviso" class="vazio">Salva automaticamente neste aparelho.</p>
 </section>
-<section>
+<section id="disp-sec">
   <h2>Aulas disponíveis</h2>
   <select id="ano" aria-label="Ano"><option value="1">1º Ano</option><option value="2">2º Ano</option><option value="3">3º Ano</option><option value="0">Todos os anos</option></select>
   <input id="busca" placeholder="Palavra-chave (ex.: juros, Bhaskara)">
@@ -52,7 +58,26 @@ try {
   if (s) estado = {nome: s.nome || "", ids: (s.ids || []).filter(i => AULAS.some(a => a.id === i))};
 } catch(e) {}
 
+const CODIGO = {"matematica/aula1_01_conjuntos.html": "1_01", "matematica/aula1_02_conjuntos_numericos.html": "1_02", "matematica/aula1_03_nocao_funcao.html": "1_03", "matematica/aula1_04_funcaodo1grau.html": "1_04", "matematica/aula1_05_equacao1grau.html": "1_05", "matematica/aula1_06_funcaodo2grau.html": "1_06", "matematica/aula1_07_equacaodo2grau.html": "1_07", "matematica/aula1_08_inequacoes.html": "1_08", "matematica/aula1_09_funcaomodular.html": "1_09", "matematica/aula1_10_exponenciacao.html": "1_10", "matematica/aula1_11_funcaoexponencial.html": "1_11", "matematica/aula1_12_logaritmos_conceito.html": "1_12", "matematica/aula1_13_funcaologaritmica.html": "1_13", "matematica/aula1_14_progressao_aritmetica.html": "1_14", "matematica/aula1_15_progressao_geometrica.html": "1_15", "matematica/aula1_16_teorema_tales.html": "1_16", "matematica/aula1_17_teorema_pitagoras.html": "1_17", "matematica/aula1_18_relacoes_metricas_triangulo.html": "1_18", "matematica/aula1_19_razoes_trigonometricas.html": "1_19", "matematica/aula1_20_lei_senos_cossenos.html": "1_20", "matematica/aula1_21_circunferencia_circulo.html": "1_21", "matematica/aula1_22_ciclo_trigonometrico.html": "1_22", "matematica/aula1_23_funcoes_trigonometricas.html": "1_23", "matematica/aula1_24_estatistica_descritiva.html": "1_24", "matematica/aula1_25_medidas_dispersao.html": "1_25", "matematica/aula1_26_razoes_proporcoes.html": "1_26", "matematica/aula1_27_porcentagem_juros.html": "1_27", "matematica/aula1_28_areas_figuras_planas.html": "1_28", "matematica/aula1_29_funcoes_compostas.html": "1_29", "matematica/aula1_30_modelagem_matematica.html": "1_30", "matematica/aula1_31_notacao_cientifica.html": "1_31", "matematica/aula1_32_simetrias.html": "1_32", "matematica/aula1_33_logica_matematica.html": "1_33", "matematica/aula1_34_figuras_inscritas_circunferencia.html": "1_34", "matematica/aula1_35_revisao_funcoes_progressoes.html": "1_35", "matematica/aula1_36_revisao_geometria_trigonometria.html": "1_36", "matematica/aula2_01_matrizes_intro.html": "2_01", "matematica/aula2_02_operacoes_matrizes.html": "2_02", "matematica/aula2_03_determinantes.html": "2_03", "matematica/aula2_04_sistemas_lineares.html": "2_04", "matematica/aula2_05_analise_combinatoria.html": "2_05", "matematica/aula2_06_arranjos_permutacoes.html": "2_06", "matematica/aula2_07_combinacoes.html": "2_07", "matematica/aula2_10_probabilidade_intro.html": "2_10", "matematica/aula2_12_probabilidade_condicional.html": "2_12", "matematica/aula2_11_circunferencia_posicoes_relativas.html": "2_11", "matematica/aula2_12_angulos_associados_poligonos.html": "2_12-1", "matematica/aula2_13_poligonos_regulares.html": "2_13", "matematica/aula2_14_perimetro_area_quadrilateros.html": "2_14", "matematica/aula2_15_setor_circular_arcos_areas.html": "2_15", "matematica/aula2_16_area_perimetro_semelhanca.html": "2_16", "matematica/aula2_17_geometria_posicao.html": "2_17", "matematica/aula2_18_poliedros.html": "2_18", "matematica/aula2_19_prisma_cubo.html": "2_19", "matematica/aula2_20_areas_volume_prisma.html": "2_20", "matematica/aula2_21_piramide.html": "2_21", "matematica/aula2_22_semelhanca_solidos.html": "2_22", "matematica/aula2_23_cilindros.html": "2_23", "matematica/aula2_24_cones.html": "2_24", "matematica/aula2_25_esferas.html": "2_25", "matematica/aula2_26_inscricao_solidos.html": "2_26", "matematica/aula2_27_trig_arco_soma.html": "2_27", "matematica/aula2_28_trig_arco_duplo.html": "2_28", "matematica/aula2_29_funcoes_periodicas.html": "2_29", "matematica/aula2_30_revisao_estatistica.html": "2_30", "matematica/aula2_40_poligonos_inscritos_circunscrito_circunfencia.html": "2_40", "matematica/aula2_41_plano_ponto_reta_posicao_relativa_retas.html": "2_41", "matematica/aula3_01_ponto_distancia.html": "3_01", "matematica/aula3_02_equacoes_reta.html": "3_02", "matematica/aula3_03_posicoes_retas.html": "3_03", "matematica/aula3_04_distancia_ponto_reta.html": "3_04", "matematica/aula3_05_circunferencia_plano.html": "3_05", "matematica/aula3_06_reta_circunferencia.html": "3_06", "matematica/aula3_07_conicas_elipse.html": "3_07", "matematica/aula3_08_conicas_hiperbole.html": "3_08", "matematica/aula3_09_conicas_parabola.html": "3_09", "matematica/aula3_10_ga_espaco.html": "3_10", "matematica/aula3_11_complexos_algebrica.html": "3_11", "matematica/aula3_12_complexos_argand.html": "3_12", "matematica/aula3_13_complexos_trigonométrica.html": "3_13", "matematica/aula3_14_complexos_operacoes.html": "3_14", "matematica/aula3_15_polinomios_intro.html": "3_15", "matematica/aula3_16_polinomios_operacoes.html": "3_16", "matematica/aula3_17_polinomios_divisao.html": "3_17", "matematica/aula3_18_equacoes_algebricas.html": "3_18", "matematica/aula3_19_teorema_fundamental.html": "3_19", "matematica/aula3_20_relacoes_girard.html": "3_20", "matematica/aula3_21_topicos_avancados.html": "3_21", "matematica/aula3_22_limites_intro.html": "3_22"};
+const COD = a => CODIGO[a.id];
+const params = new URLSearchParams(location.search);
+const aluno = params.has("s");
+if (aluno) {
+  estado = {nome: params.get("t") || "", ids: params.get("s").split(".").map(c => AULAS.find(a => COD(a) === c)).filter(Boolean).map(a => a.id)};
+}
+const codigos = () => estado.ids.map(id => COD({id})).join(".");
+function linkAlunos(){
+  const u = new URL("index.html", location.href);
+  u.searchParams.set("s", codigos());
+  if (estado.nome.trim()) u.searchParams.set("t", estado.nome.trim());
+  return u.href;
+}
+function atualizarEnvio(){
+  $("envio").hidden = !estado.ids.length;
+  $("zap").href = "https://wa.me/?text=" + encodeURIComponent("Sequência de aulas" + (estado.nome.trim() ? " - " + estado.nome.trim() : "") + ": " + linkAlunos());
+}
 function salvar(){
+  if (aluno) return;
   try { localStorage.setItem(CHAVE, JSON.stringify(estado)); }
   catch(e) { $("aviso").textContent = "Este navegador não permitiu salvar."; }
 }
@@ -80,10 +105,11 @@ function desenhar(){
   const seq = $("seq"), disp = $("disp");
   seq.textContent = ""; disp.textContent = "";
   $("n").textContent = estado.ids.length;
+  atualizarEnvio();
   if (!estado.ids.length) { const p = el("li","Toque em + nas aulas disponíveis."); p.className = "vazio"; seq.append(p); }
   estado.ids.forEach((id, i) => {
     const li = el("li"), aula = AULAS.find(a => a.id === id), link = el("a", aula.t + " (" + aula.ano + "º ano)");
-    link.href = "aula.html?i=" + i; link.target = "_blank";
+    link.href = "aula.html?i=" + i + (aluno ? "&s=" + codigos() + (estado.nome ? "&t=" + encodeURIComponent(estado.nome) : "") : ""); link.target = "_blank";
     const tirar = botao("✕", "Remover", () => estado.ids.splice(i,1)); tirar.className = "x";
     li.append(el("b", "Aula " + String(i+1).padStart(2,"0")), link,
       botao("↑", "Subir", () => mover(i,-1), i === 0),
@@ -98,12 +124,23 @@ function desenhar(){
   });
 }
 $("nome").value = estado.nome;
-$("nome").oninput = e => { estado.nome = e.target.value; salvar(); };
+$("nome").oninput = e => { estado.nome = e.target.value; salvar(); atualizarEnvio(); };
 $("busca").oninput = () => { if ($("busca").value.trim()) $("ano").value = "0"; desenhar(); };
 $("ano").onchange = desenhar;
 $("todas").onclick = () => { visiveis().forEach(a => estado.ids.push(a.id)); salvar(); desenhar(); };
 $("limpar").onclick = () => { if (confirm("Apagar toda a sequência?")) { estado.ids = []; salvar(); desenhar(); } };
+$("copiar").onclick = async () => {
+  try { await navigator.clipboard.writeText(linkAlunos()); $("copiar").textContent = "Link copiado!"; }
+  catch(e) { prompt("Copie o link:", linkAlunos()); }
+  setTimeout(() => $("copiar").textContent = "Copiar link dos alunos", 2500);
+};
 desenhar();
+if (aluno) {
+  document.body.classList.add("aluno");
+  document.querySelector("header h1").textContent = "Sequência de aulas";
+  document.querySelector("header p").textContent = estado.nome || "Matemática · Ensino Médio";
+  document.querySelector("section h2").textContent = "Aulas (" + estado.ids.length + ")";
+}
 </script>
 </body>
 </html>
