@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aula - Sequência Didática</title>
+<style>
+body{margin:0;display:flex;flex-direction:column;height:100vh;height:100dvh;font-family:Arial,sans-serif}
+nav{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px;background:#003366;color:#fff;border-bottom:4px solid #D35400;font-size:.9em;text-align:center}
+nav a{color:#fff;text-decoration:none;border:1px solid #fff;border-radius:6px;padding:8px 10px;white-space:nowrap}
+nav a.off{visibility:hidden}
+iframe{flex:1;border:0;width:100%}
+</style>
+</head>
+<body>
+<nav><a id="ant">← Anterior</a><span><b id="pos"></b><br><a href="index.html" style="border:0;padding:0;text-decoration:underline">Minha sequência</a></span><a id="prox">Próxima →</a></nav>
+<iframe id="quadro" title="Aula" allow="fullscreen" allowfullscreen></iframe>
+<script>
+let ids = [];
+try { ids = JSON.parse(localStorage.getItem("exata_sequencia_1ano")).ids || []; } catch(e) {}
+ids = ids.filter(p => /^matematica\/[^\/\\:?#]+\.html$/.test(p));
+const i = Number(new URLSearchParams(location.search).get("i"));
+const quadro = document.getElementById("quadro");
+if (!Number.isInteger(i) || i < 0 || i >= ids.length) {
+  location.replace("index.html");
+} else {
+  const numero = "Aula " + String(i+1).padStart(2,"0");
+  document.getElementById("pos").textContent = numero + " de " + ids.length;
+  for (const [id, j] of [["ant", i-1], ["prox", i+1]]) {
+    const a = document.getElementById(id);
+    if (j >= 0 && j < ids.length) a.href = "aula.html?i=" + j; else a.className = "off";
+  }
+  quadro.onload = () => {
+    const d = quadro.contentDocument;
+    if (!d || !d.body || !decodeURIComponent(quadro.contentWindow.location.pathname).endsWith("/" + ids[i])) return;
+    // esconde os menus do site, que mostram a numeração original
+    const css = d.createElement("style");
+    css.textContent = ".menu-lateral,.menu-toggle,.nav-global{display:none!important}";
+    d.head.appendChild(css);
+    const antigo = /(\dº\s*Ano\s*[|:\-–]\s*)?Aula\s*\d+/i;
+    d.title = d.title.replace(antigo, numero);
+    document.title = d.title;
+    const w = d.createTreeWalker(d.body, NodeFilter.SHOW_TEXT);
+    for (let n = w.nextNode(); n; n = w.nextNode()) {
+      if (/\dº\s*Ano\s*[|:\-–]\s*Aula\s*\d+/i.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(antigo, numero);
+    }
+  };
+  quadro.src = "../" + ids[i];
+}
+</script>
+</body>
+</html>
