@@ -6,8 +6,21 @@
 <title>Corretor de Cartão-Resposta — ExataSite</title>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css">
+<link rel="manifest" href="corretor.webmanifest">
+<meta name="theme-color" content="#003366">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Exata Corretor">
+<link rel="apple-touch-icon" href="corretor_app/icone-180.png">
+<link rel="icon" href="corretor_app/icone-192.png">
 <style>
   /* Só o que é específico do corretor; cores, fontes, cabeçalho e menu vêm do estilo.css do site */
+  .barra{margin-bottom:16px}
+  .barra select{margin:0}
+  .barra .btn{font-size:.92em;padding:8px 13px}
+  #instalar{background:#e6f5ea;border:2px solid #9bd3ab;border-radius:12px;padding:12px 16px;margin-bottom:16px;display:none}
+  #instalar .btn{margin-top:0}
+  #tabela{overflow-x:auto}
   .abas{display:flex;gap:4px;border-bottom:2px solid #e0e0e0;margin-bottom:20px;overflow-x:auto}
   .abas button{flex:1;min-width:0;border:0;background:none;padding:12px 2px;font-family:var(--fonte-titulo);font-size:1.1em;text-transform:uppercase;cursor:pointer;color:#777;border-bottom:4px solid transparent;margin-bottom:-2px}
   .abas button:hover{color:var(--cor-primaria)}
@@ -84,6 +97,19 @@
 
 <div class="container">
 <main class="conteudo-principal">
+<div id="instalar">
+  <button class="btn ver" id="bInstalar">📲 Instalar aplicativo</button>
+  <div class="small" id="dicaInstalar"></div>
+</div>
+<div class="bloco barra">
+  <label for="selProva" style="margin-top:0">Minhas provas</label>
+  <select id="selProva"></select>
+  <button class="btn" id="bNova">Nova</button>
+  <button class="btn sec" id="bDup">Duplicar</button>
+  <button class="btn sec" id="bRen">Renomear</button>
+  <button class="btn sec" id="bExc">Excluir</button>
+  <div class="small">Cada prova guarda o próprio cartão, gabaritos e resultados neste aparelho.</div>
+</div>
 <div class="abas" id="abasPrincipal">
   <button data-tab="criar" class="on">1. Cartão</button>
   <button data-tab="gab">2. Gabarito</button>
@@ -195,12 +221,31 @@ const state = {
   tipoCorr: 'auto',
   results: []
 };
-(function load(){
+/* ---------- várias provas salvas no aparelho ---------- */
+const PADRAO = () => ({ cfg:{ title:'Avaliação de Matemática', n:20, alts:5, versoes:1, tipoImp:'' }, valor:10, keys:{}, results:[] });
+const novoId = () => Date.now().toString(36) + Math.random().toString(36).slice(2,7);
+let banco = store('omr_provas');
+if(!banco || !Array.isArray(banco.lista) || !banco.lista.length){
+  const p = Object.assign(PADRAO(), {id:novoId()});            // aproveita o que já estava salvo na versão antiga
   const s = store('omr_state');
-  if(s){ Object.assign(state.cfg, s.cfg||{}); state.valor = s.valor||10; state.keys = s.keys || (s.key ? {A:s.key} : {}); }
-  state.results = store('omr_results') || [];
-})();
-function saveState(){ store('omr_state', {cfg:state.cfg, valor:state.valor, keys:state.keys}); }
+  if(s){ Object.assign(p.cfg, s.cfg||{}); p.valor = s.valor||10; p.keys = s.keys || (s.key ? {A:s.key} : {}); }
+  p.results = store('omr_results') || [];
+  p.nome = p.cfg.title;
+  banco = {atual:p.id, lista:[p]};
+}
+const provaAtual = () => banco.lista.find(p => p.id===banco.atual) || banco.lista[0];
+function carregarProva(){
+  const p = provaAtual(); banco.atual = p.id;
+  state.cfg = Object.assign(PADRAO().cfg, p.cfg); state.valor = p.valor||10;
+  state.keys = p.keys || {}; state.results = p.results || [];
+  state.gabVer = 'A'; state.tipoCorr = 'auto';
+}
+function gravarBanco(){
+  try{ localStorage.setItem('omr_provas', JSON.stringify(banco)); }
+  catch(e){ alert('Não consegui salvar neste aparelho (memória cheia ou navegação anônima). Baixe o CSV para não perder as notas.'); }
+}
+function saveState(){ Object.assign(provaAtual(), {cfg:state.cfg, valor:state.valor, keys:state.keys, results:state.results}); gravarBanco(); }
+carregarProva();
 
 /* ==========================================================
    GEOMETRIA DO CARTÃO (em mm, página A4 210 x 297)
@@ -521,8 +566,17 @@ function renderPreview(){
   montarSelTipo();
 }
 ['cTitulo','cN','cAlts','cValor','cVers','cTipo'].forEach(id => $('#'+id).addEventListener('input', renderPreview));
-$('#cTitulo').value = state.cfg.title; $('#cN').value = state.cfg.n; $('#cAlts').value = state.cfg.alts; $('#cValor').value = state.valor;
-$('#cVers').value = state.cfg.versoes || 1;
+function preencherCampos(){
+  $('#cTitulo').value = state.cfg.title; $('#cN').value = state.cfg.n; $('#cAlts').value = state.cfg.alts; $('#cValor').value = state.valor;
+  $('#cVers').value = state.cfg.versoes || 1;
+  montarTiposSalvos();
+}
+function montarTiposSalvos(){          // recria a lista de tipos antes de ler os campos
+  const v = state.cfg.versoes||1, sel = $('#cTipo');
+  sel.innerHTML = '<option value="">Nenhum</option>' + Array.from({length:v},(_,i) => `<option value="${i}">${i}</option>`).join('');
+  sel.value = String(state.cfg.tipoImp ?? '');
+}
+preencherCampos();
 $('#bImprimir').onclick = () => { lerConfig(); $('#printSheet').innerHTML = `<div class="pg">${cartaoSVG(state.cfg, state.cfg.tipoImp)}</div>`; window.print(); };
 $('#bTodos').onclick = () => {
   lerConfig();
@@ -702,7 +756,7 @@ function salvar(){
     respostas: r.answers.slice(0,state.cfg.n)
   };
   state.results.push(reg);
-  store('omr_results', state.results);
+  saveState();
   if(typeof window.ExataOMR.onSave === 'function'){ try{ window.ExataOMR.onSave(reg); }catch(e){ console.error(e); } }
   $('#status').innerHTML = `<div class="msg ok">Salvo! (${state.results.length} na lista). Pode fotografar o próximo cartão.</div>`;
   $('#resultado').innerHTML = ''; $('#canvasWrap').innerHTML = ''; ultimo = null;
@@ -717,7 +771,7 @@ function renderTabela(){
   });
   $('#tabela').innerHTML = h + '</table>';
   $('#tabela').querySelectorAll('button[data-i]').forEach(b => b.onclick = () => {
-    state.results.splice(+b.dataset.i,1); store('omr_results', state.results); renderTabela();
+    state.results.splice(+b.dataset.i,1); saveState(); renderTabela();
   });
 }
 $('#bCsv').onclick = () => {
@@ -728,12 +782,64 @@ $('#bCsv').onclick = () => {
   const csv = '﻿' + [cab].concat(lin).map(l => l.map(v => '"'+String(v).replace(/"/g,'""')+'"').join(';')).join('\r\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
-  a.download = 'resultados.csv'; a.click();
+  a.download = 'resultados - ' + provaAtual().nome.replace(/[\\/:*?"<>|]+/g,' ') + '.csv'; a.click();
 };
 $('#bLimpar').onclick = () => {
-  if(confirm('Apagar todos os resultados da lista?')){ state.results = []; store('omr_results', []); renderTabela(); }
+  if(confirm('Apagar todos os resultados desta prova?')){ state.results = []; saveState(); renderTabela(); }
 };
 
+/* --- Minhas provas --- */
+function renderProvas(){
+  $('#selProva').innerHTML = banco.lista.map(p => `<option value="${p.id}">${esc(p.nome)}</option>`).join('');
+  $('#selProva').value = banco.atual;
+}
+function abrirProva(id){
+  banco.atual = id; carregarProva(); ultimo = null;
+  ['#status','#canvasWrap','#resultado'].forEach(q => $(q).innerHTML = '');
+  $('#gTexto').value = '';
+  preencherCampos(); renderPreview(); renderProvas(); renderTabela();
+}
+function criarProva(base, sugestao){
+  const nome = (prompt('Nome da prova (ex.: 1º A - Matemática)', sugestao) || '').trim();
+  if(!nome) return;
+  const p = Object.assign(JSON.parse(JSON.stringify(base)), {id:novoId(), nome, results:[]});
+  banco.lista.push(p); abrirProva(p.id);
+}
+$('#selProva').onchange = e => abrirProva(e.target.value);
+$('#bNova').onclick = () => { const p = PADRAO(); criarProva(p, 'Nova prova'); };
+$('#bDup').onclick = () => criarProva(provaAtual(), provaAtual().nome + ' (cópia)');
+$('#bRen').onclick = () => {
+  const nome = (prompt('Novo nome', provaAtual().nome) || '').trim();
+  if(nome){ provaAtual().nome = nome; gravarBanco(); renderProvas(); }
+};
+$('#bExc').onclick = () => {
+  const p = provaAtual();
+  if(!confirm(`Excluir "${p.nome}" com o gabarito e ${p.results.length} resultado(s)? Não dá para desfazer.`)) return;
+  banco.lista = banco.lista.filter(x => x!==p);
+  if(!banco.lista.length) banco.lista.push(Object.assign(PADRAO(), {id:novoId(), nome:'Nova prova'}));
+  abrirProva(banco.lista[0].id);
+};
+
+/* --- aplicativo instalável e uso sem internet --- */
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))
+  navigator.serviceWorker.register('corretor-sw.js', {scope:'./corretor_cartao.html'}).catch(e => console.warn(e));
+(function(){
+  const caixa = $('#instalar'), bt = $('#bInstalar'), dica = $('#dicaInstalar');
+  if(matchMedia('(display-mode: standalone)').matches || navigator.standalone) return;
+  let convite = null;
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  const android = /android/i.test(navigator.userAgent);
+  if(ios || android) caixa.style.display = 'block';
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); convite = e; caixa.style.display = 'block'; });
+  addEventListener('appinstalled', () => caixa.style.display = 'none');
+  bt.onclick = async () => {
+    if(convite){ convite.prompt(); await convite.userChoice; convite = null; return; }
+    dica.textContent = ios ? 'No iPhone: abra no Safari, toque em Compartilhar e depois em "Adicionar à Tela de Início".'
+                           : 'No Android: abra no Chrome, toque no menu ⋮ e depois em "Instalar app" ou "Adicionar à tela inicial".';
+  };
+})();
+
+renderProvas();
 renderPreview();
 </script>
 </body>
