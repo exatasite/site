@@ -21,13 +21,16 @@ const CODIGOS = {"1_01": "matematica/aula1_01_conjuntos.html", "1_02": "matemati
 const params = new URLSearchParams(location.search);
 if (params.has("s")) ids = params.get("s").split(".").map(c => CODIGOS[c]).filter(Boolean);
 else try { ids = JSON.parse(localStorage.getItem("exata_sequencia_1ano")).ids || []; } catch(e) {}
-const extra = params.has("s") ? "s=" + encodeURIComponent(params.get("s")) + (params.get("t") ? "&t=" + encodeURIComponent(params.get("t")) : "") : "";
+const turma = (params.get("turma") || "").replace(/[^A-Za-z0-9]/g,"");
+const extra = params.has("s") ? "s=" + encodeURIComponent(params.get("s")) + (turma ? "&turma=" + turma : params.get("t") ? "&t=" + encodeURIComponent(params.get("t")) : "") : "";
 ids = ids.filter(p => /^matematica\/[^\/\\:?#]+\.html$/.test(p));
 const i = Number(params.get("i"));
 const quadro = document.getElementById("quadro");
-if (extra) { const l = document.getElementById("volta"); l.href = "index.html?" + extra; l.textContent = "Ver todas as aulas"; }
+const volta = document.getElementById("volta");
+if (turma) { volta.href = "index.html?turma=" + turma; volta.textContent = "Ver todas as aulas"; }
+else if (extra) { volta.href = "index.html?" + extra; volta.textContent = "Ver todas as aulas"; }
 if (!Number.isInteger(i) || i < 0 || i >= ids.length) {
-  location.replace("index.html" + (extra ? "?" + extra : ""));
+  location.replace("index.html" + (turma ? "?turma=" + turma : extra ? "?" + extra : ""));
 } else {
   const numero = "Aula " + String(i+1).padStart(2,"0");
   document.getElementById("pos").textContent = numero + " de " + ids.length;
