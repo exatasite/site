@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escape room das funções</title>
+<meta name="claude:search" content="Jogo de escape room de matemática com três portas trancadas por cadeados de três dígitos. O aluno resolve pistas sobre função do 1º grau e do 2º grau, gira os números do cadeado e abre cada porta. Visual nas cores do Exata Site: faixa azul-marinho com filete laranja, cartões brancos e botões laranja, com resolução passo a passo após cada porta. Parecido com jogos de código secreto e cadeado de quebra-cabeça.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Cores do Exata Site: faixa azul-marinho com filete laranja, página cinza-clara, cartões brancos, botões laranja. */
+:root{
+  --ink:#f4f7f6; --panel:#ffffff; --panel2:#eef3f6; --line:#d3dce3;
+  --text:#2c3e50; --muted:#5b6f82; --navy:#003366; --brass:#d35400; --brass-d:#a84300;
+  --ok:#1b8a57; --bad:#c0392b;
+  --display:'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  --body:'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--ink);color:var(--text);font:400 1rem/1.55 var(--body);min-height:100%}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+<style>
+.top{background:var(--navy);border-bottom:5px solid var(--brass);padding:22px max(16px,calc((100% - 1100px)/2 + 16px));display:flex;flex-wrap:wrap;gap:16px 32px;align-items:flex-end;justify-content:space-between;color:#fff}
+.top .eyebrow{font:500 .8rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#ffb27a;margin:0 0 6px}
+.top h1{font:800 clamp(2rem,5.5vw,3.2rem)/1.05 var(--display);text-transform:uppercase;letter-spacing:.02em;margin:0;text-wrap:balance;color:#fff}
+.top .lede{margin:10px 0 0;color:#cfe0f1;max-width:46ch}
+.stats{display:flex;gap:10px}
+.stat{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:8px 14px;min-width:84px}
+.top .stat{background:#ffffff1a;border-color:#ffffff40}
+.top .stat span{color:#cfe0f1}
+.stat b{display:block;font:700 1.35rem var(--mono);font-variant-numeric:tabular-nums}
+.stat span{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+</style>
+<div>
+  <p class="eyebrow">Exata Play · Escape room de Matemática</p>
+  <h1>Laboratório<br>das funções</h1>
+  <p class="lede">A porta trancou. Resolva as pistas, descubra o código de cada cadeado e escape pelas três portas.</p>
+</div>
+<div class="stats" aria-label="Seu desempenho">
+  <div class="stat"><b id="sTime">00:00</b><span>Tempo</span></div>
+  <div class="stat"><b id="sWrong">0</b><span>Erros</span></div>
+  <div class="stat"><b id="sHints">0</b><span>Dicas</span></div>
+</div>
+</header>
+
+<nav class="railwrap" aria-label="Progresso">
+<style>
+.railwrap{max-width:1100px;margin:0 auto;padding:12px 16px}
+.rail{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.rail li{border:1px solid var(--line);border-radius:10px;padding:8px 12px;display:flex;gap:10px;align-items:center;background:var(--panel);color:var(--muted)}
+.rail .n{font:800 1.4rem/1 var(--display);width:1.6rem;text-align:center}
+.rail .t{font-size:.85rem;line-height:1.25}
+.rail li[data-state="current"]{border-color:var(--brass);border-width:2px;color:var(--navy);background:var(--panel)}
+.rail li[data-state="current"] .n{color:var(--brass-d)}
+.rail li[data-state="done"]{border-color:var(--ok);color:var(--text)}
+.rail li[data-state="done"] .n{color:var(--ok)}
+@media (max-width:520px){.rail .t{font-size:.75rem}.rail li{padding:6px 8px;gap:6px}}
+</style>
+<ol class="rail" id="rail"></ol>
+</nav>
+
+<main id="game">
+<style>
+#game{max-width:1100px;margin:0 auto;padding:8px 16px 40px;display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:24px;align-items:start}
+@media (max-width:860px){#game{grid-template-columns:minmax(0,1fr)}}
+.scene{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:16px;box-shadow:0 2px 10px #00336614}
+.scene h2{margin:0;font:800 1.55rem/1.1 var(--display);text-transform:uppercase;letter-spacing:.02em;color:var(--navy)}
+.scene h2 small{display:block;font:500 .8rem var(--mono);letter-spacing:.12em;color:var(--brass-d);margin-bottom:4px}
+.door{position:relative;background:linear-gradient(180deg,#0b4a87,#003366);border:3px solid var(--navy);border-radius:14px;height:270px;display:grid;place-items:center;overflow:hidden}
+.door .big{position:absolute;inset:auto auto -26px 14px;font:800 10rem/1 var(--display);color:#ffffff14;pointer-events:none}
+.door::before,.door::after{content:"";position:absolute;top:12px;width:9px;height:9px;border-radius:50%;background:#5f8cbd}
+.door::before{left:12px}.door::after{right:12px}
+.padlock{width:170px;height:204px;position:relative;z-index:1}
+#shackle{transition:transform .7s cubic-bezier(.3,1.4,.5,1);transform-origin:140px 112px}
+.scene.open #shackle{transform:translateY(-30px) rotate(-32deg)}
+.scene.open .door{border-color:var(--ok)}
+.padlock.shake{animation:shake .45s}
+@keyframes shake{20%{transform:translateX(-10px) rotate(-3deg)}40%{transform:translateX(9px) rotate(3deg)}60%{transform:translateX(-6px)}80%{transform:translateX(4px)}}
+.dials{display:flex;gap:12px;justify-content:center}
+.dial{display:flex;flex-direction:column;align-items:center;gap:6px}
+.dial .step{width:68px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--navy);cursor:pointer;font-size:1.1rem}
+.dial .step:hover{border-color:var(--brass);color:var(--brass-d)}
+.dial .digit{width:68px;height:88px;display:grid;place-items:center;font:700 3.2rem var(--mono);background:var(--panel2);border:3px solid var(--brass);border-radius:12px;color:var(--navy);user-select:none}
+.scene.open .dial .digit{border-color:var(--ok);color:var(--ok)}
+.scene.open .dial .step{opacity:.35;pointer-events:none}
+.go{min-height:50px;border-radius:8px;border:0;background:var(--brass);color:#fff;font-weight:700;font-size:1.05rem;cursor:pointer;padding:0 20px}
+.go:hover{background:#e8651a}
+.go.next{background:var(--ok);color:#fff}
+.go.next:hover{background:#17794c}
+.msg{margin:0;min-height:2.9em;color:var(--muted);font-size:.95rem}
+.msg.bad{color:var(--bad)}.msg.good{color:var(--ok)}
+</style>
+<section class="scene" id="scene">
+  <h2 id="phaseTitle"></h2>
+  <div class="door">
+    <div class="big" id="bigN" aria-hidden="true">1</div>
+    <svg class="padlock" id="padlock" viewBox="0 0 200 240" role="img" aria-label="Cadeado de três dígitos">
+      <path id="shackle" d="M62 118V74a38 38 0 0 1 76 0v44" fill="none" stroke="#d7e0ea" stroke-width="16" stroke-linecap="round"/>
+      <rect x="34" y="112" width="132" height="116" rx="18" fill="#d35400"/>
+      <rect x="34" y="196" width="132" height="32" rx="14" fill="#a84300"/>
+      <rect x="34" y="112" width="132" height="14" rx="7" fill="#ee8a45"/>
+      <circle cx="100" cy="158" r="13" fill="#3b1800"/>
+      <path d="M94 164h12l4 26H90z" fill="#3b1800"/>
+    </svg>
+  </div>
+  <div class="dials" id="dials" role="group" aria-label="Código do cadeado"></div>
+  <button class="go" id="goBtn" type="button">Abrir cadeado</button>
+  <p class="msg" id="msg" role="status" aria-live="polite">Gire os números ou digite o código e clique em abrir.</p>
+</section>
+
+<section class="clues" aria-labelledby="cluesH">
+<style>
+.clues h2{margin:0 0 4px;font:800 1.35rem/1.1 var(--display);text-transform:uppercase;letter-spacing:.02em;color:var(--navy)}
+.clues .sub{margin:0 0 14px;color:var(--muted);font-size:.95rem}
+#clueList{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.clue{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--brass);border-radius:10px;box-shadow:0 1px 6px #00336610;padding:14px 16px;display:grid;gap:10px}
+.clue .tag{font:500 .75rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--brass-d)}
+.clue p{margin:0;font-size:1.05rem;max-width:62ch}
+.m{font-family:var(--mono);font-weight:500;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:1px 7px;white-space:nowrap}
+.clue .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.clue label{font-size:.85rem;color:var(--muted)}
+.clue input{width:76px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font:500 1.1rem var(--mono);text-align:center}
+.hintbtn{height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer;margin-left:auto}
+.hintbtn:hover{border-color:var(--brass);color:var(--brass-d)}
+.hintbtn[disabled]{opacity:.5;cursor:default}
+.hint{background:var(--panel2);border-radius:8px;padding:8px 12px;color:var(--muted);font-size:.95rem}
+.hint b{color:var(--brass-d);font-weight:600}
+.guess{display:inline-flex;gap:6px;margin-right:10px;vertical-align:middle}
+.guess i{font:700 1.4rem var(--mono);font-style:normal;width:38px;height:44px;display:grid;place-items:center;background:var(--panel2);border:2px solid var(--brass);border-radius:8px;color:var(--navy)}
+</style>
+  <h2 id="cluesH">Pistas da sala</h2>
+  <p class="sub" id="cluesSub"></p>
+  <ol id="clueList"></ol>
+</section>
+
+<section class="solution" id="solution" hidden>
+<style>
+.solution{grid-column:1/-1;background:var(--panel);border:2px solid var(--ok);border-radius:14px;padding:18px 20px}
+.solution h2{margin:0 0 10px;font:800 1.35rem/1.1 var(--display);text-transform:uppercase;color:var(--ok)}
+.solution ol{margin:0;padding-left:1.3rem;display:grid;gap:12px}
+.solution li p{margin:0 0 2px}
+.solution .st{color:var(--muted)}
+.solution .res{color:var(--text);font-weight:600}
+</style>
+  <h2>Como resolver</h2>
+  <ol id="solList"></ol>
+</section>
+</main>
+
+<section id="final" hidden>
+<style>
+#final{max-width:640px;margin:20px auto 60px;padding:0 16px}
+.card{background:var(--panel);border:2px solid var(--ok);border-radius:14px;padding:28px 24px;text-align:center}
+.card h2{margin:0;font:800 clamp(2rem,7vw,3rem)/1.05 var(--display);text-transform:uppercase;color:var(--ok)}
+.card p{color:var(--muted);margin:10px 0 0}
+.stars{font-size:2.4rem;letter-spacing:.2em;color:var(--brass);margin:14px 0 4px}
+.stars .off{color:#cfd8de}
+.res3{display:flex;gap:10px;justify-content:center;margin:18px 0 22px;flex-wrap:wrap}
+.card .go{min-width:200px}
+</style>
+  <div class="card">
+    <h2>Você escapou!</h2>
+    <p>As três portas foram abertas.</p>
+    <div class="stars" id="stars" role="img" aria-label=""></div>
+    <div class="res3">
+      <div class="stat"><b id="fTime">00:00</b><span>Tempo</span></div>
+      <div class="stat"><b id="fWrong">0</b><span>Erros</span></div>
+      <div class="stat"><b id="fHints">0</b><span>Dicas</span></div>
+    </div>
+    <button class="go" id="again" type="button">Jogar de novo</button>
+  </div>
+</section>
+
+<script>
+const PHASES=[
+ {title:'Função do 1º grau', sub:'Resolva cada pista para descobrir um dígito do código.', code:[4,7,2],
+  clues:[
+   {t:'O <b>1º dígito</b> é a raiz da função <span class="m">f(x) = 3x − 12</span>.',
+    h:'A raiz é o valor de x que faz f(x) = 0.',
+    s:'<p class="st">f(x) = 0, então 3x − 12 = 0</p><p class="st">3x = 12, logo x = 4</p><p class="res">1º dígito: 4</p>'},
+   {t:'O <b>2º dígito</b> é o valor de <span class="m">f(3)</span>, sendo <span class="m">f(x) = 2x + 1</span>.',
+    h:'Troque x por 3 na lei da função e calcule.',
+    s:'<p class="st">f(3) = 2 · 3 + 1 = 6 + 1 = 7</p><p class="res">2º dígito: 7</p>'},
+   {t:'O <b>3º dígito</b> é o coeficiente angular da reta que passa pelos pontos <span class="m">A(1, 3)</span> e <span class="m">B(3, 7)</span>.',
+    h:'Coeficiente angular: a = (y₂ − y₁) ÷ (x₂ − x₁).',
+    s:'<p class="st">a = (7 − 3) ÷ (3 − 1) = 4 ÷ 2 = 2</p><p class="res">3º dígito: 2</p>'}
+  ]},
+ {title:'Função do 2º grau', sub:'Agora são parábolas. Cada pista dá um dígito, na ordem.', code:[5,1,9],
+  clues:[
+   {t:'O <b>1º dígito</b> é a maior raiz da equação <span class="m">x² − 7x + 10 = 0</span>.',
+    h:'Use Bhaskara: x = (−b ± √Δ) ÷ 2a, com Δ = b² − 4ac.',
+    s:'<p class="st">Δ = (−7)² − 4 · 1 · 10 = 49 − 40 = 9</p><p class="st">x = (7 ± 3) ÷ 2, então x = 5 ou x = 2</p><p class="res">A maior raiz é 5. 1º dígito: 5</p>'},
+   {t:'O <b>2º dígito</b> é o valor mínimo da função <span class="m">f(x) = x² − 6x + 10</span>.',
+    h:'Com a > 0 a parábola tem mínimo: y<sub>v</sub> = −Δ ÷ 4a.',
+    s:'<p class="st">a = 1 &gt; 0, então existe valor mínimo</p><p class="st">Δ = (−6)² − 4 · 1 · 10 = 36 − 40 = −4</p><p class="st">y<sub>v</sub> = −(−4) ÷ (4 · 1) = 4 ÷ 4 = 1</p><p class="res">2º dígito: 1</p>'},
+   {t:'O <b>3º dígito</b> é a soma das raízes da equação <span class="m">2x² − 18x + 16 = 0</span>.',
+    h:'Soma das raízes: S = −b ÷ a. Não precisa achar cada raiz.',
+    s:'<p class="st">a = 2 e b = −18</p><p class="st">S = −b ÷ a = 18 ÷ 2 = 9</p><p class="res">3º dígito: 9</p>'}
+  ]},
+ {title:'Mistura final', sub:'Duas pistas de função dão dígitos do código. Os palpites mostram quais estão certos e onde.', code:[6,4,9],
+  clues:[
+   {t:'Um dos dígitos é o x do vértice da parábola <span class="m">g(x) = x² − 8x + 7</span>.',
+    h:'x<sub>v</sub> = −b ÷ 2a.',
+    s:'<p class="st">g(x) = x² − 8x + 7, com a = 1 e b = −8</p><p class="st">x<sub>v</sub> = −b ÷ 2a = 8 ÷ 2 = 4</p><p class="res">O dígito 4 está no código.</p>'},
+   {t:'Outro dígito é a raiz da função decrescente <span class="m">f(x) = −3x + 27</span>.',
+    h:'Faça f(x) = 0 e isole x.',
+    s:'<p class="st">−3x + 27 = 0, então 3x = 27 e x = 9</p><p class="st">a = −3 &lt; 0, então a função é mesmo decrescente.</p><p class="res">O dígito 9 está no código.</p>'},
+   {g:1,t:'<span class="guess"><i>6</i><i>8</i><i>2</i></span> Um dígito está certo e na <b>posição certa</b>.',
+    h:'O 4 e o 9 não aparecem neste palpite. Então o dígito certo é o terceiro dígito do código.',
+    s:'<p class="st">Só um dígito deste palpite está certo. Como 4 e 9 não aparecem nele, o certo é o terceiro dígito do código, bem colocado: 6 na 1ª posição, 8 na 2ª ou 2 na 3ª.</p><p class="res">Candidatos: 649, 694, 489, 984, 492 e 942.</p>'},
+   {g:1,t:'<span class="guess"><i>5</i><i>9</i><i>0</i></span> Um dígito está certo, mas na <b>posição errada</b>.',
+    h:'Você já sabe que o 9 está no código. Ele é o dígito certo deste palpite.',
+    s:'<p class="st">O dígito certo é o 9, na posição errada. Logo o 9 não fica na 2ª posição.</p><p class="res">Saem 694 e 492. Sobram 649, 489, 984 e 942.</p>'},
+   {g:1,t:'<span class="guess"><i>4</i><i>6</i><i>0</i></span> Dois dígitos estão certos, mas <b>os dois na posição errada</b>.',
+    h:'Teste cada candidato: em qual deles o 4 e o 6 estão certos e fora do lugar?',
+    s:'<p class="st">Em 489 o 4 estaria bem colocado. Em 984 e 942 só o 4 é certo, porque falta o 6.</p><p class="res">Só 649 serve: o 4 e o 6 estão certos e fora do lugar.</p>'},
+   {g:1,t:'<span class="guess"><i>7</i><i>1</i><i>3</i></span> <b>Nenhum</b> dígito está certo.',
+    h:'Use para conferir: esses números não podem aparecer no código.',
+    s:'<p class="st">Em 649 não aparece nenhum desses dígitos. Confere.</p><p class="res">Código: 6 4 9</p>'}
+  ]}
+];
+
+const S={phase:0,digits:[0,0,0],wrong:0,wrongPhase:0,hints:0,seconds:0,opened:false,finished:false};
+const $=id=>document.getElementById(id);
+let timer=null;
+
+function fmt(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+function stats(){$('sTime').textContent=fmt(S.seconds);$('sWrong').textContent=S.wrong;$('sHints').textContent=S.hints}
+
+function buildDials(){
+  const box=$('dials');box.innerHTML='';
+  for(let i=0;i<3;i++){
+    const d=document.createElement('div');d.className='dial';
+    d.innerHTML='<button class="step" type="button" aria-label="Aumentar dígito '+(i+1)+'">▲</button>'+
+      '<div class="digit" id="dg'+i+'" tabindex="0" role="spinbutton" aria-label="Dígito '+(i+1)+'" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0">0</div>'+
+      '<button class="step" type="button" aria-label="Diminuir dígito '+(i+1)+'">▼</button>';
+    const [up,down]=d.querySelectorAll('.step');
+    up.onclick=()=>setDigit(i,S.digits[i]+1);
+    down.onclick=()=>setDigit(i,S.digits[i]-1);
+    const dg=d.querySelector('.digit');
+    dg.addEventListener('keydown',e=>{
+      if(S.opened)return;
+      if(e.key==='ArrowUp'){e.preventDefault();setDigit(i,S.digits[i]+1)}
+      else if(e.key==='ArrowDown'){e.preventDefault();setDigit(i,S.digits[i]-1)}
+      else if(/^[0-9]$/.test(e.key)){setDigit(i,+e.key);const nx=$('dg'+(i+1));if(nx)nx.focus()}
+      else if(e.key==='Backspace'){setDigit(i,0);const pv=$('dg'+(i-1));if(pv)pv.focus()}
+      else if(e.key==='Enter'){tryOpen()}
+    });
+    box.appendChild(d);
+  }
+}
+function setDigit(i,v){
+  S.digits[i]=((v%10)+10)%10;
+  const el=$('dg'+i);el.textContent=S.digits[i];el.setAttribute('aria-valuenow',S.digits[i]);
+}
+
+function drawRail(){
+  $('rail').innerHTML=PHASES.map((p,i)=>{
+    const st=i<S.phase?'done':i===S.phase?'current':'locked';
+    return '<li data-state="'+st+'"><span class="n">'+(st==='done'?'✓':i+1)+'</span><span class="t">'+p.title+'</span></li>';
+  }).join('');
+}
+
+function message(txt,cls){const m=$('msg');m.textContent=txt;m.className='msg'+(cls?' '+cls:'')}
+
+function renderPhase(){
+  const p=PHASES[S.phase];
+  S.opened=false;S.wrongPhase=0;
+  $('scene').classList.remove('open');
+  $('phaseTitle').innerHTML='<small>Porta '+(S.phase+1)+' de '+PHASES.length+'</small>'+p.title;
+  $('bigN').textContent=S.phase+1;
+  $('cluesSub').textContent=p.sub;
+  for(let i=0;i<3;i++)setDigit(i,0);
+  const go=$('goBtn');go.textContent='Abrir cadeado';go.classList.remove('next');
+  message('Gire os números ou digite o código e clique em abrir.');
+  $('solution').hidden=true;
+  let n=0,m=0;
+  $('clueList').innerHTML=p.clues.map((c,i)=>{
+    if(c.g)m++;else n++;
+    return '<li class="clue"><div class="tag">'+(c.g?'Palpite '+m:'Pista '+n)+'</div><p>'+c.t+'</p>'+
+      '<div class="row">'+((c.ord||c.g)?'':'<label for="r'+i+'">Meu resultado</label><input id="r'+i+'" inputmode="numeric" maxlength="3" autocomplete="off">')+
+      '<button class="hintbtn" type="button" data-i="'+i+'">Dica extra</button></div>'+
+      '<p class="hint" id="h'+i+'" hidden><b>Dica:</b> '+c.h+'</p></li>';
+  }).join('');
+  document.querySelectorAll('.hintbtn').forEach(b=>b.onclick=()=>{
+    const h=$('h'+b.dataset.i);
+    if(!h.hidden)return;
+    h.hidden=false;b.disabled=true;S.hints++;stats();
+  });
+  $('solList').innerHTML=p.clues.map(c=>'<li>'+c.s+'</li>').join('');
+  drawRail();stats();
+}
+
+function tryOpen(){
+  if(S.opened){return}
+  const p=PHASES[S.phase];
+  const ok=p.code.every((d,i)=>d===S.digits[i]);
+  if(ok){
+    S.opened=true;
+    $('scene').classList.add('open');
+    const last=S.phase===PHASES.length-1;
+    message(last?'Clique! A última porta se abriu.':'Clique! O cadeado abriu.','good');
+    const go=$('goBtn');go.textContent=last?'Ver resultado':'Próxima porta';go.classList.add('next');
+    $('solution').hidden=false;
+    $('solution').scrollIntoView({behavior:'smooth',block:'nearest'});
+  }else{
+    S.wrong++;S.wrongPhase++;stats();
+    const pl=$('padlock');pl.classList.remove('shake');void pl.getBoundingClientRect();pl.classList.add('shake');
+    let t='O cadeado não abriu. Confira as contas das pistas.';
+    if(S.wrongPhase>=3){
+      const right=p.code.filter((d,i)=>d===S.digits[i]).length;
+      t+=' Dígitos na posição certa: '+right+'.';
+    }
+    message(t,'bad');
+  }
+}
+
+function goNext(){
+  if(S.phase<PHASES.length-1){S.phase++;renderPhase();window.scrollTo({top:0,behavior:'smooth'})}
+  else finish();
+}
+
+function finish(){
+  S.finished=true;clearInterval(timer);
+  $('game').hidden=true;$('final').hidden=false;
+  document.querySelector('.railwrap').hidden=true;
+  const score=S.wrong+S.hints;
+  const stars=score<=3?3:score<=8?2:1;
+  $('stars').innerHTML='★'.repeat(stars)+'<span class="off">'+'★'.repeat(3-stars)+'</span>';
+  $('stars').setAttribute('aria-label',stars+' de 3 estrelas');
+  $('fTime').textContent=fmt(S.seconds);$('fWrong').textContent=S.wrong;$('fHints').textContent=S.hints;
+  window.scrollTo({top:0});
+}
+
+function startTimer(){
+  clearInterval(timer);
+  timer=setInterval(()=>{if(!S.finished){S.seconds++;stats()}},1000);
+}
+
+$('goBtn').onclick=()=>{S.opened?goNext():tryOpen()};
+$('again').onclick=()=>{
+  Object.assign(S,{phase:0,wrong:0,wrongPhase:0,hints:0,seconds:0,opened:false,finished:false});
+  $('final').hidden=true;$('game').hidden=false;document.querySelector('.railwrap').hidden=false;
+  renderPhase();startTimer();
+};
+
+function start(d){
+  if(d&&typeof d.phase==='number'&&d.phase>=0&&d.phase<PHASES.length){
+    S.phase=d.phase;S.wrong=d.wrong||0;S.hints=d.hints||0;S.seconds=d.seconds||0;
+  }
+  buildDials();renderPhase();startTimer();
+}
+window.claude?.hot?.snapshot(()=>({phase:S.phase,wrong:S.wrong,hints:S.hints,seconds:S.seconds}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+</script>
+</body>
+</html>
