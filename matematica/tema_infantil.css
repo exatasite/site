@@ -1,0 +1,106 @@
+/* ============================================================
+   tema_infantil.css — Tema mais alegre para o Ensino Fundamental II
+   Carregar DEPOIS de ../estilo.css. Não altera as outras turmas.
+   Paleta: azul vivo, laranja alegre, verde, roxo e amarelo.
+   ============================================================ */
+
+:root {
+    --cor-primaria: #1E6FD9;     /* Azul vivo */
+    --cor-secundaria: #FF8A00;   /* Laranja alegre */
+    --cor-verde: #43A047;
+    --cor-roxo: #7C4DFF;
+    --cor-amarelo: #FFC400;
+    --cor-texto: #2D3A4A;
+    --cor-fundo-claro: #FFF9E8;  /* Creme suave */
+    --fonte-titulo: 'Fredoka', 'Oswald', sans-serif;
+}
+
+body:not(.modo-slides) { background-color: var(--cor-fundo-claro); }
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(135deg, #1E6FD9 0%, #7C4DFF 100%);
+    border-bottom: 6px solid var(--cor-amarelo);
+    border-radius: 0 0 26px 26px;
+}
+
+/* Painel da aula */
+body:not(.modo-slides) .secao-aula {
+    border: 3px solid #FFE082;
+    border-radius: 24px;
+    background-color: #ffffff;
+}
+
+/* Resumo */
+.resumo-conteudo {
+    background-color: #E3F2FD;
+    border-left: 8px solid var(--cor-primaria);
+    border-radius: 18px;
+}
+
+/* Teoria */
+.passo-teoria { border-bottom: 3px dotted #FFCC80; }
+.destaque-formula { background-color: #FFF3E0; border-radius: 18px; }
+
+/* Títulos das seções de questões, em etiquetas coloridas */
+.questoes-resolvidas > h3,
+.questoes-propostas > h3,
+.TESTE > h3,
+.aplicacoes-reais > h3 {
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 999px;
+}
+.questoes-resolvidas > h3 { background: #E8F5E9; color: #2E7D32; }
+.questoes-propostas > h3 { background: #FFF3E0; color: #E65100; }
+.TESTE > h3 { background: #EDE7F6; color: #5E35B1; }
+.aplicacoes-reais > h3 { background: #FFFDE7; color: #F9A825; }
+
+/* Questões */
+.questao { background: #ffffff; border: 3px dashed #90CAF9; border-radius: 18px; }
+.questoes-resolvidas .questao { border-color: #A5D6A7; }
+.questoes-propostas .questao { border-color: #FFCC80; }
+.TESTE .questao { border-color: #CE93D8; }
+.questoes-resolvidas .questao h4 { color: #2E7D32; }
+.questoes-propostas .questao h4 { color: #E65100; }
+.TESTE .questao h4 { color: #5E35B1; }
+
+.resolucao-bloco {
+    background-color: #F1F8E9;
+    border-left: 8px solid #66BB6A;
+    border-radius: 0 16px 16px 0;
+}
+
+/* Botão do gabarito */
+.btn-gabarito {
+    background: linear-gradient(135deg, #FF8A00, #FF5252);
+    border-radius: 999px;
+    padding: 10px 22px;
+    box-shadow: 0 4px 0 #D84315;
+    font-weight: 600;
+}
+.btn-gabarito:hover {
+    background: linear-gradient(135deg, #FFA000, #FF6E6E);
+    transform: translateY(-2px);
+}
+.gabarito-resolucao {
+    background-color: #FFF8E1;
+    border: 3px solid #FFB300;
+    border-radius: 16px;
+}
+
+/* Cards "Matemática em Ação" */
+.card { border-radius: 20px; border-left-width: 8px; background: #ffffff; }
+.cards-aplicacao .card:first-child { border-left-color: var(--cor-secundaria); }
+
+/* Figuras */
+.figura-aula svg, .figura-aula img { border: 3px solid #FFE082; border-radius: 20px; }
+.figura-aula figcaption { color: #5D6D7E; }
+
+/* Tabelas */
+table th { background: linear-gradient(135deg, #1E6FD9, #7C4DFF); }
+table tr:nth-child(even) { background-color: #FFF8E1; }
+
+/* Menus */
+.nav-global { border-radius: 16px; }
+.menu-toggle { background: linear-gradient(135deg, #FF8A00, #FF5252); }
