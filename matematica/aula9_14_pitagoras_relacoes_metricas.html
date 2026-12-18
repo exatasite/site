@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 14 - Relações Métricas e Teorema de Pitágoras</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 14: Relações Métricas e Teorema de Pitágoras</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>O <strong>triângulo retângulo</strong>, aquele com um ângulo de $90^\circ$, tem propriedades especiais. A mais famosa é o <strong>Teorema de Pitágoras</strong>: $a^2 = b^2 + c^2$. Traçando a altura relativa à hipotenusa, aparecem outras <strong>relações métricas</strong>.</p>
+        <p>Todas elas podem ser demonstradas com a <strong>semelhança de triângulos</strong> da Aula 13. (BNCC: EF09MA13.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Elementos do Triângulo Retângulo</h4>
+        <ul>
+            <li><strong>Hipotenusa</strong> ($a$): lado oposto ao ângulo reto, o maior lado.</li>
+            <li><strong>Catetos</strong> ($b$ e $c$): os dois lados que formam o ângulo reto.</li>
+            <li><strong>Altura</strong> ($h$): segmento da hipotenusa até o vértice do ângulo reto, perpendicular à hipotenusa.</li>
+            <li><strong>Projeções</strong> ($m$ e $n$): os dois segmentos em que a altura divide a hipotenusa. Vale $m + n = a$.</li>
+        </ul>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 300 215" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triângulo retângulo ABC com ângulo reto em A, altura AH relativa à hipotenusa BC, projeções m e n e catetos b e c" style="width:100%; max-width:320px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle">
+ <polygon points="50,170 250,170 122,74" fill="#f4f8fc" stroke="#003366" stroke-width="2.5"/>
+ <line x1="122" y1="74" x2="122" y2="170" stroke="#D35400" stroke-width="2.5" stroke-dasharray="6 4"/>
+ <path d="M 114.8 83.6 L 124.4 90.8 L 131.6 81.2" fill="none" stroke="#003366" stroke-width="1.5"/>
+ <path d="M 122 160 L 132 160 L 132 170" fill="none" stroke="#D35400" stroke-width="1.5"/>
+ <g font-size="13" font-weight="bold" fill="#003366">
+  <text x="122" y="64">A</text><text x="38" y="178">B</text><text x="263" y="178">C</text><text x="122" y="187">H</text>
+  <text x="76" y="116">c</text><text x="196" y="116">b</text><text x="150" y="207">a = m + n</text>
+ </g>
+ <g font-size="13" font-weight="bold" fill="#D35400">
+  <text x="133" y="125">h</text><text x="86" y="187">m</text><text x="186" y="187">n</text>
+ </g>
+</g>
+            </svg>
+            <figcaption>Figura 1 – Triângulo retângulo em $A$, com hipotenusa $a = BC$, catetos $c = AB$ e $b = AC$, altura $h = AH$ e projeções $m = BH$ e $n = HC$.</figcaption>
+        </figure>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Teorema de Pitágoras</h4>
+        <p>$$a^2 = b^2 + c^2$$</p>
+        <p>Em palavras: o quadrado da hipotenusa é a soma dos quadrados dos catetos. Exemplo: catetos $3$ e $4$ dão $a^2 = 9 + 16 = 25$, logo $a = 5$.</p>
+        <p>A recíproca também vale: se três lados satisfazem $a^2 = b^2 + c^2$, o triângulo é retângulo. Ternos como $(3, 4, 5)$, $(5, 12, 13)$ e $(8, 15, 17)$ são chamados <strong>pitagóricos</strong>.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Relações Métricas</h4>
+        <p>A altura $AH$ divide o triângulo $ABC$ em dois triângulos menores, $HBA$ e $HAC$. Os três têm os mesmos ângulos, logo são <strong>semelhantes</strong> (AA). Das proporções entre os lados saem as relações:</p>
+        <ul>
+            <li>$c^2 = a \cdot m$ &nbsp; e &nbsp; $b^2 = a \cdot n$ (cada cateto ao quadrado é a hipotenusa vezes a sua projeção);</li>
+            <li>$h^2 = m \cdot n$ (a altura ao quadrado é o produto das projeções);</li>
+            <li>$a \cdot h = b \cdot c$ (hipotenusa vezes altura é cateto vezes cateto).</li>
+        </ul>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Pitágoras pela Semelhança</h4>
+        <p>Somando $c^2 = a \cdot m$ e $b^2 = a \cdot n$:</p>
+        <p>$$c^2 + b^2 = a(m + n) = a \cdot a = a^2$$</p>
+        <p>Essa é uma demonstração do Teorema de Pitágoras a partir da semelhança de triângulos.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. Aplicações Comuns</h4>
+        <ul>
+            <li><strong>Diagonal do quadrado</strong> de lado $\ell$: $d = \ell\sqrt{2}$.</li>
+            <li><strong>Diagonal do retângulo</strong> de lados $p$ e $q$: $d = \sqrt{p^2 + q^2}$.</li>
+            <li><strong>Distâncias em situações reais</strong> (escada, rampa, pipa, terreno): o triângulo retângulo aparece sempre que há um ângulo reto.</li>
+        </ul>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🪜 Escadas e Rampas</h4>
+            <p>Para saber a que altura uma escada alcança, ou o comprimento de uma rampa, usa-se Pitágoras com o chão e a parede.</p>
+        </div>
+        <div class="card" style="border-left-color: #2ecc71;">
+            <h4>🏗️ Esquadro do Pedreiro</h4>
+            <p>Para conferir se um canto está no esquadro, o pedreiro marca $3$ m de um lado e $4$ m do outro. Se a diagonal medir $5$ m, o ângulo é reto.</p>
+        </div>
+        <div class="card" style="border-left-color: #8e44ad;">
+            <h4>📺 Tela da TV</h4>
+            <p>A polegada de uma TV é a medida da sua <strong>diagonal</strong>. Com Pitágoras, descobre-se a largura e a altura reais da tela.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Teorema de Pitágoras</h4>
+        <p><strong>Enunciado:</strong> Calcule o lado que falta em um triângulo retângulo: a) catetos $6$ e $8$ &nbsp; b) hipotenusa $13$ e um cateto $5$ &nbsp; c) catetos $1$ e $1$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $a^2 = 6^2 + 8^2 = 36 + 64 = 100 \implies a = \mathbf{10}$.<br>b) $c^2 = 13^2 - 5^2 = 169 - 25 = 144 \implies c = \mathbf{12}$.<br>c) $a^2 = 1 + 1 = 2 \implies a = \mathbf{\sqrt{2}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Diagonais</h4>
+        <p><strong>Enunciado:</strong> Calcule a diagonal: a) de um quadrado de lado $5$ &nbsp; b) de um retângulo de lados $12$ e $5$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            A diagonal é a hipotenusa de um triângulo retângulo cujos catetos são os lados.<br>a) $d^2 = 5^2 + 5^2 = 50 \implies d = 5\sqrt{2} \approx \mathbf{7{,}07}$.<br>b) $d^2 = 144 + 25 = 169 \implies d = \mathbf{13}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Relações Métricas</h4>
+        <p><strong>Enunciado:</strong> Em um triângulo retângulo, a altura relativa à hipotenusa divide-a em segmentos $m = 4$ e $n = 9$. Calcule $h$, $a$, $b$ e $c$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Hipotenusa: $a = m + n = \mathbf{13}$.<br>2. $h^2 = m \cdot n = 36 \implies h = \mathbf{6}$.<br>3. $c^2 = a \cdot m = 52 \implies c = \mathbf{2\sqrt{13}}$; $b^2 = a \cdot n = 117 \implies b = \mathbf{3\sqrt{13}}$.<br>(Conferência: $b^2 + c^2 = 52 + 117 = 169 = a^2$ ✓ e $a \cdot h = 78 = b \cdot c$ ✓.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Altura e Projeções</h4>
+        <p><strong>Enunciado:</strong> Em um triângulo retângulo de catetos $3$ e $4$, calcule a hipotenusa, a altura relativa a ela e as projeções dos catetos sobre ela.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. $a = \sqrt{9 + 16} = \mathbf{5}$.<br>2. $a \cdot h = b \cdot c \implies 5h = 12 \implies h = \mathbf{2{,}4}$.<br>3. $3^2 = 5 \cdot m \implies m = \mathbf{1{,}8}$ e $4^2 = 5 \cdot n \implies n = \mathbf{3{,}2}$. (Conferência: $m + n = 5$ ✓ e $h^2 = 5{,}76 = 1{,}8 \cdot 3{,}2$ ✓.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: A Escada</h4>
+        <p><strong>Enunciado:</strong> Uma escada de $5$ m está apoiada em uma parede, com o pé a $3$ m dela. A que altura da parede ela chega?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            A parede, o chão e a escada formam um triângulo retângulo (a escada é a hipotenusa).<br>$h^2 = 5^2 - 3^2 = 25 - 9 = 16 \implies h = \mathbf{4}$ m.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Hipotenusa</h4>
+        <p><strong>Enunciado:</strong> Calcule a hipotenusa de um triângulo retângulo de catetos $5$ e $12$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $a^2 = 25 + 144 = 169 \implies a = \mathbf{13}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Cateto</h4>
+        <p><strong>Enunciado:</strong> A hipotenusa de um triângulo retângulo mede $17$ e um cateto mede $8$. Calcule o outro cateto.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $c^2 = 17^2 - 8^2 = 289 - 64 = 225 \implies c = \mathbf{15}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: É Triângulo Retângulo?</h4>
+        <p><strong>Enunciado:</strong> Verifique se são retângulos os triângulos de lados: a) $7$, $24$, $25$ &nbsp; b) $6$, $7$, $10$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $7^2 + 24^2 = 49 + 576 = 625 = 25^2$: <strong>é retângulo</strong>.<br>b) $6^2 + 7^2 = 36 + 49 = 85 \neq 100 = 10^2$: <strong>não é</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Diagonal do Quadrado</h4>
+        <p><strong>Enunciado:</strong> Calcule a diagonal de um quadrado de lado $8$ cm.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $d^2 = 64 + 64 = 128 \implies d = 8\sqrt{2} \text{ cm} \approx \mathbf{11{,}3}$ cm. (Em geral, $d = \ell\sqrt{2}$.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Diagonal do Retângulo</h4>
+        <p><strong>Enunciado:</strong> Calcule a diagonal de um retângulo de lados $9$ e $12$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $d^2 = 81 + 144 = 225 \implies d = \mathbf{15}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Altura</h4>
+        <p><strong>Enunciado:</strong> A altura relativa à hipotenusa de um triângulo retângulo a divide em segmentos de $2$ e $8$. Calcule a altura e a hipotenusa.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $h^2 = 2 \cdot 8 = 16 \implies h = \mathbf{4}$. Hipotenusa: $2 + 8 = \mathbf{10}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Altura da Hipotenusa</h4>
+        <p><strong>Enunciado:</strong> Em um triângulo retângulo de catetos $6$ e $8$, calcule a altura relativa à hipotenusa.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $a = 10$. De $a \cdot h = b \cdot c$: $10h = 48 \implies h = \mathbf{4{,}8}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Equação e Pitágoras</h4>
+        <p><strong>Enunciado:</strong> Os catetos de um triângulo retângulo medem $x$ e $x + 1$, e a hipotenusa mede $5$. Calcule $x$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $x^2 + (x+1)^2 = 25 \implies 2x^2 + 2x - 24 = 0 \implies x^2 + x - 12 = 0$.<br>$\Delta = 1 + 48 = 49$; $x = \dfrac{-1 \pm 7}{2}$, logo $x = 3$ ou $x = -4$. Como $x > 0$: $\mathbf{x = 3}$ (catetos $3$ e $4$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: A Pipa</h4>
+        <p><strong>Enunciado:</strong> Uma pipa está presa a um fio esticado de $25$ m. A distância horizontal entre o menino e a pipa é $24$ m. A que altura (acima das mãos do menino) está a pipa?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $h^2 = 25^2 - 24^2 = 625 - 576 = 49 \implies h = \mathbf{7}$ m.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Atalho pelo Terreno</h4>
+        <p><strong>Enunciado:</strong> Um terreno retangular mede $20$ m por $15$ m. Quanto uma pessoa economiza ao ir de um canto ao canto oposto pela diagonal, em vez de caminhar pelos dois lados?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Diagonal: $d^2 = 400 + 225 = 625 \implies d = 25$ m.<br>Pelos lados: $20 + 15 = 35$ m.<br>Economia: $35 - 25 = \mathbf{10}$ m.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Pitágoras</h4>
+        <p>Os catetos de um triângulo retângulo medem $9$ e $12$. A hipotenusa mede</p>
+        <p>A) $15$<br>B) $21$<br>C) $18$<br>D) $225$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$a^2 = 81 + 144 = 225 \implies a = 15$. (A alternativa D esquece a raiz.)</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Diagonal do Quadrado</h4>
+        <p>A diagonal de um quadrado de lado $6$ mede</p>
+        <p>A) $12$<br>B) $6\sqrt{2}$<br>C) $6$<br>D) $36$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$d^2 = 36 + 36 = 72 \implies d = 6\sqrt{2}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Cateto</h4>
+        <p>A hipotenusa de um triângulo retângulo mede $10$ e um cateto mede $6$. O outro cateto mede</p>
+        <p>A) $4$<br>B) $8$<br>C) $\sqrt{136}$<br>D) $16$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$c^2 = 100 - 36 = 64 \implies c = 8$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Altura Relativa à Hipotenusa</h4>
+        <p>A altura relativa à hipotenusa de um triângulo retângulo a divide em segmentos de $3$ e $12$. A altura mede</p>
+        <p>A) $6$<br>B) $9$<br>C) $36$<br>D) $7{,}5$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$h^2 = m \cdot n = 3 \cdot 12 = 36 \implies h = 6$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) A Escada</h4>
+        <p>Uma escada de $13$ m está apoiada em uma parede, com o pé a $5$ m dela. Ela alcança a altura de</p>
+        <p>A) $8$ m<br>B) $12$ m<br>C) $\sqrt{194}$ m<br>D) $18$ m</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$h^2 = 169 - 25 = 144 \implies h = 12$ m.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
