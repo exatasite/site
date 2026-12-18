@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 15 - Teorema de Tales e Pitágoras</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 15: Teorema de Tales e Pitágoras</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>O <strong>Teorema de Tales</strong> diz que um feixe de retas paralelas, cortado por duas transversais, determina nelas segmentos <strong>proporcionais</strong>. É a base para calcular medidas em terrenos, mapas e triângulos.</p>
+        <p>Nesta aula, ele se junta ao <strong>Teorema de Pitágoras</strong> para resolver problemas variados. (BNCC: EF09MA14.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Feixe de Paralelas e Transversais</h4>
+        <p>Um <strong>feixe de paralelas</strong> é um conjunto de retas paralelas no plano. Uma <strong>transversal</strong> é uma reta que corta todas elas. Quando duas transversais cortam o feixe, os segmentos determinados em cada uma se relacionam.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Teorema de Tales</h4>
+        <p>Se $r \parallel s \parallel t$ e duas transversais as cortam em $A, B, C$ e $A', B', C'$, então</p>
+        <p>$$\dfrac{AB}{BC} = \dfrac{A'B'}{B'C'} \qquad \text{ou, equivalentemente,} \qquad \dfrac{AB}{A'B'} = \dfrac{BC}{B'C'}$$</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 300 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Três retas paralelas r, s e t cortadas por duas transversais, determinando segmentos a e b em uma e a linha e b linha na outra" style="width:100%; max-width:320px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle">
+ <g stroke="#003366" stroke-width="2.5"><line x1="30" y1="50" x2="255" y2="50"/><line x1="30" y1="100" x2="255" y2="100"/><line x1="30" y1="170" x2="255" y2="170"/></g>
+ <line x1="52" y1="30" x2="116" y2="190" stroke="#D35400" stroke-width="2.5"/>
+ <line x1="178" y1="30" x2="194" y2="190" stroke="#D35400" stroke-width="2.5"/>
+ <g fill="#D35400"><circle cx="60" cy="50" r="4"/><circle cx="80" cy="100" r="4"/><circle cx="108" cy="170" r="4"/><circle cx="180" cy="50" r="4"/><circle cx="185" cy="100" r="4"/><circle cx="192" cy="170" r="4"/></g>
+ <g font-size="14" font-weight="bold" fill="#003366"><text x="268" y="54">r</text><text x="268" y="104">s</text><text x="268" y="174">t</text>
+  <text x="46" y="46">A</text><text x="66" y="104">B</text><text x="94" y="182">C</text>
+  <text x="196" y="46">A'</text><text x="201" y="96">B'</text><text x="210" y="168">C'</text></g>
+ <g font-size="14" font-weight="bold" fill="#D35400">
+  <text x="58" y="82">a</text><text x="84" y="140">b</text><text x="198" y="78">a'</text><text x="208" y="138">b'</text></g>
+ <text x="150" y="16" font-size="13" fill="#003366" font-weight="bold">a / b = a' / b'</text>
+</g>
+            </svg>
+            <figcaption>Figura 1 – As retas $r$, $s$ e $t$ são paralelas. Os segmentos $a$ e $b$ de uma transversal são proporcionais aos segmentos $a'$ e $b'$ da outra: $\dfrac{a}{b} = \dfrac{a'}{b'}$.</figcaption>
+        </figure>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Tales no Triângulo</h4>
+        <p>Se $DE \parallel BC$, com $D$ em $AB$ e $E$ em $AC$, então</p>
+        <p>$$\dfrac{AD}{DB} = \dfrac{AE}{EC} \qquad \text{e também} \qquad \dfrac{AD}{AB} = \dfrac{AE}{AC} = \dfrac{DE}{BC}$$</p>
+        <p>A segunda igualdade vem da semelhança $\triangle ADE \sim \triangle ABC$ (Aula 13).</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Pitágoras em Problemas</h4>
+        <ul>
+            <li><strong>Altura do triângulo isósceles</strong> (e do equilátero): a altura divide a base ao meio, formando um triângulo retângulo. No equilátero de lado $\ell$: $h = \dfrac{\ell\sqrt{3}}{2}$.</li>
+            <li><strong>Losango:</strong> as diagonais se cortam ao meio e são perpendiculares; o lado é a hipotenusa de um triângulo com catetos iguais às <em>metades</em> das diagonais.</li>
+            <li><strong>Diagonais</strong> de quadrados e retângulos (Aula 14).</li>
+        </ul>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. Como Resolver</h4>
+        <ol>
+            <li>Procure <strong>retas paralelas</strong> cortadas por transversais (Tales) ou um <strong>ângulo reto</strong> (Pitágoras).</li>
+            <li>Monte a proporção com segmentos correspondentes, ou a equação $a^2 = b^2 + c^2$.</li>
+            <li>Resolva, confira e responda com a unidade.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🏘️ Divisão de Terrenos</h4>
+            <p>Ruas paralelas e divisas de lotes seguem a proporção de Tales: se as frentes dobram, os fundos também dobram.</p>
+        </div>
+        <div class="card" style="border-left-color: #2ecc71;">
+            <h4>🏛️ Altura sem Medir</h4>
+            <p>Segundo a tradição, Tales de Mileto usou a proporção entre sombras para estimar a altura de uma pirâmide do Egito.</p>
+        </div>
+        <div class="card" style="border-left-color: #8e44ad;">
+            <h4>📐 Desenho e Projeto</h4>
+            <p>Dividir um segmento em partes iguais ou proporcionais, com régua e paralelas, é aplicação direta do Teorema de Tales.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Teorema de Tales</h4>
+        <p><strong>Enunciado:</strong> Três retas paralelas são cortadas por duas transversais. Na primeira, os segmentos medem $AB = 4$ e $BC = 6$. Na segunda, $A'B' = 6$. Calcule $B'C'$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Tales: $\dfrac{AB}{BC} = \dfrac{A'B'}{B'C'}$.<br>2. $\dfrac{4}{6} = \dfrac{6}{x}$.<br>3. $4x = 36 \implies \mathbf{B'C' = 9}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Achando um Segmento</h4>
+        <p><strong>Enunciado:</strong> Em um feixe de paralelas cortado por duas transversais, $AB = x$, $BC = 12$, $A'B' = 5$ e $B'C' = 10$. Calcule $x$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{x}{12} = \dfrac{5}{10} \implies 10x = 60 \implies \mathbf{x = 6}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Tales com Equação</h4>
+        <p><strong>Enunciado:</strong> Em um feixe de paralelas, $AB = x$, $BC = x + 2$, $A'B' = 6$ e $B'C' = 10$. Calcule $x$ e os segmentos.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. $\dfrac{x}{x+2} = \dfrac{6}{10}$.<br>2. $10x = 6(x + 2) \implies 10x = 6x + 12 \implies 4x = 12 \implies \mathbf{x = 3}$.<br>3. $AB = \mathbf{3}$ e $BC = \mathbf{5}$. (Conferência: $\dfrac{3}{5} = \dfrac{6}{10}$ ✓.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Os Três Terrenos</h4>
+        <p><strong>Enunciado:</strong> Três terrenos têm frentes de $15$ m, $20$ m e $25$ m para a Rua A. As divisas laterais são paralelas. Os fundos dão para a Rua B, onde as três frentes somam $180$ m. Quanto mede o fundo de cada terreno?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. As divisas laterais são paralelas e as ruas são transversais: vale Tales.<br>2. Frentes para a Rua A somam $15 + 20 + 25 = 60$ m. Razão: $\dfrac{180}{60} = 3$.<br>3. Fundos: $3 \cdot 15 = \mathbf{45}$ m, $3 \cdot 20 = \mathbf{60}$ m e $3 \cdot 25 = \mathbf{75}$ m. (Conferência: $45 + 60 + 75 = 180$ ✓.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Tales no Triângulo</h4>
+        <p><strong>Enunciado:</strong> No triângulo $ABC$, $DE \parallel BC$, com $D$ em $AB$ e $E$ em $AC$. Se $AD = 4$, $DB = 2$ e $AE = 6$, calcule $EC$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            A paralela a um lado determina segmentos proporcionais nos outros dois:<br>$\dfrac{AD}{DB} = \dfrac{AE}{EC} \implies \dfrac{4}{2} = \dfrac{6}{EC} \implies 4 \cdot EC = 12 \implies \mathbf{EC = 3}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Tales</h4>
+        <p><strong>Enunciado:</strong> Em um feixe de paralelas, $AB = 6$, $BC = 9$, $A'B' = x$ e $B'C' = 12$. Calcule $x$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{6}{9} = \dfrac{x}{12} \implies 9x = 72 \implies \mathbf{x = 8}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Tales</h4>
+        <p><strong>Enunciado:</strong> Em um feixe de paralelas, $AB = 5$, $BC = x$, $A'B' = 10$ e $B'C' = 14$. Calcule $x$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{5}{x} = \dfrac{10}{14} \implies 10x = 70 \implies \mathbf{x = 7}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Tales com Equação</h4>
+        <p><strong>Enunciado:</strong> Em um feixe de paralelas, $AB = x$, $BC = x + 3$, $A'B' = 4$ e $B'C' = 7$. Calcule $x$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{x}{x+3} = \dfrac{4}{7} \implies 7x = 4x + 12 \implies \mathbf{x = 4}$ (e $BC = 7$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Segmento Total</h4>
+        <p><strong>Enunciado:</strong> Uma transversal corta três paralelas e fica dividida em $AB$ e $BC$, com $AB + BC = 24$. Na outra transversal, os segmentos medem $5$ e $7$. Calcule $AB$ e $BC$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Os segmentos são proporcionais a $5$ e $7$, que somam $12$. Razão: $\dfrac{24}{12} = 2$.<br>$AB = 2 \cdot 5 = \mathbf{10}$ e $BC = 2 \cdot 7 = \mathbf{14}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Tales no Triângulo</h4>
+        <p><strong>Enunciado:</strong> No triângulo $ABC$, $DE \parallel BC$, com $AD = 3$, $DB = 6$ e $AE = 4$. Calcule $EC$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{3}{6} = \dfrac{4}{EC} \implies 3 \cdot EC = 24 \implies \mathbf{EC = 8}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Tales no Triângulo</h4>
+        <p><strong>Enunciado:</strong> No triângulo $ABC$, $DE \parallel BC$, com $AD = 2$, $AB = 8$ e $AC = 12$. Calcule $AE$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{AD}{AB} = \dfrac{AE}{AC} \implies \dfrac{2}{8} = \dfrac{AE}{12} \implies AE = \mathbf{3}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Os Lotes</h4>
+        <p><strong>Enunciado:</strong> Três lotes têm frentes de $10$ m, $12$ m e $18$ m para uma rua. As divisas laterais são paralelas e os fundos dos três somam $100$ m na outra rua. Quanto mede o fundo de cada lote?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Frentes somam $40$ m. Razão: $\dfrac{100}{40} = 2{,}5$.<br>Fundos: $25$ m, $30$ m e $45$ m. (Conferência: $25 + 30 + 45 = 100$ ✓.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Triângulo Isósceles</h4>
+        <p><strong>Enunciado:</strong> Um triângulo isósceles tem base $16$ e lados iguais de medida $10$. Calcule a altura relativa à base e a área.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            A altura divide a base ao meio: $8$. $h^2 = 10^2 - 8^2 = 36 \implies h = \mathbf{6}$.<br>Área $= \dfrac{16 \cdot 6}{2} = \mathbf{48}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: O Losango</h4>
+        <p><strong>Enunciado:</strong> As diagonais de um losango medem $6$ e $8$. Calcule o lado.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            As diagonais se cortam ao meio, perpendicularmente: o lado é a hipotenusa de um triângulo de catetos $3$ e $4$.<br>$\ell = \sqrt{9 + 16} = \mathbf{5}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Altura do Triângulo Equilátero</h4>
+        <p><strong>Enunciado:</strong> Calcule a altura de um triângulo equilátero de lado $10$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            A altura divide a base ao meio: $5$. $h^2 = 10^2 - 5^2 = 75 \implies h = 5\sqrt{3} \approx \mathbf{8{,}66}$.<br>(Em geral, $h = \dfrac{\ell\sqrt{3}}{2}$.)</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Teorema de Tales</h4>
+        <p>Em um feixe de paralelas cortado por duas transversais, $AB = 6$, $BC = 9$ e $A'B' = 8$. O valor de $B'C'$ é</p>
+        <p>A) $10$<br>B) $12$<br>C) $13{,}5$<br>D) $16$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\dfrac{6}{9} = \dfrac{8}{x} \implies 6x = 72 \implies x = 12$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Tales no Triângulo</h4>
+        <p>No triângulo $ABC$, $DE \parallel BC$, com $AD = 3$, $DB = 6$ e $AE = 2$. O valor de $EC$ é</p>
+        <p>A) $3$<br>B) $4$<br>C) $6$<br>D) $9$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\dfrac{3}{6} = \dfrac{2}{EC} \implies EC = 4$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Os Lotes</h4>
+        <p>Três lotes têm frentes de $8$ m, $12$ m e $20$ m, com divisas laterais paralelas. Na outra rua, os fundos somam $100$ m. O fundo do menor lote mede</p>
+        <p>A) $16$ m<br>B) $20$ m<br>C) $25$ m<br>D) $40$ m</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Frentes: $40$ m; razão $\dfrac{100}{40} = 2{,}5$. Menor lote: $8 \cdot 2{,}5 = 20$ m.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Losango</h4>
+        <p>As diagonais de um losango medem $10$ e $24$. O lado do losango mede</p>
+        <p>A) $17$<br>B) $13$<br>C) $26$<br>D) $34$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Metades das diagonais: $5$ e $12$. $\ell^2 = 25 + 144 = 169 \implies \ell = 13$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Altura do Triângulo Equilátero</h4>
+        <p>A altura de um triângulo equilátero de lado $6$ mede</p>
+        <p>A) $3$<br>B) $3\sqrt{3}$<br>C) $6\sqrt{3}$<br>D) $9$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$h^2 = 36 - 9 = 27 \implies h = 3\sqrt{3}$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
