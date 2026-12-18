@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 1 - Números Reais</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 1: Números Reais</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Os <strong>números racionais</strong> são aqueles que podem ser escritos como fração de inteiros (decimais exatos e dízimas periódicas). Existem, porém, medidas que <strong>nenhuma fração</strong> consegue expressar, como a diagonal de um quadrado de lado $1$: são os <strong>números irracionais</strong>, de representação decimal infinita e não periódica.</p>
+        <p>A união dos racionais com os irracionais forma o conjunto dos <strong>números reais</strong> ($\mathbb{R}$), e cada número real corresponde a exatamente um ponto da <strong>reta numérica</strong>. (BNCC: EF09MA01 e EF09MA02.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Números Racionais ($\mathbb{Q}$)</h4>
+        <p>Um número é <strong>racional</strong> quando pode ser escrito na forma $\dfrac{a}{b}$, com $a$ e $b$ inteiros e $b \neq 0$. Todo racional tem representação decimal <strong>exata</strong> ou <strong>dízima periódica</strong>:</p>
+        <ul>
+            <li>Naturais e inteiros: $7 = \frac{7}{1}$ e $-3 = \frac{-3}{1}$</li>
+            <li>Decimais exatos: $0{,}75 = \frac{3}{4}$</li>
+            <li>Dízimas periódicas: $0{,}333\ldots = \frac{1}{3}$</li>
+            <li>Raízes exatas: $\sqrt{49} = 7$ e $\sqrt{\frac{4}{9}} = \frac{2}{3}$</li>
+        </ul>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Fração Geratriz de uma Dízima Periódica</h4>
+        <p>Para escrever uma dízima como fração, multiplica-se por uma potência de $10$ e subtrai-se para eliminar a parte que se repete.</p>
+        <p><em>Exemplo:</em> $x = 0{,}777\ldots$</p>
+        <p>$10x = 7{,}777\ldots$ &nbsp;⟹&nbsp; $10x - x = 7{,}777\ldots - 0{,}777\ldots$ &nbsp;⟹&nbsp; $9x = 7$ &nbsp;⟹&nbsp; $x = \dfrac{7}{9}$.</p>
+        <p><em>Regra prática:</em> se o período tem $1$ algarismo, multiplica-se por $10$; se tem $2$ algarismos, por $100$; e assim por diante.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Números Irracionais ($\mathbb{I}$)</h4>
+        <p>Um número é <strong>irracional</strong> quando <strong>não</strong> pode ser escrito como fração de inteiros. Sua representação decimal é <strong>infinita e não periódica</strong>.</p>
+        <ul>
+            <li>$\sqrt{2} = 1{,}41421356\ldots$ &nbsp; $\sqrt{3} = 1{,}73205\ldots$ &nbsp; $\pi = 3{,}14159265\ldots$</li>
+            <li>Toda raiz quadrada <strong>não exata</strong> de um natural é irracional: $\sqrt{5}, \sqrt{6}, \sqrt{7}, \sqrt{10}, \ldots$</li>
+            <li>Números construídos sem repetição de padrão: $0{,}101001000100001\ldots$</li>
+        </ul>
+        <p><strong>Cuidado:</strong> $3{,}14$ e $\frac{22}{7}$ são apenas <em>aproximações racionais</em> de $\pi$; o número $\pi$ em si é irracional.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Por que existem irracionais? A diagonal do quadrado</h4>
+        <p>Considere um quadrado de lado $1$. Pelo teorema de Pitágoras, sua diagonal $d$ satisfaz $d^2 = 1^2 + 1^2 = 2$, ou seja, $d = \sqrt{2}$.</p>
+        <p>Se $\sqrt{2}$ fosse racional, $\sqrt{2} = \frac{p}{q}$ (fração irredutível) e então $p^2 = 2q^2$. Isso obriga $p$ a ser par, $p = 2k$, e daí $q^2 = 2k^2$, o que obriga $q$ a ser par também. Mas a fração era irredutível: <strong>contradição</strong>. Logo, $\sqrt{2}$ é irracional.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 360 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reta numérica com um quadrado de lado 1 sobre o segmento de 0 a 1; a diagonal, de medida raiz de 2, é rebatida com compasso sobre a reta e marca o ponto raiz de 2, aproximadamente 1,41" style="width:100%; max-width:380px; display:block; margin:0 auto;">
+                <rect x="60" y="80" width="120" height="120" fill="#eaf1f8" stroke="#003366" stroke-width="2"/>
+                <line x1="60" y1="200" x2="180" y2="80" stroke="#D35400" stroke-width="3"/>
+                <path d="M 180 80 A 169.7 169.7 0 0 1 229.7 200" fill="none" stroke="#D35400" stroke-width="2" stroke-dasharray="6 4"/>
+                <line x1="20" y1="200" x2="345" y2="200" stroke="#2C3E50" stroke-width="2"/>
+                <polygon points="345,200 335,195 335,205" fill="#2C3E50"/>
+                <g stroke="#2C3E50" stroke-width="2">
+                    <line x1="60" y1="194" x2="60" y2="206"/>
+                    <line x1="180" y1="194" x2="180" y2="206"/>
+                    <line x1="300" y1="194" x2="300" y2="206"/>
+                </g>
+                <circle cx="229.7" cy="200" r="5" fill="#D35400"/>
+                <g font-family="Arial, sans-serif" font-size="15" fill="#2C3E50" text-anchor="middle">
+                    <text x="60" y="224">0</text>
+                    <text x="180" y="224">1</text>
+                    <text x="300" y="224">2</text>
+                    <text x="229.7" y="244" fill="#D35400" font-weight="bold">√2 ≈ 1,41</text>
+                    <text x="96" y="112" fill="#D35400" font-weight="bold">d = √2</text>
+                    <text x="120" y="70">1</text>
+                </g>
+            </svg>
+            <figcaption>Figura 1 – A diagonal do quadrado de lado 1 mede $\sqrt{2}$; rebatida com o compasso, localiza $\sqrt{2}$ na reta numérica.</figcaption>
+        </figure>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. O Conjunto dos Números Reais ($\mathbb{R}$)</h4>
+        <p>A união dos racionais com os irracionais é o conjunto dos <strong>números reais</strong>: $\mathbb{R} = \mathbb{Q} \cup \mathbb{I}$. Nenhum número é racional e irracional ao mesmo tempo, e $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama: naturais dentro dos inteiros, dentro dos racionais, dentro dos reais; os irracionais ficam nos reais fora dos racionais" style="width:100%; max-width:380px; display:block; margin:0 auto;">
+                <rect x="8" y="8" width="344" height="224" rx="14" fill="#F4F7F6" stroke="#003366" stroke-width="2.5"/>
+                <ellipse cx="125" cy="125" rx="108" ry="88" fill="#dce9f5" stroke="#003366" stroke-width="2"/>
+                <ellipse cx="125" cy="125" rx="76" ry="60" fill="#c3d9ee" stroke="#003366" stroke-width="2"/>
+                <ellipse cx="125" cy="125" rx="46" ry="34" fill="#a9c8e6" stroke="#003366" stroke-width="2"/>
+                <g font-family="Arial, sans-serif" font-size="16" fill="#003366" font-weight="bold" text-anchor="middle">
+                    <text x="125" y="131">ℕ</text>
+                    <text x="125" y="86">ℤ</text>
+                    <text x="125" y="56">ℚ</text>
+                    <text x="26" y="30" text-anchor="start">ℝ</text>
+                </g>
+                <g font-family="Arial, sans-serif" text-anchor="middle">
+                    <text x="288" y="100" font-size="16" fill="#D35400" font-weight="bold">𝕀 irracionais</text>
+                    <text x="288" y="128" font-size="14" fill="#2C3E50">√2, √3, π</text>
+                    <text x="288" y="150" font-size="14" fill="#2C3E50">√5, √7, …</text>
+                </g>
+            </svg>
+            <figcaption>Figura 2 – Os conjuntos numéricos: os irracionais completam os racionais para formar os reais.</figcaption>
+        </figure>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>6. Localização e Comparação na Reta Real</h4>
+        <p>Cada número real corresponde a <strong>um único ponto</strong> da reta, e vice-versa. Para localizar $\sqrt{n}$, procura-se entre quais quadrados perfeitos consecutivos $n$ está:</p>
+        <p>$\sqrt{50}$: &nbsp; $49 \lt 50 \lt 64 \implies \sqrt{49} \lt \sqrt{50} \lt \sqrt{64} \implies 7 \lt \sqrt{50} \lt 8$.</p>
+        <p>Para ordenar números reais, comparam-se suas aproximações decimais (a ordem na reta é a ordem do menor para o maior, da esquerda para a direita).</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>7. Operações com Racionais e Irracionais</h4>
+        <ul>
+            <li>Racional $+$ irracional é <strong>irracional</strong>: $3 + \sqrt{2}$.</li>
+            <li>Racional não nulo $\times$ irracional é <strong>irracional</strong>: $5\sqrt{3}$.</li>
+            <li>Já a soma, o produto ou o quociente de <strong>dois irracionais</strong> pode ser racional ou irracional: $\sqrt{2} + (-\sqrt{2}) = 0$ e $\sqrt{2} \cdot \sqrt{8} = \sqrt{16} = 4$ são racionais, mas $\sqrt{2} + \sqrt{2} = 2\sqrt{2}$ é irracional.</li>
+        </ul>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>📄 A Folha A4 e a Raiz de 2</h4>
+            <p>A razão entre o lado maior e o lado menor de uma folha A4 é $\sqrt{2} \approx 1{,}414$. Por isso, ao cortar a folha ao meio, cada metade (A5) mantém a mesma proporção da folha original.</p>
+        </div>
+        <div class="card" style="border-left-color: #2ecc71;">
+            <h4>🏛️ Os Pitagóricos e os Segmentos Incomensuráveis</h4>
+            <p>A descoberta de que a diagonal do quadrado não é medida por nenhuma fração do lado é um marco da matemática grega: os números racionais não bastavam para medir o mundo.</p>
+        </div>
+        <div class="card" style="border-left-color: #8e44ad;">
+            <h4>⭕ O Número $\pi$ nas Rodas</h4>
+            <p>O comprimento de qualquer circunferência é $C = 2\pi r$. Como $\pi$ é irracional, o valor exato nunca é um decimal finito, e usamos aproximações como $3{,}14$ conforme a precisão necessária.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Classificação de Números</h4>
+        <p><strong>Enunciado:</strong> Classifique cada número como racional ($\mathbb{Q}$) ou irracional ($\mathbb{I}$): a) $\sqrt{81}$ &nbsp; b) $\sqrt{10}$ &nbsp; c) $0{,}2121\ldots$ &nbsp; d) $0{,}101001000100001\ldots$ &nbsp; e) $-\dfrac{7}{5}$ &nbsp; f) $\pi$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $\sqrt{81} = 9$, inteiro: <strong>racional</strong>.<br>
+            b) $10$ não é quadrado perfeito, então $\sqrt{10}$ é <strong>irracional</strong>.<br>
+            c) Dízima periódica (período $21$): <strong>racional</strong>.<br>
+            d) Infinita e <strong>sem período</strong> (a quantidade de zeros cresce): <strong>irracional</strong>.<br>
+            e) É uma fração de inteiros: <strong>racional</strong>.<br>
+            f) $\pi$ é <strong>irracional</strong>.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>R 2: Fração Geratriz</h4>
+        <p><strong>Enunciado:</strong> Determine a fração geratriz de $0{,}181818\ldots$</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Seja $x = 0{,}1818\ldots$ O período tem $2$ algarismos, então multiplica-se por $100$: $100x = 18{,}1818\ldots$<br>
+            2. Subtraindo: $100x - x = 18{,}1818\ldots - 0{,}1818\ldots \implies 99x = 18$.<br>
+            3. $x = \dfrac{18}{99} = \mathbf{\dfrac{2}{11}}$.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>R 3: Localizando uma Raiz na Reta</h4>
+        <p><strong>Enunciado:</strong> Entre quais inteiros consecutivos está $\sqrt{50}$? Dê também uma aproximação com duas casas decimais.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Os quadrados perfeitos vizinhos de $50$ são $49$ e $64$: $49 \lt 50 \lt 64$.<br>
+            2. Extraindo as raízes: $7 \lt \sqrt{50} \lt 8$.<br>
+            3. Como $50$ está muito perto de $49$, o valor fica perto de $7$. Testando: $7{,}07^2 = 49{,}9849$ e $7{,}08^2 = 50{,}1264$, logo $\sqrt{50} \approx \mathbf{7{,}07}$.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>R 4: Ordenando Números Reais</h4>
+        <p><strong>Enunciado:</strong> Coloque em ordem crescente: $\sqrt{2}$, $\dfrac{3}{2}$, $1{,}4$ e $\sqrt{3}$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Aproximações decimais: $\sqrt{2} \approx 1{,}414$; &nbsp; $\frac{3}{2} = 1{,}5$; &nbsp; $1{,}4$; &nbsp; $\sqrt{3} \approx 1{,}732$.<br>
+            2. Comparando: $1{,}4 \lt 1{,}414 \lt 1{,}5 \lt 1{,}732$.<br>
+            3. Ordem crescente: $\mathbf{1{,}4 \lt \sqrt{2} \lt \dfrac{3}{2} \lt \sqrt{3}}$.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>R 5: Operações com Irracionais</h4>
+        <p><strong>Enunciado:</strong> Sendo $a = \sqrt{2}$ e $b = \sqrt{8}$, calcule $a \cdot b$ e $a + b$ e classifique cada resultado.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Produto: $\sqrt{2} \cdot \sqrt{8} = \sqrt{16} = 4$, que é <strong>racional</strong>.<br>
+            2. Para somar, simplifica-se $b$: $\sqrt{8} = \sqrt{4 \cdot 2} = 2\sqrt{2}$.<br>
+            3. Soma: $\sqrt{2} + 2\sqrt{2} = 3\sqrt{2}$, que é <strong>irracional</strong> (racional não nulo vezes irracional).<br>
+            4. Conclusão: o produto de dois irracionais pode ser racional, e a soma pode ser irracional.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Classificação</h4>
+        <p><strong>Enunciado:</strong> Classifique em racional ou irracional: a) $\sqrt{36}$ &nbsp; b) $\sqrt{7}$ &nbsp; c) $0{,}1666\ldots$ &nbsp; d) $3{,}14$ &nbsp; e) $\pi$ &nbsp; f) $-\sqrt{25}$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\sqrt{36} = 6$: <strong>racional</strong>.<br>
+            b) $7$ não é quadrado perfeito: <strong>irracional</strong>.<br>
+            c) Dízima periódica ($0{,}1666\ldots = \frac{1}{6}$): <strong>racional</strong>.<br>
+            d) Decimal exato ($\frac{314}{100}$): <strong>racional</strong>.<br>
+            e) <strong>irracional</strong>.<br>
+            f) $-\sqrt{25} = -5$: <strong>racional</strong>.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>P 7: Fração Geratriz</h4>
+        <p><strong>Enunciado:</strong> Escreva como fração irredutível a dízima $0{,}555\ldots$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $x = 0{,}555\ldots \implies 10x = 5{,}555\ldots$<br>
+            $10x - x = 5 \implies 9x = 5 \implies x = \mathbf{\dfrac{5}{9}}$.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>P 8: Fração Geratriz com Parte Inteira</h4>
+        <p><strong>Enunciado:</strong> Determine a fração geratriz de $1{,}333\ldots$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $x = 1{,}333\ldots \implies 10x = 13{,}333\ldots$<br>
+            $10x - x = 12 \implies 9x = 12 \implies x = \dfrac{12}{9} = \mathbf{\dfrac{4}{3}}$.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>P 9: Localização de Raiz</h4>
+        <p><strong>Enunciado:</strong> Entre quais dois números inteiros consecutivos está $\sqrt{30}$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $25 \lt 30 \lt 36 \implies 5 \lt \sqrt{30} \lt 6$.<br>
+            Resposta: entre $\mathbf{5}$ e $\mathbf{6}$ (de fato, $\sqrt{30} \approx 5{,}48$).</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>P 10: Ordem Decrescente</h4>
+        <p><strong>Enunciado:</strong> Coloque em ordem decrescente: $2{,}5$; &nbsp; $\sqrt{6}$; &nbsp; $\dfrac{7}{3}$; &nbsp; $2{,}4$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Aproximações: $2{,}5$; &nbsp; $\sqrt{6} \approx 2{,}449$; &nbsp; $\frac{7}{3} \approx 2{,}333$; &nbsp; $2{,}4$.<br>
+            Ordem decrescente: $\mathbf{2{,}5 \gt \sqrt{6} \gt 2{,}4 \gt \dfrac{7}{3}}$.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>P 11: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> Julgue cada afirmação em V ou F: a) Todo número racional é real. &nbsp; b) Todo número irracional é real. &nbsp; c) $\sqrt{16}$ é irracional. &nbsp; d) A soma de dois irracionais é sempre irracional. &nbsp; e) $0{,}999\ldots = 1$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>V</strong> (pois $\mathbb{Q} \subset \mathbb{R}$).<br>
+            b) <strong>V</strong> (pois $\mathbb{I} \subset \mathbb{R}$).<br>
+            c) <strong>F</strong>: $\sqrt{16} = 4$ é racional.<br>
+            d) <strong>F</strong>: $\sqrt{2} + (-\sqrt{2}) = 0$, que é racional.<br>
+            e) <strong>V</strong>: $x = 0{,}999\ldots \implies 10x - x = 9 \implies 9x = 9 \implies x = 1$.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>P 12: Racional ou Irracional?</h4>
+        <p><strong>Enunciado:</strong> Classifique $2\sqrt{3}$ e $5 + \sqrt{3}$ e justifique.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\sqrt{3}$ é irracional. O produto de um racional não nulo ($2$) por um irracional é irracional, então $2\sqrt{3}$ é <strong>irracional</strong>.<br>
+            A soma de um racional ($5$) com um irracional é irracional, então $5 + \sqrt{3}$ é <strong>irracional</strong>.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>P 13: Produto de Raízes</h4>
+        <p><strong>Enunciado:</strong> Calcule $\sqrt{12} \cdot \sqrt{3}$ e classifique o resultado.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\sqrt{12} \cdot \sqrt{3} = \sqrt{36} = \mathbf{6}$, que é <strong>racional</strong>, embora $\sqrt{12}$ e $\sqrt{3}$ sejam irracionais.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>P 14: Diagonal de um Quadrado</h4>
+        <p><strong>Enunciado:</strong> Um quadrado tem lado de $5$ cm. Determine a medida de sua diagonal, classifique-a e dê uma aproximação com duas casas decimais.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $d^2 = 5^2 + 5^2 = 50 \implies d = \sqrt{50} = \sqrt{25 \cdot 2} = \mathbf{5\sqrt{2}}$ cm.<br>
+            É <strong>irracional</strong> (racional não nulo vezes $\sqrt{2}$) e $d \approx 5 \cdot 1{,}414 \approx \mathbf{7{,}07}$ cm.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>P 15: Operações com Dízimas</h4>
+        <p><strong>Enunciado:</strong> Sendo $x = 0{,}222\ldots$ e $y = 0{,}333\ldots$, calcule, em forma de fração, $x + y$ e $x \cdot y$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $x = \frac{2}{9}$ e $y = \frac{3}{9} = \frac{1}{3}$.<br>
+            $x + y = \frac{2}{9} + \frac{3}{9} = \mathbf{\dfrac{5}{9}}$.<br>
+            $x \cdot y = \frac{2}{9} \cdot \frac{1}{3} = \mathbf{\dfrac{2}{27}}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Identificando o Irracional</h4>
+        <p>Entre os números abaixo, o único <strong>irracional</strong> é</p>
+        <p>A) $\sqrt{49}$<br>B) $0{,}333\ldots$<br>C) $\sqrt{15}$<br>D) $\dfrac{22}{7}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$\sqrt{49} = 7$ e $\frac{22}{7}$ são racionais; $0{,}333\ldots = \frac{1}{3}$ é racional. Como $15$ não é quadrado perfeito, $\sqrt{15}$ é <strong>irracional</strong>.</p></div>
+    </article>
+
+    <article class="questao">
+        <h4>T 12: (Autoral) Fração Geratriz</h4>
+        <p>A fração geratriz da dízima $0{,}4545\ldots$ é</p>
+        <p>A) $\dfrac{4}{9}$<br>B) $\dfrac{5}{11}$<br>C) $\dfrac{9}{20}$<br>D) $\dfrac{45}{100}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$x = 0{,}4545\ldots \implies 100x = 45{,}4545\ldots \implies 99x = 45 \implies x = \dfrac{45}{99} = \mathbf{\dfrac{5}{11}}$.<br>(As alternativas C e D valem $0{,}45$ exato, sem repetição.)</p></div>
+    </article>
+
+    <article class="questao">
+        <h4>T 13: (Autoral) Localização na Reta</h4>
+        <p>O número $\sqrt{45}$ está localizado na reta numérica entre</p>
+        <p>A) $5$ e $6$<br>B) $6$ e $7$<br>C) $7$ e $8$<br>D) $8$ e $9$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$36 \lt 45 \lt 49 \implies 6 \lt \sqrt{45} \lt 7$ (de fato, $\sqrt{45} \approx 6{,}71$).</p></div>
+    </article>
+
+    <article class="questao">
+        <h4>T 14: (Autoral) O Lado do Quadrado</h4>
+        <p>Um quadrado tem área de $18\ \text{cm}^2$. A medida do seu lado, em centímetros, é</p>
+        <p>A) $9$<br>B) $3\sqrt{2}$<br>C) $2\sqrt{3}$<br>D) $6$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\ell^2 = 18 \implies \ell = \sqrt{18} = \sqrt{9 \cdot 2} = \mathbf{3\sqrt{2}}$ cm $\approx 4{,}24$ cm, um número irracional.</p></div>
+    </article>
+
+    <article class="questao">
+        <h4>T 15: (Autoral) Julgando Afirmações</h4>
+        <p>Considere as afirmações:</p>
+        <p>I. Todo número natural é racional.<br>II. $\sqrt{2} + \sqrt{2} = \sqrt{4}$.<br>III. O produto $\sqrt{3} \cdot \sqrt{12}$ é um número racional.</p>
+        <p>Está(ão) correta(s)</p>
+        <p>A) apenas I<br>B) apenas I e III<br>C) apenas II e III<br>D) I, II e III</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>I é verdadeira, pois $n = \frac{n}{1}$.<br>II é falsa: $\sqrt{2} + \sqrt{2} = 2\sqrt{2} \neq 2 = \sqrt{4}$.<br>III é verdadeira: $\sqrt{3} \cdot \sqrt{12} = \sqrt{36} = 6$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
