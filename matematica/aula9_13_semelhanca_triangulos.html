@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 13 - Semelhança de Triângulos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 13: Semelhança de Triângulos</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Duas figuras são <strong>semelhantes</strong> quando têm a mesma forma, mas não necessariamente o mesmo tamanho: uma é uma ampliação (ou redução) da outra. Nos triângulos, isso significa <strong>ângulos correspondentes iguais</strong> e <strong>lados correspondentes proporcionais</strong>.</p>
+        <p>Não é preciso conferir tudo: bastam três condições simples, os casos <strong>AA</strong>, <strong>LAL</strong> e <strong>LLL</strong>. (BNCC: EF09MA12.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Triângulos Semelhantes</h4>
+        <p>Dois triângulos são semelhantes ($\triangle ABC \sim \triangle DEF$) quando:</p>
+        <ul>
+            <li>os ângulos correspondentes são iguais: $\hat{A} = \hat{D}$, $\hat{B} = \hat{E}$, $\hat{C} = \hat{F}$;</li>
+            <li>os lados correspondentes (opostos a ângulos iguais) são proporcionais: $\dfrac{DE}{AB} = \dfrac{EF}{BC} = \dfrac{DF}{AC} = k$.</li>
+        </ul>
+        <p>O número $k$ é a <strong>razão de semelhança</strong>. Se $k = 1$, os triângulos são congruentes (iguais).</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 300 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dois triângulos retângulos semelhantes, um com lados 3, 4 e 5 e outro com lados 6, 8 e 10, com razão de semelhança 2" style="width:100%; max-width:320px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle">
+ <polygon points="20,170 80,170 20,125" fill="#dce9f5" stroke="#003366" stroke-width="2.5"/>
+ <polygon points="140,170 260,170 140,80" fill="#fde8d8" stroke="#D35400" stroke-width="2.5"/>
+ <path d="M 20 160 L 30 160 L 30 170" fill="none" stroke="#003366" stroke-width="1.5"/>
+ <path d="M 140 160 L 150 160 L 150 170" fill="none" stroke="#D35400" stroke-width="1.5"/>
+ <path d="M 66 170 A 14 14 0 0 1 68.8 161.6" fill="none" stroke="#003366" stroke-width="2"/>
+ <path d="M 246 170 A 14 14 0 0 1 248.8 161.6" fill="none" stroke="#D35400" stroke-width="2"/>
+ <g font-size="13" font-weight="bold" fill="#003366"><text x="12" y="184">A</text><text x="90" y="184">B</text><text x="10" y="122">C</text><text x="50" y="186">4</text><text x="7" y="152">3</text><text x="64" y="139">5</text></g>
+ <g font-size="13" font-weight="bold" fill="#D35400"><text x="132" y="184">D</text><text x="270" y="184">E</text><text x="130" y="78">F</text><text x="200" y="186">8</text><text x="128" y="128">6</text><text x="212" y="116">10</text></g>
+ <text x="150" y="30" font-size="13" fill="#003366" font-weight="bold">Razão de semelhança k = 2</text>
+</g>
+            </svg>
+            <figcaption>Figura 1 – O triângulo $DEF$ (lados $6$, $8$, $10$) é o triângulo $ABC$ (lados $3$, $4$, $5$) ampliado com $k = 2$. Os ângulos marcados são iguais.</figcaption>
+        </figure>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Casos de Semelhança</h4>
+        <ul>
+            <li><strong>AA (ângulo–ângulo):</strong> dois ângulos correspondentes iguais. O terceiro é igual automaticamente.</li>
+            <li><strong>LAL (lado–ângulo–lado):</strong> dois lados proporcionais e o ângulo entre eles igual.</li>
+            <li><strong>LLL (lado–lado–lado):</strong> os três lados proporcionais.</li>
+        </ul>
+        <p>O caso AA é o mais usado. Ele aparece sempre que há retas paralelas (Aula 11), pois os ângulos correspondentes são iguais.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Como Achar um Lado</h4>
+        <ol>
+            <li>Mostre que os triângulos são semelhantes (AA, LAL ou LLL).</li>
+            <li>Identifique os lados correspondentes (os opostos a ângulos iguais).</li>
+            <li>Monte a proporção e resolva: $\dfrac{\text{lado}_1}{\text{lado}_1'} = \dfrac{\text{lado}_2}{\text{lado}_2'}$.</li>
+        </ol>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Perímetros e Áreas</h4>
+        <p>Se a razão de semelhança é $k$:</p>
+        <ul>
+            <li>razão entre <strong>perímetros</strong> (e entre alturas correspondentes): $k$;</li>
+            <li>razão entre <strong>áreas</strong>: $k^2$.</li>
+        </ul>
+        <p>Dobrar os lados ($k = 2$) multiplica o perímetro por $2$ e a área por $4$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. Reta Paralela a um Lado</h4>
+        <p>Uma reta paralela a um lado de um triângulo, cortando os outros dois, forma um triângulo menor <strong>semelhante</strong> ao original (caso AA). Isso permite calcular medidas como $DE$ em $\dfrac{DE}{BC} = \dfrac{AD}{AB}$.</p>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🌳 Alturas pela Sombra</h4>
+            <p>Sem escalar um prédio ou uma árvore, mede-se a sombra dele e a de um objeto de altura conhecida. Os triângulos são semelhantes e a proporção dá a altura.</p>
+        </div>
+        <div class="card" style="border-left-color: #2ecc71;">
+            <h4>🗺️ Mapas e Maquetes</h4>
+            <p>Um mapa ou uma maquete é uma figura semelhante ao original. A escala é a razão de semelhança.</p>
+        </div>
+        <div class="card" style="border-left-color: #8e44ad;">
+            <h4>📷 Ampliar uma Foto</h4>
+            <p>Ao ampliar uma foto, a forma se mantém. Os lados crescem na razão $k$ e a área cresce $k^2$ vezes (por isso o consumo de tinta cresce bem mais que o tamanho).</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Caso LLL</h4>
+        <p><strong>Enunciado:</strong> Os triângulos $ABC$ e $DEF$ têm lados $3$, $4$, $5$ e $6$, $8$, $10$. São semelhantes? Qual a razão de semelhança?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Comparam-se os lados em ordem crescente: $\dfrac{6}{3} = 2$, $\dfrac{8}{4} = 2$, $\dfrac{10}{5} = 2$.<br>2. As três razões são iguais: os triângulos são <strong>semelhantes (caso LLL)</strong>.<br>3. Razão de semelhança: $\mathbf{k = 2}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Caso AA</h4>
+        <p><strong>Enunciado:</strong> Um triângulo tem ângulos de $50^\circ$ e $60^\circ$. Outro tem ângulos de $60^\circ$ e $70^\circ$. São semelhantes?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Primeiro triângulo: terceiro ângulo $= 180^\circ - 50^\circ - 60^\circ = 70^\circ$. Ângulos: $50^\circ, 60^\circ, 70^\circ$.<br>2. Segundo triângulo: terceiro ângulo $= 180^\circ - 60^\circ - 70^\circ = 50^\circ$. Ângulos: $60^\circ, 70^\circ, 50^\circ$.<br>3. Os ângulos são os mesmos: <strong>semelhantes (caso AA)</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Lado Desconhecido</h4>
+        <p><strong>Enunciado:</strong> Dois triângulos são semelhantes. No primeiro, dois lados medem $6$ e $8$. No segundo, os lados correspondentes medem $9$ e $x$. Calcule $x$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Lados correspondentes são proporcionais: $\dfrac{6}{9} = \dfrac{8}{x}$.<br>2. $6x = 72 \implies \mathbf{x = 12}$.<br>(Conferência: $k = \dfrac{9}{6} = 1{,}5$ e $8 \cdot 1{,}5 = 12$ ✓.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Altura pela Sombra</h4>
+        <p><strong>Enunciado:</strong> Um poste de $2$ m projeta uma sombra de $3$ m. No mesmo instante, um prédio projeta uma sombra de $36$ m. Qual é a altura do prédio?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Os raios do Sol são paralelos, então os triângulos formados (objeto, sombra, raio) têm os mesmos ângulos: são semelhantes (AA).<br>2. $\dfrac{h}{36} = \dfrac{2}{3}$.<br>3. $3h = 72 \implies \mathbf{h = 24}$ m.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Perímetro e Área</h4>
+        <p><strong>Enunciado:</strong> Dois triângulos são semelhantes com razão $k = 3$. O menor tem perímetro $12$ e área $10$. Calcule o perímetro e a área do maior.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Perímetros: razão $k$. $P = 3 \cdot 12 = \mathbf{36}$.<br>2. Áreas: razão $k^2 = 9$. $A = 9 \cdot 10 = \mathbf{90}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Caso LLL</h4>
+        <p><strong>Enunciado:</strong> Os triângulos de lados $5$, $12$, $13$ e $10$, $24$, $26$ são semelhantes? Em caso afirmativo, qual a razão?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{10}{5} = \dfrac{24}{12} = \dfrac{26}{13} = 2$. <strong>Sim</strong>, são semelhantes (LLL), com $\mathbf{k = 2}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Caso LLL</h4>
+        <p><strong>Enunciado:</strong> Os triângulos de lados $4$, $6$, $8$ e $6$, $9$, $13$ são semelhantes?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{6}{4} = 1{,}5$ e $\dfrac{9}{6} = 1{,}5$, mas $\dfrac{13}{8} = 1{,}625$. As razões não são todas iguais: <strong>não são semelhantes</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Caso AA</h4>
+        <p><strong>Enunciado:</strong> Um triângulo tem ângulos de $40^\circ$ e $75^\circ$. Outro tem ângulos de $65^\circ$ e $75^\circ$. São semelhantes?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Terceiro ângulo do primeiro: $65^\circ$. Terceiro ângulo do segundo: $40^\circ$. Os dois têm ângulos $40^\circ, 65^\circ, 75^\circ$: <strong>semelhantes (AA)</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Lado Desconhecido</h4>
+        <p><strong>Enunciado:</strong> Dois triângulos são semelhantes. Lados correspondentes: $4$ e $10$; $6$ e $x$. Calcule $x$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{4}{10} = \dfrac{6}{x} \implies 4x = 60 \implies \mathbf{x = 15}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Todos os Lados</h4>
+        <p><strong>Enunciado:</strong> Um triângulo de lados $6$, $8$ e $10$ é semelhante a outro cujo maior lado mede $25$. Quais são os lados do segundo?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $k = \dfrac{25}{10} = 2{,}5$. Lados: $6 \cdot 2{,}5 = \mathbf{15}$, $8 \cdot 2{,}5 = \mathbf{20}$ e $\mathbf{25}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Altura de uma Árvore</h4>
+        <p><strong>Enunciado:</strong> Uma estaca de $1{,}5$ m projeta sombra de $2$ m. No mesmo instante, uma árvore projeta sombra de $10$ m. Qual é a altura da árvore?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{h}{10} = \dfrac{1{,}5}{2} \implies h = \dfrac{15}{2} = \mathbf{7{,}5}$ m.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Perímetro</h4>
+        <p><strong>Enunciado:</strong> Dois triângulos semelhantes têm razão de semelhança $\dfrac{3}{2}$ (do maior para o menor). O menor tem perímetro $24$. Qual o perímetro do maior?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $P = \dfrac{3}{2} \cdot 24 = \mathbf{36}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Área</h4>
+        <p><strong>Enunciado:</strong> Dois triângulos semelhantes têm razão de semelhança $2$. O menor tem área $7$ cm². Qual a área do maior?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Razão das áreas $= 2^2 = 4$. Área $= 4 \cdot 7 = \mathbf{28}$ cm².</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Razão a partir das Áreas</h4>
+        <p><strong>Enunciado:</strong> Dois triângulos semelhantes têm áreas $9$ cm² e $36$ cm². Qual a razão de semelhança (do maior para o menor)?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $k^2 = \dfrac{36}{9} = 4 \implies \mathbf{k = 2}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Reta Paralela à Base</h4>
+        <p><strong>Enunciado:</strong> No triângulo $ABC$, o ponto $D$ está em $AB$ e $E$ está em $AC$, com $DE \parallel BC$. Sabendo que $AD = 3$, $AB = 5$ e $BC = 10$, calcule $DE$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Como $DE \parallel BC$, os ângulos correspondentes são iguais e $\triangle ADE \sim \triangle ABC$ (AA).<br>$\dfrac{DE}{BC} = \dfrac{AD}{AB} \implies \dfrac{DE}{10} = \dfrac{3}{5} \implies DE = \mathbf{6}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Casos de Semelhança</h4>
+        <p>Dois triângulos têm dois ângulos respectivamente iguais. Eles são semelhantes pelo caso</p>
+        <p>A) LAL<br>B) LLL<br>C) AA<br>D) nenhum, pois faltam lados</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Se dois ângulos são iguais, o terceiro também é (soma $180^\circ$): é o caso <strong>AA</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Lado Desconhecido</h4>
+        <p>Os triângulos de lados $3$, $5$, $7$ e $9$, $15$, $x$ são semelhantes. O valor de $x$ é</p>
+        <p>A) $14$<br>B) $21$<br>C) $12$<br>D) $27$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$k = \dfrac{9}{3} = 3$, logo $x = 3 \cdot 7 = 21$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Altura pela Sombra</h4>
+        <p>Uma pessoa de $1{,}8$ m projeta sombra de $1{,}2$ m. No mesmo instante, um poste projeta sombra de $4$ m. A altura do poste é</p>
+        <p>A) $5{,}4$ m<br>B) $6$ m<br>C) $7{,}2$ m<br>D) $8$ m</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\dfrac{h}{4} = \dfrac{1{,}8}{1{,}2} = 1{,}5 \implies h = 6$ m.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Razão das Áreas</h4>
+        <p>Dois triângulos são semelhantes com razão de semelhança $4$. Se o menor tem área $5$, o maior tem área</p>
+        <p>A) $20$<br>B) $80$<br>C) $40$<br>D) $16$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>A razão das áreas é $4^2 = 16$: $16 \cdot 5 = 80$. (A alternativa A usa $k$ em vez de $k^2$.)</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Perímetros</h4>
+        <p>Dois triângulos semelhantes têm perímetros $15$ e $45$. A razão de semelhança do maior para o menor é</p>
+        <p>A) $3$<br>B) $9$<br>C) $30$<br>D) $\dfrac{1}{3}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>A razão entre os perímetros é a razão de semelhança: $\dfrac{45}{15} = 3$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
