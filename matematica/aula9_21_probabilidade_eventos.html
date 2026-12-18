@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 21 - Probabilidade: Eventos Independentes e Dependentes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 21: Probabilidade: Eventos Independentes e Dependentes</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>A <strong>probabilidade</strong> mede a chance de um evento acontecer, de $0$ (impossível) a $1$ (certo). Quando acontecem <strong>dois eventos</strong> em sequência, é preciso saber se o primeiro <strong>influencia</strong> o segundo: se não influencia, os eventos são <strong>independentes</strong>; se influencia, são <strong>dependentes</strong>.</p>
+        <p>(BNCC: EF09MA20.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Probabilidade de um Evento</h4>
+        <p>$$P(A) = \dfrac{\text{número de casos favoráveis}}{\text{número de casos possíveis}}$$</p>
+        <p>O resultado fica entre $0$ e $1$ (ou entre $0\%$ e $100\%$). Exemplo: no dado, $P(\text{par}) = \dfrac{3}{6} = \dfrac{1}{2}$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Eventos Independentes</h4>
+        <p>Dois eventos são <strong>independentes</strong> quando a ocorrência de um não altera a probabilidade do outro. Exemplos: lançar uma moeda e um dado; retirar uma bola, devolvê-la (<strong>com reposição</strong>) e retirar outra.</p>
+        <p>$$P(A \text{ e } B) = P(A) \cdot P(B)$$</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Eventos Dependentes</h4>
+        <p>Dois eventos são <strong>dependentes</strong> quando o primeiro muda a probabilidade do segundo. Exemplo: retirar duas bolas <strong>sem reposição</strong>, pois a urna muda depois da 1ª retirada.</p>
+        <p>$$P(A \text{ e } B) = P(A) \cdot P(B \text{ depois de } A)$$</p>
+        <p>Na segunda probabilidade, usa-se a situação <strong>que restou</strong> depois do primeiro evento.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Diagrama de Árvore</h4>
+        <p>A árvore mostra todos os caminhos possíveis. Cada ramo traz uma probabilidade, e para achar a probabilidade de um caminho multiplicam-se os ramos dele. Urna com $3$ bolas vermelhas (V) e $2$ azuis (A), duas retiradas sem reposição:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 330 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama de árvore de duas retiradas sem reposição de uma urna com 3 bolas vermelhas e 2 azuis, com as probabilidades de cada caminho" style="width:100%; max-width:400px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle">
+ <g stroke="#37474F" stroke-width="2" fill="none">
+  <line x1="40" y1="104" x2="119" y2="66"/><line x1="40" y1="116" x2="119" y2="154"/>
+  <line x1="141" y1="54" x2="219" y2="34"/><line x1="141" y1="66" x2="219" y2="86"/>
+  <line x1="141" y1="154" x2="219" y2="140"/><line x1="141" y1="166" x2="219" y2="186"/>
+ </g>
+ <circle cx="30" cy="110" r="10" fill="#FFC400" stroke="#37474F" stroke-width="2"/>
+ <g stroke="#37474F" stroke-width="2" font-size="12" font-weight="bold" fill="#fff">
+  <circle cx="130" cy="60" r="11" fill="#EF5350"/><circle cx="130" cy="160" r="11" fill="#42A5F5"/>
+  <circle cx="230" cy="30" r="11" fill="#EF5350"/><circle cx="230" cy="90" r="11" fill="#42A5F5"/>
+  <circle cx="230" cy="140" r="11" fill="#EF5350"/><circle cx="230" cy="190" r="11" fill="#42A5F5"/>
+ </g>
+ <g font-size="12" font-weight="bold" fill="#fff" stroke="none">
+  <text x="130" y="64">V</text><text x="130" y="164">A</text><text x="230" y="34">V</text><text x="230" y="94">A</text><text x="230" y="144">V</text><text x="230" y="194">A</text>
+ </g>
+ <g font-size="11" font-weight="bold" fill="#E65100">
+  <text x="68" y="76">3/5</text><text x="68" y="150">2/5</text>
+  <text x="176" y="36">2/4</text><text x="196" y="99">2/4</text><text x="176" y="142">3/4</text><text x="196" y="198">1/4</text>
+ </g>
+ <g font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="start">
+  <text x="248" y="34">V e V: 3/10</text><text x="248" y="94">V e A: 3/10</text><text x="248" y="144">A e V: 3/10</text><text x="248" y="194">A e A: 1/10</text>
+ </g>
+ <g font-size="11" font-weight="bold" fill="#7C4DFF"><text x="130" y="14">1ª bola</text><text x="230" y="14">2ª bola</text></g>
+</g>
+            </svg>
+            <figcaption>Figura 1 – Árvore das duas retiradas sem reposição. Exemplo: $P(V \text{ e } V) = \dfrac{3}{5} \cdot \dfrac{2}{4} = \dfrac{3}{10}$. As quatro probabilidades somam $\dfrac{3}{10} + \dfrac{3}{10} + \dfrac{3}{10} + \dfrac{1}{10} = 1$.</figcaption>
+        </figure>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. Vários Caminhos: Somar</h4>
+        <p>Quando o resultado pode acontecer por <strong>mais de um caminho</strong>, somam-se as probabilidades dos caminhos. Exemplo: "uma bola de cada cor" na árvore acima é $V$ e $A$ ou $A$ e $V$: $\dfrac{3}{10} + \dfrac{3}{10} = \dfrac{3}{5}$.</p>
+        <p><strong>Regra prática:</strong> <em>"e"</em> pede <strong>multiplicar</strong> e <em>"ou"</em> pede <strong>somar</strong>.</p>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🎲 Jogos de Sorte</h4>
+            <p>Em loterias e jogos de tabuleiro, calcula-se a chance de combinações de resultados independentes, como dois dados iguais.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🃏 Cartas sem Repor</h4>
+            <p>Num baralho, cada carta retirada muda as chances da próxima. Quem conta cartas usa eventos dependentes.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🌦️ Previsão e Decisões</h4>
+            <p>Meteorologistas, médicos e engenheiros usam probabilidades de eventos combinados para tomar decisões com segurança.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Probabilidade de um Evento</h4>
+        <p><strong>Enunciado:</strong> Calcule: a) a probabilidade de sair um número par em um dado &nbsp; b) a probabilidade de sortear uma bola vermelha de uma urna com $3$ vermelhas e $2$ azuis.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $P = \dfrac{\text{casos favoráveis}}{\text{casos possíveis}}$.<br>a) Pares: $2, 4, 6$. $P = \dfrac{3}{6} = \mathbf{\dfrac{1}{2}}$.<br>b) $P = \dfrac{3}{5}$ (ou $\mathbf{60\%}$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Eventos Independentes</h4>
+        <p><strong>Enunciado:</strong> Uma moeda e um dado são lançados. Qual a probabilidade de sair <em>cara</em> e <em>6</em>?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. O resultado da moeda não influencia o do dado: os eventos são <strong>independentes</strong>.<br>2. $P(\text{cara}) = \dfrac{1}{2}$ e $P(6) = \dfrac{1}{6}$.<br>3. $P(\text{cara e }6) = \dfrac{1}{2} \cdot \dfrac{1}{6} = \mathbf{\dfrac{1}{12}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Dois Dados</h4>
+        <p><strong>Enunciado:</strong> Dois dados são lançados. Qual a probabilidade de: a) sair $5$ nos dois &nbsp; b) saírem números pares nos dois?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Os dados são independentes.<br>a) $\dfrac{1}{6} \cdot \dfrac{1}{6} = \mathbf{\dfrac{1}{36}}$.<br>b) $P(\text{par}) = \dfrac{1}{2}$ em cada dado: $\dfrac{1}{2} \cdot \dfrac{1}{2} = \mathbf{\dfrac{1}{4}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Eventos Dependentes</h4>
+        <p><strong>Enunciado:</strong> Uma urna tem $3$ bolas vermelhas e $2$ azuis. Retiram-se duas bolas, uma após a outra, <em>sem repor</em>. Qual a probabilidade de as duas serem vermelhas?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Na 1ª retirada: $P(V) = \dfrac{3}{5}$.<br>2. Se saiu vermelha, restam $2$ vermelhas em $4$ bolas: $P(V \text{ na 2ª}) = \dfrac{2}{4}$.<br>3. Os eventos são <strong>dependentes</strong>: $P = \dfrac{3}{5} \cdot \dfrac{2}{4} = \dfrac{6}{20} = \mathbf{\dfrac{3}{10}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Com e Sem Reposição</h4>
+        <p><strong>Enunciado:</strong> Na mesma urna ($3$ vermelhas e $2$ azuis), compare a probabilidade de saírem duas vermelhas <em>com reposição</em> e <em>sem reposição</em>. Depois, calcule a de sair uma de cada cor, sem reposição.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. <strong>Com reposição</strong> (independentes): $\dfrac{3}{5} \cdot \dfrac{3}{5} = \dfrac{9}{25} = \mathbf{0{,}36}$.<br>2. <strong>Sem reposição</strong> (dependentes): $\dfrac{3}{10} = \mathbf{0{,}30}$.<br>3. <strong>Uma de cada cor, sem reposição:</strong> $V$ e depois $A$: $\dfrac{3}{5} \cdot \dfrac{2}{4} = \dfrac{3}{10}$; $A$ e depois $V$: $\dfrac{2}{5} \cdot \dfrac{3}{4} = \dfrac{3}{10}$. Somando os dois caminhos: $\dfrac{3}{10} + \dfrac{3}{10} = \mathbf{\dfrac{3}{5}}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Múltiplo de 3</h4>
+        <p><strong>Enunciado:</strong> Qual a probabilidade de sair um múltiplo de $3$ ao lançar um dado?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Múltiplos de $3$: $3$ e $6$. $P = \dfrac{2}{6} = \mathbf{\dfrac{1}{3}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Três Caras</h4>
+        <p><strong>Enunciado:</strong> Uma moeda é lançada $3$ vezes. Qual a probabilidade de sair cara nas três?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Os lançamentos são independentes: $\dfrac{1}{2} \cdot \dfrac{1}{2} \cdot \dfrac{1}{2} = \mathbf{\dfrac{1}{8}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Dado e Moeda</h4>
+        <p><strong>Enunciado:</strong> Um dado e uma moeda são lançados. Qual a probabilidade de sair número par e cara?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{1}{2} \cdot \dfrac{1}{2} = \mathbf{\dfrac{1}{4}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Dois Times</h4>
+        <p><strong>Enunciado:</strong> O time $A$ tem probabilidade $\dfrac{2}{3}$ de vencer sua partida e o time $B$ tem probabilidade $\dfrac{1}{2}$ de vencer a dele. As partidas são independentes. Qual a probabilidade de os dois vencerem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{2}{3} \cdot \dfrac{1}{2} = \dfrac{2}{6} = \mathbf{\dfrac{1}{3}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Com Reposição</h4>
+        <p><strong>Enunciado:</strong> Uma urna tem $4$ bolas azuis e $6$ verdes. Retiram-se duas bolas, <em>com reposição</em>. Qual a probabilidade de as duas serem azuis?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{4}{10} \cdot \dfrac{4}{10} = \dfrac{16}{100} = \mathbf{\dfrac{4}{25}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Sem Reposição</h4>
+        <p><strong>Enunciado:</strong> Na urna de $4$ azuis e $6$ verdes, retiram-se duas bolas <em>sem reposição</em>. Qual a probabilidade de as duas serem azuis?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{4}{10} \cdot \dfrac{3}{9} = \dfrac{12}{90} = \mathbf{\dfrac{2}{15}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Azul e Depois Verde</h4>
+        <p><strong>Enunciado:</strong> Na mesma urna, sem reposição, qual a probabilidade de a 1ª bola ser azul e a 2ª ser verde?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{4}{10} \cdot \dfrac{6}{9} = \dfrac{24}{90} = \mathbf{\dfrac{4}{15}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: O Chaveiro</h4>
+        <p><strong>Enunciado:</strong> Um chaveiro tem $5$ chaves, e só uma abre a porta. Tenta-se uma chave de cada vez, sem repetir. Qual a probabilidade de a porta abrir: a) na 1ª tentativa &nbsp; b) só na 2ª tentativa?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{\dfrac{1}{5}}$.<br>b) Errar na 1ª: $\dfrac{4}{5}$. Acertar na 2ª, entre $4$ chaves: $\dfrac{1}{4}$. $P = \dfrac{4}{5} \cdot \dfrac{1}{4} = \mathbf{\dfrac{1}{5}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Sorteio na Sala</h4>
+        <p><strong>Enunciado:</strong> Uma turma tem $12$ meninas e $18$ meninos. Dois alunos são sorteados, sem reposição. Qual a probabilidade de serem duas meninas?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Total: $30$ alunos. $\dfrac{12}{30} \cdot \dfrac{11}{29} = \dfrac{132}{870} = \mathbf{\dfrac{22}{145}} \approx 0{,}152$ (cerca de $15\%$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Independentes ou Dependentes?</h4>
+        <p><strong>Enunciado:</strong> Classifique os eventos: a) lançar um dado e depois uma moeda &nbsp; b) retirar duas cartas de um baralho, sem devolver a primeira &nbsp; c) sortear um aluno, devolvê-lo à lista e sortear outro.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Independentes</strong>.<br>b) <strong>Dependentes</strong>: a 1ª carta retirada muda o baralho.<br>c) <strong>Independentes</strong>: como o aluno foi devolvido, o 2º sorteio é igual ao 1º.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Moeda e Dado</h4>
+        <p>Uma moeda e um dado são lançados. A probabilidade de sair cara e $6$ é</p>
+        <p>A) $\dfrac{1}{12}$<br>B) $\dfrac{1}{8}$<br>C) $\dfrac{1}{6}$<br>D) $\dfrac{1}{2}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>Independentes: $\dfrac{1}{2} \cdot \dfrac{1}{6} = \dfrac{1}{12}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Duas Caras</h4>
+        <p>Uma moeda é lançada duas vezes. A probabilidade de sair cara nas duas é</p>
+        <p>A) $\dfrac{1}{2}$<br>B) $\dfrac{1}{4}$<br>C) $\dfrac{1}{8}$<br>D) $\dfrac{1}{3}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\dfrac{1}{2} \cdot \dfrac{1}{2} = \dfrac{1}{4}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Sem Reposição</h4>
+        <p>Uma urna tem $3$ bolas vermelhas e $2$ azuis. Retiram-se duas bolas sem reposição. A probabilidade de as duas serem azuis é</p>
+        <p>A) $\dfrac{4}{25}$<br>B) $\dfrac{1}{10}$<br>C) $\dfrac{1}{5}$<br>D) $\dfrac{2}{5}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\dfrac{2}{5} \cdot \dfrac{1}{4} = \dfrac{2}{20} = \dfrac{1}{10}$. (A alternativa A seria o caso com reposição.)</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Com Reposição</h4>
+        <p>Na mesma urna ($3$ vermelhas e $2$ azuis), retiram-se duas bolas com reposição. A probabilidade de as duas serem vermelhas é</p>
+        <p>A) $\dfrac{3}{10}$<br>B) $\dfrac{9}{25}$<br>C) $\dfrac{6}{25}$<br>D) $\dfrac{3}{5}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\dfrac{3}{5} \cdot \dfrac{3}{5} = \dfrac{9}{25}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Classificação</h4>
+        <p>Retirar duas bolas de uma urna, uma após a outra e sem reposição, são eventos</p>
+        <p>A) independentes<br>B) dependentes<br>C) impossíveis<br>D) iguais</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>A primeira bola retirada altera a composição da urna, e por isso muda a probabilidade da segunda: os eventos são dependentes.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
