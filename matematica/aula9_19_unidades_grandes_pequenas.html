@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 19 - Unidades para Medidas Muito Grandes e Muito Pequenas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 19: Unidades para Medidas Muito Grandes e Muito Pequenas</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Há medidas gigantescas, como a distância entre planetas, e medidas minúsculas, como o tamanho de um vírus. Para escrevê-las sem muitos zeros, usam-se <strong>potências de base 10</strong> e <strong>prefixos</strong> como quilo, mega, giga, mili, micro e nano.</p>
+        <p>Cada prefixo é um nome curto para uma potência de $10$. (BNCC: EF09MA18.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Potências de Base 10</h4>
+        <p>$10^{3} = 1\,000$, $10^{6} = 1\,000\,000$ e $10^{-3} = 0{,}001$, $10^{-6} = 0{,}000001$. O expoente positivo diz quantos zeros vêm depois do $1$; o negativo diz em que casa decimal o $1$ aparece (veja a Aula 3). Números muito grandes ou muito pequenos são escritos em notação científica (Aula 4): $a \cdot 10^{n}$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Os Prefixos das Unidades</h4>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Régua com os prefixos pico, nano, micro, mili, base, quilo, mega, giga e tera e as potências de dez correspondentes" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle">
+ <text x="75" y="18" font-size="12" font-weight="bold" fill="#7C4DFF">◀ muito pequeno</text>
+ <text x="250" y="18" font-size="12" font-weight="bold" fill="#E65100">muito grande ▶</text>
+ <rect x="8" y="30" width="32" height="62" rx="8" fill="#D1C4E9" stroke="#37474F" stroke-width="1.5"/><text x="24" y="58" font-size="19" font-weight="bold" fill="#1E3A5F">p</text><text x="24" y="78" font-size="9" fill="#37474F">10⁻¹²</text><text x="24" y="108" font-size="9.5" font-weight="bold" fill="#37474F">pico</text><rect x="42" y="30" width="32" height="62" rx="8" fill="#BBDEFB" stroke="#37474F" stroke-width="1.5"/><text x="58" y="58" font-size="19" font-weight="bold" fill="#1E3A5F">n</text><text x="58" y="78" font-size="9" fill="#37474F">10⁻⁹</text><text x="58" y="108" font-size="9.5" font-weight="bold" fill="#37474F">nano</text><rect x="76" y="30" width="32" height="62" rx="8" fill="#B2EBF2" stroke="#37474F" stroke-width="1.5"/><text x="92" y="58" font-size="19" font-weight="bold" fill="#1E3A5F">μ</text><text x="92" y="78" font-size="9" fill="#37474F">10⁻⁶</text><text x="92" y="108" font-size="9.5" font-weight="bold" fill="#37474F">micro</text><rect x="110" y="30" width="32" height="62" rx="8" fill="#C8E6C9" stroke="#37474F" stroke-width="1.5"/><text x="126" y="58" font-size="19" font-weight="bold" fill="#1E3A5F">m</text><text x="126" y="78" font-size="9" fill="#37474F">10⁻³</text><text x="126" y="108" font-size="9.5" font-weight="bold" fill="#37474F">mili</text><rect x="144" y="30" width="32" height="62" rx="8" fill="#FFF59D" stroke="#37474F" stroke-width="1.5"/><text x="160" y="58" font-size="19" font-weight="bold" fill="#1E3A5F">1</text><text x="160" y="78" font-size="9" fill="#37474F">10⁰</text><text x="160" y="108" font-size="9.5" font-weight="bold" fill="#37474F">base</text><rect x="178" y="30" width="32" height="62" rx="8" fill="#FFE0B2" stroke="#37474F" stroke-width="1.5"/><text x="194" y="58" font-size="19" font-weight="bold" fill="#1E3A5F">k</text><text x="194" y="78" font-size="9" fill="#37474F">10³</text><text x="194" y="108" font-size="9.5" font-weight="bold" fill="#37474F">quilo</text><rect x="212" y="30" width="32" height="62" rx="8" fill="#FFCC80" stroke="#37474F" stroke-width="1.5"/><text x="228" y="58" font-size="19" font-weight="bold" fill="#1E3A5F">M</text><text x="228" y="78" font-size="9" fill="#37474F">10⁶</text><text x="228" y="108" font-size="9.5" font-weight="bold" fill="#37474F">mega</text><rect x="246" y="30" width="32" height="62" rx="8" fill="#FFB74D" stroke="#37474F" stroke-width="1.5"/><text x="262" y="58" font-size="19" font-weight="bold" fill="#1E3A5F">G</text><text x="262" y="78" font-size="9" fill="#37474F">10⁹</text><text x="262" y="108" font-size="9.5" font-weight="bold" fill="#37474F">giga</text><rect x="280" y="30" width="32" height="62" rx="8" fill="#FF9800" stroke="#37474F" stroke-width="1.5"/><text x="296" y="58" font-size="19" font-weight="bold" fill="#1E3A5F">T</text><text x="296" y="78" font-size="9" fill="#37474F">10¹²</text><text x="296" y="108" font-size="9.5" font-weight="bold" fill="#37474F">tera</text>
+</g>
+            </svg>
+            <figcaption>Figura 1 – A "régua" dos prefixos: de $10^{-12}$ (pico) a $10^{12}$ (tera), de $10^{3}$ em $10^{3}$.</figcaption>
+        </figure>
+        <table>
+            <tr><th>Prefixo</th><th>Símbolo</th><th>Valor</th><th>Exemplo</th></tr>
+            <tr><td>tera</td><td>T</td><td>$10^{12}$</td><td>$1$ TB $= 10^{12}$ bytes</td></tr>
+            <tr><td>giga</td><td>G</td><td>$10^{9}$</td><td>$1$ GB $= 10^{9}$ bytes</td></tr>
+            <tr><td>mega</td><td>M</td><td>$10^{6}$</td><td>$1$ MB $= 10^{6}$ bytes</td></tr>
+            <tr><td>quilo</td><td>k</td><td>$10^{3}$</td><td>$1$ km $= 10^{3}$ m</td></tr>
+            <tr><td>mili</td><td>m</td><td>$10^{-3}$</td><td>$1$ mm $= 10^{-3}$ m</td></tr>
+            <tr><td>micro</td><td>μ</td><td>$10^{-6}$</td><td>$1$ μm $= 10^{-6}$ m</td></tr>
+            <tr><td>nano</td><td>n</td><td>$10^{-9}$</td><td>$1$ nm $= 10^{-9}$ m</td></tr>
+            <tr><td>pico</td><td>p</td><td>$10^{-12}$</td><td>$1$ pm $= 10^{-12}$ m</td></tr>
+        </table>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Medidas Muito Grandes</h4>
+        <ul>
+            <li><strong>Unidade astronômica (UA):</strong> distância média da Terra ao Sol, cerca de $1{,}5 \cdot 10^{8}$ km.</li>
+            <li><strong>Ano-luz:</strong> distância que a luz percorre em um ano, cerca de $9{,}5 \cdot 10^{12}$ km. É uma unidade de <em>distância</em>, e não de tempo.</li>
+        </ul>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Medidas Muito Pequenas</h4>
+        <ul>
+            <li>Glóbulo vermelho: cerca de $7$ μm ($7 \cdot 10^{-6}$ m).</li>
+            <li>Vírus: da ordem de $100$ nm ($10^{-7}$ m).</li>
+            <li>Átomo: da ordem de $10^{-10}$ m.</li>
+        </ul>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. Informática</h4>
+        <p>A informação é medida em <strong>bytes</strong> (B). Cada prefixo vale $10^{3}$ vezes o anterior: $1$ KB $= 10^{3}$ B, $1$ MB $= 10^{3}$ KB, $1$ GB $= 10^{3}$ MB, $1$ TB $= 10^{3}$ GB.</p>
+        <p><em>Nota:</em> alguns programas usam $1\,024$ ($2^{10}$) no lugar de $1\,000$; aqui usamos $10^{3}$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>6. Como Converter</h4>
+        <ol>
+            <li>Escreva o valor dos prefixos como potências de $10$.</li>
+            <li>Ao passar para uma unidade <strong>menor</strong>, o número fica <strong>maior</strong> (multiplica por uma potência positiva). Ao passar para uma unidade <strong>maior</strong>, o número fica <strong>menor</strong>.</li>
+            <li>Use a regra: $10^{a} \cdot 10^{b} = 10^{a+b}$.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🚀 Astronomia</h4>
+            <p>As distâncias no espaço são tão grandes que, em quilômetros, ficam cheias de zeros. Por isso se usam a UA e o ano-luz.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🦠 Vírus e Células</h4>
+            <p>Para medir bactérias, vírus e átomos usam-se o micrômetro e o nanômetro, em um mundo que só se vê no microscópio.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>💾 Celular e Computador</h4>
+            <p>Fotos têm megabytes, jogos têm gigabytes e HDs têm terabytes. Entender os prefixos ajuda a saber se o arquivo cabe no aparelho.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Convertendo com Prefixos</h4>
+        <p><strong>Enunciado:</strong> Converta: a) $5$ km em metros &nbsp; b) $3$ mm em metros &nbsp; c) $2$ GB em MB (use $1$ GB $= 10^3$ MB).</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $1$ km $= 10^3$ m: $5 \cdot 10^3 = \mathbf{5\,000}$ m.<br>b) $1$ mm $= 10^{-3}$ m: $3 \cdot 10^{-3} = \mathbf{0{,}003}$ m.<br>c) $2 \cdot 10^3 = \mathbf{2\,000}$ MB.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Distância Astronômica</h4>
+        <p><strong>Enunciado:</strong> A distância média da Terra ao Sol é de $1{,}5 \cdot 10^{8}$ km (uma <em>unidade astronômica</em>, $1$ UA). Escreva-a em metros.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. $1$ km $= 10^3$ m.<br>2. $1{,}5 \cdot 10^{8} \cdot 10^{3} = 1{,}5 \cdot 10^{8+3} = \mathbf{1{,}5 \cdot 10^{11}}$ m.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Medida Muito Pequena</h4>
+        <p><strong>Enunciado:</strong> Um glóbulo vermelho mede cerca de $7$ μm de diâmetro ($1$ μm $= 10^{-6}$ m). Escreva essa medida em metros e em milímetros.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Em metros: $7 \cdot 10^{-6}$ m.<br>2. $1$ m $= 10^3$ mm, então $7 \cdot 10^{-6} \cdot 10^{3} = 7 \cdot 10^{-6+3} = \mathbf{7 \cdot 10^{-3}}$ mm $= 0{,}007$ mm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Armazenamento</h4>
+        <p><strong>Enunciado:</strong> Um pen drive tem $64$ GB e cada vídeo ocupa $800$ MB. Quantos vídeos cabem? (Use $1$ GB $= 10^3$ MB.)</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. $64$ GB $= 64 \cdot 10^3$ MB $= 64\,000$ MB.<br>2. $\dfrac{64\,000}{800} = \mathbf{80}$ vídeos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: O Ano-Luz</h4>
+        <p><strong>Enunciado:</strong> A luz viaja a cerca de $3 \cdot 10^{5}$ km/s e um ano tem cerca de $3{,}15 \cdot 10^{7}$ s. a) Quanto mede, em km, um ano-luz? b) A estrela mais próxima do Sol, depois do próprio Sol, está a $4{,}2$ anos-luz. Qual a distância em km?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $3 \cdot 10^{5} \cdot 3{,}15 \cdot 10^{7} = 9{,}45 \cdot 10^{12} \approx \mathbf{9{,}5 \cdot 10^{12}}$ km.<br>b) $4{,}2 \cdot 9{,}5 \cdot 10^{12} = 39{,}9 \cdot 10^{12} = 3{,}99 \cdot 10^{13} \approx \mathbf{4 \cdot 10^{13}}$ km.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Quilômetros</h4>
+        <p><strong>Enunciado:</strong> Escreva $2{,}5$ km em metros.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2{,}5 \cdot 10^{3} = \mathbf{2\,500}$ m.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Milímetros</h4>
+        <p><strong>Enunciado:</strong> Escreva $450$ mm em metros, também em notação científica.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $450 \cdot 10^{-3} = \mathbf{0{,}45}$ m $= \mathbf{4{,}5 \cdot 10^{-1}}$ m.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Micrômetros e Nanômetros</h4>
+        <p><strong>Enunciado:</strong> Uma bactéria mede $5$ μm. Escreva em metros e em nanômetros ($1$ nm $= 10^{-9}$ m).</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Em metros: $\mathbf{5 \cdot 10^{-6}}$ m.<br>Em nm: $\dfrac{5 \cdot 10^{-6}}{10^{-9}} = 5 \cdot 10^{3} = \mathbf{5\,000}$ nm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Terabytes</h4>
+        <p><strong>Enunciado:</strong> Um HD tem $3$ TB. Quantos GB são? (Use $1$ TB $= 10^3$ GB.)</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3 \cdot 10^{3} = \mathbf{3\,000}$ GB.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Gigabytes e Kilobytes</h4>
+        <p><strong>Enunciado:</strong> Um arquivo tem $2{,}4$ GB. Quantos KB são? ($1$ GB $= 10^9$ bytes e $1$ KB $= 10^3$ bytes.)</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2{,}4$ GB $= 2{,}4 \cdot 10^{9}$ bytes. Em KB: $\dfrac{2{,}4 \cdot 10^{9}}{10^{3}} = \mathbf{2{,}4 \cdot 10^{6}}$ KB.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: O Fio de Cabelo</h4>
+        <p><strong>Enunciado:</strong> Um fio de cabelo humano tem cerca de $8 \cdot 10^{-5}$ m de espessura. Quantos micrômetros são?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $8 \cdot 10^{-5} = 80 \cdot 10^{-6}$ m $= \mathbf{80}$ μm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Velocidade da Internet</h4>
+        <p><strong>Enunciado:</strong> Uma internet de $200$ Mbps transmite $200$ megabits por segundo ($1$ mega $= 10^{6}$). Quantos bits por segundo, em notação científica?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $200 \cdot 10^{6} = 2 \cdot 10^{2} \cdot 10^{6} = \mathbf{2 \cdot 10^{8}}$ bits por segundo.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Terra e Lua</h4>
+        <p><strong>Enunciado:</strong> A distância da Terra à Lua é de cerca de $3{,}84 \cdot 10^{5}$ km. Escreva em metros.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3{,}84 \cdot 10^{5} \cdot 10^{3} = \mathbf{3{,}84 \cdot 10^{8}}$ m.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Quilômetro em Milímetros</h4>
+        <p><strong>Enunciado:</strong> Quantos milímetros há em $1$ km?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $1$ km $= 10^{3}$ m e $1$ m $= 10^{3}$ mm. Logo $1$ km $= 10^{3} \cdot 10^{3} = \mathbf{10^{6}}$ mm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: A Luz do Sol</h4>
+        <p><strong>Enunciado:</strong> A luz viaja a $3 \cdot 10^{8}$ m/s e o Sol está a $1{,}5 \cdot 10^{11}$ m da Terra. Quanto tempo a luz leva para chegar até nós, em segundos e em minutos?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $t = \dfrac{1{,}5 \cdot 10^{11}}{3 \cdot 10^{8}} = 0{,}5 \cdot 10^{3} = \mathbf{500}$ s.<br>Em minutos: $\dfrac{500}{60} \approx \mathbf{8{,}3}$ min.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Milímetros</h4>
+        <p>A medida $3$ mm, escrita em metros, é</p>
+        <p>A) $3 \cdot 10^{3}$ m<br>B) $3 \cdot 10^{-3}$ m<br>C) $3 \cdot 10^{-6}$ m<br>D) $3 \cdot 10^{6}$ m</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$1$ mm $= 10^{-3}$ m, então $3$ mm $= 3 \cdot 10^{-3}$ m.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Gigabytes</h4>
+        <p>Usando $1$ GB $= 10^{3}$ MB, a quantidade $5$ GB equivale a</p>
+        <p>A) $50$ MB<br>B) $500$ MB<br>C) $5\,000$ MB<br>D) $5 \cdot 10^{6}$ MB</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$5 \cdot 10^{3} = 5\,000$ MB.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Nanômetro</h4>
+        <p>Um nanômetro (nm) equivale a</p>
+        <p>A) $10^{-3}$ m<br>B) $10^{-6}$ m<br>C) $10^{-9}$ m<br>D) $10^{9}$ m</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>O prefixo nano significa $10^{-9}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Metros em Quilômetros</h4>
+        <p>A distância $2 \cdot 10^{6}$ m, em quilômetros, é</p>
+        <p>A) $2 \cdot 10^{3}$ km<br>B) $2 \cdot 10^{9}$ km<br>C) $2 \cdot 10^{-3}$ km<br>D) $2 \cdot 10^{-9}$ km</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>Como $1$ km $= 10^{3}$ m, divide-se por $10^{3}$: $2 \cdot 10^{6 - 3} = 2 \cdot 10^{3}$ km.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Prefixos</h4>
+        <p>O prefixo que representa $10^{9}$ é</p>
+        <p>A) mega<br>B) giga<br>C) tera<br>D) quilo</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Quilo $= 10^{3}$, mega $= 10^{6}$, giga $= 10^{9}$ e tera $= 10^{12}$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
