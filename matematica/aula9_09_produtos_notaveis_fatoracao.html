@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 9 - Produtos Notáveis e Fatoração</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 9: Produtos Notáveis e Fatoração</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Os <strong>produtos notáveis</strong> são multiplicações de expressões algébricas que aparecem tanto que têm resultado conhecido: $(a+b)^2$, $(a-b)^2$ e $(a+b)(a-b)$. A <strong>fatoração</strong> faz o caminho inverso: transforma uma soma em um produto.</p>
+        <p>Dominar os dois caminhos simplifica expressões, facilita cálculos mentais e prepara a resolução de equações do 2º grau. (BNCC: EF09MA09.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Revisão: Propriedade Distributiva</h4>
+        <p>$a(b + c) = ab + ac$. Por exemplo, $3x(2x + 5) = 6x^2 + 15x$. Ler essa igualdade da direita para a esquerda é a base da fatoração.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Produtos Notáveis</h4>
+        <ul>
+            <li><strong>Quadrado da soma:</strong> $(a+b)^2 = a^2 + 2ab + b^2$</li>
+            <li><strong>Quadrado da diferença:</strong> $(a-b)^2 = a^2 - 2ab + b^2$</li>
+            <li><strong>Produto da soma pela diferença:</strong> $(a+b)(a-b) = a^2 - b^2$</li>
+        </ul>
+        <p><strong>Erro comum:</strong> $(a+b)^2 \neq a^2 + b^2$. Falta o termo do meio, $2ab$. Veja por quê na figura:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 300 235" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quadrado de lado a mais b dividido em um quadrado de lado a, dois retângulos de área a vezes b e um quadrado de lado b" style="width:100%; max-width:320px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle" stroke="#003366" stroke-width="2">
+ <rect x="60" y="25" width="108" height="108" fill="#dce9f5"/>
+ <rect x="168" y="25" width="72" height="108" fill="#fde8d8"/>
+ <rect x="60" y="133" width="108" height="72" fill="#fde8d8"/>
+ <rect x="168" y="133" width="72" height="72" fill="#d9f2e3"/>
+ <g stroke="none" font-size="17" fill="#003366" font-weight="bold">
+  <text x="114" y="85">a²</text><text x="204" y="85">ab</text><text x="114" y="175">ab</text><text x="204" y="175">b²</text>
+ </g>
+ <g stroke="none" font-size="15" fill="#D35400" font-weight="bold">
+  <text x="114" y="17">a</text><text x="204" y="17">b</text>
+  <text x="46" y="84">a</text><text x="46" y="174">b</text>
+  <text x="150" y="226">lado = a + b</text>
+ </g>
+</g>
+            </svg>
+            <figcaption>Figura 1 – A área do quadrado de lado $a + b$ é a soma das quatro partes: $(a+b)^2 = a^2 + ab + ab + b^2 = a^2 + 2ab + b^2$.</figcaption>
+        </figure>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Fatoração: Fator Comum em Evidência</h4>
+        <p>Quando todos os termos têm um fator em comum, ele é colocado em evidência: $\;ab + ac = a(b + c)$.</p>
+        <p><em>Exemplos:</em> $6x^2 + 9x = 3x(2x + 3)$ &nbsp; e &nbsp; $x^3 - x^2 = x^2(x - 1)$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Fatoração por Agrupamento</h4>
+        <p>Quando não há fator comum a todos os termos, agrupam-se de dois em dois:</p>
+        <p>$ax + ay + bx + by = a(x+y) + b(x+y) = (a+b)(x+y)$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. Fatoração com Produtos Notáveis</h4>
+        <ul>
+            <li><strong>Diferença de quadrados:</strong> $a^2 - b^2 = (a+b)(a-b)$</li>
+            <li><strong>Trinômio quadrado perfeito:</strong> $a^2 + 2ab + b^2 = (a+b)^2$ &nbsp; e &nbsp; $a^2 - 2ab + b^2 = (a-b)^2$</li>
+        </ul>
+        <p>Para reconhecer um trinômio quadrado perfeito, verifique se dois termos são quadrados ($a^2$ e $b^2$) e se o termo do meio vale $2ab$. Exemplo: $x^2 + 10x + 25$ tem $x^2$ e $5^2$, e $2 \cdot x \cdot 5 = 10x$ ✓, logo $= (x+5)^2$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>6. Aplicações</h4>
+        <ul>
+            <li><strong>Cálculo mental:</strong> $51^2 = (50+1)^2 = 2\,601$ &nbsp; e &nbsp; $49 \cdot 51 = (50-1)(50+1) = 2\,499$.</li>
+            <li><strong>Simplificar frações algébricas:</strong> $\dfrac{x^2 - 9}{x - 3} = \dfrac{(x+3)(x-3)}{x-3} = x + 3$, com $x \neq 3$.</li>
+        </ul>
+        <p>Na próxima aula, a fatoração será usada para resolver <strong>equações do 2º grau</strong>.</p>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🧠 Cálculo Mental Rápido</h4>
+            <p>Com produtos notáveis, contas como $99^2$ ou $52 \cdot 48$ saem de cabeça: bastam um número redondo e um pequeno ajuste.</p>
+        </div>
+        <div class="card" style="border-left-color: #2ecc71;">
+            <h4>📐 Áreas e Medidas</h4>
+            <p>Se o lado de um quadrado aumenta de $a$ para $a + b$, a nova área é $(a+b)^2$: além das áreas $a^2$ e $b^2$, surgem duas faixas de área $ab$.</p>
+        </div>
+        <div class="card" style="border-left-color: #8e44ad;">
+            <h4>🧩 Simplificar para Resolver</h4>
+            <p>Fatorar transforma expressões longas em produtos curtos, o que facilita simplificar frações, resolver equações e reconhecer padrões.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Desenvolvendo Produtos Notáveis</h4>
+        <p><strong>Enunciado:</strong> Desenvolva: a) $(x + 3)^2$ &nbsp; b) $(2x - 5)^2$ &nbsp; c) $(x + 4)(x - 4)$ &nbsp; d) $(3a + 2b)^2$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $(x+3)^2 = x^2 + 2 \cdot x \cdot 3 + 3^2 = \mathbf{x^2 + 6x + 9}$.<br>b) $(2x-5)^2 = (2x)^2 - 2 \cdot 2x \cdot 5 + 5^2 = \mathbf{4x^2 - 20x + 25}$.<br>c) $(x+4)(x-4) = x^2 - 4^2 = \mathbf{x^2 - 16}$.<br>d) $(3a+2b)^2 = 9a^2 + 2 \cdot 3a \cdot 2b + 4b^2 = \mathbf{9a^2 + 12ab + 4b^2}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Cálculo Mental com Produtos Notáveis</h4>
+        <p><strong>Enunciado:</strong> Calcule mentalmente: a) $51^2$ &nbsp; b) $49 \cdot 51$ &nbsp; c) $99^2$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $51^2 = (50+1)^2 = 2\,500 + 100 + 1 = \mathbf{2\,601}$.<br>b) $49 \cdot 51 = (50-1)(50+1) = 50^2 - 1^2 = 2\,500 - 1 = \mathbf{2\,499}$.<br>c) $99^2 = (100-1)^2 = 10\,000 - 200 + 1 = \mathbf{9\,801}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Fatorando Expressões</h4>
+        <p><strong>Enunciado:</strong> Fatore: a) $6x^2 + 9x$ &nbsp; b) $x^2 - 25$ &nbsp; c) $x^2 + 10x + 25$ &nbsp; d) $4x^2 - 12x + 9$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) Fator comum $3x$: $6x^2 + 9x = \mathbf{3x(2x + 3)}$.<br>b) Diferença de quadrados: $x^2 - 25 = \mathbf{(x+5)(x-5)}$.<br>c) Trinômio quadrado perfeito ($x^2 + 2 \cdot x \cdot 5 + 5^2$): $\mathbf{(x+5)^2}$.<br>d) $4x^2 - 12x + 9 = (2x)^2 - 2 \cdot 2x \cdot 3 + 3^2 = \mathbf{(2x-3)^2}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Fatoração por Agrupamento</h4>
+        <p><strong>Enunciado:</strong> Fatore $ax + ay + 3x + 3y$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Agrupam-se os termos de dois em dois: $(ax + ay) + (3x + 3y)$.<br>2. Evidencia-se o fator comum de cada grupo: $a(x + y) + 3(x + y)$.<br>3. Agora $(x+y)$ é fator comum: $\mathbf{(a + 3)(x + y)}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Simplificando uma Fração Algébrica</h4>
+        <p><strong>Enunciado:</strong> Simplifique $\dfrac{x^2 - 9}{x^2 + 6x + 9}$, com $x \neq -3$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Numerador (diferença de quadrados): $x^2 - 9 = (x+3)(x-3)$.<br>2. Denominador (quadrado perfeito): $x^2 + 6x + 9 = (x+3)^2$.<br>3. $\dfrac{(x+3)(x-3)}{(x+3)^2} = \mathbf{\dfrac{x-3}{x+3}}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Quadrado da Soma e da Diferença</h4>
+        <p><strong>Enunciado:</strong> Desenvolva: a) $(x+7)^2$ &nbsp; b) $(x-6)^2$ &nbsp; c) $(2x+1)^2$ &nbsp; d) $(3y-2)^2$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{x^2 + 14x + 49}$.<br>b) $\mathbf{x^2 - 12x + 36}$.<br>c) $\mathbf{4x^2 + 4x + 1}$.<br>d) $\mathbf{9y^2 - 12y + 4}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Soma pela Diferença</h4>
+        <p><strong>Enunciado:</strong> Desenvolva: a) $(a+5)(a-5)$ &nbsp; b) $(2x+3)(2x-3)$ &nbsp; c) $(7-y)(7+y)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{a^2 - 25}$.<br>b) $(2x)^2 - 3^2 = \mathbf{4x^2 - 9}$.<br>c) $\mathbf{49 - y^2}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Cálculo Mental</h4>
+        <p><strong>Enunciado:</strong> Calcule mentalmente usando produtos notáveis: a) $31^2$ &nbsp; b) $98^2$ &nbsp; c) $52 \cdot 48$ &nbsp; d) $101^2$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $(30+1)^2 = 900 + 60 + 1 = \mathbf{961}$.<br>b) $(100-2)^2 = 10\,000 - 400 + 4 = \mathbf{9\,604}$.<br>c) $(50+2)(50-2) = 2\,500 - 4 = \mathbf{2\,496}$.<br>d) $(100+1)^2 = 10\,000 + 200 + 1 = \mathbf{10\,201}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Fator Comum em Evidência</h4>
+        <p><strong>Enunciado:</strong> Fatore: a) $5x + 15$ &nbsp; b) $12a^2b - 8ab^2$ &nbsp; c) $x^3 - x^2$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{5(x+3)}$.<br>b) Fator comum $4ab$: $\mathbf{4ab(3a - 2b)}$.<br>c) Fator comum $x^2$: $\mathbf{x^2(x-1)}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Diferença de Quadrados</h4>
+        <p><strong>Enunciado:</strong> Fatore: a) $x^2 - 49$ &nbsp; b) $9x^2 - 16$ &nbsp; c) $25 - 4y^2$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{(x+7)(x-7)}$.<br>b) $(3x)^2 - 4^2 = \mathbf{(3x+4)(3x-4)}$.<br>c) $5^2 - (2y)^2 = \mathbf{(5+2y)(5-2y)}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Trinômio Quadrado Perfeito</h4>
+        <p><strong>Enunciado:</strong> Fatore: a) $x^2 + 8x + 16$ &nbsp; b) $x^2 - 14x + 49$ &nbsp; c) $9x^2 + 6x + 1$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $x^2 + 2 \cdot x \cdot 4 + 4^2 = \mathbf{(x+4)^2}$.<br>b) $\mathbf{(x-7)^2}$.<br>c) $(3x)^2 + 2 \cdot 3x \cdot 1 + 1^2 = \mathbf{(3x+1)^2}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Agrupamento</h4>
+        <p><strong>Enunciado:</strong> Fatore $x^2 + xy + 2x + 2y$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $x(x + y) + 2(x + y) = \mathbf{(x + 2)(x + y)}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Simplificação</h4>
+        <p><strong>Enunciado:</strong> Simplifique: a) $\dfrac{x^2 - 25}{x + 5}$, com $x \neq -5$ &nbsp; b) $\dfrac{2x + 6}{x^2 - 9}$, com $x \neq \pm 3$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\dfrac{(x+5)(x-5)}{x+5} = \mathbf{x - 5}$.<br>b) $\dfrac{2(x+3)}{(x+3)(x-3)} = \mathbf{\dfrac{2}{x-3}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Usando a Diferença de Quadrados</h4>
+        <p><strong>Enunciado:</strong> Sabendo que $x + y = 10$ e $x - y = 4$, calcule $x^2 - y^2$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $x^2 - y^2 = (x+y)(x-y) = 10 \cdot 4 = \mathbf{40}$.<br>(Conferência: $x = 7$ e $y = 3$, e $49 - 9 = 40$ ✓.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Usando o Quadrado da Soma</h4>
+        <p><strong>Enunciado:</strong> Sabendo que $a + b = 7$ e $ab = 12$, calcule $a^2 + b^2$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(a+b)^2 = a^2 + 2ab + b^2 \implies 49 = a^2 + b^2 + 24 \implies a^2 + b^2 = \mathbf{25}$.<br>(Conferência: $a = 3$ e $b = 4$, e $9 + 16 = 25$ ✓.)</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Quadrado da Soma</h4>
+        <p>O desenvolvimento de $(x+5)^2$ é</p>
+        <p>A) $x^2 + 25$<br>B) $x^2 + 10x + 25$<br>C) $x^2 + 5x + 25$<br>D) $x^2 + 10x + 10$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$(x+5)^2 = x^2 + 2 \cdot x \cdot 5 + 25 = x^2 + 10x + 25$. A alternativa A é o erro clássico de esquecer o termo do meio.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Soma pela Diferença</h4>
+        <p>O produto $(3x-2)(3x+2)$ é igual a</p>
+        <p>A) $9x^2 - 4$<br>B) $9x^2 + 4$<br>C) $3x^2 - 4$<br>D) $9x^2 - 12x + 4$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$(3x-2)(3x+2) = (3x)^2 - 2^2 = 9x^2 - 4$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Fatorando</h4>
+        <p>A forma fatorada de $x^2 - 36$ é</p>
+        <p>A) $(x-6)^2$<br>B) $(x+6)^2$<br>C) $(x+6)(x-6)$<br>D) $(x-36)(x+1)$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Diferença de quadrados: $x^2 - 6^2 = (x+6)(x-6)$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Cálculo com Diferença de Quadrados</h4>
+        <p>O valor de $102^2 - 98^2$ é</p>
+        <p>A) $200$<br>B) $800$<br>C) $1\,000$<br>D) $4$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$102^2 - 98^2 = (102+98)(102-98) = 200 \cdot 4 = 800$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Trinômio Quadrado Perfeito</h4>
+        <p>A forma fatorada de $4x^2 + 12x + 9$ é</p>
+        <p>A) $(2x+3)^2$<br>B) $(2x-3)^2$<br>C) $(4x+3)^2$<br>D) $(2x+9)(2x+1)$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$4x^2 + 12x + 9 = (2x)^2 + 2 \cdot 2x \cdot 3 + 3^2 = (2x+3)^2$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
