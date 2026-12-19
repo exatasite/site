@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 15 - Notação Algébrica em Sequências</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 15: Notação Algébrica em Sequências</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você usa a <strong>simbologia algébrica</strong> para expressar a <strong>regularidade</strong> de uma sequência de figuras ou números.</p>
+        <p>(BNCC: EF07MA15.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Achando a Regularidade</h4>
+        <p>Para escrever um padrão com letras, conte quanto <strong>cada figura</strong> tem e veja o que se repete. Com $1$ quadrado de palitos há $4$ palitos; com $2$ há $7$; com $3$ há $10$. Cada quadrado novo traz $3$ palitos, então com $n$ quadrados temos $3n+1$ palitos.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Um, dois e três quadrados de palitos em fila com 4, 7 e 10 palitos" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="16.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Quadrados de palitos em fila</text><line x1="16.0" y1="44.0" x2="56.0" y2="44.0" stroke="#1E6FD9" stroke-width="5" stroke-linecap="round"/><line x1="16.0" y1="84.0" x2="56.0" y2="84.0" stroke="#1E6FD9" stroke-width="5" stroke-linecap="round"/><line x1="16.0" y1="44.0" x2="16.0" y2="84.0" stroke="#F57C00" stroke-width="5" stroke-linecap="round"/><line x1="56.0" y1="44.0" x2="56.0" y2="84.0" stroke="#F57C00" stroke-width="5" stroke-linecap="round"/><text x="36.0" y="112.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">1 quadrado</text><text x="36.0" y="130.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="middle">4 palitos</text><line x1="92.0" y1="44.0" x2="132.0" y2="44.0" stroke="#1E6FD9" stroke-width="5" stroke-linecap="round"/><line x1="92.0" y1="84.0" x2="132.0" y2="84.0" stroke="#1E6FD9" stroke-width="5" stroke-linecap="round"/><line x1="132.0" y1="44.0" x2="172.0" y2="44.0" stroke="#1E6FD9" stroke-width="5" stroke-linecap="round"/><line x1="132.0" y1="84.0" x2="172.0" y2="84.0" stroke="#1E6FD9" stroke-width="5" stroke-linecap="round"/><line x1="92.0" y1="44.0" x2="92.0" y2="84.0" stroke="#F57C00" stroke-width="5" stroke-linecap="round"/><line x1="132.0" y1="44.0" x2="132.0" y2="84.0" stroke="#F57C00" stroke-width="5" stroke-linecap="round"/><line x1="172.0" y1="44.0" x2="172.0" y2="84.0" stroke="#F57C00" stroke-width="5" stroke-linecap="round"/><text x="132.0" y="112.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">2 quadrados</text><text x="132.0" y="130.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="middle">7 palitos</text><line x1="204.0" y1="44.0" x2="244.0" y2="44.0" stroke="#1E6FD9" stroke-width="5" stroke-linecap="round"/><line x1="204.0" y1="84.0" x2="244.0" y2="84.0" stroke="#1E6FD9" stroke-width="5" stroke-linecap="round"/><line x1="244.0" y1="44.0" x2="284.0" y2="44.0" stroke="#1E6FD9" stroke-width="5" stroke-linecap="round"/><line x1="244.0" y1="84.0" x2="284.0" y2="84.0" stroke="#1E6FD9" stroke-width="5" stroke-linecap="round"/><line x1="284.0" y1="44.0" x2="324.0" y2="44.0" stroke="#1E6FD9" stroke-width="5" stroke-linecap="round"/><line x1="284.0" y1="84.0" x2="324.0" y2="84.0" stroke="#1E6FD9" stroke-width="5" stroke-linecap="round"/><line x1="204.0" y1="44.0" x2="204.0" y2="84.0" stroke="#F57C00" stroke-width="5" stroke-linecap="round"/><line x1="244.0" y1="44.0" x2="244.0" y2="84.0" stroke="#F57C00" stroke-width="5" stroke-linecap="round"/><line x1="284.0" y1="44.0" x2="284.0" y2="84.0" stroke="#F57C00" stroke-width="5" stroke-linecap="round"/><line x1="324.0" y1="44.0" x2="324.0" y2="84.0" stroke="#F57C00" stroke-width="5" stroke-linecap="round"/><text x="264.0" y="112.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">3 quadrados</text><text x="264.0" y="130.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="middle">10 palitos</text><text x="190.0" y="166.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">n quadrados  →  3n + 1 palitos</text></g>
+            </svg>
+            <figcaption>Figura 1 – Palitos: $3n+1$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Pares e Ímpares</h4>
+        <p>O <strong>número par</strong> na posição $n$ é $2n$: $2,4,6,\dots$ O <strong>ímpar</strong> na posição $n$ é $2n-1$: $1,3,5,\dots$</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 186" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela com n de 1 a 5, números pares 2n e números ímpares 2n menos 1" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="16.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Pares e ímpares com uma fórmula</text><rect x="14.0" y="34.0" width="70.0" height="30.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="49.0" y="53.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">n</text><rect x="14.0" y="74.0" width="70.0" height="30.0" rx="6" fill="#1E6FD9" stroke="#1E6FD9" stroke-width="2"/><text x="49.0" y="93.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">2n</text><rect x="14.0" y="114.0" width="70.0" height="30.0" rx="6" fill="#F57C00" stroke="#F57C00" stroke-width="2"/><text x="49.0" y="133.6" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">2n − 1</text><rect x="96.0" y="34.0" width="48.0" height="30.0" rx="6" fill="#fff" stroke="#1E3A5F" stroke-width="2"/><text x="120.0" y="54.2" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">1</text><rect x="96.0" y="74.0" width="48.0" height="30.0" rx="6" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><text x="120.0" y="94.2" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="middle">2</text><rect x="96.0" y="114.0" width="48.0" height="30.0" rx="6" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><text x="120.0" y="134.2" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="middle">1</text><rect x="152.0" y="34.0" width="48.0" height="30.0" rx="6" fill="#fff" stroke="#1E3A5F" stroke-width="2"/><text x="176.0" y="54.2" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2</text><rect x="152.0" y="74.0" width="48.0" height="30.0" rx="6" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><text x="176.0" y="94.2" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="middle">4</text><rect x="152.0" y="114.0" width="48.0" height="30.0" rx="6" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><text x="176.0" y="134.2" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="middle">3</text><rect x="208.0" y="34.0" width="48.0" height="30.0" rx="6" fill="#fff" stroke="#1E3A5F" stroke-width="2"/><text x="232.0" y="54.2" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3</text><rect x="208.0" y="74.0" width="48.0" height="30.0" rx="6" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><text x="232.0" y="94.2" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="middle">6</text><rect x="208.0" y="114.0" width="48.0" height="30.0" rx="6" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><text x="232.0" y="134.2" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="middle">5</text><rect x="264.0" y="34.0" width="48.0" height="30.0" rx="6" fill="#fff" stroke="#1E3A5F" stroke-width="2"/><text x="288.0" y="54.2" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><rect x="264.0" y="74.0" width="48.0" height="30.0" rx="6" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><text x="288.0" y="94.2" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="middle">8</text><rect x="264.0" y="114.0" width="48.0" height="30.0" rx="6" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><text x="288.0" y="134.2" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="middle">7</text><rect x="320.0" y="34.0" width="48.0" height="30.0" rx="6" fill="#fff" stroke="#1E3A5F" stroke-width="2"/><text x="344.0" y="54.2" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">5</text><rect x="320.0" y="74.0" width="48.0" height="30.0" rx="6" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><text x="344.0" y="94.2" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="middle">10</text><rect x="320.0" y="114.0" width="48.0" height="30.0" rx="6" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><text x="344.0" y="134.2" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="middle">9</text><text x="120.0" y="174.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">pares: 2n</text><text x="270.0" y="174.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">ímpares: 2n − 1</text></g>
+            </svg>
+            <figcaption>Figura 2 – $2n$ e $2n-1$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Descobrindo a Fórmula</h4>
+        <p>Quando a sequência soma sempre o mesmo valor $d$, a fórmula começa com $d\cdot n$. Depois ajustamos com o $1^\circ$ termo. Em $5,8,11,14,\dots$ soma-se $3$, então $a_n=3n+\square$; como $a_1=5$ e $3\cdot1=3$, faltam $2$: $a_n=3n+2$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 184" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sequência 5, 8, 11, 14 com setas de mais 3 e a fórmula 3n mais 2" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="16.0" font-size="12.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Descobrindo a fórmula de 5, 8, 11, 14...</text><rect x="20.0" y="48.0" width="56.0" height="38.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="48.0" y="73.3" font-size="18" font-weight="bold" fill="#1E6FD9" text-anchor="middle">5</text><line x1="80.0" y1="67.0" x2="105.0" y2="67.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="111.0,67.0 105.0,70.6 105.0,63.4" fill="#1E3A5F"/><text x="98.0" y="58.0" font-size="12.5" font-weight="bold" fill="#C62828" text-anchor="middle">+3</text><rect x="115.0" y="48.0" width="56.0" height="38.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="143.0" y="73.3" font-size="18" font-weight="bold" fill="#F57C00" text-anchor="middle">8</text><line x1="175.0" y1="67.0" x2="200.0" y2="67.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="206.0,67.0 200.0,70.6 200.0,63.4" fill="#1E3A5F"/><text x="193.0" y="58.0" font-size="12.5" font-weight="bold" fill="#C62828" text-anchor="middle">+3</text><rect x="210.0" y="48.0" width="56.0" height="38.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="238.0" y="73.3" font-size="18" font-weight="bold" fill="#2E7D32" text-anchor="middle">11</text><line x1="270.0" y1="67.0" x2="295.0" y2="67.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="301.0,67.0 295.0,70.6 295.0,63.4" fill="#1E3A5F"/><text x="288.0" y="58.0" font-size="12.5" font-weight="bold" fill="#C62828" text-anchor="middle">+3</text><rect x="305.0" y="48.0" width="56.0" height="38.0" rx="6" fill="#fff" stroke="#7C4DFF" stroke-width="2"/><text x="333.0" y="73.3" font-size="18" font-weight="bold" fill="#7C4DFF" text-anchor="middle">14</text><text x="190.0" y="118.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">soma sempre 3  ⇒  começa com 3n</text><text x="190.0" y="142.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">n = 1:  3 · 1 = 3, mas o termo é 5 (faltam 2)</text><text x="190.0" y="170.0" font-size="17" font-weight="bold" fill="#C62828" text-anchor="middle">a(n) = 3n + 2</text></g>
+            </svg>
+            <figcaption>Figura 3 – Achando $3n+2$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Quadrados de Pontos</h4>
+        <p>Nem toda regularidade soma o mesmo valor. Nos quadrados de pontos, a figura $n$ tem $n$ linhas de $n$ pontos: $a_n=n^2$, que dá $1,4,9,16,\dots$</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 188" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quadrados de pontos de lados 1, 2, 3 e 4 com 1, 4, 9 e 16 pontos" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="16.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Quadrados de pontos: n · n pontos</text><circle cx="40.0" cy="98.0" r="6" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><text x="40.0" y="128.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">n = 1</text><text x="40.0" y="148.0" font-size="12.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1 ponto</text><circle cx="96.0" cy="80.0" r="6" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="114.0" cy="80.0" r="6" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="96.0" cy="98.0" r="6" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="114.0" cy="98.0" r="6" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="105.0" y="128.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">n = 2</text><text x="105.0" y="148.0" font-size="12.5" font-weight="bold" fill="#F57C00" text-anchor="middle">4 pontos</text><circle cx="166.0" cy="62.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="184.0" cy="62.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="202.0" cy="62.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="166.0" cy="80.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="184.0" cy="80.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="202.0" cy="80.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="166.0" cy="98.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="184.0" cy="98.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="202.0" cy="98.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><text x="184.0" y="128.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">n = 3</text><text x="184.0" y="148.0" font-size="12.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">9 pontos</text><circle cx="254.0" cy="44.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="272.0" cy="44.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="290.0" cy="44.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="308.0" cy="44.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="254.0" cy="62.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="272.0" cy="62.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="290.0" cy="62.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="308.0" cy="62.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="254.0" cy="80.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="272.0" cy="80.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="290.0" cy="80.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="308.0" cy="80.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="254.0" cy="98.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="272.0" cy="98.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="290.0" cy="98.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><circle cx="308.0" cy="98.0" r="6" fill="#7C4DFF" stroke="#fff" stroke-width="1.2"/><text x="281.0" y="128.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">n = 4</text><text x="281.0" y="148.0" font-size="12.5" font-weight="bold" fill="#7C4DFF" text-anchor="middle">16 pontos</text><text x="190.0" y="178.0" font-size="16" font-weight="bold" fill="#C62828" text-anchor="middle">a(n) = n²</text></g>
+            </svg>
+            <figcaption>Figura 4 – $a_n=n^2$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Conferindo a Fórmula</h4>
+        <ul>
+          <li>Troque $n$ por $1$, $2$ e $3$ e compare com a sequência dada.</li>
+          <li>Com a fórmula, calcule qualquer termo sem listar os anteriores.</li>
+          <li>Para achar a <strong>posição</strong> de um valor, resolva a equação: $3n+2=62$ dá $n=20$.</li>
+        </ul>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🔢 Padrões</h4>
+            <p>Cartazes, azulejos e calçadas repetem padrões que cabem numa fórmula.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>💰 Poupança</h4>
+            <p>Guardar um valor fixo por semana gera uma sequência com fórmula.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🏗️ Construção</h4>
+            <p>Contar tijolos de uma parede em degraus usa regularidades.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Palitos</h4>
+        <p><strong>Enunciado:</strong> Quadrados de palitos em fila usam $4,7,10,13,\dots$ palitos. Escreva a fórmula e calcule para $10$ quadrados.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Cada quadrado traz $3$ palitos: $a_n=3n+1$. Para $n=10$: $\mathbf{31}$ palitos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Pares e Ímpares</h4>
+        <p><strong>Enunciado:</strong> Qual é o $10^\circ$ número par e o $10^\circ$ número ímpar?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Par: $2\cdot10=\mathbf{20}$. Ímpar: $2\cdot10-1=\mathbf{19}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Fórmula</h4>
+        <p><strong>Enunciado:</strong> Escreva a fórmula de $5,8,11,14,\dots$ e calcule $a_{20}$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Soma $3$ e $a_1=5$: $a_n=3n+2$. $a_{20}=3\cdot20+2=\mathbf{62}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Pontos</h4>
+        <p><strong>Enunciado:</strong> A figura $n$ tem $n\cdot n$ pontos. Quantos pontos tem a $5^\text{a}$ figura?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $5^2=\mathbf{25}$ pontos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Conferindo</h4>
+        <p><strong>Enunciado:</strong> A fórmula $a_n=4n-1$ gera $3,7,11,15$?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $n=1$: $3$; $n=2$: $7$; $n=3$: $11$; $n=4$: $15$. <strong>Sim</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Fórmula</h4>
+        <p><strong>Enunciado:</strong> Ache a fórmula de $7,10,13,16,\dots$ e calcule $a_{10}$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Soma $3$ e $a_1=7$: $a_n=3n+4$. $a_{10}=\mathbf{34}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Pares</h4>
+        <p><strong>Enunciado:</strong> Qual é o $50^\circ$ número par?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2\cdot50=\mathbf{100}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Ímpares</h4>
+        <p><strong>Enunciado:</strong> Qual é o $25^\circ$ número ímpar?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2\cdot25-1=\mathbf{49}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Fórmula</h4>
+        <p><strong>Enunciado:</strong> Ache a fórmula de $6,11,16,21,\dots$ e calcule $a_{12}$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Soma $5$ e $a_1=6$: $a_n=5n+1$. $a_{12}=\mathbf{61}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Triângulos de Palitos</h4>
+        <p><strong>Enunciado:</strong> Triângulos de palitos em fila: $1$ triângulo usa $3$ palitos, $2$ usam $5$, $3$ usam $7$. Quantos palitos para $15$ triângulos?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $a_n=2n+1$; $a_{15}=\mathbf{31}$ palitos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Posição</h4>
+        <p><strong>Enunciado:</strong> Em $a_n=4n+1$, qual a posição do termo $41$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $4n+1=41$, $4n=40$, $n=\mathbf{10}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Fórmula</h4>
+        <p><strong>Enunciado:</strong> Escreva os $4$ primeiros termos de $a_n=n^2+1$ e calcule $a_6$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2,\ 5,\ 10,\ 17$; $a_6=36+1=\mathbf{37}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Poupança</h4>
+        <p><strong>Enunciado:</strong> Pedro guarda $3$ reais no $1^\circ$ dia, $5$ no $2^\circ$, $7$ no $3^\circ$ e assim por diante. Quanto guarda no $10^\circ$ dia?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $a_n=2n+1$; $a_{10}=\mathbf{21}$ reais.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Fórmula</h4>
+        <p><strong>Enunciado:</strong> Ache a fórmula de $10,20,30,40,\dots$ e calcule o $12^\circ$ termo.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $a_n=10n$; $a_{12}=\mathbf{120}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) $2n$ é sempre par. &nbsp; b) $3n+1$ gera $4,7,10,\dots$ &nbsp; c) Para $n=6$, $n^2=12$. &nbsp; d) $2n-1$ gera os ímpares.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Verdadeiro</strong>.<br>c) <strong>Falso</strong>: $6^2=36$.<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Fórmula</h4>
+        <p>A fórmula de $7,10,13,16,\dots$ é</p>
+        <p>A) $3n+4$<br>B) $3n+7$<br>C) $7n+3$<br>D) $n+6$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>Soma $3$; $3\cdot1+4=7$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Termo</h4>
+        <p>Se $a_n=5n-2$, então $a_8$ vale</p>
+        <p>A) $40$<br>B) $38$<br>C) $42$<br>D) $34$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$5\cdot8-2=38$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Palitos</h4>
+        <p>Com $3n+1$ palitos para $n$ quadrados, $8$ quadrados usam</p>
+        <p>A) $24$<br>B) $25$<br>C) $27$<br>D) $32$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$3\cdot8+1=25$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Ímpares</h4>
+        <p>A fórmula que gera os números ímpares $1,3,5,\dots$ é</p>
+        <p>A) $2n$<br>B) $2n+2$<br>C) $2n-1$<br>D) $n+2$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Quadrados</h4>
+        <p>Se $a_n=n^2$, então $a_9$ vale</p>
+        <p>A) $18$<br>B) $72$<br>C) $81$<br>D) $99$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
