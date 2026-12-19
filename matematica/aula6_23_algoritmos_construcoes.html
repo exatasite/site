@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6º Ano: Aula 23 - Algoritmos e Construções Passo a Passo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>6º Ano | Aula 23: Algoritmos e Construções Passo a Passo</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você escreve e executa <strong>algoritmos</strong> para descrever <strong>deslocamentos</strong> e <strong>construções geométricas</strong> passo a passo, usando comandos e repetições, e testa se o resultado está certo.</p>
+        <p>(BNCC: EF06MA23.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. O que é um Algoritmo</h4>
+        <p><strong>Algoritmo</strong> é uma sequência finita de <strong>passos claros</strong>, na <strong>ordem certa</strong>, que leva a um resultado. Uma receita de bolo é um algoritmo. Em computação, programas são feitos de algoritmos.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Descrevendo Deslocamentos</h4>
+        <p>Para guiar um robô (ou um colega) até um lugar, usamos comandos como <strong>avance</strong> e <strong>vire à direita/esquerda</strong>. A ordem importa: trocar dois passos pode levar a outro lugar.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 400 204" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Malha com o caminho de um robô até o tesouro e a lista de comandos" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="24.0" y1="30.0" x2="24.0" y2="166.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="58.0" y1="30.0" x2="58.0" y2="166.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="92.0" y1="30.0" x2="92.0" y2="166.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="126.0" y1="30.0" x2="126.0" y2="166.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="160.0" y1="30.0" x2="160.0" y2="166.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="194.0" y1="30.0" x2="194.0" y2="166.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="228.0" y1="30.0" x2="228.0" y2="166.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="24.0" y1="30.0" x2="228.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="24.0" y1="64.0" x2="228.0" y2="64.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="24.0" y1="98.0" x2="228.0" y2="98.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="24.0" y1="132.0" x2="228.0" y2="132.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="24.0" y1="166.0" x2="228.0" y2="166.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="24.0" y1="166.0" x2="24.0" y2="69.4" stroke="#F57C00" stroke-width="4" stroke-linecap="round"/><polygon points="24.0,64.0 27.9,72.1 20.1,72.1" fill="#F57C00"/><line x1="24.0" y1="64.0" x2="154.6" y2="64.0" stroke="#F57C00" stroke-width="4" stroke-linecap="round"/><polygon points="160.0,64.0 151.9,67.9 151.9,60.1" fill="#F57C00"/><line x1="160.0" y1="64.0" x2="160.0" y2="126.6" stroke="#F57C00" stroke-width="4" stroke-linecap="round"/><polygon points="160.0,132.0 156.1,123.9 163.9,123.9" fill="#F57C00"/><circle cx="24.0" cy="166.0" r="8" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><text x="36.0" y="186.0" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="start">início</text><circle cx="160.0" cy="132.0" r="8" fill="#C62828" stroke="#fff" stroke-width="1.2"/><text x="172.0" y="136.0" font-size="11" font-weight="bold" fill="#C62828" text-anchor="start">tesouro</text><text x="250.0" y="44.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">Algoritmo:</text><text x="250.0" y="68.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="start">1. avance 3</text><text x="250.0" y="90.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="start">2. vire à direita</text><text x="250.0" y="112.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="start">3. avance 4</text><text x="250.0" y="134.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="start">4. vire à direita</text><text x="250.0" y="156.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="start">5. avance 2</text><text x="250.0" y="184.0" font-size="10" font-weight="normal" fill="#1E3A5F" text-anchor="start">(o robô começa</text><text x="250.0" y="197.0" font-size="10" font-weight="normal" fill="#1E3A5F" text-anchor="start">olhando para cima)</text></g>
+            </svg>
+            <figcaption>Figura 1 – Algoritmo de deslocamento.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Repetições</h4>
+        <p>Quando um grupo de passos se repete, usamos <strong>repita</strong>. Para um quadrado de lado $3$, repetimos $4$ vezes "avance $3$ e gire $90^\circ$".</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 400 184" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quadrado de lado 3 desenhado por um algoritmo com repetição" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Desenhando um quadrado de lado 3</text><line x1="50.0" y1="150.0" x2="50.0" y2="65.4" stroke="#1E6FD9" stroke-width="4" stroke-linecap="round"/><polygon points="50.0,60.0 53.9,68.1 46.1,68.1" fill="#1E6FD9"/><line x1="50.0" y1="60.0" x2="134.6" y2="60.0" stroke="#F57C00" stroke-width="4" stroke-linecap="round"/><polygon points="140.0,60.0 131.9,63.9 131.9,56.1" fill="#F57C00"/><line x1="140.0" y1="60.0" x2="140.0" y2="144.6" stroke="#2E7D32" stroke-width="4" stroke-linecap="round"/><polygon points="140.0,150.0 136.1,141.9 143.9,141.9" fill="#2E7D32"/><line x1="140.0" y1="150.0" x2="55.4" y2="150.0" stroke="#C62828" stroke-width="4" stroke-linecap="round"/><polygon points="50.0,150.0 58.1,146.1 58.1,153.9" fill="#C62828"/><circle cx="50.0" cy="150.0" r="6" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="38.0" y="168.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="start">início</text><text x="32.0" y="108.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="end">3</text><text x="95.0" y="52.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">3</text><text x="150.0" y="108.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="start">3</text><text x="95.0" y="170.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="middle">3</text><text x="215.0" y="70.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="start">repita 4 vezes:</text><text x="230.0" y="94.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">avance 3</text><text x="230.0" y="116.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">gire 90° à direita</text><text x="215.0" y="146.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">(4 giros de 90° = volta completa)</text></g>
+            </svg>
+            <figcaption>Figura 2 – Repita 4 vezes.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Construção Geométrica Passo a Passo</h4>
+        <p>As construções com régua e compasso também são algoritmos. Para um <strong>triângulo equilátero</strong> de lado $AB$ dado:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Construção do triângulo equilátero com compasso, com a lista de passos" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="50.0" y1="160.0" x2="170.0" y2="160.0" stroke="#1E6FD9" stroke-width="3.5" stroke-linecap="round"/><path d="M74.9 42.6 A120 120 0 0 1 139.2 79.7" fill="none" stroke="#C62828" stroke-width="2" stroke-dasharray="5 4"/><path d="M80.8 79.7 A120 120 0 0 1 145.1 42.6" fill="none" stroke="#C62828" stroke-width="2" stroke-dasharray="5 4"/><line x1="50.0" y1="160.0" x2="110.0" y2="56.0" stroke="#2E7D32" stroke-width="3.5" stroke-linecap="round"/><line x1="170.0" y1="160.0" x2="110.0" y2="56.0" stroke="#2E7D32" stroke-width="3.5" stroke-linecap="round"/><circle cx="50.0" cy="160.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="36.0" y="166.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A</text><circle cx="170.0" cy="160.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="180.0" y="166.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">B</text><circle cx="110.0" cy="56.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="110.0" y="46.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">C</text><text x="215.0" y="50.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">Algoritmo:</text><text x="215.0" y="72.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">1. trace o segmento AB</text><text x="215.0" y="90.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">2. ponta seca em A,</text><text x="215.0" y="108.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">    abertura AB: trace um arco</text><text x="215.0" y="126.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">3. ponta seca em B,</text><text x="215.0" y="144.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">    mesma abertura: outro arco</text><text x="215.0" y="162.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">4. o encontro é o ponto C</text><text x="215.0" y="180.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">5. ligue C a A e a B</text></g>
+            </svg>
+            <figcaption>Figura 3 – Triângulo equilátero.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Padrões e Testes</h4>
+        <p>Repetições também criam <strong>padrões</strong>. Para conferir um algoritmo, <strong>execute-o passo a passo</strong> no papel. Se o resultado não for o esperado, descubra o passo errado e corrija.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 400 184" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Escadinha de 3 degraus desenhada por um algoritmo com repetição" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="24.0" y1="24.0" x2="24.0" y2="160.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="58.0" y1="24.0" x2="58.0" y2="160.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="92.0" y1="24.0" x2="92.0" y2="160.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="126.0" y1="24.0" x2="126.0" y2="160.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="160.0" y1="24.0" x2="160.0" y2="160.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="24.0" y1="24.0" x2="160.0" y2="24.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="24.0" y1="58.0" x2="160.0" y2="58.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="24.0" y1="92.0" x2="160.0" y2="92.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="24.0" y1="126.0" x2="160.0" y2="126.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="24.0" y1="160.0" x2="160.0" y2="160.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="24.0" y1="160.0" x2="52.6" y2="160.0" stroke="#1E6FD9" stroke-width="4" stroke-linecap="round"/><polygon points="58.0,160.0 49.9,163.9 49.9,156.1" fill="#1E6FD9"/><line x1="58.0" y1="160.0" x2="58.0" y2="131.4" stroke="#F57C00" stroke-width="4" stroke-linecap="round"/><polygon points="58.0,126.0 61.9,134.1 54.1,134.1" fill="#F57C00"/><line x1="58.0" y1="126.0" x2="86.6" y2="126.0" stroke="#1E6FD9" stroke-width="4" stroke-linecap="round"/><polygon points="92.0,126.0 83.9,129.9 83.9,122.1" fill="#1E6FD9"/><line x1="92.0" y1="126.0" x2="92.0" y2="97.4" stroke="#F57C00" stroke-width="4" stroke-linecap="round"/><polygon points="92.0,92.0 95.9,100.1 88.1,100.1" fill="#F57C00"/><line x1="92.0" y1="92.0" x2="120.6" y2="92.0" stroke="#1E6FD9" stroke-width="4" stroke-linecap="round"/><polygon points="126.0,92.0 117.9,95.9 117.9,88.1" fill="#1E6FD9"/><line x1="126.0" y1="92.0" x2="126.0" y2="63.4" stroke="#F57C00" stroke-width="4" stroke-linecap="round"/><polygon points="126.0,58.0 129.9,66.1 122.1,66.1" fill="#F57C00"/><circle cx="24.0" cy="160.0" r="7" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><text x="185.0" y="44.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="start">repita 3 vezes:</text><text x="200.0" y="68.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="start">avance 1 (para a direita)</text><text x="200.0" y="90.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="start">gire 90° à esquerda</text><text x="200.0" y="112.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="start">avance 1 (para cima)</text><text x="200.0" y="134.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="start">gire 90° à direita</text><text x="185.0" y="168.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">resultado: uma escadinha de 3 degraus</text></g>
+            </svg>
+            <figcaption>Figura 4 – Uma escadinha.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🤖 Robôs</h4>
+            <p>Aspiradores e robôs seguem algoritmos para percorrer a casa.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🍰 Receitas</h4>
+            <p>Cada receita lista os passos em ordem.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🎮 Programação</h4>
+            <p>Jogos usam blocos de comandos como avance, gire e repita.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Onde Chega?</h4>
+        <p><strong>Enunciado:</strong> Um robô parte da origem $(0,0)$, olhando para cima. Ele executa: avance $2$, vire à direita, avance $3$. Onde chega?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Sobe $2$: $(0,2)$. Vira à direita (olha para a direita) e avança $3$: <strong>$(3,2)$</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Repetição</h4>
+        <p><strong>Enunciado:</strong> O algoritmo "repita $4$ vezes: avance $2$, gire $90^\circ$ à direita" desenha o quê? Qual o perímetro?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Um <strong>quadrado de lado $2$</strong>. Perímetro: $4 \cdot 2=\mathbf{8}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Ordem dos Passos</h4>
+        <p><strong>Enunciado:</strong> Ordene o algoritmo do suco: espremer as laranjas, servir, cortar as laranjas ao meio, pegar as laranjas.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            <strong>Pegar</strong>, <strong>cortar</strong>, <strong>espremer</strong>, <strong>servir</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Comprimento Total</h4>
+        <p><strong>Enunciado:</strong> Um robô executa "repita $3$ vezes: avance $2$, gire $90^\circ$ à direita". Quantas unidades ele anda no total?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $3 \cdot 2=\mathbf{6}$ unidades.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Compasso</h4>
+        <p><strong>Enunciado:</strong> Na construção do triângulo equilátero de lado $AB$, quantos arcos de compasso são traçados?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            <strong>Dois</strong> arcos: um com centro em $A$ e outro com centro em $B$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Onde Chega?</h4>
+        <p><strong>Enunciado:</strong> Da origem, olhando para cima: avance $4$, vire à direita, avance $2$. Onde chega?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(0,4)$ e depois <strong>$(2,4)$</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Onde Chega?</h4>
+        <p><strong>Enunciado:</strong> Da origem, olhando para cima: avance $3$, direita, avance $2$, direita, avance $1$. Onde chega?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(0,3)$, depois $(2,3)$, depois desce $1$: <strong>$(2,2)$</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Quadrado</h4>
+        <p><strong>Enunciado:</strong> Escreva um algoritmo com repetição para um quadrado de lado $5$ e dê o perímetro.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            "Repita $4$ vezes: avance $5$, gire $90^\circ$." Perímetro: $4 \cdot 5=\mathbf{20}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Retângulo</h4>
+        <p><strong>Enunciado:</strong> Complete: avance $4$, gire $90^\circ$, avance $2$, gire $90^\circ$, avance __, gire $90^\circ$, avance __.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Os lados opostos são iguais: avance $\mathbf{4}$ e depois $\mathbf{2}$ (retângulo $4 \times 2$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Triângulo</h4>
+        <p><strong>Enunciado:</strong> Para um triângulo equilátero, o algoritmo é "repita $3$ vezes: avance $3$, gire __". Quanto se gira em cada vez?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            A volta completa tem $360^\circ$: $360 \div 3=\mathbf{120^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Hexágono</h4>
+        <p><strong>Enunciado:</strong> Para um hexágono regular, repete-se $6$ vezes. Quanto se gira em cada vez?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $360 \div 6=\mathbf{60^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Ordem</h4>
+        <p><strong>Enunciado:</strong> Ordene para trocar uma lâmpada: retirar a queimada, subir na escada, desligar o interruptor, rosquear a nova.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            <strong>Desligar o interruptor</strong>, <strong>subir na escada</strong>, <strong>retirar a queimada</strong>, <strong>rosquear a nova</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Volta ao Início</h4>
+        <p><strong>Enunciado:</strong> Um robô faz quatro vezes: avance $5$, vire à direita. Onde ele termina em relação ao início?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Desenha um quadrado de lado $5$ e <strong>volta ao ponto de partida</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Retângulo</h4>
+        <p><strong>Enunciado:</strong> "Repita $2$ vezes: avance $3$, gire $90^\circ$, avance $1$, gire $90^\circ$." Qual figura e qual perímetro?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Um <strong>retângulo $3 \times 1$</strong>. Perímetro: $2 \cdot (3+1)=\mathbf{8}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) Um algoritmo tem passos em uma ordem. &nbsp; b) Trocar a ordem dos passos nunca altera o resultado. &nbsp; c) "Repita $4$ vezes: avance $2$, gire $90^\circ$" faz um quadrado. &nbsp; d) Um algoritmo pode ter passos vagos.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Falso</strong>.<br>c) <strong>Verdadeiro</strong>.<br>d) <strong>Falso</strong>: os passos precisam ser claros.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Onde Chega?</h4>
+        <p>Da origem, olhando para cima: avance $4$, vire à direita, avance $2$. O robô chega em</p>
+        <p>A) $(4,2)$<br>B) $(2,4)$<br>C) $(6,0)$<br>D) $(0,6)$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Sobe $4$ e vai $2$ para a direita.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Figura</h4>
+        <p>"Repita $4$ vezes: avance $3$, gire $90^\circ$" desenha</p>
+        <p>A) um triângulo<br>B) um quadrado de lado $3$<br>C) um retângulo $3 \times 4$<br>D) uma reta</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Perímetro</h4>
+        <p>O perímetro da figura do item anterior é</p>
+        <p>A) $7$<br>B) $9$<br>C) $12$<br>D) $16$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$4 \cdot 3=12$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Giro</h4>
+        <p>Para desenhar um triângulo equilátero, o giro em cada vértice é de</p>
+        <p>A) $60^\circ$<br>B) $90^\circ$<br>C) $120^\circ$<br>D) $180^\circ$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$360 \div 3=120$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Compasso</h4>
+        <p>Quantos arcos são necessários para marcar o terceiro vértice de um triângulo equilátero de lado $AB$?</p>
+        <p>A) $1$<br>B) $2$<br>C) $3$<br>D) $4$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Um arco com centro em $A$ e outro com centro em $B$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
