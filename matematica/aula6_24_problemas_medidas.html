@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6º Ano: Aula 24 - Problemas de Medidas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>6º Ano | Aula 24: Problemas de Medidas</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você resolve e elabora problemas com <strong>comprimento, massa, tempo, temperatura, área, capacidade e volume</strong>, fazendo as <strong>conversões</strong> entre unidades.</p>
+        <p>(BNCC: EF06MA24.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Grandezas e Unidades</h4>
+        <p>Medir é comparar com uma <strong>unidade</strong>. As grandezas deste ano são: <strong>comprimento</strong> (m), <strong>massa</strong> (kg), <strong>tempo</strong> (h), <strong>temperatura</strong> (°C), <strong>área</strong> (m²), <strong>capacidade</strong> (L) e <strong>volume</strong> (m³). Resolver problemas de medidas muitas vezes exige <strong>converter</strong> unidades.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Comprimento</h4>
+        <p>No sistema métrico, cada unidade vale $10$ vezes a seguinte. Para ir de uma unidade maior para uma menor, <strong>multiplique</strong> por $10$ a cada passo; no outro sentido, <strong>divida</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 162" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Escada das unidades de comprimento km, hm, dam, m, dm, cm e mm" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Unidades de comprimento</text><rect x="8.0" y="26.0" width="48.0" height="34.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="32.0" y="48.2" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="middle">km</text><rect x="60.0" y="26.0" width="48.0" height="34.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="84.0" y="48.2" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="middle">hm</text><rect x="112.0" y="26.0" width="48.0" height="34.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="136.0" y="48.2" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="middle">dam</text><rect x="164.0" y="26.0" width="48.0" height="34.0" rx="6" fill="#FFEBEE" stroke="#C62828" stroke-width="2"/><text x="188.0" y="48.2" font-size="15" font-weight="bold" fill="#C62828" text-anchor="middle">m</text><rect x="216.0" y="26.0" width="48.0" height="34.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="240.0" y="48.2" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="middle">dm</text><rect x="268.0" y="26.0" width="48.0" height="34.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="292.0" y="48.2" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="middle">cm</text><rect x="320.0" y="26.0" width="48.0" height="34.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="344.0" y="48.2" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="middle">mm</text><line x1="30.0" y1="84.0" x2="344.6" y2="84.0" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/><polygon points="350.0,84.0 341.9,87.9 341.9,80.1" fill="#2E7D32"/><text x="190.0" y="76.0" font-size="11.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">cada passo para a direita: × 10</text><line x1="350.0" y1="108.0" x2="35.4" y2="108.0" stroke="#7C4DFF" stroke-width="3" stroke-linecap="round"/><polygon points="30.0,108.0 38.1,104.1 38.1,111.9" fill="#7C4DFF"/><text x="190.0" y="128.0" font-size="11.5" font-weight="bold" fill="#7C4DFF" text-anchor="middle">cada passo para a esquerda: ÷ 10</text><text x="190.0" y="152.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">2,5 m = 250 cm  (m → cm são 2 passos: × 100)</text></g>
+            </svg>
+            <figcaption>Figura 1 – Escada do comprimento.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Massa, Capacidade, Volume e Tempo</h4>
+        <p>Estas são as relações mais usadas. O tempo não é decimal: usa-se o $60$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 236" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela com relações de massa, capacidade, volume e tempo" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Relações importantes</text><rect x="10.0" y="24.0" width="110.0" height="56.0" rx="6" fill="#1E6FD9" stroke="#1E6FD9" stroke-width="2"/><text x="65.0" y="56.5" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Massa</text><rect x="128.0" y="24.0" width="240.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="248.0" y="41.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1 kg = 1 000 g</text><rect x="128.0" y="54.0" width="240.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="248.0" y="71.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1 t = 1 000 kg</text><rect x="10.0" y="84.0" width="110.0" height="26.0" rx="6" fill="#F57C00" stroke="#F57C00" stroke-width="2"/><text x="65.0" y="101.5" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Capacidade</text><rect x="128.0" y="84.0" width="240.0" height="26.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="248.0" y="101.9" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">1 L = 1 000 mL</text><rect x="10.0" y="114.0" width="110.0" height="56.0" rx="6" fill="#2E7D32" stroke="#2E7D32" stroke-width="2"/><text x="65.0" y="146.6" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Volume</text><rect x="128.0" y="114.0" width="240.0" height="26.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="248.0" y="131.9" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">1 dm³ = 1 L</text><rect x="128.0" y="144.0" width="240.0" height="26.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="248.0" y="161.9" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">1 m³ = 1 000 L</text><rect x="10.0" y="174.0" width="110.0" height="56.0" rx="6" fill="#7C4DFF" stroke="#7C4DFF" stroke-width="2"/><text x="65.0" y="206.6" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Tempo</text><rect x="128.0" y="174.0" width="240.0" height="26.0" rx="6" fill="#fff" stroke="#7C4DFF" stroke-width="2"/><text x="248.0" y="191.9" font-size="14" font-weight="bold" fill="#7C4DFF" text-anchor="middle">1 h = 60 min</text><rect x="128.0" y="204.0" width="240.0" height="26.0" rx="6" fill="#fff" stroke="#7C4DFF" stroke-width="2"/><text x="248.0" y="221.9" font-size="14" font-weight="bold" fill="#7C4DFF" text-anchor="middle">1 min = 60 s</text></g>
+            </svg>
+            <figcaption>Figura 2 – Relações entre unidades.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Temperatura</h4>
+        <p>A temperatura mede o quanto algo está quente ou frio. Em graus Celsius, a água congela a $0\,^\circ\text{C}$ e ferve a $100\,^\circ\text{C}$ (ao nível do mar).</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 212" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Termômetro com marcas de 0, 20, 37 e 100 graus Celsius" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Temperatura em graus Celsius</text><rect x="60" y="30" width="20" height="150" rx="10" fill="#fff" stroke="#1E3A5F" stroke-width="3"/><circle cx="70" cy="190" r="15" fill="#C62828" stroke="#1E3A5F" stroke-width="3"/><rect x="64" y="115" width="12" height="75" fill="#C62828"/><line x1="82.0" y1="30.0" x2="94.0" y2="30.0" stroke="#C62828" stroke-width="2.5" stroke-linecap="round"/><text x="100.0" y="34.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="start">100 °C: a água ferve</text><line x1="82.0" y1="124.5" x2="94.0" y2="124.5" stroke="#F57C00" stroke-width="2.5" stroke-linecap="round"/><text x="100.0" y="128.5" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="start">37 °C: temperatura do corpo</text><line x1="82.0" y1="150.0" x2="94.0" y2="150.0" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round"/><text x="100.0" y="154.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="start">20 °C: dia agradável</text><line x1="82.0" y1="180.0" x2="94.0" y2="180.0" stroke="#1E6FD9" stroke-width="2.5" stroke-linecap="round"/><text x="100.0" y="184.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="start">0 °C: a água congela</text></g>
+            </svg>
+            <figcaption>Figura 3 – Termômetro.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Área: Converter É Diferente</h4>
+        <p>Na área, o fator de conversão é <strong>elevado ao quadrado</strong>: $1\,\text{m}^2=100 \cdot 100=10\,000\,\text{cm}^2$. No volume, ao cubo: $1\,\text{m}^3=1\,000\,000\,\text{cm}^3$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quadrado de 1 metro de lado com 100 por 100 centímetros quadrados" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Cuidado com a área!</text><line x1="30.0" y1="34.0" x2="30.0" y2="134.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="30.0" y1="34.0" x2="130.0" y2="34.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="40.0" y1="34.0" x2="40.0" y2="134.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="30.0" y1="44.0" x2="130.0" y2="44.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="50.0" y1="34.0" x2="50.0" y2="134.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="30.0" y1="54.0" x2="130.0" y2="54.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="60.0" y1="34.0" x2="60.0" y2="134.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="30.0" y1="64.0" x2="130.0" y2="64.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="70.0" y1="34.0" x2="70.0" y2="134.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="30.0" y1="74.0" x2="130.0" y2="74.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="80.0" y1="34.0" x2="80.0" y2="134.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="30.0" y1="84.0" x2="130.0" y2="84.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="90.0" y1="34.0" x2="90.0" y2="134.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="30.0" y1="94.0" x2="130.0" y2="94.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="100.0" y1="34.0" x2="100.0" y2="134.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="30.0" y1="104.0" x2="130.0" y2="104.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="110.0" y1="34.0" x2="110.0" y2="134.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="30.0" y1="114.0" x2="130.0" y2="114.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="120.0" y1="34.0" x2="120.0" y2="134.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="30.0" y1="124.0" x2="130.0" y2="124.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="130.0" y1="34.0" x2="130.0" y2="134.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="30.0" y1="134.0" x2="130.0" y2="134.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><rect x="30" y="34" width="100" height="100" fill="#BBDEFB" fill-opacity="0.5" stroke="#1E6FD9" stroke-width="3"/><text x="80.0" y="28.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1 m = 100 cm</text><text x="22.0" y="88.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="end">1 m</text><text x="80.0" y="156.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1 m²</text><text x="160.0" y="60.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">1 m = 100 cm</text><text x="160.0" y="86.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="start">1 m² = 100 × 100 cm²</text><text x="160.0" y="106.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="start">1 m² = 10 000 cm²</text><text x="160.0" y="134.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">o comprimento é × 100,</text><text x="160.0" y="150.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">a área é × 100 × 100</text></g>
+            </svg>
+            <figcaption>Figura 4 – $1\,\text{m}^2=10\,000\,\text{cm}^2$.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🏃 Esporte</h4>
+            <p>Provas de corrida usam metros e quilômetros, e o tempo em minutos e segundos.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🍳 Cozinha</h4>
+            <p>Receitas misturam gramas, quilos, litros e mililitros.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🌡️ Clima</h4>
+            <p>A previsão do tempo informa a temperatura em °C.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Comprimento</h4>
+        <p><strong>Enunciado:</strong> Converta $3{,}2$ km em metros.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $1$ km $=1\,000$ m: $3{,}2 \cdot 1\,000=\mathbf{3\,200}$ m.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Massa</h4>
+        <p><strong>Enunciado:</strong> Converta $2{,}5$ kg em gramas.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $2{,}5 \cdot 1\,000=\mathbf{2\,500}$ g.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Tempo</h4>
+        <p><strong>Enunciado:</strong> Quantos minutos há em $1$ h $30$ min?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $60+30=\mathbf{90}$ minutos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Capacidade</h4>
+        <p><strong>Enunciado:</strong> Converta $0{,}75$ L em mililitros.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $0{,}75 \cdot 1\,000=\mathbf{750}$ mL.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Área</h4>
+        <p><strong>Enunciado:</strong> Converta $3\ \text{m}^2$ em $\text{cm}^2$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $1\ \text{m}^2=10\,000\ \text{cm}^2$, então $3 \cdot 10\,000=\mathbf{30\,000}\ \text{cm}^2$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Comprimento</h4>
+        <p><strong>Enunciado:</strong> Converta $450$ cm em metros.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $450 \div 100=\mathbf{4{,}5}$ m.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Massa</h4>
+        <p><strong>Enunciado:</strong> Converta $5\,000$ g em quilogramas.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $5\,000 \div 1\,000=\mathbf{5}$ kg.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Tempo</h4>
+        <p><strong>Enunciado:</strong> Quantos minutos há em $2$ h $15$ min?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2 \cdot 60+15=\mathbf{135}$ min.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Capacidade</h4>
+        <p><strong>Enunciado:</strong> Converta $3\,500$ mL em litros.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3\,500 \div 1\,000=\mathbf{3{,}5}$ L.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Fita</h4>
+        <p><strong>Enunciado:</strong> De uma fita de $2{,}4$ m cortam-se pedaços de $30$ cm. Quantos pedaços saem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2{,}4$ m $=240$ cm e $240 \div 30=\mathbf{8}$ pedaços.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Garrafa</h4>
+        <p><strong>Enunciado:</strong> Uma garrafa tem $1{,}5$ L. Quantos copos de $250$ mL ela enche?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $1{,}5$ L $=1\,500$ mL e $1\,500 \div 250=\mathbf{6}$ copos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Receita</h4>
+        <p><strong>Enunciado:</strong> Uma receita leva $0{,}5$ kg de farinha e $300$ g de açúcar. Quantos gramas de ingredientes ao todo?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $0{,}5$ kg $=500$ g e $500+300=\mathbf{800}$ g.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Filme</h4>
+        <p><strong>Enunciado:</strong> Um filme começa às $19$ h $40$ min e dura $1$ h $50$ min. A que horas termina?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $19\text{ h }40+1\text{ h }50=21\text{ h }30$. Termina às <strong>$21$ h $30$ min</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Temperatura</h4>
+        <p><strong>Enunciado:</strong> Uma água estava a $20\,^\circ\text{C}$ e foi aquecida até $100\,^\circ\text{C}$. De quantos graus foi o aumento?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $100-20=\mathbf{80\,^\circ\text{C}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) $1$ km $=1\,000$ m. &nbsp; b) $1$ L $=100$ mL. &nbsp; c) $1$ h $=60$ min. &nbsp; d) $1\ \text{m}^2=100\ \text{cm}^2$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Falso</strong>: $1$ L $=1\,000$ mL.<br>c) <strong>Verdadeiro</strong>.<br>d) <strong>Falso</strong>: $1\ \text{m}^2=10\,000\ \text{cm}^2$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Comprimento</h4>
+        <p>$2{,}5$ km equivalem a</p>
+        <p>A) $25$ m<br>B) $250$ m<br>C) $2\,500$ m<br>D) $25\,000$ m</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$2{,}5 \cdot 1\,000=2\,500$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Massa</h4>
+        <p>$4\,000$ g equivalem a</p>
+        <p>A) $4$ kg<br>B) $40$ kg<br>C) $0{,}4$ kg<br>D) $400$ kg</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$4\,000 \div 1\,000=4$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Tempo</h4>
+        <p>$2$ h $20$ min equivalem a quantos minutos?</p>
+        <p>A) $120$<br>B) $140$<br>C) $220$<br>D) $200$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$120+20=140$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Capacidade</h4>
+        <p>$0{,}5$ L equivalem a</p>
+        <p>A) $5$ mL<br>B) $50$ mL<br>C) $500$ mL<br>D) $5\,000$ mL</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$0{,}5 \cdot 1\,000=500$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Área</h4>
+        <p>$1\ \text{m}^2$ equivale a</p>
+        <p>A) $100\ \text{cm}^2$<br>B) $1\,000\ \text{cm}^2$<br>C) $10\,000\ \text{cm}^2$<br>D) $100\,000\ \text{cm}^2$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$100 \cdot 100=10\,000$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
