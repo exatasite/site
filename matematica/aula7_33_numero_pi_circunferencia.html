@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 33 - O Número π e a Circunferência</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 33: O Número π e a Circunferência</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você estabelece o número $\pi$ como a <strong>razão entre o comprimento de uma circunferência e seu diâmetro</strong> e o usa para calcular o <strong>comprimento da circunferência</strong>.</p>
+        <p>(BNCC: EF07MA33.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Circunferência: Raio e Diâmetro</h4>
+        <p>O <strong>raio</strong> $r$ vai do centro a um ponto da circunferência. O <strong>diâmetro</strong> $d$ passa pelo centro e liga dois pontos opostos: $d=2r$. O <strong>comprimento da circunferência</strong>, $C$, é a medida do seu contorno.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circunferência com raio, diâmetro e comprimento indicados" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Raio, diâmetro e comprimento</text><circle cx="110.0" cy="100.0" r="56.0" fill="#E8F5E9" stroke="#2E7D32" stroke-width="4"/><line x1="54.0" y1="100.0" x2="166.0" y2="100.0" stroke="#1E6FD9" stroke-width="3" stroke-linecap="round"/><line x1="110.0" y1="100.0" x2="157.0" y2="100.0" stroke="#C62828" stroke-width="3" stroke-linecap="round"/><polygon points="165.0,100.0 157.0,104.8 157.0,95.2" fill="#C62828"/><circle cx="110.0" cy="100.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="50.0" y="104.0" font-size="1" font-weight="bold" fill="#1E3A5F" text-anchor="middle"></text><text x="138.0" y="92.0" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">r</text><text x="82.0" y="92.0" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">r</text><text x="110.0" y="122.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">d = 2r</text><text x="110.0" y="36.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">comprimento C</text><text x="226.0" y="64.0" font-size="16" font-weight="bold" fill="#1E3A5F" text-anchor="start">C = π · d</text><text x="226.0" y="92.0" font-size="16" font-weight="bold" fill="#C62828" text-anchor="start">C = 2 · π · r</text><text x="226.0" y="122.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="start">π ≈ 3,14</text><text x="226.0" y="142.0" font-size="13" font-weight="normal" fill="#1E6FD9" text-anchor="start">d = 2r</text></g>
+            </svg>
+            <figcaption>Figura 1 – Raio, diâmetro e comprimento.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Desenrolando</h4>
+        <p>Se "desenrolarmos" a circunferência, o comprimento $C$ cabe <strong>3 diâmetros e mais um pouquinho</strong> (cerca de $0{,}14$ do diâmetro). Isso vale para <strong>qualquer</strong> circunferência, grande ou pequena.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circunferência desenrolada em uma linha com comprimento de três diâmetros mais catorze centésimos de diâmetro" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Desenrolando a circunferência</text><circle cx="70.0" cy="62.0" r="28.0" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="3"/><line x1="42.0" y1="62.0" x2="98.0" y2="62.0" stroke="#F57C00" stroke-width="3" stroke-linecap="round"/><circle cx="70.0" cy="62.0" r="3.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="70.0" y="56.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">d</text><line x1="70.0" y1="96.0" x2="70.0" y2="105.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="70.0,112.0 65.8,105.0 74.2,105.0" fill="#1E3A5F"/><text x="120.0" y="108.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">desenrola</text><rect x="30.0" y="140" width="56" height="22" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><text x="58.0" y="156.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">d</text><rect x="86.0" y="140" width="56" height="22" fill="#FFE0B2" stroke="#1E6FD9" stroke-width="2"/><text x="114.0" y="156.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">d</text><rect x="142.0" y="140" width="56" height="22" fill="#C8E6C9" stroke="#1E6FD9" stroke-width="2"/><text x="170.0" y="156.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">d</text><rect x="198.0" y="140" width="7.8" height="22" fill="#FFF9C4" stroke="#C62828" stroke-width="2"/><line x1="202.0" y1="166.0" x2="228.0" y2="184.0" stroke="#C62828" stroke-width="1.5" stroke-linecap="round"/><text x="232.0" y="188.0" font-size="11" font-weight="bold" fill="#C62828" text-anchor="start">0,14 d</text><text x="114.0" y="132.0" font-size="11.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">C ≈ 3 diâmetros e um pouquinho</text><text x="262.0" y="64.0" font-size="15" font-weight="bold" fill="#C62828" text-anchor="start">C ÷ d ≈ 3,14</text><text x="262.0" y="88.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">sempre o mesmo</text><text x="262.0" y="104.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">número: o π</text></g>
+            </svg>
+            <figcaption>Figura 2 – $C$ é cerca de $3{,}14\cdot d$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Medindo e Descobrindo o $\pi$</h4>
+        <p>Meça o contorno e o diâmetro de objetos redondos e divida. O resultado fica perto de $3{,}14$. Esse número tem nome: <strong>$\pi$</strong> (lê-se "pi"), a <strong>razão entre o comprimento da circunferência e o diâmetro</strong>: $\pi=\dfrac{C}{d}$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 206" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela com comprimento, diâmetro e razão para quatro objetos redondos" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Medidas de objetos redondos</text><rect x="14.0" y="24.0" width="104.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="66.0" y="41.2" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">objeto</text><rect x="122.0" y="24.0" width="80.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="162.0" y="41.2" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">C (cm)</text><rect x="206.0" y="24.0" width="80.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="246.0" y="41.2" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">d (cm)</text><rect x="290.0" y="24.0" width="80.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="330.0" y="41.2" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">C ÷ d</text><rect x="14.0" y="56.0" width="104.0" height="26.0" rx="6" fill="#fff" stroke="#1E3A5F" stroke-width="2"/><text x="66.0" y="73.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">moeda</text><rect x="122.0" y="56.0" width="80.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="162.0" y="73.5" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">7,9</text><rect x="206.0" y="56.0" width="80.0" height="26.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="246.0" y="73.5" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">2,5</text><rect x="290.0" y="56.0" width="80.0" height="26.0" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/><text x="330.0" y="73.9" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">3,16</text><rect x="14.0" y="88.0" width="104.0" height="26.0" rx="6" fill="#fff" stroke="#1E3A5F" stroke-width="2"/><text x="66.0" y="105.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">lata</text><rect x="122.0" y="88.0" width="80.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="162.0" y="105.5" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">22</text><rect x="206.0" y="88.0" width="80.0" height="26.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="246.0" y="105.5" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">7</text><rect x="290.0" y="88.0" width="80.0" height="26.0" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/><text x="330.0" y="105.9" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">3,14</text><rect x="14.0" y="120.0" width="104.0" height="26.0" rx="6" fill="#fff" stroke="#1E3A5F" stroke-width="2"/><text x="66.0" y="137.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">prato</text><rect x="122.0" y="120.0" width="80.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="162.0" y="137.6" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">62,8</text><rect x="206.0" y="120.0" width="80.0" height="26.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="246.0" y="137.6" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">20</text><rect x="290.0" y="120.0" width="80.0" height="26.0" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/><text x="330.0" y="137.9" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">3,14</text><rect x="14.0" y="152.0" width="104.0" height="26.0" rx="6" fill="#fff" stroke="#1E3A5F" stroke-width="2"/><text x="66.0" y="169.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">aro de bicicleta</text><rect x="122.0" y="152.0" width="80.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="162.0" y="169.6" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">188</text><rect x="206.0" y="152.0" width="80.0" height="26.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="246.0" y="169.6" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">60</text><rect x="290.0" y="152.0" width="80.0" height="26.0" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/><text x="330.0" y="169.9" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">3,13</text><text x="190.0" y="196.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">a razão C ÷ d fica sempre perto de 3,14</text></g>
+            </svg>
+            <figcaption>Figura 3 – A razão $C\div d$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. O Valor de $\pi$</h4>
+        <p>O $\pi$ é um número com infinitas casas decimais que <strong>não se repetem</strong>: $3{,}14159\ldots$ Nos cálculos usamos uma <strong>aproximação</strong>: $\pi\approx3{,}14$. Como não tem unidade, serve para qualquer circunferência.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Fórmulas e Aplicação</h4>
+        <p>De $\pi=\dfrac{C}{d}$ tiramos $C=\pi\cdot d$ e, como $d=2r$, $C=2\cdot\pi\cdot r$. Numa roda de diâmetro $d$, uma volta completa avança $C$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Roda rolando sobre o chão e avançando um comprimento de circunferência em uma volta" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Uma volta da roda</text><line x1="14.0" y1="140.0" x2="366.0" y2="140.0" stroke="#90A4AE" stroke-width="3" stroke-linecap="round"/><circle cx="50.0" cy="110.0" r="30.0" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="3"/><line x1="20.0" y1="110.0" x2="80.0" y2="110.0" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="238.4" cy="110.0" r="30.0" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="3"/><line x1="208.4" y1="110.0" x2="268.4" y2="110.0" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="50.0" y1="110.0" x2="50.0" y2="140.0" stroke="#C62828" stroke-width="2.5" stroke-linecap="round"/><circle cx="50.0" cy="140.0" r="5" fill="#C62828" stroke="#fff" stroke-width="1.2"/><circle cx="238.4" cy="140.0" r="5" fill="#C62828" stroke="#fff" stroke-width="1.2"/><line x1="50.0" y1="154.0" x2="238.4" y2="154.0" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/><line x1="50.0" y1="148.0" x2="50.0" y2="160.0" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/><line x1="238.4" y1="148.0" x2="238.4" y2="160.0" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/><text x="144.2" y="176.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">uma volta completa: avança C = π · d</text><text x="144.2" y="60.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">a roda avança um comprimento</text><text x="144.2" y="76.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">igual ao da sua circunferência</text><line x1="60.0" y1="48.0" x2="216.4" y2="48.0" stroke="#F57C00" stroke-width="2.5" stroke-linecap="round"/><polygon points="224.4,48.0 216.4,52.8 216.4,43.2" fill="#F57C00"/></g>
+            </svg>
+            <figcaption>Figura 4 – Uma volta da roda.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🚲 Bicicleta</h4>
+            <p>Uma volta do pneu avança o comprimento da roda.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🍕 Pizza</h4>
+            <p>Borda de uma pizza de 30 cm: cerca de 94 cm.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🏟️ Pista</h4>
+            <p>Pistas de corrida têm trechos de circunferência.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Comprimento</h4>
+        <p><strong>Enunciado:</strong> Qual o comprimento de uma circunferência de diâmetro $10$ cm? (Use $\pi\approx3{,}14$.)</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $C=3{,}14\cdot10=\mathbf{31{,}4}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Raio</h4>
+        <p><strong>Enunciado:</strong> Qual o comprimento de uma circunferência de raio $5$ cm?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $C=2\cdot3{,}14\cdot5=\mathbf{31{,}4}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Diâmetro</h4>
+        <p><strong>Enunciado:</strong> Uma circunferência tem comprimento de $62{,}8$ cm. Qual o diâmetro?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $d=62{,}8\div3{,}14=\mathbf{20}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Roda</h4>
+        <p><strong>Enunciado:</strong> Uma roda tem diâmetro de $0{,}5$ m. Quanto ela avança em uma volta?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $C=3{,}14\cdot0{,}5=\mathbf{1{,}57}$ m.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Voltas</h4>
+        <p><strong>Enunciado:</strong> Quantas voltas essa roda dá para percorrer $157$ m?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $157\div1{,}57=\mathbf{100}$ voltas.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Comprimento</h4>
+        <p><strong>Enunciado:</strong> Calcule o comprimento de uma circunferência de diâmetro $8$ cm.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3{,}14\cdot8=\mathbf{25{,}12}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Comprimento</h4>
+        <p><strong>Enunciado:</strong> Calcule o comprimento de uma circunferência de raio $3$ cm.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2\cdot3{,}14\cdot3=\mathbf{18{,}84}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Descobrindo o Diâmetro</h4>
+        <p><strong>Enunciado:</strong> Uma circunferência tem $12{,}56$ cm de comprimento. Quais o diâmetro e o raio?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $d=12{,}56\div3{,}14=\mathbf{4}$ cm; $r=\mathbf{2}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Praça</h4>
+        <p><strong>Enunciado:</strong> Uma praça circular tem raio de $20$ m. Quantos metros tem a volta completa?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2\cdot3{,}14\cdot20=\mathbf{125{,}6}$ m.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Pizza</h4>
+        <p><strong>Enunciado:</strong> Uma pizza tem $30$ cm de diâmetro. Qual o comprimento da borda?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3{,}14\cdot30=\mathbf{94{,}2}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Roda</h4>
+        <p><strong>Enunciado:</strong> Uma roda tem raio de $35$ cm. Quanto ela avança em uma volta?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2\cdot3{,}14\cdot35=\mathbf{219{,}8}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Descobrindo o Raio</h4>
+        <p><strong>Enunciado:</strong> Uma circunferência tem $31{,}4$ cm de comprimento. Qual o raio?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $d=31{,}4\div3{,}14=10$ cm; $r=\mathbf{5}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Voltas</h4>
+        <p><strong>Enunciado:</strong> Uma roda de diâmetro $0{,}6$ m dá $10$ voltas. Quantos metros ela avança?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $C=3{,}14\cdot0{,}6=1{,}884$ m; $10\cdot1{,}884=\mathbf{18{,}84}$ m.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Sem Unidade</h4>
+        <p><strong>Enunciado:</strong> Por que o $\pi$ não tem unidade de medida?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Porque é uma <strong>razão</strong> entre dois comprimentos ($C$ e $d$) na mesma unidade: as unidades se cancelam.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) $C=\pi\cdot d$. &nbsp; b) $\pi$ vale exatamente $3{,}14$. &nbsp; c) O diâmetro é o dobro do raio. &nbsp; d) Quanto maior o diâmetro, maior o comprimento da circunferência.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Falso</strong>: $3{,}14$ é uma aproximação.<br>c) <strong>Verdadeiro</strong>.<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Comprimento</h4>
+        <p>Com $\pi\approx3{,}14$, uma circunferência de diâmetro $20$ cm tem comprimento de</p>
+        <p>A) $31{,}4$ cm<br>B) $62{,}8$ cm<br>C) $125{,}6$ cm<br>D) $314$ cm</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Raio</h4>
+        <p>Com $\pi\approx3{,}14$, uma circunferência de raio $10$ cm tem comprimento de</p>
+        <p>A) $31{,}4$ cm<br>B) $62{,}8$ cm<br>C) $314$ cm<br>D) $628$ cm</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$2\cdot3{,}14\cdot10$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Diâmetro</h4>
+        <p>Uma circunferência de $94{,}2$ cm de comprimento tem diâmetro de</p>
+        <p>A) $15$ cm<br>B) $20$ cm<br>C) $30$ cm<br>D) $60$ cm</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$94{,}2\div3{,}14=30$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Roda</h4>
+        <p>Uma roda de raio $0{,}5$ m dá $10$ voltas. Ela avança, aproximadamente,</p>
+        <p>A) $3{,}14$ m<br>B) $15{,}7$ m<br>C) $31{,}4$ m<br>D) $314$ m</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$C=3{,}14$ m; $10\cdot3{,}14=31{,}4$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) O número $\pi$</h4>
+        <p>O número $\pi$ é a razão entre</p>
+        <p>A) o raio e o diâmetro<br>B) o comprimento e o raio<br>C) o comprimento e o diâmetro<br>D) o diâmetro e o comprimento</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
