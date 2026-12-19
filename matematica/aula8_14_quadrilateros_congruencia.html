@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8º Ano: Aula 14 - Propriedades de Quadriláteros e Congruência de Triângulos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>8º Ano | Aula 14: Propriedades de Quadriláteros e Congruência de Triângulos</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você usa os <strong>casos de congruência de triângulos</strong> (LLL, LAL, ALA e LAA$_o$) para <strong>demonstrar</strong> as propriedades do paralelogramo, do retângulo, do losango e do quadrado, e as aplica no cálculo de lados, ângulos e diagonais.</p>
+        <p>(BNCC: EF08MA14.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Triângulos Congruentes</h4>
+        <p>Dois triângulos são <strong>congruentes</strong> quando têm a <strong>mesma forma e o mesmo tamanho</strong>: dá para sobrepô-los. Basta verificar um destes <strong>casos</strong>:</p>
+        <ul>
+            <li><strong>LLL:</strong> os três lados correspondentes são congruentes.</li>
+            <li><strong>LAL:</strong> dois lados e o ângulo <strong>entre eles</strong>.</li>
+            <li><strong>ALA:</strong> dois ângulos e o lado <strong>entre eles</strong>.</li>
+            <li><strong>LAA$_o$:</strong> um lado, um ângulo adjacente e o ângulo oposto a esse lado.</li>
+        </ul>
+        <p>Se os triângulos são congruentes, <strong>todos</strong> os elementos correspondentes são congruentes (lados e ângulos).</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Soma dos Ângulos de um Quadrilátero</h4>
+        <p>Uma diagonal divide o quadrilátero em <strong>dois triângulos</strong>. Como cada triângulo tem $180^\circ$:</p>
+        <p>$$S_i=2 \cdot 180^\circ=360^\circ$$</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. O Paralelogramo</h4>
+        <p><strong>Paralelogramo</strong> é o quadrilátero com <strong>dois pares de lados paralelos</strong>. Vamos <strong>demonstrar</strong> suas propriedades usando congruência.</p>
+        <p>Trace a diagonal $AC$. Como $AB \parallel DC$ e $AD \parallel BC$, os ângulos alternos internos são congruentes:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Paralelogramo ABCD com a diagonal AC dividindo-o em dois triângulos congruentes, com lados e ângulos iguais marcados" style="width:100%; max-width:420px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><polygon points="40.0,150.0 200.0,150.0 280.0,60.0" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2.5" stroke-linejoin="round"/><polygon points="280.0,60.0 120.0,60.0 40.0,150.0" fill="#FFF3CD" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><line x1="40.0" y1="150.0" x2="280.0" y2="60.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="120.0" y1="144.0" x2="120.0" y2="156.0" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="200.0" y1="54.0" x2="200.0" y2="66.0" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="233.9" y1="102.9" x2="242.8" y2="110.9" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="237.2" y1="99.1" x2="246.1" y2="107.1" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="73.9" y1="102.9" x2="82.8" y2="110.9" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="77.2" y1="99.1" x2="86.1" y2="107.1" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="153.2" y1="101.1" x2="157.4" y2="112.4" stroke="#2E7D32" stroke-width="2" stroke-linecap="round"/><line x1="157.9" y1="99.4" x2="162.1" y2="110.6" stroke="#2E7D32" stroke-width="2" stroke-linecap="round"/><line x1="162.6" y1="97.6" x2="166.8" y2="108.9" stroke="#2E7D32" stroke-width="2" stroke-linecap="round"/><path d="M79.3 135.3 A42 42 0 0 1 82.0 150.0" fill="none" stroke="#C62828" stroke-width="2"/><path d="M240.7 74.7 A42 42 0 0 1 238.0 60.0" fill="none" stroke="#C62828" stroke-width="2"/><path d="M59.9 127.6 A30 30 0 0 1 68.1 139.5" fill="none" stroke="#2E7D32" stroke-width="2"/><path d="M63.3 123.8 A35 35 0 0 1 72.8 137.7" fill="none" stroke="#2E7D32" stroke-width="2"/><path d="M260.1 82.4 A30 30 0 0 1 251.9 70.5" fill="none" stroke="#2E7D32" stroke-width="2"/><path d="M256.7 86.2 A35 35 0 0 1 247.2 72.3" fill="none" stroke="#2E7D32" stroke-width="2"/><circle cx="40.0" cy="150.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="26.0" y="166.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A</text><circle cx="200.0" cy="150.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="212.0" y="166.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">B</text><circle cx="280.0" cy="60.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="292.0" y="54.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">C</text><circle cx="120.0" cy="60.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="108.0" y="54.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">D</text></g>
+            </svg>
+            <figcaption>Figura 1 – Os triângulos $ABC$ e $CDA$ têm $AC$ comum e dois pares de ângulos congruentes: são congruentes (ALA).</figcaption>
+        </figure>
+        <p>Logo $\triangle ABC \cong \triangle CDA$, e então:</p>
+        <ul>
+            <li>os <strong>lados opostos</strong> são congruentes: $AB=CD$ e $AD=BC$;</li>
+            <li>os <strong>ângulos opostos</strong> são congruentes: $\hat A=\hat C$ e $\hat B=\hat D$;</li>
+            <li>os ângulos <strong>consecutivos</strong> somam $180^\circ$: $\hat A+\hat B=180^\circ$;</li>
+            <li>as <strong>diagonais se cortam ao meio</strong> (no ponto médio).</li>
+        </ul>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Retângulo, Losango e Quadrado</h4>
+        <p>Esses quadriláteros são <strong>paralelogramos</strong> especiais e herdam todas as propriedades acima.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 360 178" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Retângulo com diagonais congruentes e losango com diagonais perpendiculares, com lados e ângulos retos marcados" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><polygon points="20.0,132.0 150.0,132.0 150.0,42.0 20.0,42.0" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5" stroke-linejoin="round"/><line x1="20.0" y1="132.0" x2="150.0" y2="42.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="150.0" y1="132.0" x2="20.0" y2="42.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="49.1" y1="104.6" x2="55.9" y2="114.4" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="114.1" y1="59.6" x2="120.9" y2="69.4" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="114.1" y1="114.4" x2="120.9" y2="104.6" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="49.1" y1="69.4" x2="55.9" y2="59.6" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><circle cx="20.0" cy="132.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="8.0" y="146.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A</text><circle cx="150.0" cy="132.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="162.0" y="146.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">B</text><circle cx="150.0" cy="42.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="162.0" y="38.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">C</text><circle cx="20.0" cy="42.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="8.0" y="38.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">D</text><circle cx="85.0" cy="87.0" r="4" fill="#C62828" stroke="#fff" stroke-width="1.2"/><text x="87.0" y="79.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">M</text><text x="85.0" y="168.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">AC = BD</text><text x="85.0" y="16.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Retângulo</text><polygon points="200.0,87.0 270.0,32.0 340.0,87.0 270.0,142.0" fill="#F3E5F5" stroke="#7C4DFF" stroke-width="2.5" stroke-linejoin="round"/><line x1="200.0" y1="87.0" x2="340.0" y2="87.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="270.0" y1="32.0" x2="270.0" y2="142.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="231.3" y1="54.8" x2="238.7" y2="64.2" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="308.7" y1="54.8" x2="301.3" y2="64.2" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="308.7" y1="119.2" x2="301.3" y2="109.8" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="231.3" y1="119.2" x2="238.7" y2="109.8" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><polyline points="281.0,87.0 281.0,76.0 270.0,76.0" fill="none" stroke="#C62828" stroke-width="2"/><polyline points="259.0,87.0 259.0,98.0 270.0,98.0" fill="none" stroke="#C62828" stroke-width="2"/><circle cx="270.0" cy="87.0" r="4" fill="#C62828" stroke="#fff" stroke-width="1.2"/><text x="284.0" y="103.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">M</text><text x="270.0" y="168.0" font-size="14" font-weight="bold" fill="#7C4DFF" text-anchor="middle">AC ⊥ BD</text><text x="270.0" y="16.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Losango</text></g>
+            </svg>
+            <figcaption>Figura 2 – No retângulo, $AC=BD$. No losango, $AC \perp BD$.</figcaption>
+        </figure>
+        <ul>
+            <li><strong>Retângulo</strong> (4 ângulos retos): as <strong>diagonais são congruentes</strong>. Os triângulos $ABC$ e $BAD$ são congruentes por LAL.</li>
+            <li><strong>Losango</strong> (4 lados congruentes): as <strong>diagonais são perpendiculares</strong> e bissetrizes dos ângulos. Os triângulos formados são congruentes por LLL.</li>
+            <li><strong>Quadrado</strong> (4 lados e 4 ângulos retos): reúne as propriedades do retângulo e do losango.</li>
+        </ul>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Resumo das Propriedades</h4>
+<table style="border-collapse:collapse;margin:8px auto;text-align:center;"><tr><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Propriedade</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Paralelogramo</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Retângulo</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Losango</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Quadrado</th></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">Lados opostos paralelos e congruentes</td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">Ângulos opostos congruentes</td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">Diagonais se cortam ao meio</td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">Diagonais congruentes</td><td style="border:1px solid #FFB74D;padding:4px 10px;"></td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td><td style="border:1px solid #FFB74D;padding:4px 10px;"></td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">Diagonais perpendiculares</td><td style="border:1px solid #FFB74D;padding:4px 10px;"></td><td style="border:1px solid #FFB74D;padding:4px 10px;"></td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">4 ângulos retos</td><td style="border:1px solid #FFB74D;padding:4px 10px;"></td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td><td style="border:1px solid #FFB74D;padding:4px 10px;"></td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">4 lados congruentes</td><td style="border:1px solid #FFB74D;padding:4px 10px;"></td><td style="border:1px solid #FFB74D;padding:4px 10px;"></td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td><td style="border:1px solid #FFB74D;padding:4px 10px;">✓</td></tr></table>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🏗️ Estruturas</h4>
+            <p>Treliças de pontes e telhados usam triângulos, que não se deformam. Essa rigidez vem da congruência.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🔧 Portões e Esquadros</h4>
+            <p>Uma trave na diagonal do portão cria dois triângulos e impede que o retângulo vire um paralelogramo torto.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🧱 Pisos e Azulejos</h4>
+            <p>Losangos, retângulos e quadrados cobrem o chão sem sobras, e as diagonais ajudam a conferir o esquadro.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Caso de Congruência</h4>
+        <p><strong>Enunciado:</strong> Os triângulos $ABC$ e $DEF$ têm $AB=DE=5$ cm, $BC=EF=7$ cm e $\hat B=\hat E=40^\circ$. Eles são congruentes? Por qual caso?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Há dois lados e o ângulo <strong>entre eles</strong> congruentes: caso <strong>LAL</strong>.<br>Sim, $\triangle ABC \cong \triangle DEF$. Logo $AC=DF$ e os outros ângulos também são congruentes.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Ângulos do Paralelogramo</h4>
+        <p><strong>Enunciado:</strong> Em um paralelogramo $ABCD$, $\hat A=70^\circ$. Calcule $\hat B$, $\hat C$ e $\hat D$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Ângulos opostos são congruentes: $\hat C=\mathbf{70^\circ}$.<br>Consecutivos somam $180^\circ$: $\hat B=180^\circ-70^\circ=\mathbf{110^\circ}$ e $\hat D=\mathbf{110^\circ}$.<br>Conferindo: $70+110+70+110=360$ ✓.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Lados e Diagonais</h4>
+        <p><strong>Enunciado:</strong> Em um paralelogramo $ABCD$, $AB=8$ cm e $BC=5$ cm. As diagonais se cortam em $M$ e $AM=6$ cm. Calcule o perímetro e $AC$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Lados opostos congruentes: $CD=8$ e $AD=5$. Perímetro: $8+5+8+5=\mathbf{26}$ cm.<br>$M$ é o ponto médio de $AC$, então $AC=2 \cdot 6=\mathbf{12}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Diagonais do Retângulo</h4>
+        <p><strong>Enunciado:</strong> Em um retângulo $ABCD$, a diagonal $AC$ mede $10$ cm. Quanto mede $BD$? E $AM$, sendo $M$ o encontro das diagonais?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            No retângulo as diagonais são congruentes: $BD=\mathbf{10}$ cm.<br>$M$ é o ponto médio: $AM=10 \div 2=\mathbf{5}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Diagonais do Losango</h4>
+        <p><strong>Enunciado:</strong> Um losango tem diagonais de $6$ cm e $8$ cm. Calcule o lado e o perímetro.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            As diagonais se cortam ao meio e são perpendiculares: formam um triângulo retângulo de catetos $3$ e $4$.<br>Lado: $\sqrt{3^2+4^2}=\sqrt{25}=\mathbf{5}$ cm.<br>Perímetro: $4 \cdot 5=\mathbf{20}$ cm.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Qual Caso?</h4>
+        <p><strong>Enunciado:</strong> Diga o caso de congruência: a) lados $3,4,5$ cm nos dois triângulos &nbsp; b) $AB=DE=6$, $\hat A=\hat D=50^\circ$, $\hat B=\hat E=60^\circ$ &nbsp; c) $AB=DE=5$, $AC=DF=7$, $\hat A=\hat D=30^\circ$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>LLL</strong>.<br>b) <strong>ALA</strong> (o lado $AB$ está entre os ângulos $\hat A$ e $\hat B$).<br>c) <strong>LAL</strong> (o ângulo está entre os lados).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Ângulos Consecutivos</h4>
+        <p><strong>Enunciado:</strong> Em um paralelogramo, $\hat A=3x$ e $\hat B=2x$ são ângulos consecutivos. Calcule $x$ e os ângulos.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3x+2x=180^\circ \Rightarrow 5x=180^\circ \Rightarrow x=36^\circ$.<br>$\hat A=\mathbf{108^\circ}$ e $\hat B=\mathbf{72^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Lados Opostos</h4>
+        <p><strong>Enunciado:</strong> Em um paralelogramo, $AB=4x-3$ e $CD=2x+5$. Calcule $x$ e $AB$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $4x-3=2x+5 \Rightarrow 2x=8 \Rightarrow x=\mathbf{4}$.<br>$AB=4 \cdot 4-3=\mathbf{13}$ (e $CD=2 \cdot 4+5=13$ ✓).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Diagonais do Paralelogramo</h4>
+        <p><strong>Enunciado:</strong> As diagonais de um paralelogramo se cortam em $M$, com $AM=2x+1$ e $MC=x+6$. Calcule $x$ e $AC$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $M$ é ponto médio: $2x+1=x+6 \Rightarrow x=\mathbf{5}$.<br>$AM=11$ e $AC=\mathbf{22}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Retângulo</h4>
+        <p><strong>Enunciado:</strong> As diagonais de um retângulo medem $AC=3x+2$ e $BD=2x+9$. Calcule $x$ e a medida das diagonais.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Diagonais congruentes: $3x+2=2x+9 \Rightarrow x=\mathbf{7}$.<br>Cada diagonal mede $3 \cdot 7+2=\mathbf{23}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Losango de 60°</h4>
+        <p><strong>Enunciado:</strong> Em um losango $ABCD$, $\hat A=60^\circ$ e o lado mede $8$ cm. Calcule os outros ângulos e a diagonal $BD$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\hat C=\mathbf{60^\circ}$; $\hat B=\hat D=180^\circ-60^\circ=\mathbf{120^\circ}$.<br>No triângulo $ABD$: $AB=AD$ e $\hat A=60^\circ$, então os outros ângulos também medem $60^\circ$: é equilátero.<br>$BD=\mathbf{8}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Losango e Pitágoras</h4>
+        <p><strong>Enunciado:</strong> As diagonais de um losango medem $10$ cm e $24$ cm. Calcule o lado e o perímetro.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Metades: $5$ e $12$. Lado: $\sqrt{5^2+12^2}=\sqrt{169}=\mathbf{13}$ cm.<br>Perímetro: $4 \cdot 13=\mathbf{52}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Quadrado</h4>
+        <p><strong>Enunciado:</strong> Qual o ângulo entre as diagonais de um quadrado? E por que elas são congruentes?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            O quadrado é losango: as diagonais são <strong>perpendiculares</strong> ($90^\circ$).<br>O quadrado é retângulo: as diagonais são <strong>congruentes</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> Julgue: a) todo quadrado é losango &nbsp; b) todo retângulo é quadrado &nbsp; c) todo paralelogramo tem diagonais congruentes &nbsp; d) as diagonais do losango são perpendiculares</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong> (tem 4 lados congruentes).<br>b) <strong>Falso</strong> (um retângulo $3 \times 5$ não tem lados iguais).<br>c) <strong>Falso</strong> (só no retângulo e no quadrado).<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Demonstração</h4>
+        <p><strong>Enunciado:</strong> Em um paralelogramo $ABCD$, demonstre que $AB=CD$ e $BC=DA$ usando a diagonal $AC$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            1. $AB \parallel DC$, então $\widehat{BAC}=\widehat{DCA}$ (alternos internos).<br>2. $AD \parallel BC$, então $\widehat{BCA}=\widehat{DAC}$ (alternos internos).<br>3. $AC$ é lado comum.<br>Pelo caso <strong>ALA</strong>, $\triangle ABC \cong \triangle CDA$. Logo $AB=CD$ e $BC=DA$. $\blacksquare$</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Caso de Congruência</h4>
+        <p>Dois triângulos têm lados de $4$, $5$ e $6$ cm, cada um. Eles são congruentes pelo caso</p>
+        <p>A) LAL<br>B) ALA<br>C) LLL<br>D) LAA$_o$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Os três lados correspondentes são congruentes: LLL.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Ângulos do Paralelogramo</h4>
+        <p>Em um paralelogramo, um ângulo mede $65^\circ$. O ângulo consecutivo a ele mede</p>
+        <p>A) $65^\circ$<br>B) $115^\circ$<br>C) $125^\circ$<br>D) $295^\circ$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$180^\circ-65^\circ=115^\circ$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Diagonal do Retângulo</h4>
+        <p>Em um retângulo, uma diagonal mede $14$ cm. A outra diagonal mede</p>
+        <p>A) $7$ cm<br>B) $28$ cm<br>C) $14$ cm<br>D) $14\sqrt{2}$ cm</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>As diagonais do retângulo são congruentes.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Lado do Losango</h4>
+        <p>As diagonais de um losango medem $6$ cm e $8$ cm. O lado do losango mede</p>
+        <p>A) $5$ cm<br>B) $7$ cm<br>C) $10$ cm<br>D) $14$ cm</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$\sqrt{3^2+4^2}=5$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Propriedade</h4>
+        <p>Em todo paralelogramo, as diagonais</p>
+        <p>A) são congruentes<br>B) são perpendiculares<br>C) se cortam ao meio<br>D) são paralelas</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>O ponto de encontro é o ponto médio das duas diagonais.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
