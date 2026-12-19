@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 29 - Medidas e Aproximação</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 29: Medidas e Aproximação</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você entende que <strong>medidas empíricas são aproximadas</strong>: determinadas por instrumentos, sofrem <strong>erros de medição</strong> e são registradas com <strong>arredondamentos</strong>.</p>
+        <p>(BNCC: EF07MA29.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Medir é Comparar</h4>
+        <p>Medir é <strong>comparar</strong> um comprimento, uma massa ou um tempo com uma unidade. Toda medida feita com instrumentos (régua, balança, cronômetro) é <strong>empírica</strong> e, por isso, <strong>aproximada</strong>: nunca temos certeza de que é o valor "exato".</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Lendo a Régua</h4>
+        <p>Na régua, cada centímetro tem $10$ risquinhos de $1$ mm. Lemos o risquinho mais próximo da ponta do objeto. O valor tem um pequeno <strong>erro de medição</strong>, de no máximo <strong>metade da menor divisão</strong>: numa régua em mm, $0{,}5$ mm.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Régua em milímetros com um lápis de 7,4 centímetros" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Medindo um lápis com régua em milímetros</text><rect x="30.0" y="52"  width="236.8" height="28" fill="#FFE082" stroke="#F9A825" stroke-width="2"/><polygon points="266.8,52.0 288.8,66.0 266.8,80.0" fill="#FFCC80" stroke="#F9A825" stroke-width="2" stroke-linejoin="round"/><rect x="22.0" y="100.0" width="336.0" height="34" rx="4" fill="#FFF8E1" stroke="#8D6E63" stroke-width="2"/><line x1="30.0" y1="100.0" x2="30.0" y2="116.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="33.2" y1="100.0" x2="33.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="36.4" y1="100.0" x2="36.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="39.6" y1="100.0" x2="39.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="42.8" y1="100.0" x2="42.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="46.0" y1="100.0" x2="46.0" y2="111.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="49.2" y1="100.0" x2="49.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="52.4" y1="100.0" x2="52.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="55.6" y1="100.0" x2="55.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="58.8" y1="100.0" x2="58.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="62.0" y1="100.0" x2="62.0" y2="116.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="65.2" y1="100.0" x2="65.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="68.4" y1="100.0" x2="68.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="71.6" y1="100.0" x2="71.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="74.8" y1="100.0" x2="74.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="78.0" y1="100.0" x2="78.0" y2="111.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="81.2" y1="100.0" x2="81.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="84.4" y1="100.0" x2="84.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="87.6" y1="100.0" x2="87.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="90.8" y1="100.0" x2="90.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="94.0" y1="100.0" x2="94.0" y2="116.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="97.2" y1="100.0" x2="97.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="100.4" y1="100.0" x2="100.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="103.6" y1="100.0" x2="103.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="106.8" y1="100.0" x2="106.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="110.0" y1="100.0" x2="110.0" y2="111.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="113.2" y1="100.0" x2="113.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="116.4" y1="100.0" x2="116.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="119.6" y1="100.0" x2="119.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="122.8" y1="100.0" x2="122.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="126.0" y1="100.0" x2="126.0" y2="116.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="129.2" y1="100.0" x2="129.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="132.4" y1="100.0" x2="132.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="135.6" y1="100.0" x2="135.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="138.8" y1="100.0" x2="138.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="142.0" y1="100.0" x2="142.0" y2="111.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="145.2" y1="100.0" x2="145.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="148.4" y1="100.0" x2="148.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="151.6" y1="100.0" x2="151.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="154.8" y1="100.0" x2="154.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="158.0" y1="100.0" x2="158.0" y2="116.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="161.2" y1="100.0" x2="161.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="164.4" y1="100.0" x2="164.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="167.6" y1="100.0" x2="167.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="170.8" y1="100.0" x2="170.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="174.0" y1="100.0" x2="174.0" y2="111.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="177.2" y1="100.0" x2="177.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="180.4" y1="100.0" x2="180.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="183.6" y1="100.0" x2="183.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="186.8" y1="100.0" x2="186.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="190.0" y1="100.0" x2="190.0" y2="116.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="193.2" y1="100.0" x2="193.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="196.4" y1="100.0" x2="196.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="199.6" y1="100.0" x2="199.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="202.8" y1="100.0" x2="202.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="206.0" y1="100.0" x2="206.0" y2="111.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="209.2" y1="100.0" x2="209.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="212.4" y1="100.0" x2="212.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="215.6" y1="100.0" x2="215.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="218.8" y1="100.0" x2="218.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="222.0" y1="100.0" x2="222.0" y2="116.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="225.2" y1="100.0" x2="225.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="228.4" y1="100.0" x2="228.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="231.6" y1="100.0" x2="231.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="234.8" y1="100.0" x2="234.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="238.0" y1="100.0" x2="238.0" y2="111.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="241.2" y1="100.0" x2="241.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="244.4" y1="100.0" x2="244.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="247.6" y1="100.0" x2="247.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="250.8" y1="100.0" x2="250.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="254.0" y1="100.0" x2="254.0" y2="116.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="257.2" y1="100.0" x2="257.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="260.4" y1="100.0" x2="260.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="263.6" y1="100.0" x2="263.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="266.8" y1="100.0" x2="266.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="270.0" y1="100.0" x2="270.0" y2="111.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="273.2" y1="100.0" x2="273.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="276.4" y1="100.0" x2="276.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="279.6" y1="100.0" x2="279.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="282.8" y1="100.0" x2="282.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="286.0" y1="100.0" x2="286.0" y2="116.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="289.2" y1="100.0" x2="289.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="292.4" y1="100.0" x2="292.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="295.6" y1="100.0" x2="295.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="298.8" y1="100.0" x2="298.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="302.0" y1="100.0" x2="302.0" y2="111.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="305.2" y1="100.0" x2="305.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="308.4" y1="100.0" x2="308.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="311.6" y1="100.0" x2="311.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="314.8" y1="100.0" x2="314.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="318.0" y1="100.0" x2="318.0" y2="116.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="321.2" y1="100.0" x2="321.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="324.4" y1="100.0" x2="324.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="327.6" y1="100.0" x2="327.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="330.8" y1="100.0" x2="330.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="334.0" y1="100.0" x2="334.0" y2="111.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="337.2" y1="100.0" x2="337.2" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="340.4" y1="100.0" x2="340.4" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="343.6" y1="100.0" x2="343.6" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="346.8" y1="100.0" x2="346.8" y2="107.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="350.0" y1="100.0" x2="350.0" y2="116.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><text x="30.0" y="130.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">0</text><text x="62.0" y="130.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">1</text><text x="94.0" y="130.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">2</text><text x="126.0" y="130.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">3</text><text x="158.0" y="130.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">4</text><text x="190.0" y="130.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">5</text><text x="222.0" y="130.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">6</text><text x="254.0" y="130.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">7</text><text x="286.0" y="130.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">8</text><text x="318.0" y="130.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">9</text><text x="350.0" y="130.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">10</text><line x1="266.8" y1="52.0" x2="266.8" y2="140.0" stroke="#C62828" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/><text x="266.8" y="48.0" font-size="11" font-weight="bold" fill="#C62828" text-anchor="middle">ponta</text><text x="190.0" y="168.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">a ponta está depois de 7 cm, no 4º risquinho: 7,4 cm</text><text x="190.0" y="186.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">(medida aproximada: o risquinho mais próximo)</text></g>
+            </svg>
+            <figcaption>Figura 1 – Lendo a régua.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Arredondando</h4>
+        <p>Para registrar uma medida com menos casas, <strong>arredondamos</strong>: olhamos o algarismo seguinte. Se for <strong>menor que $5$</strong>, o número fica; se for <strong>$5$ ou mais</strong>, aumenta $1$. Assim $3{,}2\approx3$ e $3{,}5\approx4$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reta numérica entre 3 e 4 mostrando que 3,2 vai para 3 e 3,5 e 3,8 vão para 4" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Arredondando para o inteiro mais próximo</text><line x1="22.0" y1="90.0" x2="358.0" y2="90.0" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round"/><line x1="30.0" y1="90.0" x2="30.0" y2="104.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="62.0" y1="90.0" x2="62.0" y2="98.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="94.0" y1="90.0" x2="94.0" y2="98.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="126.0" y1="90.0" x2="126.0" y2="98.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="158.0" y1="90.0" x2="158.0" y2="98.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="190.0" y1="90.0" x2="190.0" y2="104.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="222.0" y1="90.0" x2="222.0" y2="98.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="254.0" y1="90.0" x2="254.0" y2="98.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="286.0" y1="90.0" x2="286.0" y2="98.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="318.0" y1="90.0" x2="318.0" y2="98.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="350.0" y1="90.0" x2="350.0" y2="104.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="30.0" y="122.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3</text><text x="350.0" y="122.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><text x="190.0" y="122.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">3,5</text><circle cx="94.0" cy="90.0" r="6" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><text x="94.0" y="78.0" font-size="12.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3,2</text><line x1="94.0" y1="66.0" x2="94.0" y2="52.0" stroke="#1E6FD9" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 3"/><line x1="94.0" y1="52.0" x2="47.0" y2="52.0" stroke="#1E6FD9" stroke-width="2.5" stroke-linecap="round"/><polygon points="40.0,52.0 47.0,47.8 47.0,56.2" fill="#1E6FD9"/><circle cx="190.0" cy="90.0" r="6" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="190.0" y="78.0" font-size="12.5" font-weight="bold" fill="#F57C00" text-anchor="middle">3,5</text><line x1="190.0" y1="66.0" x2="190.0" y2="38.0" stroke="#F57C00" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 3"/><line x1="190.0" y1="38.0" x2="333.0" y2="38.0" stroke="#F57C00" stroke-width="2.5" stroke-linecap="round"/><polygon points="340.0,38.0 333.0,42.2 333.0,33.8" fill="#F57C00"/><circle cx="286.0" cy="90.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><text x="286.0" y="78.0" font-size="12.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">3,8</text><line x1="286.0" y1="66.0" x2="286.0" y2="52.0" stroke="#2E7D32" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 3"/><line x1="286.0" y1="52.0" x2="333.0" y2="52.0" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round"/><polygon points="340.0,52.0 333.0,56.2 333.0,47.8" fill="#2E7D32"/><text x="190.0" y="150.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">antes do meio: desce</text><text x="190.0" y="168.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">no meio ou depois: sobe</text><text x="80.0" y="190.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3,2 ≈ 3</text><text x="190.0" y="190.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">3,5 ≈ 4</text><text x="300.0" y="190.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">3,8 ≈ 4</text></g>
+            </svg>
+            <figcaption>Figura 2 – Arredondamento.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Medindo Várias Vezes</h4>
+        <p>Pessoas diferentes encontram valores um pouco diferentes para a mesma medida. Para melhorar, medimos várias vezes e tiramos a <strong>média</strong>: somamos tudo e dividimos pela quantidade de medidas.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Três pessoas medem a mesma mesa e a média das medidas é 120,2 centímetros" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Três pessoas medem a mesma mesa</text><rect x="130" y="26" width="120" height="30" rx="6" fill="#D7CCC8" stroke="#8D6E63" stroke-width="2.5"/><text x="190.0" y="46.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">mesa</text><line x1="190.0" y1="58.0" x2="75.8" y2="84.6" stroke="#90A4AE" stroke-width="2" stroke-linecap="round"/><polygon points="70.0,86.0 75.0,81.1 76.7,88.1" fill="#90A4AE"/><rect x="20.0" y="88.0" width="100.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="70.0" y="105.4" font-size="12.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">Ana</text><rect x="20.0" y="114.0" width="100.0" height="30.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="70.0" y="133.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">120,2 cm</text><line x1="190.0" y1="58.0" x2="190.0" y2="80.0" stroke="#90A4AE" stroke-width="2" stroke-linecap="round"/><polygon points="190.0,86.0 186.4,80.0 193.6,80.0" fill="#90A4AE"/><rect x="140.0" y="88.0" width="100.0" height="26.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="190.0" y="105.4" font-size="12.5" font-weight="bold" fill="#F57C00" text-anchor="middle">Bia</text><rect x="140.0" y="114.0" width="100.0" height="30.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="190.0" y="133.9" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">119,8 cm</text><line x1="190.0" y1="58.0" x2="304.2" y2="84.6" stroke="#90A4AE" stroke-width="2" stroke-linecap="round"/><polygon points="310.0,86.0 303.3,88.1 305.0,81.1" fill="#90A4AE"/><rect x="260.0" y="88.0" width="100.0" height="26.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="310.0" y="105.4" font-size="12.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">Caio</text><rect x="260.0" y="114.0" width="100.0" height="30.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="310.0" y="133.9" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">120,5 cm</text><text x="190.0" y="168.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">média = (120,2 + 119,8 + 120,5) ÷ 3</text><text x="190.0" y="188.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="middle">= 360,5 ÷ 3 ≈ 120,2 cm</text></g>
+            </svg>
+            <figcaption>Figura 3 – Média de várias medidas.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Precisão do Instrumento</h4>
+        <p>Uma régua só com centímetros diz "mais ou menos $7$ cm". A régua com milímetros diz $7{,}4$ cm. Quanto <strong>menor a divisão</strong> do instrumento, <strong>mais precisa</strong> é a medida. Mas nenhum instrumento dá a medida perfeita.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 206" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Duas réguas: uma só com centímetros lendo cerca de 7 cm e outra com milímetros lendo 7,4 cm" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Quanto menor a divisão, maior a precisão</text><rect x="30.0" y="30" width="222.0" height="18" fill="#FFE082" stroke="#F9A825" stroke-width="1.5"/><rect x="22.0" y="48.0" width="316.0" height="34" rx="4" fill="#FFF8E1" stroke="#8D6E63" stroke-width="2"/><line x1="30.0" y1="48.0" x2="30.0" y2="64.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="60.0" y1="48.0" x2="60.0" y2="64.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="90.0" y1="48.0" x2="90.0" y2="64.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="120.0" y1="48.0" x2="120.0" y2="64.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="150.0" y1="48.0" x2="150.0" y2="64.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="180.0" y1="48.0" x2="180.0" y2="64.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="210.0" y1="48.0" x2="210.0" y2="64.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="240.0" y1="48.0" x2="240.0" y2="64.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="270.0" y1="48.0" x2="270.0" y2="64.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="300.0" y1="48.0" x2="300.0" y2="64.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="330.0" y1="48.0" x2="330.0" y2="64.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><text x="30.0" y="78.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">0</text><text x="60.0" y="78.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">1</text><text x="90.0" y="78.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">2</text><text x="120.0" y="78.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">3</text><text x="150.0" y="78.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">4</text><text x="180.0" y="78.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">5</text><text x="210.0" y="78.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">6</text><text x="240.0" y="78.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">7</text><text x="270.0" y="78.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">8</text><text x="300.0" y="78.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">9</text><text x="330.0" y="78.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">10</text><text x="190.0" y="102.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">só centímetros: ≈ 7 cm</text><rect x="30.0" y="118" width="222.0" height="18" fill="#FFE082" stroke="#F9A825" stroke-width="1.5"/><rect x="22.0" y="136.0" width="316.0" height="34" rx="4" fill="#FFF8E1" stroke="#8D6E63" stroke-width="2"/><line x1="30.0" y1="136.0" x2="30.0" y2="152.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="33.0" y1="136.0" x2="33.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="136.0" x2="36.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="39.0" y1="136.0" x2="39.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="42.0" y1="136.0" x2="42.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="45.0" y1="136.0" x2="45.0" y2="147.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="48.0" y1="136.0" x2="48.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="51.0" y1="136.0" x2="51.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="54.0" y1="136.0" x2="54.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="57.0" y1="136.0" x2="57.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="60.0" y1="136.0" x2="60.0" y2="152.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="63.0" y1="136.0" x2="63.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="66.0" y1="136.0" x2="66.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="69.0" y1="136.0" x2="69.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="72.0" y1="136.0" x2="72.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="75.0" y1="136.0" x2="75.0" y2="147.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="78.0" y1="136.0" x2="78.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="81.0" y1="136.0" x2="81.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="84.0" y1="136.0" x2="84.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="87.0" y1="136.0" x2="87.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="90.0" y1="136.0" x2="90.0" y2="152.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="93.0" y1="136.0" x2="93.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="96.0" y1="136.0" x2="96.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="99.0" y1="136.0" x2="99.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="102.0" y1="136.0" x2="102.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="105.0" y1="136.0" x2="105.0" y2="147.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="108.0" y1="136.0" x2="108.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="111.0" y1="136.0" x2="111.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="114.0" y1="136.0" x2="114.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="117.0" y1="136.0" x2="117.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="120.0" y1="136.0" x2="120.0" y2="152.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="123.0" y1="136.0" x2="123.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="126.0" y1="136.0" x2="126.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="129.0" y1="136.0" x2="129.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="132.0" y1="136.0" x2="132.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="135.0" y1="136.0" x2="135.0" y2="147.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="138.0" y1="136.0" x2="138.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="141.0" y1="136.0" x2="141.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="144.0" y1="136.0" x2="144.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="147.0" y1="136.0" x2="147.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="150.0" y1="136.0" x2="150.0" y2="152.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="153.0" y1="136.0" x2="153.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="156.0" y1="136.0" x2="156.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="159.0" y1="136.0" x2="159.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="162.0" y1="136.0" x2="162.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="165.0" y1="136.0" x2="165.0" y2="147.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="168.0" y1="136.0" x2="168.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="171.0" y1="136.0" x2="171.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="174.0" y1="136.0" x2="174.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="177.0" y1="136.0" x2="177.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="180.0" y1="136.0" x2="180.0" y2="152.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="183.0" y1="136.0" x2="183.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="186.0" y1="136.0" x2="186.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="189.0" y1="136.0" x2="189.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="192.0" y1="136.0" x2="192.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="195.0" y1="136.0" x2="195.0" y2="147.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="198.0" y1="136.0" x2="198.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="201.0" y1="136.0" x2="201.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="204.0" y1="136.0" x2="204.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="207.0" y1="136.0" x2="207.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="210.0" y1="136.0" x2="210.0" y2="152.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="213.0" y1="136.0" x2="213.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="216.0" y1="136.0" x2="216.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="219.0" y1="136.0" x2="219.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="222.0" y1="136.0" x2="222.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="225.0" y1="136.0" x2="225.0" y2="147.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="228.0" y1="136.0" x2="228.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="231.0" y1="136.0" x2="231.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="234.0" y1="136.0" x2="234.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="237.0" y1="136.0" x2="237.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="240.0" y1="136.0" x2="240.0" y2="152.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="243.0" y1="136.0" x2="243.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="246.0" y1="136.0" x2="246.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="249.0" y1="136.0" x2="249.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="252.0" y1="136.0" x2="252.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="255.0" y1="136.0" x2="255.0" y2="147.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="258.0" y1="136.0" x2="258.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="261.0" y1="136.0" x2="261.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="264.0" y1="136.0" x2="264.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="267.0" y1="136.0" x2="267.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="270.0" y1="136.0" x2="270.0" y2="152.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="273.0" y1="136.0" x2="273.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="276.0" y1="136.0" x2="276.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="279.0" y1="136.0" x2="279.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="282.0" y1="136.0" x2="282.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="285.0" y1="136.0" x2="285.0" y2="147.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="288.0" y1="136.0" x2="288.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="291.0" y1="136.0" x2="291.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="294.0" y1="136.0" x2="294.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="297.0" y1="136.0" x2="297.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="300.0" y1="136.0" x2="300.0" y2="152.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><line x1="303.0" y1="136.0" x2="303.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="306.0" y1="136.0" x2="306.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="309.0" y1="136.0" x2="309.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="312.0" y1="136.0" x2="312.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="315.0" y1="136.0" x2="315.0" y2="147.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="318.0" y1="136.0" x2="318.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="321.0" y1="136.0" x2="321.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="324.0" y1="136.0" x2="324.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="327.0" y1="136.0" x2="327.0" y2="143.0" stroke="#6D4C41" stroke-width="1" stroke-linecap="round"/><line x1="330.0" y1="136.0" x2="330.0" y2="152.0" stroke="#6D4C41" stroke-width="1.5" stroke-linecap="round"/><text x="30.0" y="166.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">0</text><text x="60.0" y="166.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">1</text><text x="90.0" y="166.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">2</text><text x="120.0" y="166.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">3</text><text x="150.0" y="166.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">4</text><text x="180.0" y="166.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">5</text><text x="210.0" y="166.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">6</text><text x="240.0" y="166.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">7</text><text x="270.0" y="166.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">8</text><text x="300.0" y="166.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">9</text><text x="330.0" y="166.0" font-size="10" font-weight="bold" fill="#6D4C41" text-anchor="middle">10</text><text x="190.0" y="190.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">com milímetros: 7,4 cm</text></g>
+            </svg>
+            <figcaption>Figura 4 – Precisão da régua.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🧵 Costureira</h4>
+            <p>Mede o tecido com fita métrica e aceita uma pequena folga.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>⏱️ Esportes</h4>
+            <p>O cronômetro mede o tempo com precisão de centésimos.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>⚖️ Cozinha</h4>
+            <p>A balança mostra a massa aproximada dos ingredientes.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Menor Divisão</h4>
+        <p><strong>Enunciado:</strong> Numa régua em milímetros, qual a menor divisão? Qual o erro máximo da leitura?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            A menor divisão é $1$ mm; o erro máximo é a metade: $\mathbf{0{,}5}$ mm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Arredondando</h4>
+        <p><strong>Enunciado:</strong> Arredonde $5{,}67$ para o décimo e para o inteiro mais próximo.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Décimo: $\mathbf{5{,}7}$. Inteiro: $\mathbf{6}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Arredondando</h4>
+        <p><strong>Enunciado:</strong> Arredonde $12{,}5$ para o inteiro.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            O algarismo seguinte é $5$: aumenta. Resposta: $\mathbf{13}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Média</h4>
+        <p><strong>Enunciado:</strong> Três medidas de um livro: $15{,}2$ cm, $15{,}0$ cm e $15{,}4$ cm. Qual a média?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $(15{,}2+15{,}0+15{,}4)\div3=45{,}6\div3=\mathbf{15{,}2}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Balança</h4>
+        <p><strong>Enunciado:</strong> Uma balança com divisões de $0{,}1$ kg marca $2{,}3$ kg. Entre que valores está a massa real?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Erro máximo $0{,}05$ kg: entre $\mathbf{2{,}25}$ kg e $\mathbf{2{,}35}$ kg.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Arredondando</h4>
+        <p><strong>Enunciado:</strong> Arredonde $4{,}36$ para o décimo.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{4{,}4}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Arredondando</h4>
+        <p><strong>Enunciado:</strong> Arredonde $7{,}049$ para o centésimo.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{7{,}05}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Arredondando</h4>
+        <p><strong>Enunciado:</strong> Arredonde $0{,}999$ para o inteiro.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{1}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Média</h4>
+        <p><strong>Enunciado:</strong> Três medidas: $9{,}8$ cm, $10{,}1$ cm e $10{,}2$ cm. Qual a média, arredondada para o décimo?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $30{,}1\div3\approx10{,}03\approx\mathbf{10{,}0}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Régua</h4>
+        <p><strong>Enunciado:</strong> Uma régua só tem marcas de centímetro. Qual o erro máximo da leitura?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            A menor divisão é $1$ cm; erro máximo $\mathbf{0{,}5}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Por que Diferem?</h4>
+        <p><strong>Enunciado:</strong> Por que duas pessoas medindo a mesma mesa podem achar valores diferentes?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Porque toda medida é <strong>aproximada</strong>: o instrumento tem limite de precisão e a leitura tem pequenos erros.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Aproximando</h4>
+        <p><strong>Enunciado:</strong> Arredonde $3{,}14159$ para o centésimo.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{3{,}14}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Metros e Centímetros</h4>
+        <p><strong>Enunciado:</strong> Uma fita mediu $1{,}254$ m. Dê a medida em metros, com precisão de centímetro.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{1{,}25}$ m.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Balança</h4>
+        <p><strong>Enunciado:</strong> Uma pessoa pesa $68{,}45$ kg. Arredonde para o décimo.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{68{,}5}$ kg.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) Medidas feitas com instrumentos são exatas. &nbsp; b) $2{,}5$ arredondado para o inteiro é $3$. &nbsp; c) Instrumento com divisões menores é mais preciso. &nbsp; d) Tirar a média de várias medidas ajuda a reduzir o efeito de pequenos erros.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Falso</strong>.<br>b) <strong>Verdadeiro</strong>.<br>c) <strong>Verdadeiro</strong>.<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Arredondando</h4>
+        <p>O número $3{,}48$ arredondado para o décimo é</p>
+        <p>A) $3{,}4$<br>B) $3{,}5$<br>C) $3$<br>D) $4$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Menor Divisão</h4>
+        <p>A menor divisão de uma régua comum em milímetros é</p>
+        <p>A) $1$ cm<br>B) $0{,}1$ mm<br>C) $1$ mm<br>D) $10$ mm</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Média</h4>
+        <p>A média de $4{,}0$, $4{,}2$ e $4{,}4$ é</p>
+        <p>A) $4{,}1$<br>B) $4{,}2$<br>C) $4{,}3$<br>D) $4{,}4$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$12{,}6\div3=4{,}2$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Arredondando</h4>
+        <p>O número $9{,}95$ arredondado para o décimo é</p>
+        <p>A) $9{,}9$<br>B) $9{,}0$<br>C) $10{,}0$<br>D) $9{,}5$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Precisão</h4>
+        <p>O instrumento mais preciso é o que tem</p>
+        <p>A) divisões maiores<br>B) divisões menores<br>C) menos marcas<br>D) escala só em metros</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
