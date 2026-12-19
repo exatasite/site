@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8º Ano: Aula 13 - Problemas com Grandezas Proporcionais</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>8º Ano | Aula 13: Problemas com Grandezas Proporcionais</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você resolve problemas com grandezas direta e inversamente proporcionais por <strong>regra de três simples</strong> e <strong>composta</strong>, aprende a reconhecer o tipo de proporção pelo sentido das setas e divide valores em <strong>partes proporcionais</strong>.</p>
+        <p>(BNCC: EF08MA13.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Regra de Três Simples Direta</h4>
+        <p>Quando as grandezas são <strong>diretamente proporcionais</strong>, as razões são iguais. Monte a proporção e multiplique em cruz.</p>
+        <p>Exemplo: $3$ kg de arroz custam R\$ $18{,}00$. Quanto custam $5$ kg?</p>
+        <p>$$\dfrac{3}{5}=\dfrac{18}{x} \Rightarrow 3x=90 \Rightarrow x=30$$</p>
+        <p>Custam R\$ $30{,}00$.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Regra de Três Simples Inversa</h4>
+        <p>Quando são <strong>inversamente proporcionais</strong>, uma das razões é <strong>invertida</strong> (ou usa-se o produto constante).</p>
+        <p>Exemplo: $4$ operários fazem uma obra em $6$ dias. Em quantos dias $3$ operários fazem a mesma obra?</p>
+        <p>$$4 \cdot 6=3 \cdot x \Rightarrow 24=3x \Rightarrow x=8$$</p>
+        <p>Levam $8$ dias.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Como Saber se é Direta ou Inversa?</h4>
+        <p>Pergunte: <em>se uma grandeza <strong>aumenta</strong>, a outra <strong>aumenta</strong> ou <strong>diminui</strong>?</em></p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 335 130" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dois esquemas de regra de três: setas no mesmo sentido para grandezas diretas e em sentidos opostos para inversas" style="width:100%; max-width:380px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle"><text x="80" y="20" fill="#1E6FD9" font-size="13">Direta: setas iguais</text><rect x="8" y="34" width="70" height="28" rx="4" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="43" y="53" fill="#1E3A5F">3 kg</text><rect x="93" y="34" width="60" height="28" rx="4" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="123" y="53" fill="#1E3A5F">18 reais</text><rect x="8" y="92" width="70" height="28" rx="4" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="43" y="111" fill="#1E3A5F">5 kg</text><rect x="93" y="92" width="60" height="28" rx="4" fill="#E8F5E9" stroke="#43A047" stroke-width="2"/><text x="123" y="111" fill="#1E3A5F">x</text><line x1="43" y1="64" x2="43" y2="82" stroke="#1E6FD9" stroke-width="2.5"/><polygon points="43,90 38,82 48,82" fill="#1E6FD9"/><line x1="123" y1="64" x2="123" y2="82" stroke="#1E6FD9" stroke-width="2.5"/><polygon points="123,90 118,82 128,82" fill="#1E6FD9"/><text x="250" y="20" fill="#5E35B1" font-size="13">Inversa: setas opostas</text><rect x="178" y="34" width="70" height="28" rx="4" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="213" y="53" fill="#1E3A5F">4 operários</text><rect x="263" y="34" width="60" height="28" rx="4" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="293" y="53" fill="#1E3A5F">6 dias</text><rect x="178" y="92" width="70" height="28" rx="4" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="213" y="111" fill="#1E3A5F">3 operários</text><rect x="263" y="92" width="60" height="28" rx="4" fill="#E8F5E9" stroke="#43A047" stroke-width="2"/><text x="293" y="111" fill="#1E3A5F">x</text><line x1="213" y1="64" x2="213" y2="82" stroke="#5E35B1" stroke-width="2.5"/><polygon points="213,90 208,82 218,82" fill="#5E35B1"/><line x1="293" y1="90" x2="293" y2="72" stroke="#C62828" stroke-width="2.5"/><polygon points="293,64 288,72 298,72" fill="#C62828"/></g>
+            </svg>
+            <figcaption>Figura 1 – Setas no mesmo sentido: direta. Setas em sentidos opostos: inversa.</figcaption>
+        </figure>
+        <p>Se aumentam juntas, é <strong>direta</strong>. Se uma aumenta e a outra diminui, é <strong>inversa</strong>.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Regra de Três Composta</h4>
+        <p>Há mais de duas grandezas. Compare <strong>cada uma</strong> com a grandeza que contém a incógnita.</p>
+        <p>Exemplo: $3$ pedreiros constroem $12$ m de muro em $4$ dias. Quantos metros constroem $6$ pedreiros em $8$ dias?</p>
+        <p>Mais pedreiros, mais muro (direta). Mais dias, mais muro (direta):</p>
+        <p>$$x=12 \cdot \dfrac{6}{3} \cdot \dfrac{8}{4}=12 \cdot 2 \cdot 2=48 \text{ m}$$</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Divisão em Partes Proporcionais</h4>
+        <p>Para dividir um valor em partes <strong>proporcionais</strong> a certos números, some os números e divida o total pela soma.</p>
+        <p>Exemplo: dividir R\$ $120{,}00$ em partes proporcionais a $2$ e $3$. Soma $=5$ e $120 \div 5=24$. Partes: $2 \cdot 24=48$ e $3 \cdot 24=72$.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🍳 Receitas</h4>
+            <p>Para servir mais pessoas, aumentam-se todos os ingredientes na mesma proporção.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🏗️ Obras</h4>
+            <p>Mais operários terminam a obra em menos tempo: um problema de proporção inversa.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🗺️ Mapas</h4>
+            <p>A escala de um mapa liga a distância no papel à distância real de forma proporcional.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Regra de Três Direta</h4>
+        <p><strong>Enunciado:</strong> Três quilos de arroz custam R\$ $18{,}00$. Quanto custam $5$ kg?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Mais quilos, mais preço: <strong>direta</strong>.<br>$\dfrac{3}{5}=\dfrac{18}{x} \Rightarrow 3x=90 \Rightarrow x=$ <strong>R\$ $30{,}00$</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Regra de Três Inversa</h4>
+        <p><strong>Enunciado:</strong> Quatro operários fazem uma obra em $6$ dias. Em quantos dias $3$ operários fazem a mesma obra?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Menos operários, mais dias: <strong>inversa</strong>.<br>$4 \cdot 6=3 \cdot x \Rightarrow x=\dfrac{24}{3}=\mathbf{8}$ dias.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Velocidade e Tempo</h4>
+        <p><strong>Enunciado:</strong> Um carro a $80$ km/h faz um trajeto em $3$ h. Quanto tempo leva a $60$ km/h?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Menos velocidade, mais tempo: <strong>inversa</strong>.<br>$80 \cdot 3=60 \cdot x \Rightarrow x=\dfrac{240}{60}=\mathbf{4}$ h.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Regra de Três Composta</h4>
+        <p><strong>Enunciado:</strong> Três pedreiros constroem $12$ m de muro em $4$ dias. Quantos metros constroem $6$ pedreiros em $8$ dias?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Pedreiros e muro: direta. Dias e muro: direta.<br>$x=12 \cdot \dfrac{6}{3} \cdot \dfrac{8}{4}=12 \cdot 2 \cdot 2=\mathbf{48}$ m.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Partes Proporcionais</h4>
+        <p><strong>Enunciado:</strong> Divida R\$ $120{,}00$ em partes proporcionais a $2$ e $3$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Soma: $2+3=5$. Cada parte vale $120 \div 5=24$.<br>Partes: $2 \cdot 24=$ <strong>R\$ $48{,}00$</strong> e $3 \cdot 24=$ <strong>R\$ $72{,}00$</strong>.<br>Conferindo: $48+72=120$ ✓.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Canetas</h4>
+        <p><strong>Enunciado:</strong> Cinco canetas custam R\$ $12{,}50$. Quanto custam $8$ canetas?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Direta: $\dfrac{5}{8}=\dfrac{12{,}5}{x} \Rightarrow 5x=100 \Rightarrow x=$ <strong>R\$ $20{,}00$</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Combustível</h4>
+        <p><strong>Enunciado:</strong> Um carro percorre $150$ km com $12$ litros. Quantos quilômetros percorre com $20$ litros?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Direta: $\dfrac{12}{20}=\dfrac{150}{x} \Rightarrow 12x=3000 \Rightarrow x=\mathbf{250}$ km.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Torneiras</h4>
+        <p><strong>Enunciado:</strong> Seis torneiras enchem um tanque em $10$ horas. Em quanto tempo $15$ torneiras enchem o mesmo tanque?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Inversa: $6 \cdot 10=15 \cdot x \Rightarrow x=\dfrac{60}{15}=\mathbf{4}$ horas.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Bicicleta</h4>
+        <p><strong>Enunciado:</strong> A $20$ km/h, um ciclista faz um percurso em $3$ h. Quanto tempo leva a $15$ km/h?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Inversa: $20 \cdot 3=15 \cdot x \Rightarrow x=\dfrac{60}{15}=\mathbf{4}$ horas.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Receita</h4>
+        <p><strong>Enunciado:</strong> Uma receita para $4$ pessoas usa $300$ g de farinha. Quantos gramas servem $10$ pessoas?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Direta: $\dfrac{4}{10}=\dfrac{300}{x} \Rightarrow 4x=3000 \Rightarrow x=\mathbf{750}$ g.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Fábrica</h4>
+        <p><strong>Enunciado:</strong> Uma máquina faz $240$ peças em $6$ horas. Quantas peças faz em $10$ horas?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Direta: $\dfrac{6}{10}=\dfrac{240}{x} \Rightarrow 6x=2400 \Rightarrow x=\mathbf{400}$ peças.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Escala de Mapa</h4>
+        <p><strong>Enunciado:</strong> Em um mapa de escala $1:50\,000$, uma distância de $4$ cm no papel corresponde a quantos quilômetros na realidade?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $4 \cdot 50\,000=200\,000$ cm $=2\,000$ m $=\mathbf{2}$ km.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Máquinas</h4>
+        <p><strong>Enunciado:</strong> Cinco máquinas produzem $300$ peças em $4$ dias. Quantas peças produzem $8$ máquinas em $5$ dias?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Máquinas e peças: direta. Dias e peças: direta.<br>$x=300 \cdot \dfrac{8}{5} \cdot \dfrac{5}{4}=300 \cdot 2=\mathbf{600}$ peças.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Sócios</h4>
+        <p><strong>Enunciado:</strong> Dois sócios investiram R\$ $200{,}00$ e R\$ $400{,}00$ e lucraram R\$ $180{,}00$. Qual a parte de cada um, em partes proporcionais ao investimento?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Proporção $2:4$, soma $6$; $180 \div 6=30$.<br>Sócio 1: $2 \cdot 30=$ <strong>R\$ $60{,}00$</strong>. Sócio 2: $4 \cdot 30=$ <strong>R\$ $120{,}00$</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Tinta</h4>
+        <p><strong>Enunciado:</strong> Um litro de tinta cobre $8$ m$^2$. Quantos litros cobrem uma parede de $36$ m$^2$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Direta: $\dfrac{1}{x}=\dfrac{8}{36} \Rightarrow 8x=36 \Rightarrow x=\mathbf{4{,}5}$ litros.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Regra de Três Direta</h4>
+        <p>Quatro quilos de carne custam R\$ $120{,}00$. Sete quilos custam</p>
+        <p>A) R\$ $180{,}00$<br>B) R\$ $210{,}00$<br>C) R\$ $240{,}00$<br>D) R\$ $168{,}00$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\dfrac{4}{7}=\dfrac{120}{x} \Rightarrow x=210$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Regra de Três Inversa</h4>
+        <p>Seis operários fazem uma obra em $10$ dias. Cinco operários, trabalhando no mesmo ritmo, levam</p>
+        <p>A) $8$ dias<br>B) $11$ dias<br>C) $12$ dias<br>D) $14$ dias</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$6 \cdot 10=5 \cdot x \Rightarrow x=12$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Partes Proporcionais</h4>
+        <p>Dividindo $150$ em partes proporcionais a $2$ e $3$, obtêm-se</p>
+        <p>A) $50$ e $100$<br>B) $60$ e $90$<br>C) $75$ e $75$<br>D) $70$ e $80$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$150 \div 5=30$, logo $2 \cdot 30=60$ e $3 \cdot 30=90$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Velocidade e Tempo</h4>
+        <p>Um ônibus a $90$ km/h faz um trajeto em $4$ h. A $120$ km/h, o tempo é</p>
+        <p>A) $3$ h<br>B) $5$ h<br>C) $2$ h<br>D) $3{,}5$ h</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$90 \cdot 4=120 \cdot x \Rightarrow x=\dfrac{360}{120}=3$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Regra de Três Composta</h4>
+        <p>Duas máquinas fazem $100$ peças em $1$ dia. Quatro máquinas, em $3$ dias, fazem</p>
+        <p>A) $300$ peças<br>B) $400$ peças<br>C) $600$ peças<br>D) $800$ peças</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$x=100 \cdot 2 \cdot 3=600$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
