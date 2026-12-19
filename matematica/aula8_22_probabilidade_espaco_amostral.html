@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8º Ano: Aula 22 - Probabilidade e Espaço Amostral</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>8º Ano | Aula 22: Probabilidade e Espaço Amostral</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você constrói o <strong>espaço amostral</strong> com tabelas, árvores e o <strong>princípio multiplicativo</strong>, calcula a <strong>probabilidade</strong> de eventos como $\dfrac{n(A)}{n(\Omega)}$, usa o evento complementar e confere que a <strong>soma das probabilidades de todos os resultados é $1$</strong>.</p>
+        <p>(BNCC: EF08MA22.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Experimento e Espaço Amostral</h4>
+        <p>Um <strong>experimento aleatório</strong> é aquele cujo resultado não se pode prever, como lançar um dado. O conjunto de <strong>todos os resultados possíveis</strong> é o <strong>espaço amostral</strong> $\Omega$. Um <strong>evento</strong> é um subconjunto dele.</p>
+        <p>Dado comum: $\Omega=\{1,2,3,4,5,6\}$. O evento "número par" é $\{2,4,6\}$.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Probabilidade de um Evento</h4>
+        <p>Quando todos os resultados têm a <strong>mesma chance</strong> (são <strong>equiprováveis</strong>):</p>
+        <p>$$P(A)=\dfrac{\text{número de casos favoráveis}}{\text{número de casos possíveis}}=\dfrac{n(A)}{n(\Omega)}$$</p>
+        <p>Exemplo: $P(\text{par})=\dfrac{3}{6}=\dfrac{1}{2}$. A probabilidade fica sempre entre $0$ e $1$ (ou entre $0\%$ e $100\%$).</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 340 124" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Escala de probabilidade de zero a um, com os pontos impossível, pouco provável, igual chance, muito provável e certo" style="width:100%; max-width:420px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><rect x="20" y="56" width="75" height="20" fill="#E53935" stroke="#fff" stroke-width="1"/><rect x="95" y="56" width="75" height="20" fill="#FB8C00" stroke="#fff" stroke-width="1"/><rect x="170" y="56" width="75" height="20" fill="#9CCC65" stroke="#fff" stroke-width="1"/><rect x="245" y="56" width="75" height="20" fill="#43A047" stroke="#fff" stroke-width="1"/><line x1="20.0" y1="50.0" x2="20.0" y2="82.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="95.0" y1="50.0" x2="95.0" y2="82.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="170.0" y1="50.0" x2="170.0" y2="82.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="245.0" y1="50.0" x2="245.0" y2="82.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="320.0" y1="50.0" x2="320.0" y2="82.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="20.0" y="44.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="start">impossível</text><text x="95.0" y="28.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">pouco provável</text><text x="170.0" y="44.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">igual chance</text><text x="245.0" y="28.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">muito provável</text><text x="320.0" y="44.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">certo</text><text x="20.0" y="98.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">0</text><text x="20.0" y="114.0" font-size="11" font-weight="normal" fill="#546E7A" text-anchor="middle">0%</text><text x="95.0" y="98.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1/4</text><text x="95.0" y="114.0" font-size="11" font-weight="normal" fill="#546E7A" text-anchor="middle">25%</text><text x="170.0" y="98.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1/2</text><text x="170.0" y="114.0" font-size="11" font-weight="normal" fill="#546E7A" text-anchor="middle">50%</text><text x="245.0" y="98.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3/4</text><text x="245.0" y="114.0" font-size="11" font-weight="normal" fill="#546E7A" text-anchor="middle">75%</text><text x="320.0" y="98.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1</text><text x="320.0" y="114.0" font-size="11" font-weight="normal" fill="#546E7A" text-anchor="middle">100%</text></g>
+            </svg>
+            <figcaption>Figura 1 – Evento impossível: $P=0$. Evento certo: $P=1$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Construindo o Espaço Amostral</h4>
+        <p>Em experimentos com mais de uma etapa, o <strong>princípio multiplicativo</strong> dá o total de resultados. Duas moedas: $2 \cdot 2=4$. Dois dados: $6 \cdot 6=36$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 330 216" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Árvore de possibilidades do lançamento de duas moedas com os quatro resultados CC, CK, KC e KK, cada um com probabilidade 1 quarto" style="width:100%; max-width:380px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="25.0" y1="100.0" x2="125.0" y2="50.0" stroke="#90A4AE" stroke-width="2" stroke-linecap="round"/><text x="67.0" y="69.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">1/2</text><line x1="25.0" y1="100.0" x2="125.0" y2="150.0" stroke="#90A4AE" stroke-width="2" stroke-linecap="round"/><text x="67.0" y="139.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">1/2</text><line x1="125.0" y1="50.0" x2="235.0" y2="25.0" stroke="#90A4AE" stroke-width="2" stroke-linecap="round"/><text x="182.0" y="31.5" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">1/2</text><line x1="125.0" y1="50.0" x2="235.0" y2="75.0" stroke="#90A4AE" stroke-width="2" stroke-linecap="round"/><text x="182.0" y="76.5" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">1/2</text><line x1="125.0" y1="150.0" x2="235.0" y2="125.0" stroke="#90A4AE" stroke-width="2" stroke-linecap="round"/><text x="182.0" y="131.5" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">1/2</text><line x1="125.0" y1="150.0" x2="235.0" y2="175.0" stroke="#90A4AE" stroke-width="2" stroke-linecap="round"/><text x="182.0" y="176.5" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">1/2</text><circle cx="25.0" cy="100.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="125" cy="50" r="15" fill="#fff" stroke="#1E6FD9" stroke-width="2.5"/><text x="125.0" y="55.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">C</text><circle cx="125" cy="150" r="15" fill="#fff" stroke="#F57C00" stroke-width="2.5"/><text x="125.0" y="155.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">K</text><circle cx="235" cy="25" r="15" fill="#fff" stroke="#2E7D32" stroke-width="2.5"/><text x="235.0" y="30.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">CC</text><text x="257.0" y="30.0" font-size="13" font-weight="bold" fill="#7C4DFF" text-anchor="start">1/4</text><circle cx="235" cy="75" r="15" fill="#fff" stroke="#2E7D32" stroke-width="2.5"/><text x="235.0" y="80.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">CK</text><text x="257.0" y="80.0" font-size="13" font-weight="bold" fill="#7C4DFF" text-anchor="start">1/4</text><circle cx="235" cy="125" r="15" fill="#fff" stroke="#2E7D32" stroke-width="2.5"/><text x="235.0" y="130.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">KC</text><text x="257.0" y="130.0" font-size="13" font-weight="bold" fill="#7C4DFF" text-anchor="start">1/4</text><circle cx="235" cy="175" r="15" fill="#fff" stroke="#2E7D32" stroke-width="2.5"/><text x="235.0" y="180.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">KK</text><text x="257.0" y="180.0" font-size="13" font-weight="bold" fill="#7C4DFF" text-anchor="start">1/4</text><text x="125.0" y="22.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">1ª moeda</text><text x="235.0" y="208.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2ª moeda</text></g>
+            </svg>
+            <figcaption>Figura 2 – Duas moedas ($C$ = cara, $K$ = coroa): $\Omega=\{CC,CK,KC,KK\}$, cada resultado com $P=\dfrac{1}{4}$.</figcaption>
+        </figure>
+        <p>Para dois dados, uma <strong>tabela</strong> mostra os $36$ casos:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 260 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela com as 36 somas possíveis no lançamento de dois dados, com os seis casos de soma 7 destacados" style="width:100%; max-width:340px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="146.0" y="14.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">1º dado</text><text x="12" y="136" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle" transform="rotate(-90 12 136)">2º dado</text><text x="61.0" y="28.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1</text><text x="32.0" y="56.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1</text><text x="95.0" y="28.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">2</text><text x="32.0" y="90.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">2</text><text x="129.0" y="28.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3</text><text x="32.0" y="124.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3</text><text x="163.0" y="28.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">4</text><text x="32.0" y="158.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">4</text><text x="197.0" y="28.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">5</text><text x="32.0" y="192.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">5</text><text x="231.0" y="28.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">6</text><text x="32.0" y="226.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">6</text><rect x="44" y="34" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="61.0" y="56.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2</text><rect x="78" y="34" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="95.0" y="56.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3</text><rect x="112" y="34" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="129.0" y="56.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><rect x="146" y="34" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="163.0" y="56.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">5</text><rect x="180" y="34" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="197.0" y="56.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">6</text><rect x="214" y="34" width="34" height="34" fill="#FFB74D" stroke="#90A4AE" stroke-width="1.2"/><text x="231.0" y="56.0" font-size="13" font-weight="bold" fill="#4E2A00" text-anchor="middle">7</text><rect x="44" y="68" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="61.0" y="90.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3</text><rect x="78" y="68" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="95.0" y="90.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><rect x="112" y="68" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="129.0" y="90.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">5</text><rect x="146" y="68" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="163.0" y="90.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">6</text><rect x="180" y="68" width="34" height="34" fill="#FFB74D" stroke="#90A4AE" stroke-width="1.2"/><text x="197.0" y="90.0" font-size="13" font-weight="bold" fill="#4E2A00" text-anchor="middle">7</text><rect x="214" y="68" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="231.0" y="90.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">8</text><rect x="44" y="102" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="61.0" y="124.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><rect x="78" y="102" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="95.0" y="124.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">5</text><rect x="112" y="102" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="129.0" y="124.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">6</text><rect x="146" y="102" width="34" height="34" fill="#FFB74D" stroke="#90A4AE" stroke-width="1.2"/><text x="163.0" y="124.0" font-size="13" font-weight="bold" fill="#4E2A00" text-anchor="middle">7</text><rect x="180" y="102" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="197.0" y="124.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">8</text><rect x="214" y="102" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="231.0" y="124.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">9</text><rect x="44" y="136" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="61.0" y="158.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">5</text><rect x="78" y="136" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="95.0" y="158.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">6</text><rect x="112" y="136" width="34" height="34" fill="#FFB74D" stroke="#90A4AE" stroke-width="1.2"/><text x="129.0" y="158.0" font-size="13" font-weight="bold" fill="#4E2A00" text-anchor="middle">7</text><rect x="146" y="136" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="163.0" y="158.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">8</text><rect x="180" y="136" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="197.0" y="158.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">9</text><rect x="214" y="136" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="231.0" y="158.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">10</text><rect x="44" y="170" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="61.0" y="192.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">6</text><rect x="78" y="170" width="34" height="34" fill="#FFB74D" stroke="#90A4AE" stroke-width="1.2"/><text x="95.0" y="192.0" font-size="13" font-weight="bold" fill="#4E2A00" text-anchor="middle">7</text><rect x="112" y="170" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="129.0" y="192.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">8</text><rect x="146" y="170" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="163.0" y="192.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">9</text><rect x="180" y="170" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="197.0" y="192.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">10</text><rect x="214" y="170" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="231.0" y="192.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">11</text><rect x="44" y="204" width="34" height="34" fill="#FFB74D" stroke="#90A4AE" stroke-width="1.2"/><text x="61.0" y="226.0" font-size="13" font-weight="bold" fill="#4E2A00" text-anchor="middle">7</text><rect x="78" y="204" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="95.0" y="226.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">8</text><rect x="112" y="204" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="129.0" y="226.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">9</text><rect x="146" y="204" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="163.0" y="226.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">10</text><rect x="180" y="204" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="197.0" y="226.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">11</text><rect x="214" y="204" width="34" height="34" fill="#E3F2FD" stroke="#90A4AE" stroke-width="1.2"/><text x="231.0" y="226.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">12</text><text x="146.0" y="260.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">soma 7: 6 de 36 casos</text></g>
+            </svg>
+            <figcaption>Figura 3 – Soma $7$: $(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)$. Logo $P(\text{soma }7)=\dfrac{6}{36}=\dfrac{1}{6}$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. A Soma das Probabilidades é 1</h4>
+        <p>Somando as probabilidades de <strong>todos</strong> os resultados do espaço amostral, o total é $1$:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Urna com 3 bolas vermelhas, 2 azuis e 5 verdes e as probabilidades 3 décimos, 2 décimos e 5 décimos de sair cada cor" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><path d="M25 30 L25 125 Q25 138 38 138 L165 138 Q178 138 178 125 L178 30" fill="#FFFDF5" stroke="#78909C" stroke-width="3.5"/><circle cx="47" cy="70" r="12" fill="#E53935" stroke="#fff" stroke-width="2"/><circle cx="74" cy="70" r="12" fill="#E53935" stroke="#fff" stroke-width="2"/><circle cx="101" cy="70" r="12" fill="#E53935" stroke="#fff" stroke-width="2"/><circle cx="128" cy="70" r="12" fill="#1E6FD9" stroke="#fff" stroke-width="2"/><circle cx="155" cy="70" r="12" fill="#1E6FD9" stroke="#fff" stroke-width="2"/><circle cx="47" cy="104" r="12" fill="#43A047" stroke="#fff" stroke-width="2"/><circle cx="74" cy="104" r="12" fill="#43A047" stroke="#fff" stroke-width="2"/><circle cx="101" cy="104" r="12" fill="#43A047" stroke="#fff" stroke-width="2"/><circle cx="128" cy="104" r="12" fill="#43A047" stroke="#fff" stroke-width="2"/><circle cx="155" cy="104" r="12" fill="#43A047" stroke="#fff" stroke-width="2"/><text x="101.0" y="20.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">10 bolas</text><text x="200.0" y="60.0" font-size="14" font-weight="bold" fill="#C62828" text-anchor="start">P(vermelha) = 3/10</text><text x="200.0" y="88.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="start">P(azul) = 2/10 = 1/5</text><text x="200.0" y="116.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="start">P(verde) = 5/10 = 1/2</text><text x="200.0" y="146.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="start">soma = 3/10 + 2/10 + 5/10 = 1</text></g>
+            </svg>
+            <figcaption>Figura 4 – $\dfrac{3}{10}+\dfrac{2}{10}+\dfrac{5}{10}=1$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Evento Complementar</h4>
+        <p>A probabilidade de <strong>não ocorrer</strong> $A$ é: $P(\text{não }A)=1-P(A)$.</p>
+        <p>Exemplo: na urna da Figura 4, $P(\text{não verde})=1-\dfrac{1}{2}=\dfrac{1}{2}$.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🎲 Jogos</h4>
+            <p>Dados, cartas e roletas são experimentos aleatórios. Conhecer o espaço amostral mostra as chances de cada jogada.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🌦️ Previsão do Tempo</h4>
+            <p>"$70\%$ de chance de chuva" é uma probabilidade, e $30\%$ é a chance de não chover.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🏥 Saúde e Seguros</h4>
+            <p>Empresas usam probabilidades para estimar riscos e definir preços de seguros.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Um Dado</h4>
+        <p><strong>Enunciado:</strong> Em um dado comum, calcule $P(\text{par})$ e $P(\text{maior que } 4)$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $\Omega=\{1,2,3,4,5,6\}$ ($6$ casos).<br>Par: $\{2,4,6\}$, logo $P=\dfrac{3}{6}=\mathbf{\dfrac{1}{2}}$.<br>Maior que $4$: $\{5,6\}$, logo $P=\dfrac{2}{6}=\mathbf{\dfrac{1}{3}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Duas Moedas</h4>
+        <p><strong>Enunciado:</strong> Lançam-se duas moedas. Escreva o espaço amostral e calcule $P(\text{duas caras})$ e $P(\text{pelo menos uma cara})$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $\Omega=\{CC,CK,KC,KK\}$ ($4$ casos).<br>Duas caras: $\{CC\}$, logo $P=\mathbf{\dfrac{1}{4}}$.<br>Pelo menos uma cara: $\{CC,CK,KC\}$, logo $P=\mathbf{\dfrac{3}{4}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Urna</h4>
+        <p><strong>Enunciado:</strong> Uma urna tem $3$ bolas vermelhas, $2$ azuis e $5$ verdes. Sorteia-se uma bola. Calcule $P(\text{azul})$ e $P(\text{não verde})$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Total: $3+2+5=10$ bolas.<br>$P(\text{azul})=\dfrac{2}{10}=\mathbf{\dfrac{1}{5}}$.<br>$P(\text{não verde})=\dfrac{3+2}{10}=\mathbf{\dfrac{1}{2}}$ (ou $1-\dfrac{5}{10}$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Dois Dados</h4>
+        <p><strong>Enunciado:</strong> Lançam-se dois dados. Calcule $P(\text{soma }7)$ e $P(\text{soma }12)$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Total: $6 \cdot 6=36$ casos.<br>Soma $7$: $6$ casos, logo $P=\dfrac{6}{36}=\mathbf{\dfrac{1}{6}}$.<br>Soma $12$: só $(6,6)$, logo $P=\mathbf{\dfrac{1}{36}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Soma das Probabilidades</h4>
+        <p><strong>Enunciado:</strong> O espaço amostral é $\{a,b,c\}$, com $P(a)=0{,}2$ e $P(b)=0{,}5$. Calcule $P(c)$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            A soma deve ser $1$: $0{,}2+0{,}5+P(c)=1$.<br>$P(c)=1-0{,}7=\mathbf{0{,}3}$ (ou $30\%$).</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Um Dado</h4>
+        <p><strong>Enunciado:</strong> Em um dado comum, calcule: a) $P(\text{primo})$ &nbsp; b) $P(\text{múltiplo de }3)$ &nbsp; c) $P(7)$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) Primos: $\{2,3,5\}$, $P=\dfrac{3}{6}=\mathbf{\dfrac{1}{2}}$.<br>b) $\{3,6\}$, $P=\dfrac{2}{6}=\mathbf{\dfrac{1}{3}}$.<br>c) Não existe o $7$: $P=\mathbf{0}$ (evento impossível).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Baralho</h4>
+        <p><strong>Enunciado:</strong> Em um baralho de $52$ cartas, sorteia-se uma. Calcule $P(\text{ás})$ e $P(\text{copas})$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $P(\text{ás})=\dfrac{4}{52}=\mathbf{\dfrac{1}{13}}$.<br>$P(\text{copas})=\dfrac{13}{52}=\mathbf{\dfrac{1}{4}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Moeda e Dado</h4>
+        <p><strong>Enunciado:</strong> Lançam-se uma moeda e um dado. Quantos resultados há? Calcule $P(\text{cara e número par})$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Total: $2 \cdot 6=\mathbf{12}$ resultados.<br>Favoráveis: cara com $2$, $4$ ou $6$: $3$ casos.<br>$P=\dfrac{3}{12}=\mathbf{\dfrac{1}{4}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Três Moedas</h4>
+        <p><strong>Enunciado:</strong> Lançam-se três moedas. Quantos resultados há? Calcule $P(\text{exatamente }2\text{ caras})$ e $P(3\text{ caras})$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Total: $2 \cdot 2 \cdot 2=\mathbf{8}$.<br>$2$ caras: $CCK$, $CKC$, $KCC$: $P=\mathbf{\dfrac{3}{8}}$.<br>$3$ caras: $CCC$: $P=\mathbf{\dfrac{1}{8}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Urna 2</h4>
+        <p><strong>Enunciado:</strong> Uma urna tem $4$ bolas brancas e $6$ pretas. Calcule $P(\text{preta})$, $P(\text{branca})$ e a soma delas.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $P(\text{preta})=\dfrac{6}{10}=\mathbf{\dfrac{3}{5}}$. &nbsp; $P(\text{branca})=\dfrac{4}{10}=\mathbf{\dfrac{2}{5}}$.<br>Soma: $\dfrac{3}{5}+\dfrac{2}{5}=\mathbf{1}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Sorteio de 1 a 20</h4>
+        <p><strong>Enunciado:</strong> Sorteia-se um número de $1$ a $20$. Calcule $P(\text{múltiplo de }5)$ e $P(\text{primo})$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Múltiplos de $5$: $5,10,15,20$: $P=\dfrac{4}{20}=\mathbf{\dfrac{1}{5}}$.<br>Primos: $2,3,5,7,11,13,17,19$ ($8$ números): $P=\dfrac{8}{20}=\mathbf{\dfrac{2}{5}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Dois Dados</h4>
+        <p><strong>Enunciado:</strong> Lançam-se dois dados. Calcule $P(\text{soma }8)$ e $P(\text{soma menor que }4)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Soma $8$: $(2,6),(3,5),(4,4),(5,3),(6,2)$: $P=\mathbf{\dfrac{5}{36}}$.<br>Soma menor que $4$: soma $2$ ($1$ caso) e soma $3$ ($2$ casos): $P=\dfrac{3}{36}=\mathbf{\dfrac{1}{12}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Sala de Aula</h4>
+        <p><strong>Enunciado:</strong> Em uma sala de $30$ alunos, $18$ são meninas. Sorteia-se um aluno. Qual a probabilidade de ser menino?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Meninos: $30-18=12$. &nbsp; $P=\dfrac{12}{30}=\mathbf{\dfrac{2}{5}}$ (ou $40\%$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Complementar</h4>
+        <p><strong>Enunciado:</strong> A probabilidade de chover amanhã é $35\%$. Qual a probabilidade de não chover?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $1-0{,}35=\mathbf{0{,}65}$, ou seja, $\mathbf{65\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Roleta</h4>
+        <p><strong>Enunciado:</strong> Uma roleta tem $8$ setores iguais, numerados de $1$ a $8$. Calcule $P(\text{maior que }5)$ e $P(\text{par})$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Maior que $5$: $\{6,7,8\}$, $P=\mathbf{\dfrac{3}{8}}$.<br>Par: $\{2,4,6,8\}$, $P=\dfrac{4}{8}=\mathbf{\dfrac{1}{2}}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Dado</h4>
+        <p>No lançamento de um dado, a probabilidade de sair número ímpar é</p>
+        <p>A) $\dfrac{1}{6}$<br>B) $\dfrac{1}{3}$<br>C) $\dfrac{1}{2}$<br>D) $\dfrac{2}{3}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Ímpares: $1,3,5$. $P=\dfrac{3}{6}=\dfrac{1}{2}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Duas Moedas</h4>
+        <p>Lançando duas moedas, a probabilidade de saírem duas coroas é</p>
+        <p>A) $\dfrac{1}{2}$<br>B) $\dfrac{1}{3}$<br>C) $\dfrac{1}{4}$<br>D) $\dfrac{3}{4}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Só $KK$, entre $4$ resultados.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Dois Dados</h4>
+        <p>No lançamento de dois dados, a probabilidade de a soma ser $7$ é</p>
+        <p>A) $\dfrac{1}{6}$<br>B) $\dfrac{1}{12}$<br>C) $\dfrac{7}{36}$<br>D) $\dfrac{1}{7}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$\dfrac{6}{36}=\dfrac{1}{6}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Urna</h4>
+        <p>Uma urna tem $2$ bolas vermelhas e $3$ azuis. A probabilidade de sortear uma vermelha é</p>
+        <p>A) $\dfrac{2}{3}$<br>B) $\dfrac{3}{5}$<br>C) $\dfrac{2}{5}$<br>D) $\dfrac{1}{2}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$\dfrac{2}{2+3}=\dfrac{2}{5}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Soma das Probabilidades</h4>
+        <p>A soma das probabilidades de todos os elementos de um espaço amostral é</p>
+        <p>A) $0$<br>B) $0{,}5$<br>C) $1$<br>D) $100$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>O total é sempre $1$ (ou $100\%$).</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
