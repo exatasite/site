@@ -343,19 +343,160 @@
 </article>
 </section>
 
+
+
+
 <section class="TESTE" id="testes">
-    <h3>🎓 TESTES (T 11 a 15)</h3>
+    <h3>🎓 Testes (T 11 a 15)</h3>
 
-    <div class="card" style="text-align:center; padding:60px 20px; background:#f8f9fa; border:2px dashed #3498db; border-radius:12px; margin-top:20px;">
-        <h2 style="color:#3498db; font-size:2.5rem; margin-bottom:15px;">
-            🚧 EM BREVE!
-        </h2>
+<article class="questao">
+    <h4>T 11: (ENEM 2012) Tempo Total de Trajeto em Dois Trechos</h4>
+    <p>Uma empresa de transportes precisa efetuar a entrega de uma encomenda o mais breve possível. Para tanto, a equipe de logística analisa o trajeto desde a empresa até o local da entrega. Ela verifica que o trajeto apresenta dois trechos de distâncias diferentes e velocidades máximas permitidas diferentes. No primeiro trecho, a velocidade máxima permitida é de $80\text{ km/h}$ e a distância a ser percorrida é de $80\text{ km}$. No segundo trecho, cujo comprimento vale $60\text{ km}$, a velocidade máxima permitida é $120\text{ km/h}$.</p>
+    <p>Supondo que as condições de trânsito sejam favoráveis para que o veículo da empresa ande continuamente na velocidade máxima permitida, qual será o tempo necessário, em horas, para a realização da entrega?</p>
+    <p>
+        A) $0,7$<br> 
+        B) $1,4$<br> 
+        C) $1,5$<br> 
+        D) $2,0$<br> 
+        E) $3,0$
+    </p>
 
-        <p style="font-size:1.2rem; color:#555;">
-           Questões de vestibulares serão disponibilizadas em breve.
-        </p>
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+    <div class="gabarito-resolucao">
+        <p><strong>Resolução:</strong> Alternativa <strong>C</strong></p>
+        <p><strong>1. Tempo no primeiro trecho ($\Delta t_1$):</strong></p>
+        $$ \Delta t_1 = \frac{\Delta S_1}{v_1} = \frac{80\text{ km}}{80\text{ km/h}} = 1,0\text{ h} $$
+        <p><strong>2. Tempo no segundo trecho ($\Delta t_2$):</strong></p>
+        $$ \Delta t_2 = \frac{\Delta S_2}{v_2} = \frac{60\text{ km}}{120\text{ km/h}} = 0,5\text{ h} $$
+        <p><strong>3. Tempo total ($\Delta t_{\text{total}}$):</strong></p>
+        $$ \Delta t_{\text{total}} = \Delta t_1 + \Delta t_2 = 1,0 + 0,5 = \mathbf{1,5\text{ h}} $$
     </div>
+</article>
+
+<article class="questao">
+    <h4>T 12: (ENEM 2013 PPL) Lombada Eletrônica e Tempo Mínimo</h4>
+    <p>Antes das lombadas eletrônicas, eram pintadas faixas nas ruas para controle da velocidade dos automóveis. A velocidade era estimada com o uso de binóculos e cronômetros. O policial utilizava a relação entre a distância percorrida e o tempo gasto, para determinar a velocidade de um veículo. Cronometrava-se o tempo que um veículo levava para percorrer a distância entre duas faixas fixas, cuja distância era conhecida. A lombada eletrônica é um sistema muito preciso, porque a tecnologia elimina erros do operador. A distância entre os sensores é de $2\text{ metros}$, e o tempo é medido por um circuito eletrônico.</p>
+    <p>O tempo mínimo, em segundos, que o motorista deve gastar para passar pela lombada eletrônica, cujo limite é de $40\text{ km/h}$, sem receber uma multa, é de:</p>
+    <p>
+        A) $0,05$<br> 
+        B) $11,1$<br> 
+        C) $0,18$<br> 
+        D) $22,2$<br> 
+        E) $0,50$
+    </p>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+    <div class="gabarito-resolucao">
+        <p><strong>Resolução:</strong> Alternativa <strong>C</strong></p>
+        <p><strong>1. Conversão da velocidade limite para $\text{m/s}$:</strong></p>
+        $$ v = \frac{40}{3,6} \approx 11,11\text{ m/s} $$
+        <p><strong>2. Cálculo do tempo mínimo ($\Delta t$):</strong></p>
+        $$
+        \begin{aligned}
+            v &= \frac{\Delta S}{\Delta t} \implies \Delta t = \frac{\Delta S}{v} \\
+            \Delta t &= \frac{2}{40 / 3,6} \\
+            \Delta t &= \frac{2 \times 3,6}{40} \\
+            \Delta t &= \frac{7,2}{40} = \mathbf{0,18\text{ s}}
+        \end{aligned}
+        $$
+    </div>
+</article>
+
+
+   <article class="questao">
+    <h4>T 13: (ENEM 2021 PPL) Velocidade Média e Tolerância de Radar</h4>
+    <p>Nas estradas brasileiras existem vários aparelhos com a finalidade de medir a velocidade dos veículos. Em uma rodovia, cuja velocidade máxima permitida é de $80\text{ km h}^{-1}$, um carro percorre a distância de $50\text{ cm}$ entre os dois sensores no tempo de $20\text{ ms}$. De acordo com a Resolução n. 396, do Conselho Nacional de Trânsito, para vias com velocidade de até $100\text{ km h}^{-1}$, a velocidade medida pelo aparelho tem a tolerância de $+7\text{ km h}^{-1}$ além da velocidade máxima permitida na via. Considere que a velocidade final registrada do carro é o valor medido descontado o valor da tolerância do aparelho.</p>
+    <p>Nesse caso, qual foi a velocidade final registrada pelo aparelho?</p>
+    <p>
+        A) $38\text{ km h}^{-1}$<br> 
+        B) $65\text{ km h}^{-1}$<br> 
+        C) $83\text{ km h}^{-1}$<br> 
+        D) $90\text{ km h}^{-1}$<br> 
+        E) $97\text{ km h}^{-1}$
+    </p>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+    <div class="gabarito-resolucao">
+        <p><strong>Resolução:</strong> Alternativa <strong>C</strong></p>
+        <p><strong>1. Conversão das unidades para o SI (metros e segundos):</strong></p>
+        <ul>
+            <li>$\Delta S = 50\text{ cm} = 0,5\text{ m}$</li>
+            <li>$\Delta t = 20\text{ ms} = 20 \times 10^{-3}\text{ s} = 0,02\text{ s}$</li>
+        </ul>
+        <p><strong>2. Cálculo da velocidade medida ($v$):</strong></p>
+        $$
+        \begin{aligned}
+            v &= \frac{\Delta S}{\Delta t} \\
+            v &= \frac{0,5}{0,02} \\
+            v &= 25\text{ m/s}
+        \end{aligned}
+        $$
+        <p><strong>3. Conversão para $\text{km h}^{-1}$:</strong></p>
+        $$ v = 25 \times 3,6 = 90\text{ km h}^{-1} $$
+        <p><strong>4. Desconto da tolerância ($7\text{ km h}^{-1}$):</strong></p>
+        $$ v_{\text{final}} = 90 - 7 = \mathbf{83\text{ km h}^{-1}} $$
+    </div>
+</article>
+
+
+   
+    <article class="questao">
+    <h4>T 14: (Cesgranrio) Tempo de Percurso com Velocidade Média</h4>
+    <p>Uma pessoa, correndo, percorre $4,0\text{ km}$ com velocidade escalar média de $12\text{ km/h}$. O tempo do percurso é de:</p>
+    <p>
+        A) $3,0\text{ min}$<br> 
+        B) $8,0\text{ min}$<br> 
+        C) $20\text{ min}$<br> 
+        D) $30\text{ min}$<br> 
+        E) $33\text{ min}$
+    </p>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resoluçãoo</button>
+    <div class="gabarito-resolucao">
+        <p><strong>Resolução:</strong> Alternativa <strong>C</strong></p>
+        <p><strong>1. Cálculo do tempo em horas ($\Delta t$):</strong></p>
+        $$
+        \begin{aligned}
+            v_m &= \frac{\Delta S}{\Delta t} \implies \Delta t = \frac{\Delta S}{v_m} \\
+            \Delta t &= \frac{4,0}{12} = \frac{1}{3}\text{ h}
+        \end{aligned}
+        $$
+        <p><strong>2. Conversão de horas para minutos:</strong></p>
+        $$ \Delta t = \frac{1}{3} \times 60\text{ min} = \mathbf{20\text{ min}} $$
+    </div>
+</article>
+
+
+    <article class="questao">
+    <h4>T 15: (CTPS) Velocidade Média e Tempo em Dias</h4>
+    <p>Após uma chuva torrencial as águas da chuva desceram o rio A até o rio B, percorrendo cerca de $1\,000\text{ km}$. Sendo de $4\text{ km/h}$ a velocidade média das águas, o percurso mencionado será cumprido pelas águas da chuva em aproximadamente:</p>
+    <p>
+        A) $20\text{ dias}$<br> 
+        B) $10\text{ dias}$<br> 
+        C) $28\text{ dias}$<br> 
+        D) $12\text{ dias}$<br> 
+        E) $4\text{ dias}$
+    </p>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+    <div class="gabarito-resolucao">
+        <p><strong>Resolução:</strong> Alternativa <strong>B</strong></p>
+        <p><strong>1. Cálculo do tempo em horas ($\Delta t$):</strong></p>
+        $$
+        \begin{aligned}
+            v_m &= \frac{\Delta S}{\Delta t} \implies \Delta t = \frac{\Delta S}{v_m} \\
+            \Delta t &= \frac{1\,000}{4} = 250\text{ h}
+        \end{aligned}
+        $$
+        <p><strong>2. Conversão de horas para dias ($1\text{ dia} = 24\text{ h}$):</strong></p>
+        $$ \Delta t = \frac{250}{24} \approx 10,4\text{ dias} \approx \mathbf{10\text{ dias}} $$
+    </div>
+</article>
+
 </section>
+
+
+
 </div>
 </main>
 
