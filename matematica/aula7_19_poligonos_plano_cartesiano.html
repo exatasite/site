@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 19 - Polígonos no Plano Cartesiano</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 19: Polígonos no Plano Cartesiano</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você realiza <strong>transformações de polígonos</strong> no plano cartesiano, decorrentes da <strong>multiplicação das coordenadas</strong> dos vértices por um número inteiro.</p>
+        <p>(BNCC: EF07MA19.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. O Plano Cartesiano</h4>
+        <p>Dois eixos perpendiculares, $x$ (horizontal) e $y$ (vertical), cruzam-se na <strong>origem</strong> $O(0,0)$. Cada ponto é um par ordenado $(x,y)$: primeiro andamos no eixo $x$, depois no eixo $y$. Os eixos dividem o plano em $4$ quadrantes.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano cartesiano com os pontos A, B, C e D, um em cada quadrante" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Plano cartesiano: pares (x, y)</text><line x1="20.0" y1="34.0" x2="20.0" y2="188.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="42.0" y1="34.0" x2="42.0" y2="188.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="64.0" y1="34.0" x2="64.0" y2="188.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="86.0" y1="34.0" x2="86.0" y2="188.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="108.0" y1="34.0" x2="108.0" y2="188.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="130.0" y1="34.0" x2="130.0" y2="188.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="152.0" y1="34.0" x2="152.0" y2="188.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="174.0" y1="34.0" x2="174.0" y2="188.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="196.0" y1="34.0" x2="196.0" y2="188.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="218.0" y1="34.0" x2="218.0" y2="188.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="188.0" x2="218.0" y2="188.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="166.0" x2="218.0" y2="166.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="144.0" x2="218.0" y2="144.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="122.0" x2="218.0" y2="122.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="100.0" x2="218.0" y2="100.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="78.0" x2="218.0" y2="78.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="56.0" x2="218.0" y2="56.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="34.0" x2="218.0" y2="34.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="16.0" y1="122.0" x2="224.0" y2="122.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="108.0" y1="29.0" x2="108.0" y2="192.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="20.0" y="134.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">−4</text><text x="42.0" y="134.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">−3</text><text x="64.0" y="134.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">−2</text><text x="86.0" y="134.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">−1</text><text x="130.0" y="134.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">1</text><text x="152.0" y="134.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">2</text><text x="174.0" y="134.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">3</text><text x="196.0" y="134.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">4</text><text x="218.0" y="134.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">5</text><text x="104.0" y="191.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">−3</text><text x="104.0" y="169.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">−2</text><text x="104.0" y="147.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">−1</text><text x="104.0" y="103.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">1</text><text x="104.0" y="81.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">2</text><text x="104.0" y="59.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">3</text><text x="104.0" y="37.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">4</text><text x="103.0" y="134.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">0</text><text x="228.0" y="126.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="start">x</text><text x="100.0" y="31.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">y</text><circle cx="152.0" cy="56.0" r="5" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><text x="160.0" y="50.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="start">A</text><circle cx="42.0" cy="100.0" r="5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="50.0" y="94.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="start">B</text><circle cx="64.0" cy="166.0" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><text x="72.0" y="160.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="start">C</text><circle cx="196.0" cy="144.0" r="5" fill="#C62828" stroke="#fff" stroke-width="1.2"/><text x="204.0" y="138.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="start">D</text><text x="246.0" y="60.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="start">A(2, 3)</text><text x="246.0" y="76.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">1º quadrante</text><text x="246.0" y="94.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="start">B(−3, 1)</text><text x="246.0" y="110.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">2º quadrante</text><text x="246.0" y="128.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="start">C(−2, −2)</text><text x="246.0" y="144.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">3º quadrante</text><text x="246.0" y="162.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="start">D(4, −1)</text><text x="246.0" y="178.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">4º quadrante</text></g>
+            </svg>
+            <figcaption>Figura 1 – Pontos nos quatro quadrantes.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Multiplicando as Coordenadas por um Inteiro Positivo</h4>
+        <p>Se multiplicamos <strong>x e y de cada vértice</strong> por $2$, o polígono é <strong>ampliado</strong>: tem a mesma forma, e os lados ficam $2$ vezes maiores. As retas que ligam a origem aos vértices passam pelos vértices da figura nova.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triângulo de vértices 1 1, 2 1 e 1 2 e sua ampliação por 2 com vértices 2 2, 4 2 e 2 4" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Multiplicando por 2: ampliação</text><line x1="36.0" y1="34.0" x2="36.0" y2="170.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="70.0" y1="34.0" x2="70.0" y2="170.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="104.0" y1="34.0" x2="104.0" y2="170.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="138.0" y1="34.0" x2="138.0" y2="170.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="172.0" y1="34.0" x2="172.0" y2="170.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="206.0" y1="34.0" x2="206.0" y2="170.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="170.0" x2="206.0" y2="170.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="136.0" x2="206.0" y2="136.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="102.0" x2="206.0" y2="102.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="68.0" x2="206.0" y2="68.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="34.0" x2="206.0" y2="34.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="32.0" y1="170.0" x2="212.0" y2="170.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="36.0" y1="29.0" x2="36.0" y2="174.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="70.0" y="182.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">1</text><text x="104.0" y="182.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">2</text><text x="138.0" y="182.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">3</text><text x="172.0" y="182.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">4</text><text x="206.0" y="182.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">5</text><text x="32.0" y="139.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">1</text><text x="32.0" y="105.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">2</text><text x="32.0" y="71.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">3</text><text x="32.0" y="37.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">4</text><text x="31.0" y="182.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">0</text><text x="216.0" y="174.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="start">x</text><text x="28.0" y="31.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">y</text><line x1="36.0" y1="170.0" x2="172.0" y2="102.0" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="36.0" y1="170.0" x2="104.0" y2="34.0" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="36.0" y1="170.0" x2="104.0" y2="102.0" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><polygon points="70.0,136.0 104.0,136.0 70.0,102.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5" stroke-linejoin="round"/><circle cx="70.0" cy="136.0" r="3.5" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><circle cx="104.0" cy="136.0" r="3.5" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><circle cx="70.0" cy="102.0" r="3.5" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><polygon points="104.0,102.0 172.0,102.0 104.0,34.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><circle cx="104.0" cy="102.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="172.0" cy="102.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="104.0" cy="34.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="244.0" y="52.0" font-size="12.5" font-weight="bold" fill="#C62828" text-anchor="start">cada coordenada × 2</text><text x="244.0" y="84.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">(1, 1) → (2, 2)</text><text x="244.0" y="104.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">(2, 1) → (4, 2)</text><text x="244.0" y="124.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">(1, 2) → (2, 4)</text><text x="244.0" y="160.0" font-size="12" font-weight="normal" fill="#2E7D32" text-anchor="start">mesma forma,</text><text x="244.0" y="176.0" font-size="12" font-weight="normal" fill="#2E7D32" text-anchor="start">lados 2 vezes maiores</text></g>
+            </svg>
+            <figcaption>Figura 2 – Ampliação por $2$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Multiplicando por −1</h4>
+        <p>Multiplicar por $-1$ troca o sinal das duas coordenadas. A figura mantém o <strong>mesmo tamanho</strong> e vai para o <strong>lado oposto</strong> da origem, como se desse meia-volta ao redor dela.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 208" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triângulo e sua imagem multiplicada por menos 1, no lado oposto da origem" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Multiplicando por −1</text><line x1="20.0" y1="34.0" x2="20.0" y2="190.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="46.0" y1="34.0" x2="46.0" y2="190.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="72.0" y1="34.0" x2="72.0" y2="190.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="98.0" y1="34.0" x2="98.0" y2="190.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="124.0" y1="34.0" x2="124.0" y2="190.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="150.0" y1="34.0" x2="150.0" y2="190.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="176.0" y1="34.0" x2="176.0" y2="190.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="190.0" x2="176.0" y2="190.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="164.0" x2="176.0" y2="164.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="138.0" x2="176.0" y2="138.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="112.0" x2="176.0" y2="112.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="86.0" x2="176.0" y2="86.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="60.0" x2="176.0" y2="60.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="34.0" x2="176.0" y2="34.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="16.0" y1="112.0" x2="182.0" y2="112.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="98.0" y1="29.0" x2="98.0" y2="194.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="20.0" y="124.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">−3</text><text x="46.0" y="124.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">−2</text><text x="72.0" y="124.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">−1</text><text x="124.0" y="124.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">1</text><text x="150.0" y="124.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">2</text><text x="176.0" y="124.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">3</text><text x="94.0" y="193.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">−3</text><text x="94.0" y="167.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">−2</text><text x="94.0" y="141.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">−1</text><text x="94.0" y="89.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">1</text><text x="94.0" y="63.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">2</text><text x="94.0" y="37.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">3</text><text x="93.0" y="124.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">0</text><text x="186.0" y="116.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="start">x</text><text x="90.0" y="31.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">y</text><line x1="124.0" y1="86.0" x2="72.0" y2="138.0" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="150.0" y1="86.0" x2="46.0" y2="138.0" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="124.0" y1="60.0" x2="72.0" y2="164.0" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><polygon points="124.0,86.0 150.0,86.0 124.0,60.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5" stroke-linejoin="round"/><circle cx="124.0" cy="86.0" r="3.5" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><circle cx="150.0" cy="86.0" r="3.5" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><circle cx="124.0" cy="60.0" r="3.5" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><polygon points="72.0,138.0 46.0,138.0 72.0,164.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><circle cx="72.0" cy="138.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="46.0" cy="138.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="72.0" cy="164.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="214.0" y="52.0" font-size="12.5" font-weight="bold" fill="#C62828" text-anchor="start">cada coordenada × (−1)</text><text x="214.0" y="84.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">(1, 1) → (−1, −1)</text><text x="214.0" y="104.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">(2, 1) → (−2, −1)</text><text x="214.0" y="124.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">(1, 2) → (−1, −2)</text><text x="214.0" y="160.0" font-size="12" font-weight="normal" fill="#2E7D32" text-anchor="start">mesmo tamanho,</text><text x="214.0" y="176.0" font-size="12" font-weight="normal" fill="#2E7D32" text-anchor="start">do lado oposto</text></g>
+            </svg>
+            <figcaption>Figura 3 – Multiplicando por $-1$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Multiplicando por um Inteiro Negativo</h4>
+        <p>Com $-2$ acontecem as duas coisas: a figura é <strong>ampliada $2$ vezes</strong> e vai para o <strong>lado oposto</strong> da origem. Em geral, multiplicar por $k$ muda os lados por $|k|$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 212" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triângulo e sua imagem multiplicada por menos 2, maior e no lado oposto da origem" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Multiplicando por −2</text><line x1="20.0" y1="34.0" x2="20.0" y2="194.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="40.0" y1="34.0" x2="40.0" y2="194.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="60.0" y1="34.0" x2="60.0" y2="194.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="80.0" y1="34.0" x2="80.0" y2="194.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="100.0" y1="34.0" x2="100.0" y2="194.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="120.0" y1="34.0" x2="120.0" y2="194.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="140.0" y1="34.0" x2="140.0" y2="194.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="160.0" y1="34.0" x2="160.0" y2="194.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="180.0" y1="34.0" x2="180.0" y2="194.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="194.0" x2="180.0" y2="194.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="174.0" x2="180.0" y2="174.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="154.0" x2="180.0" y2="154.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="134.0" x2="180.0" y2="134.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="114.0" x2="180.0" y2="114.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="94.0" x2="180.0" y2="94.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="74.0" x2="180.0" y2="74.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="54.0" x2="180.0" y2="54.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="34.0" x2="180.0" y2="34.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="16.0" y1="94.0" x2="186.0" y2="94.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="120.0" y1="29.0" x2="120.0" y2="198.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="20.0" y="106.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">−5</text><text x="40.0" y="106.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">−4</text><text x="60.0" y="106.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">−3</text><text x="80.0" y="106.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">−2</text><text x="100.0" y="106.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">−1</text><text x="140.0" y="106.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">1</text><text x="160.0" y="106.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">2</text><text x="180.0" y="106.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="middle">3</text><text x="116.0" y="197.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">−5</text><text x="116.0" y="177.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">−4</text><text x="116.0" y="157.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">−3</text><text x="116.0" y="137.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">−2</text><text x="116.0" y="117.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">−1</text><text x="116.0" y="77.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">1</text><text x="116.0" y="57.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">2</text><text x="116.0" y="37.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">3</text><text x="115.0" y="106.0" font-size="9" font-weight="normal" fill="#1E3A5F" text-anchor="end">0</text><text x="190.0" y="98.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="start">x</text><text x="112.0" y="31.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">y</text><line x1="140.0" y1="74.0" x2="80.0" y2="134.0" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="160.0" y1="74.0" x2="40.0" y2="134.0" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="140.0" y1="54.0" x2="80.0" y2="174.0" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><polygon points="140.0,74.0 160.0,74.0 140.0,54.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5" stroke-linejoin="round"/><circle cx="140.0" cy="74.0" r="3.5" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><circle cx="160.0" cy="74.0" r="3.5" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><circle cx="140.0" cy="54.0" r="3.5" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><polygon points="80.0,134.0 40.0,134.0 80.0,174.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><circle cx="80.0" cy="134.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="40.0" cy="134.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="80.0" cy="174.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="214.0" y="52.0" font-size="12.5" font-weight="bold" fill="#C62828" text-anchor="start">cada coordenada × (−2)</text><text x="214.0" y="84.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">(1, 1) → (−2, −2)</text><text x="214.0" y="104.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">(2, 1) → (−4, −2)</text><text x="214.0" y="124.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">(1, 2) → (−2, −4)</text><text x="214.0" y="160.0" font-size="12" font-weight="normal" fill="#2E7D32" text-anchor="start">amplia 2 vezes</text><text x="214.0" y="176.0" font-size="12" font-weight="normal" fill="#2E7D32" text-anchor="start">e vai ao lado oposto</text></g>
+            </svg>
+            <figcaption>Figura 4 – Multiplicando por $-2$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. O que Acontece com a Figura</h4>
+        <ul>
+          <li>Multiplicar por $1$: a figura <strong>não muda</strong>.</li>
+          <li>Multiplicar por $0$: todos os vértices vão para a origem.</li>
+          <li>Lados e perímetro ficam multiplicados por $|k|$; a área, por $k^2$.</li>
+          <li>Os ângulos não mudam: a figura nova é <strong>semelhante</strong> à original.</li>
+        </ul>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🗺️ Mapas</h4>
+            <p>Mapas usam coordenadas para localizar lugares.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🎮 Jogos</h4>
+            <p>Telas de jogos são planos com coordenadas, e as figuras são ampliadas e movidas.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🖼️ Imagens</h4>
+            <p>Ampliar uma foto multiplica as medidas pelo mesmo número.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Quadrantes</h4>
+        <p><strong>Enunciado:</strong> Em que quadrante estão $(-3,4)$ e $(2,-5)$?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $(-3,4)$: $x$ negativo e $y$ positivo, <strong>2º quadrante</strong>. $(2,-5)$: <strong>4º quadrante</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Ampliando</h4>
+        <p><strong>Enunciado:</strong> O triângulo $A(1,1)$, $B(3,1)$, $C(1,2)$ tem as coordenadas multiplicadas por $2$. Quais são os novos vértices?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $A'(2,2)$, $B'(6,2)$ e $C'(2,4)$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Multiplicando por −1</h4>
+        <p><strong>Enunciado:</strong> Multiplique $(3,-2)$ por $-1$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $(-3,\ 2)$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Medidas</h4>
+        <p><strong>Enunciado:</strong> Um triângulo de lados $3$, $4$ e $5$ tem as coordenadas multiplicadas por $2$. Qual o novo perímetro?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Lados $6$, $8$ e $10$: perímetro $\mathbf{24}$ (o dobro de $12$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Multiplicando por 0</h4>
+        <p><strong>Enunciado:</strong> O que acontece com um polígono quando multiplicamos suas coordenadas por $0$?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Todos os vértices viram $(0,0)$: a figura <strong>colapsa na origem</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Quadrantes</h4>
+        <p><strong>Enunciado:</strong> Em que quadrante, ou eixo, estão $(-4,-1)$, $(5,2)$ e $(0,3)$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(-4,-1)$: <strong>3º quadrante</strong>. $(5,2)$: <strong>1º quadrante</strong>. $(0,3)$: sobre o <strong>eixo $y$</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Ampliando</h4>
+        <p><strong>Enunciado:</strong> O quadrado $(0,0),(1,0),(1,1),(0,1)$ tem as coordenadas multiplicadas por $3$. Quais os novos vértices? Qual o lado?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(0,0),(3,0),(3,3),(0,3)$; lado $\mathbf{3}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Multiplicando por −1</h4>
+        <p><strong>Enunciado:</strong> Multiplique por $-1$ os vértices do triângulo $(1,2),(3,2),(2,4)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(-1,-2),\ (-3,-2),\ (-2,-4)$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Retângulo</h4>
+        <p><strong>Enunciado:</strong> O retângulo $(1,1),(4,1),(4,3),(1,3)$ tem as coordenadas multiplicadas por $2$. Dê os vértices e as medidas dos lados antes e depois.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(2,2),(8,2),(8,6),(2,6)$. Antes: $3$ por $2$; depois: $6$ por $4$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Multiplicando por −2</h4>
+        <p><strong>Enunciado:</strong> Multiplique $(-2,3)$ por $-2$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(\mathbf{4},\ \mathbf{-6})$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Medidas</h4>
+        <p><strong>Enunciado:</strong> O segmento de $(1,0)$ a $(4,0)$ tem as coordenadas multiplicadas por $3$. Qual o comprimento do novo segmento?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Vai de $(3,0)$ a $(12,0)$: comprimento $\mathbf{9}$ (antes, $3$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Área</h4>
+        <p><strong>Enunciado:</strong> Um quadrado de lado $2$ tem as coordenadas multiplicadas por $2$. Compare as áreas.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Lado $4$: área $16$, que é $4$ vezes a área original $4$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Descobrindo k</h4>
+        <p><strong>Enunciado:</strong> Por qual inteiro multiplicamos $(2,5)$ para obter $(6,15)$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $6\div2=3$ e $15\div5=3$: por $\mathbf{3}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Quadrantes</h4>
+        <p><strong>Enunciado:</strong> Multiplique $(-3,-3)$ por $-1$ e diga o quadrante do ponto novo e o do original.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(3,3)$: <strong>1º quadrante</strong>; o original estava no <strong>3º</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) Multiplicar por $2$ mantém a forma e dobra os lados. &nbsp; b) Multiplicar por $-1$ leva um ponto do $1^\circ$ ao $3^\circ$ quadrante. &nbsp; c) Multiplicar por $0$ deixa a figura igual. &nbsp; d) Multiplicar por $1$ não muda a figura.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Verdadeiro</strong>.<br>c) <strong>Falso</strong>: a figura vira um ponto.<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Coordenadas</h4>
+        <p>Multiplicando $(2,-3)$ por $-2$, obtemos</p>
+        <p>A) $(-4,6)$<br>B) $(4,6)$<br>C) $(4,-6)$<br>D) $(-4,-6)$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Medidas</h4>
+        <p>Um quadrado de lado $5$ tem as coordenadas multiplicadas por $3$. O novo lado mede</p>
+        <p>A) $8$<br>B) $15$<br>C) $25$<br>D) $75$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Coordenadas</h4>
+        <p>Multiplicando $(-5,2)$ por $-1$, obtemos</p>
+        <p>A) $(-5,-2)$<br>B) $(5,2)$<br>C) $(5,-2)$<br>D) $(2,-5)$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Quadrantes</h4>
+        <p>O ponto $(-1,-4)$ está no</p>
+        <p>A) $1^\circ$ quadrante<br>B) $2^\circ$ quadrante<br>C) $3^\circ$ quadrante<br>D) $4^\circ$ quadrante</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Perímetro</h4>
+        <p>Um triângulo de perímetro $12$ tem as coordenadas multiplicadas por $2$. O novo perímetro é</p>
+        <p>A) $14$<br>B) $24$<br>C) $36$<br>D) $48$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
