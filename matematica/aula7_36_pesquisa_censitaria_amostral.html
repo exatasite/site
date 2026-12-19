@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 36 - Pesquisa Censitária ou Amostral</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 36: Pesquisa Censitária ou Amostral</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você planeja e realiza uma <strong>pesquisa</strong> sobre um tema da realidade, decide se ela deve ser <strong>censitária</strong> ou <strong>amostral</strong> e organiza e interpreta os dados em <strong>tabelas</strong>, <strong>gráficos</strong> e <strong>planilhas</strong>.</p>
+        <p>(BNCC: EF07MA36.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. População e Amostra</h4>
+        <p>A <strong>população</strong> é o conjunto de todos que queremos conhecer (os alunos da escola, os moradores do bairro). Numa pesquisa <strong>censitária</strong> (censo), consultamos <strong>todos</strong>. Numa pesquisa <strong>amostral</strong>, consultamos só uma parte, a <strong>amostra</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 184" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vinte pessoas: no censo todas participam, na amostra apenas seis são escolhidas" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">População: 20 pessoas</text><rect x="8" y="26" width="170" height="152" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><rect x="202" y="26" width="170" height="152" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><circle cx="38.0" cy="62.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="232.0" cy="62.0" r="9" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><circle cx="66.0" cy="62.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="260.0" cy="62.0" r="9" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><circle cx="94.0" cy="62.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="288.0" cy="62.0" r="9" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><circle cx="122.0" cy="62.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="316.0" cy="62.0" r="9" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><circle cx="150.0" cy="62.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="344.0" cy="62.0" r="9" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><circle cx="38.0" cy="90.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="232.0" cy="90.0" r="9" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><circle cx="66.0" cy="90.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="260.0" cy="90.0" r="9" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><circle cx="94.0" cy="90.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="288.0" cy="90.0" r="9" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><circle cx="122.0" cy="90.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="316.0" cy="90.0" r="9" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><circle cx="150.0" cy="90.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="344.0" cy="90.0" r="9" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><circle cx="38.0" cy="118.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="232.0" cy="118.0" r="9" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><circle cx="66.0" cy="118.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="260.0" cy="118.0" r="9" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><circle cx="94.0" cy="118.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="288.0" cy="118.0" r="9" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><circle cx="122.0" cy="118.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="316.0" cy="118.0" r="9" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><circle cx="150.0" cy="118.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="344.0" cy="118.0" r="9" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><circle cx="38.0" cy="146.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="232.0" cy="146.0" r="9" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><circle cx="66.0" cy="146.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="260.0" cy="146.0" r="9" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><circle cx="94.0" cy="146.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="288.0" cy="146.0" r="9" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><circle cx="122.0" cy="146.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="316.0" cy="146.0" r="9" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><circle cx="150.0" cy="146.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="344.0" cy="146.0" r="9" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><text x="93.0" y="166.0" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">censo: todos participam</text><text x="287.0" y="166.0" font-size="11.5" font-weight="bold" fill="#F57C00" text-anchor="middle">amostra: só alguns (6)</text></g>
+            </svg>
+            <figcaption>Figura 1 – Censo e amostra.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Quando Usar Amostra</h4>
+        <p>O censo dá o resultado mais completo, mas pode ser <strong>caro, demorado</strong> ou impossível (uma cidade inteira, a qualidade de uma fábrica de lâmpadas). Então usamos uma <strong>amostra</strong>, que precisa ser <strong>representativa</strong>: parecida com a população. Um sorteio ajuda a evitar o <strong>viés</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Duas amostras: uma com meninas e meninos que representa a turma e outra só com meninos que não representa" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A turma tem metade de meninas e metade de meninos</text><text x="40.0" y="34.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="start">●</text><text x="56.0" y="34.0" font-size="11.5" font-weight="normal" fill="#F57C00" text-anchor="start">meninas</text><text x="130.0" y="34.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="start">●</text><text x="146.0" y="34.0" font-size="11.5" font-weight="normal" fill="#1E6FD9" text-anchor="start">meninos</text><circle cx="54.0" cy="78.0" r="9" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><circle cx="84.0" cy="78.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="114.0" cy="78.0" r="9" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><circle cx="144.0" cy="78.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="174.0" cy="78.0" r="9" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><circle cx="204.0" cy="78.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="234.0" cy="78.0" r="9" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><circle cx="264.0" cy="78.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="294.0" cy="78.0" r="9" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><circle cx="324.0" cy="78.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><text x="190.0" y="112.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">Amostra A: representa a turma (5 e 5)</text><circle cx="54.0" cy="148.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="84.0" cy="148.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="114.0" cy="148.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="144.0" cy="148.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="174.0" cy="148.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="204.0" cy="148.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="234.0" cy="148.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="264.0" cy="148.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="294.0" cy="148.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><circle cx="324.0" cy="148.0" r="9" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2"/><text x="190.0" y="182.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">Amostra B: só meninos, não representa</text></g>
+            </svg>
+            <figcaption>Figura 2 – Amostra boa e amostra viesada.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. As Etapas</h4>
+        <p>Uma pesquisa segue um caminho: escolher o <strong>tema</strong>, elaborar <strong>perguntas claras</strong>, <strong>coletar</strong> os dados, <strong>organizá-los</strong> em tabela, fazer o <strong>gráfico</strong> e tirar <strong>conclusões</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 172" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Seis etapas de uma pesquisa: tema, perguntas, coleta, tabela, gráfico e conclusões" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Etapas de uma pesquisa</text><rect x="16.0" y="33.0" width="108.0" height="46.0" rx="8" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2.5"/><text x="70.0" y="53.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1. Tema</text><text x="70.0" y="69.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">o que investigar</text><rect x="136.0" y="33.0" width="108.0" height="46.0" rx="8" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2.5"/><text x="190.0" y="53.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="middle">2. Perguntas</text><text x="190.0" y="69.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">questionário</text><rect x="256.0" y="33.0" width="108.0" height="46.0" rx="8" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2.5"/><text x="310.0" y="53.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3. Coleta</text><text x="310.0" y="69.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">censo ou amostra</text><rect x="256.0" y="117.0" width="108.0" height="46.0" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/><text x="310.0" y="137.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">4. Tabela</text><text x="310.0" y="153.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">organizar os dados</text><rect x="136.0" y="117.0" width="108.0" height="46.0" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/><text x="190.0" y="137.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">5. Gráfico</text><text x="190.0" y="153.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">visualizar</text><rect x="16.0" y="117.0" width="108.0" height="46.0" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/><text x="70.0" y="137.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">6. Conclusões</text><text x="70.0" y="153.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">interpretar</text><line x1="126.0" y1="56.0" x2="128.0" y2="56.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="134.0,56.0 128.0,59.6 128.0,52.4" fill="#1E3A5F"/><line x1="246.0" y1="56.0" x2="248.0" y2="56.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="254.0,56.0 248.0,59.6 248.0,52.4" fill="#1E3A5F"/><line x1="310.0" y1="80.0" x2="310.0" y2="109.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="310.0,116.0 305.8,109.0 314.2,109.0" fill="#1E3A5F"/><line x1="254.0" y1="140.0" x2="252.0" y2="140.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="246.0,140.0 252.0,136.4 252.0,143.6" fill="#1E3A5F"/><line x1="134.0" y1="140.0" x2="132.0" y2="140.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="126.0,140.0 132.0,136.4 132.0,143.6" fill="#1E3A5F"/></g>
+            </svg>
+            <figcaption>Figura 3 – Etapas da pesquisa.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Tabela e Gráfico</h4>
+        <p>Na tabela, contamos quantas vezes cada resposta apareceu (a <strong>frequência</strong>) e calculamos a porcentagem: $\dfrac{16}{40}=40\%$. O <strong>gráfico de barras</strong> compara categorias.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela com frequências e porcentagens e gráfico de barras do esporte preferido de 40 alunos" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Esporte preferido (40 alunos)</text><rect x="10.0" y="24.0" width="66.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="43.0" y="40.9" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">esporte</text><rect x="80.0" y="24.0" width="48.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="104.0" y="40.9" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">alunos</text><rect x="132.0" y="24.0" width="44.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="154.0" y="40.9" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">%</text><rect x="10.0" y="56.0" width="66.0" height="24.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="43.0" y="71.7" font-size="10.5" font-weight="normal" fill="#1E6FD9" text-anchor="middle">futebol</text><rect x="80.0" y="56.0" width="48.0" height="24.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="104.0" y="72.5" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">16</text><rect x="132.0" y="56.0" width="44.0" height="24.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="154.0" y="72.2" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="middle">40%</text><rect x="10.0" y="86.0" width="66.0" height="24.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="43.0" y="101.7" font-size="10.5" font-weight="normal" fill="#F57C00" text-anchor="middle">vôlei</text><rect x="80.0" y="86.0" width="48.0" height="24.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="104.0" y="102.5" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">12</text><rect x="132.0" y="86.0" width="44.0" height="24.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="154.0" y="102.2" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">30%</text><rect x="10.0" y="116.0" width="66.0" height="24.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="43.0" y="131.7" font-size="10.5" font-weight="normal" fill="#2E7D32" text-anchor="middle">basquete</text><rect x="80.0" y="116.0" width="48.0" height="24.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="104.0" y="132.6" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">8</text><rect x="132.0" y="116.0" width="44.0" height="24.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="154.0" y="132.2" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">20%</text><rect x="10.0" y="146.0" width="66.0" height="24.0" rx="6" fill="#fff" stroke="#78909C" stroke-width="2"/><text x="43.0" y="161.7" font-size="10.5" font-weight="normal" fill="#78909C" text-anchor="middle">outros</text><rect x="80.0" y="146.0" width="48.0" height="24.0" rx="6" fill="#fff" stroke="#78909C" stroke-width="2"/><text x="104.0" y="162.6" font-size="13" font-weight="bold" fill="#78909C" text-anchor="middle">4</text><rect x="132.0" y="146.0" width="44.0" height="24.0" rx="6" fill="#fff" stroke="#78909C" stroke-width="2"/><text x="154.0" y="162.2" font-size="12" font-weight="bold" fill="#78909C" text-anchor="middle">10%</text><line x1="196.0" y1="170.0" x2="366.0" y2="170.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><rect x="204.0" y="74.0" width="30.0" height="96.0" fill="#fff" stroke="#1E6FD9" stroke-width="2.5"/><rect x="204" y="74" width="30" height="96" fill="#1E6FD9" fill-opacity="0.35"/><text x="219.0" y="68.0" font-size="12.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">16</text><text x="219.0" y="184.0" font-size="10.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">fut.</text><rect x="246.0" y="98.0" width="30.0" height="72.0" fill="#fff" stroke="#F57C00" stroke-width="2.5"/><rect x="246" y="98" width="30" height="72" fill="#F57C00" fill-opacity="0.35"/><text x="261.0" y="92.0" font-size="12.5" font-weight="bold" fill="#F57C00" text-anchor="middle">12</text><text x="261.0" y="184.0" font-size="10.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">vôl.</text><rect x="288.0" y="122.0" width="30.0" height="48.0" fill="#fff" stroke="#2E7D32" stroke-width="2.5"/><rect x="288" y="122" width="30" height="48" fill="#2E7D32" fill-opacity="0.35"/><text x="303.0" y="116.0" font-size="12.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">8</text><text x="303.0" y="184.0" font-size="10.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">bas.</text><rect x="330.0" y="146.0" width="30.0" height="24.0" fill="#fff" stroke="#78909C" stroke-width="2.5"/><rect x="330" y="146" width="30" height="24" fill="#78909C" fill-opacity="0.35"/><text x="345.0" y="140.0" font-size="12.5" font-weight="bold" fill="#78909C" text-anchor="middle">4</text><text x="345.0" y="184.0" font-size="10.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">out.</text></g>
+            </svg>
+            <figcaption>Figura 4 – Tabela e gráfico.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Planilhas e Cuidados</h4>
+        <p>Em <strong>planilhas</strong> (Excel, Planilhas Google) digitamos os dados, somamos com a função de soma, calculamos porcentagens e criamos gráficos com poucos cliques. Cuidados: perguntas <strong>claras e neutras</strong>, não identificar pessoas e escolher a amostra <strong>sem favorecer</strong> um grupo.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🗳️ Eleições</h4>
+            <p>Institutos entrevistam uma amostra, não todos os eleitores.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🏭 Qualidade</h4>
+            <p>Fábricas testam algumas peças, não todas.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>📊 Censo</h4>
+            <p>O censo do IBGE visita todos os domicílios.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Censo ou Amostra</h4>
+        <p><strong>Enunciado:</strong> Perguntar a todos os $30$ alunos de uma turma sobre seu esporte favorito é uma pesquisa censitária ou amostral?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            <strong>Censitária</strong>: todos são consultados.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Censo ou Amostra</h4>
+        <p><strong>Enunciado:</strong> Para saber se a sopa está boa, provamos uma colher. Que tipo de pesquisa é?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            <strong>Amostral</strong>: uma pequena parte representa o todo.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Porcentagem</h4>
+        <p><strong>Enunciado:</strong> Em $40$ alunos, $16$ preferem futebol. Qual a porcentagem?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{16}{40}=0{,}4=\mathbf{40\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Organizando</h4>
+        <p><strong>Enunciado:</strong> Que instrumento organiza as respostas contando quantas vezes cada uma apareceu?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            A <strong>tabela de frequências</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Amostra Viesada</h4>
+        <p><strong>Enunciado:</strong> Para saber o esporte preferido da escola, perguntou-se só ao time de basquete. A amostra é boa?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            <strong>Não</strong>: é viesada. Representa só um grupo, não a escola toda.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Censo ou Amostra</h4>
+        <p><strong>Enunciado:</strong> Entrevistar $1000$ moradores de uma cidade de $100\,000$ é pesquisa censitária ou amostral?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            <strong>Amostral</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Censo ou Amostra</h4>
+        <p><strong>Enunciado:</strong> Medir a altura de cada um dos $35$ alunos de uma turma: censitária ou amostral?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            <strong>Censitária</strong>: todos são medidos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Porcentagem</h4>
+        <p><strong>Enunciado:</strong> Em $48$ alunos, $12$ vão a pé para a escola. Qual a porcentagem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $12\div48=0{,}25=\mathbf{25\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Porcentagem</h4>
+        <p><strong>Enunciado:</strong> De $40$ alunos, $12$ preferem vôlei. Qual a porcentagem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{12}{40}=\mathbf{30\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Tamanho da Amostra</h4>
+        <p><strong>Enunciado:</strong> Uma escola tem $500$ alunos. Se a amostra tem $100$, qual a porcentagem da população na amostra?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $100\div500=\mathbf{20\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Sorteio</h4>
+        <p><strong>Enunciado:</strong> Por que sortear a amostra ajuda a evitar o viés?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Porque dá a todos a <strong>mesma chance</strong> de serem escolhidos, sem favorecer nenhum grupo.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Pergunta Ruim</h4>
+        <p><strong>Enunciado:</strong> A pergunta "Você não acha que futebol é o melhor esporte?" é boa? Reescreva.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            <strong>Não</strong>, ela induz a resposta. Melhor: "Qual é o seu esporte preferido?"</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Gráfico</h4>
+        <p><strong>Enunciado:</strong> Que tipo de gráfico é adequado para comparar o número de alunos que preferem cada esporte?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            O <strong>gráfico de barras</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Planilha</h4>
+        <p><strong>Enunciado:</strong> Numa planilha, as frequências $16$, $12$, $8$ e $4$ estão numa coluna. Qual o total? Qual a porcentagem de $12$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Total $=40$; $\dfrac{12}{40}=\mathbf{30\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) O censo pesquisa toda a população. &nbsp; b) A amostra deve representar a população. &nbsp; c) Uma amostra só de amigos é sempre boa. &nbsp; d) Pesquisas amostrais podem ser mais rápidas e baratas.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Verdadeiro</strong>.<br>c) <strong>Falso</strong>.<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Censo</h4>
+        <p>Numa pesquisa censitária, são consultados</p>
+        <p>A) alguns elementos<br>B) metade dos elementos<br>C) todos os elementos<br>D) os elementos de um grupo</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Amostra</h4>
+        <p>Uma amostra de $50$ de uma população de $500$ representa</p>
+        <p>A) $5\%$<br>B) $10\%$<br>C) $20\%$<br>D) $50\%$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$50\div500=0{,}1$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Porcentagem</h4>
+        <p>Se $20$ de $80$ alunos escolheram uma opção, a porcentagem é</p>
+        <p>A) $20\%$<br>B) $25\%$<br>C) $40\%$<br>D) $60\%$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Gráfico</h4>
+        <p>Para comparar categorias, o gráfico mais adequado é o de</p>
+        <p>A) barras<br>B) pontos soltos<br>C) fotografia<br>D) mapa</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Boa Amostra</h4>
+        <p>Para evitar viés, a amostra deve ser escolhida</p>
+        <p>A) só entre amigos<br>B) por sorteio<br>C) só entre os mais velhos<br>D) por quem quer responder</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
