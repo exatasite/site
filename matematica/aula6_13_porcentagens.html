@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6º Ano: Aula 13 - Cálculo de Porcentagens</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>6º Ano | Aula 13: Cálculo de Porcentagens</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você aprende o que é <strong>porcentagem</strong>, relaciona fração, decimal e porcentagem e calcula $10\%$, $25\%$, $50\%$, $75\%$ e $100\%$ <strong>sem regra de três</strong>, em problemas de desconto e acréscimo.</p>
+        <p>(BNCC: EF06MA13.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. O que é Porcentagem</h4>
+        <p><strong>Porcentagem</strong> é uma razão com denominador $100$. O símbolo $\%$ lê-se "por cento". Assim, $25\% = \dfrac{25}{100} = \dfrac14$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Grade de 100 quadradinhos com 25 pintados, representando 25 por cento" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="100.0" y="14.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Porcentagem: partes de cada 100</text><rect x="30" y="24" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="45" y="24" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="60" y="24" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="75" y="24" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="90" y="24" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="105" y="24" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="24" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="24" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="24" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="24" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="39" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="45" y="39" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="60" y="39" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="75" y="39" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="90" y="39" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="105" y="39" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="39" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="39" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="39" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="39" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="54" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="45" y="54" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="60" y="54" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="75" y="54" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="90" y="54" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="105" y="54" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="54" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="54" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="54" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="54" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="69" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="45" y="69" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="60" y="69" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="75" y="69" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="90" y="69" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="105" y="69" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="69" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="69" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="69" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="69" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="84" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="45" y="84" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="60" y="84" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="75" y="84" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="90" y="84" width="15" height="15" fill="#F57C00" stroke="#fff" stroke-width="1"/><rect x="105" y="84" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="84" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="84" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="84" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="84" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="45" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="60" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="75" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="90" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="105" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="45" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="60" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="75" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="90" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="105" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="45" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="60" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="75" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="90" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="105" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="45" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="60" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="75" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="90" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="105" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="45" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="60" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="75" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="90" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="105" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="24" width="150" height="150" fill="none" stroke="#1E3A5F" stroke-width="2"/><text x="215.0" y="62.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="start">25 quadradinhos de 100</text><text x="215.0" y="88.0" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="start">25% = 25/100 = 1/4</text><text x="215.0" y="118.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">"por cento" = "por 100"</text></g>
+            </svg>
+            <figcaption>Figura 1 – $25\%$ de um inteiro.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Fração, Decimal e Porcentagem</h4>
+        <p>O mesmo número pode ser escrito de três jeitos. Memorize os principais:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela de equivalências entre fração, decimal e porcentagem" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Fração, decimal e porcentagem são o mesmo número</text><rect x="20.0" y="26.0" width="100.0" height="32.0" rx="6" fill="#1E6FD9" stroke="#1E6FD9" stroke-width="2"/><text x="70.0" y="47.2" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">1/2</text><text x="143.0" y="48.0" font-size="18" font-weight="bold" fill="#1E3A5F" text-anchor="middle">=</text><rect x="165.0" y="26.0" width="100.0" height="32.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="215.0" y="47.2" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="middle">0,5</text><text x="288.0" y="48.0" font-size="18" font-weight="bold" fill="#1E3A5F" text-anchor="middle">=</text><rect x="310.0" y="26.0" width="60.0" height="32.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="340.0" y="47.2" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="middle">50%</text><rect x="20.0" y="66.0" width="100.0" height="32.0" rx="6" fill="#F57C00" stroke="#F57C00" stroke-width="2"/><text x="70.0" y="87.2" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">1/4</text><text x="143.0" y="88.0" font-size="18" font-weight="bold" fill="#1E3A5F" text-anchor="middle">=</text><rect x="165.0" y="66.0" width="100.0" height="32.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="215.0" y="87.2" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="middle">0,25</text><text x="288.0" y="88.0" font-size="18" font-weight="bold" fill="#1E3A5F" text-anchor="middle">=</text><rect x="310.0" y="66.0" width="60.0" height="32.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="340.0" y="87.2" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="middle">25%</text><rect x="20.0" y="106.0" width="100.0" height="32.0" rx="6" fill="#2E7D32" stroke="#2E7D32" stroke-width="2"/><text x="70.0" y="127.2" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">3/4</text><text x="143.0" y="128.0" font-size="18" font-weight="bold" fill="#1E3A5F" text-anchor="middle">=</text><rect x="165.0" y="106.0" width="100.0" height="32.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="215.0" y="127.2" font-size="15" font-weight="bold" fill="#2E7D32" text-anchor="middle">0,75</text><text x="288.0" y="128.0" font-size="18" font-weight="bold" fill="#1E3A5F" text-anchor="middle">=</text><rect x="310.0" y="106.0" width="60.0" height="32.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="340.0" y="127.2" font-size="15" font-weight="bold" fill="#2E7D32" text-anchor="middle">75%</text><rect x="20.0" y="146.0" width="100.0" height="32.0" rx="6" fill="#C62828" stroke="#C62828" stroke-width="2"/><text x="70.0" y="167.2" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">1/10</text><text x="143.0" y="168.0" font-size="18" font-weight="bold" fill="#1E3A5F" text-anchor="middle">=</text><rect x="165.0" y="146.0" width="100.0" height="32.0" rx="6" fill="#fff" stroke="#C62828" stroke-width="2"/><text x="215.0" y="167.2" font-size="15" font-weight="bold" fill="#C62828" text-anchor="middle">0,1</text><text x="288.0" y="168.0" font-size="18" font-weight="bold" fill="#1E3A5F" text-anchor="middle">=</text><rect x="310.0" y="146.0" width="60.0" height="32.0" rx="6" fill="#fff" stroke="#C62828" stroke-width="2"/><text x="340.0" y="167.2" font-size="15" font-weight="bold" fill="#C62828" text-anchor="middle">10%</text></g>
+            </svg>
+            <figcaption>Figura 2 – Equivalências importantes.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Calculando Sem Regra de Três</h4>
+        <ul>
+          <li>$50\%$ é a <strong>metade</strong>: divida por $2$.</li>
+          <li>$25\%$ é a <strong>quarta parte</strong>: divida por $4$ (ou a metade da metade).</li>
+          <li>$10\%$ é a <strong>décima parte</strong>: divida por $10$.</li>
+          <li>$75\% = 50\% + 25\%$. E $100\%$ é o todo.</li>
+        </ul>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Barras mostrando 100, 75, 50, 25 e 10 por cento de 200" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Porcentagens de 200</text><text x="60.0" y="45.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="end">100%</text><rect x="70" y="26" width="270.0" height="24" rx="6" fill="#1E6FD9"/><text x="348.0" y="44.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="start">200</text><text x="60.0" y="79.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="end">75%</text><rect x="70" y="60" width="202.5" height="24" rx="6" fill="#2E7D32"/><text x="280.5" y="78.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="start">150</text><text x="60.0" y="113.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="end">50%</text><rect x="70" y="94" width="135.0" height="24" rx="6" fill="#F57C00"/><text x="213.0" y="112.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="start">100</text><text x="60.0" y="147.0" font-size="14" font-weight="bold" fill="#C62828" text-anchor="end">25%</text><rect x="70" y="128" width="67.5" height="24" rx="6" fill="#C62828"/><text x="145.5" y="146.0" font-size="14" font-weight="bold" fill="#C62828" text-anchor="start">50</text><text x="60.0" y="181.0" font-size="14" font-weight="bold" fill="#7C4DFF" text-anchor="end">10%</text><rect x="70" y="162" width="27.0" height="24" rx="6" fill="#7C4DFF"/><text x="105.0" y="180.0" font-size="14" font-weight="bold" fill="#7C4DFF" text-anchor="start">20</text></g>
+            </svg>
+            <figcaption>Figura 3 – Porcentagens de $200$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Desconto e Acréscimo</h4>
+        <p>Em <strong>educação financeira</strong>, calculamos o valor do desconto (ou do acréscimo) e depois subtraímos (ou somamos) do preço.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Barra mostrando preço 80 dividido em desconto de 20 e valor pago de 60" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Camisa de 80 reais com 25% de desconto</text><rect x="30" y="30" width="320" height="40" rx="8" fill="#fff" stroke="#1E3A5F" stroke-width="2.5"/><text x="190.0" y="56.0" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">preço: 80 reais</text><rect x="30" y="96" width="80" height="44" rx="8" fill="#F57C00"/><text x="70.0" y="124.0" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">−20</text><rect x="110" y="96" width="240" height="44" rx="8" fill="#2E7D32"/><text x="230.0" y="124.0" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">você paga 60</text><text x="70.0" y="162.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">25% de 80 = 20</text><text x="230.0" y="162.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">80 − 20 = 60</text></g>
+            </svg>
+            <figcaption>Figura 4 – Desconto de $25\%$ em $80$.</figcaption>
+        </figure>
+        <p>Num aumento de $10\%$ sobre $200$: $10\%$ de $200 = 20$, e o novo valor é $200+20=220$.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🏷️ Liquidações</h4>
+            <p>Lojas anunciam 10%, 25% ou 50% de desconto. Saber calcular evita enganos.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🐷 Poupança</h4>
+            <p>Guardar 25% da mesada é guardar a quarta parte dela.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>📊 Notícias</h4>
+            <p>Pesquisas e resultados são divulgados em porcentagem, como "50% dos alunos".</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: 25% de um Valor</h4>
+        <p><strong>Enunciado:</strong> Calcule $25\%$ de $80$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $25\%$ é a quarta parte: $80 \div 4=\mathbf{20}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: 10% de um Valor</h4>
+        <p><strong>Enunciado:</strong> Calcule $10\%$ de $350$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $10\%$ é a décima parte: $350 \div 10=\mathbf{35}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: 75% de um Valor</h4>
+        <p><strong>Enunciado:</strong> Calcule $75\%$ de $120$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $50\%$ de $120=60$ e $25\%$ de $120=30$.<br>$75\%=60+30=\mathbf{90}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Desconto</h4>
+        <p><strong>Enunciado:</strong> Uma camisa custa $\text{R\$}\,80$ e tem $25\%$ de desconto. Quanto se paga?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Desconto: $25\%$ de $80=20$.<br>Preço final: $80-20=\mathbf{60}$, ou seja, <strong>R\$ 60</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Aumento</h4>
+        <p><strong>Enunciado:</strong> Uma mesada de $\text{R\$}\,200$ aumentou $10\%$. Qual o novo valor?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Aumento: $10\%$ de $200=20$.<br>Novo valor: $200+20=\mathbf{220}$, ou seja, <strong>R\$ 220</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Equivalências</h4>
+        <p><strong>Enunciado:</strong> Escreva $50\%$, $25\%$ e $75\%$ como fração e como número decimal.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $50\%=\dfrac12=0{,}5$.<br>$25\%=\dfrac14=0{,}25$.<br>$75\%=\dfrac34=0{,}75$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: 10%</h4>
+        <p><strong>Enunciado:</strong> Calcule $10\%$ de $450$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $450 \div 10=\mathbf{45}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: 50%</h4>
+        <p><strong>Enunciado:</strong> Calcule $50\%$ de $86$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $86 \div 2=\mathbf{43}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: 25%</h4>
+        <p><strong>Enunciado:</strong> Calcule $25\%$ de $360$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $360 \div 2=180$ e $180 \div 2=\mathbf{90}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: 75%</h4>
+        <p><strong>Enunciado:</strong> Calcule $75\%$ de $200$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $50\%=100$ e $25\%=50$. Logo, $75\%=\mathbf{150}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Faltas</h4>
+        <p><strong>Enunciado:</strong> Numa turma de $40$ alunos, $25\%$ faltaram. Quantos alunos faltaram e quantos estavam presentes?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $25\%$ de $40=10$ faltaram.<br>Presentes: $40-10=\mathbf{30}$ alunos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Tênis</h4>
+        <p><strong>Enunciado:</strong> Um tênis de $\text{R\$}\,240$ está com $10\%$ de desconto. Quanto custa agora?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Desconto: $240 \div 10=24$.<br>Preço: $240-24=\mathbf{216}$, ou seja, <strong>R\$ 216</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Compra Parcelada</h4>
+        <p><strong>Enunciado:</strong> Uma geladeira de $\text{R\$}\,500$ no parcelamento tem acréscimo de $10\%$. Qual o total pago?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Acréscimo: $10\%$ de $500=50$.<br>Total: $500+50=\mathbf{550}$, ou seja, <strong>R\$ 550</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Mesada</h4>
+        <p><strong>Enunciado:</strong> Bia recebe $\text{R\$}\,120$ de mesada e guarda $25\%$. Quanto guarda e quanto sobra?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Guarda: $120 \div 4=30$.<br>Sobram: $120-30=\mathbf{90}$, ou seja, <strong>R\$ 90</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) $10\%$ de $70$ é $7$ &nbsp; b) $50\%$ de $90$ é $40$ &nbsp; c) $100\%$ de $35$ é $35$ &nbsp; d) $75\%$ de $40$ é $20$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Falso</strong>: $50\%$ de $90=45$.<br>c) <strong>Verdadeiro</strong>.<br>d) <strong>Falso</strong>: $75\%$ de $40=30$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) 25%</h4>
+        <p>$25\%$ de $120$ é igual a</p>
+        <p>A) $25$<br>B) $30$<br>C) $40$<br>D) $90$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$120 \div 4=30$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) 10%</h4>
+        <p>$10\%$ de $520$ é igual a</p>
+        <p>A) $5{,}2$<br>B) $52$<br>C) $260$<br>D) $510$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$520 \div 10=52$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) 75%</h4>
+        <p>$75\%$ de $80$ é igual a</p>
+        <p>A) $20$<br>B) $40$<br>C) $60$<br>D) $75$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$50\%=40$, $25\%=20$ e $40+20=60$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Desconto</h4>
+        <p>Um produto de $\text{R\$}\,200$ tem $50\%$ de desconto. O preço final é</p>
+        <p>A) R\$ 50<br>B) R\$ 100<br>C) R\$ 150<br>D) R\$ 250</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$50\%$ de $200=100$ e $200-100=100$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Aumento</h4>
+        <p>Um valor de $300$ aumentou $10\%$. O novo valor é</p>
+        <p>A) $310$<br>B) $330$<br>C) $303$<br>D) $390$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$10\%$ de $300=30$ e $300+30=330$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
