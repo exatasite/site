@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8º Ano: Aula 5 - Dízimas Periódicas e Fração Geratriz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>8º Ano | Aula 5: Dízimas Periódicas e Fração Geratriz</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Algumas divisões geram decimais que <strong>se repetem sem fim</strong>, as <strong>dízimas periódicas</strong>. Toda dízima periódica tem uma <strong>fração geratriz</strong>, ou seja, é um número racional. Você aprende a encontrá-la pelo método da equação e pelas regras práticas.</p>
+        <p>(BNCC: EF08MA05.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Decimais Exatos e Dízimas Periódicas</h4>
+        <p>Ao dividir um número por outro, o quociente decimal pode:</p>
+        <ul>
+            <li><strong>terminar</strong> (decimal exato): $\dfrac{1}{4}=0{,}25$ e $\dfrac{7}{8}=0{,}875$;</li>
+            <li><strong>repetir-se sem fim</strong> (dízima periódica): $\dfrac{1}{3}=0{,}333\ldots$ e $\dfrac{5}{11}=0{,}4545\ldots$</li>
+        </ul>
+        <p>O grupo de algarismos que se repete é o <strong>período</strong>. Se a repetição começa logo depois da vírgula, a dízima é <strong>simples</strong> ($0{,}1212\ldots$, período $12$). Se há algarismos antes do período (a <strong>parte não periódica</strong>), é <strong>composta</strong> ($0{,}1666\ldots$, parte não periódica $1$, período $6$).</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Fração Geratriz</h4>
+        <p>É a fração que dá origem à dízima: $0{,}333\ldots=\dfrac{1}{3}$. Toda dízima periódica pode ser escrita como fração, então é um <strong>número racional</strong>.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Método da Equação</h4>
+        <p>Chame a dízima de $x$ e multiplique por uma potência de $10$ para <strong>alinhar os períodos</strong>. Depois subtraia, e a parte que se repete desaparece. Para $x=0{,}7777\ldots$:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 360 166" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Método da equação para encontrar a fração geratriz de 0,7777 reticências: x igual a 0,7777; 10x igual a 7,7777; subtraindo, 9x igual a 7, logo x igual a 7 nonos" style="width:100%; max-width:400px; display:block; margin:0 auto;">
+<g font-family="Courier New, monospace" font-size="17" font-weight="bold">
+ <rect x="10" y="8" width="340" height="150" rx="14" fill="#F1F7FF" stroke="#1E6FD9" stroke-width="2"/>
+ <g fill="#1E3A5F" text-anchor="end"><text x="140" y="38">x =</text><text x="140" y="66">10x =</text><text x="140" y="108">9x =</text><text x="140" y="140">x =</text></g>
+ <g text-anchor="start">
+  <text x="150" y="38" fill="#1E3A5F">0,<tspan fill="#F57C00">7777…</tspan></text>
+  <text x="150" y="66" fill="#1E3A5F">7,<tspan fill="#F57C00">7777…</tspan></text>
+  <text x="150" y="108" fill="#1E3A5F">7</text>
+  <text x="150" y="140" fill="#F57C00">7/9</text>
+ </g>
+ <line x1="40" y1="78" x2="300" y2="78" stroke="#37474F" stroke-width="2"/>
+ <text x="200" y="112" font-size="12" fill="#37474F" font-family="Arial, sans-serif">← 10x − x = 7</text>
+</g>
+            </svg>
+            <figcaption>Figura 1 – Multiplicando por $10$ e subtraindo, os decimais infinitos se cancelam: $10x-x=7$, ou seja, $9x=7$ e $x=\dfrac{7}{9}$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Regra Prática para Dízima Simples</h4>
+        <p>O numerador é o <strong>período</strong> e o denominador tem <strong>tantos noves quantos algarismos tem o período</strong>:</p>
+        <p>$$0{,}\overline{5}=\dfrac{5}{9}, \qquad 0{,}\overline{18}=\dfrac{18}{99}=\dfrac{2}{11}$$</p>
+        <p>Com parte inteira, soma-se: $2{,}666\ldots=2+\dfrac{6}{9}=2+\dfrac{2}{3}=\dfrac{8}{3}$.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Dízima Composta</h4>
+        <p>O numerador é (<strong>parte não periódica seguida do período</strong>) menos (<strong>parte não periódica</strong>). O denominador tem tantos <strong>noves</strong> quantos algarismos do período, seguidos de tantos <strong>zeros</strong> quantos algarismos da parte não periódica.</p>
+        <p>Exemplo: $0{,}1666\ldots=\dfrac{16-1}{90}=\dfrac{15}{90}=\dfrac{1}{6}$.</p>
+        <p><strong>Curiosidade:</strong> $0{,}999\ldots=\dfrac{9}{9}=1$. Os dois números são iguais.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🧮 Calculadora</h4>
+            <p>Ao digitar $1 \div 3$, a calculadora mostra $0{,}3333333$ e para, mas o número verdadeiro continua sem fim.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🍕 Divisão Igual</h4>
+            <p>Dividir $10$ reais entre $3$ pessoas dá $3{,}333\ldots$ para cada uma, que é uma dízima periódica.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🔢 Números Racionais</h4>
+            <p>Frações e dízimas periódicas representam os mesmos números, os racionais.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Classificando Decimais</h4>
+        <p><strong>Enunciado:</strong> Classifique como decimal exato ou dízima periódica (simples ou composta): a) $0{,}25$ &nbsp; b) $0{,}333\ldots$ &nbsp; c) $0{,}1212\ldots$ &nbsp; d) $0{,}5$ &nbsp; e) $0{,}1666\ldots$</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Decimal exato</strong>.<br>b) Dízima <strong>simples</strong>, período $3$.<br>c) Dízima <strong>simples</strong>, período $12$.<br>d) <strong>Decimal exato</strong>.<br>e) Dízima <strong>composta</strong>: parte não periódica $1$, período $6$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Geratriz de Dízima Simples</h4>
+        <p><strong>Enunciado:</strong> Encontre a fração geratriz: a) $0{,}555\ldots$ &nbsp; b) $0{,}1818\ldots$ &nbsp; c) $0{,}333\ldots$</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{\dfrac{5}{9}}$.<br>b) $\dfrac{18}{99}=\mathbf{\dfrac{2}{11}}$.<br>c) $\dfrac{3}{9}=\mathbf{\dfrac{1}{3}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Com Parte Inteira</h4>
+        <p><strong>Enunciado:</strong> Escreva como fração: a) $2{,}666\ldots$ &nbsp; b) $1{,}2727\ldots$</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $2+\dfrac{6}{9}=2+\dfrac{2}{3}=\dfrac{6+2}{3}=\mathbf{\dfrac{8}{3}}$.<br>b) $1+\dfrac{27}{99}=1+\dfrac{3}{11}=\dfrac{11+3}{11}=\mathbf{\dfrac{14}{11}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Dízima Composta</h4>
+        <p><strong>Enunciado:</strong> Encontre a fração geratriz: a) $0{,}1666\ldots$ &nbsp; b) $0{,}4333\ldots$</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $\dfrac{16-1}{90}=\dfrac{15}{90}=\mathbf{\dfrac{1}{6}}$.<br>b) $\dfrac{43-4}{90}=\dfrac{39}{90}=\mathbf{\dfrac{13}{30}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Método da Equação</h4>
+        <p><strong>Enunciado:</strong> Use o método da equação para encontrar a geratriz de $0{,}4545\ldots$</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. $x=0{,}4545\ldots$<br>2. O período tem $2$ algarismos: multiplica-se por $100$: $100x=45{,}4545\ldots$<br>3. Subtraindo: $100x-x=45$, ou seja, $99x=45$.<br>4. $x=\dfrac{45}{99}=\mathbf{\dfrac{5}{11}}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Classificando</h4>
+        <p><strong>Enunciado:</strong> Classifique e indique o período das dízimas: a) $0{,}75$ &nbsp; b) $0{,}666\ldots$ &nbsp; c) $0{,}0909\ldots$ &nbsp; d) $1{,}25$ &nbsp; e) $0{,}41666\ldots$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) Decimal exato.<br>b) Dízima simples, período $6$.<br>c) Dízima simples, período $09$.<br>d) Decimal exato.<br>e) Dízima composta, parte não periódica $41$, período $6$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Dízimas Simples</h4>
+        <p><strong>Enunciado:</strong> Encontre a geratriz: a) $0{,}444\ldots$ &nbsp; b) $0{,}2727\ldots$ &nbsp; c) $0{,}0505\ldots$ &nbsp; d) $0{,}666\ldots$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{\dfrac{4}{9}}$.<br>b) $\dfrac{27}{99}=\mathbf{\dfrac{3}{11}}$.<br>c) $\mathbf{\dfrac{5}{99}}$.<br>d) $\dfrac{6}{9}=\mathbf{\dfrac{2}{3}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Com Parte Inteira</h4>
+        <p><strong>Enunciado:</strong> Escreva como fração: a) $3{,}111\ldots$ &nbsp; b) $5{,}5656\ldots$ &nbsp; c) $0{,}999\ldots$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $3+\dfrac{1}{9}=\mathbf{\dfrac{28}{9}}$.<br>b) $5+\dfrac{56}{99}=\dfrac{495+56}{99}=\mathbf{\dfrac{551}{99}}$.<br>c) $\dfrac{9}{9}=\mathbf{1}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Dízimas Compostas</h4>
+        <p><strong>Enunciado:</strong> Encontre a geratriz: a) $0{,}8333\ldots$ &nbsp; b) $0{,}2555\ldots$ &nbsp; c) $0{,}3666\ldots$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\dfrac{83-8}{90}=\dfrac{75}{90}=\mathbf{\dfrac{5}{6}}$.<br>b) $\dfrac{25-2}{90}=\mathbf{\dfrac{23}{90}}$.<br>c) $\dfrac{36-3}{90}=\dfrac{33}{90}=\mathbf{\dfrac{11}{30}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Da Fração para o Decimal</h4>
+        <p><strong>Enunciado:</strong> Escreva em forma decimal: a) $\dfrac{1}{3}$ &nbsp; b) $\dfrac{5}{6}$ &nbsp; c) $\dfrac{2}{11}$ &nbsp; d) $\dfrac{7}{8}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $0{,}333\ldots$ (período $3$).<br>b) $0{,}8333\ldots$ (composta).<br>c) $0{,}1818\ldots$ (período $18$).<br>d) $0{,}875$ (decimal exato).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Pelo Método da Equação</h4>
+        <p><strong>Enunciado:</strong> Use o método da equação para encontrar a geratriz de $0{,}3636\ldots$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $x=0{,}3636\ldots$ e $100x=36{,}3636\ldots$<br>$100x-x=36 \Rightarrow 99x=36 \Rightarrow x=\dfrac{36}{99}=\mathbf{\dfrac{4}{11}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Somando Dízimas</h4>
+        <p><strong>Enunciado:</strong> Calcule, usando frações: a) $0{,}333\ldots+0{,}666\ldots$ &nbsp; b) $0{,}111\ldots+0{,}222\ldots$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\dfrac{1}{3}+\dfrac{2}{3}=\mathbf{1}$.<br>b) $\dfrac{1}{9}+\dfrac{2}{9}=\dfrac{3}{9}=\mathbf{\dfrac{1}{3}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Comparando</h4>
+        <p><strong>Enunciado:</strong> Qual é maior: $0{,}777\ldots$ ou $0{,}78$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $0{,}777\ldots=\dfrac{7}{9} \approx 0{,}7778$, e $0{,}78>0{,}7778$.<br>Logo, <strong>$0{,}78$</strong> é maior.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Dividindo Dinheiro</h4>
+        <p><strong>Enunciado:</strong> Dividindo R\$ $10{,}00$ igualmente entre $3$ pessoas, qual a quantia de cada uma como fração e como decimal? Na prática, quanto cada uma recebe e quanto sobra?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Cada uma: $\dfrac{10}{3}=3+\dfrac{1}{3}=3{,}333\ldots$<br>Na prática: R\$ $3{,}33$ para cada uma, somando R\$ $9{,}99$. Sobra <strong>R\$ $0{,}01$</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Zero Antes do Período</h4>
+        <p><strong>Enunciado:</strong> Encontre a fração geratriz de $0{,}0111\ldots$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Parte não periódica: $0$ (um algarismo). Período: $1$.<br>$\dfrac{01-0}{90}=\mathbf{\dfrac{1}{90}}$.<br>Conferindo: $1 \div 90=0{,}0111\ldots$ ✓</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Dízima Simples</h4>
+        <p>A fração geratriz de $0{,}333\ldots$ é</p>
+        <p>A) $\dfrac{1}{3}$<br>B) $\dfrac{3}{10}$<br>C) $\dfrac{33}{100}$<br>D) $\dfrac{1}{33}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$\dfrac{3}{9}=\dfrac{1}{3}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Período de Dois Algarismos</h4>
+        <p>A fração geratriz de $0{,}2727\ldots$ é</p>
+        <p>A) $\dfrac{27}{100}$<br>B) $\dfrac{3}{11}$<br>C) $\dfrac{27}{10}$<br>D) $\dfrac{2}{7}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\dfrac{27}{99}=\dfrac{3}{11}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Com Parte Inteira</h4>
+        <p>O número $1{,}666\ldots$ é igual a</p>
+        <p>A) $\dfrac{16}{10}$<br>B) $\dfrac{5}{3}$<br>C) $\dfrac{17}{10}$<br>D) $\dfrac{3}{2}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$1+\dfrac{6}{9}=1+\dfrac{2}{3}=\dfrac{5}{3}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Dízima Composta</h4>
+        <p>A fração geratriz de $0{,}1666\ldots$ é</p>
+        <p>A) $\dfrac{1}{6}$<br>B) $\dfrac{1}{60}$<br>C) $\dfrac{16}{100}$<br>D) $\dfrac{1}{66}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$\dfrac{16-1}{90}=\dfrac{15}{90}=\dfrac{1}{6}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Qual Não É Periódica</h4>
+        <p>Qual das frações abaixo <strong>não</strong> gera uma dízima periódica?</p>
+        <p>A) $\dfrac{1}{3}$<br>B) $\dfrac{2}{7}$<br>C) $\dfrac{3}{8}$<br>D) $\dfrac{5}{6}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$\dfrac{3}{8}=0{,}375$ é decimal exato. As outras dão $0{,}333\ldots$, $0{,}285714285714\ldots$ e $0{,}8333\ldots$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
