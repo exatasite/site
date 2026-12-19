@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 32 - Áreas por Decomposição</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 32: Áreas por Decomposição</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você calcula a <strong>área de figuras planas decompondo-as</strong> em figuras de áreas conhecidas, <strong>somando</strong> as partes ou <strong>subtraindo</strong> o que sobra.</p>
+        <p>(BNCC: EF07MA32.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. A Ideia: Decompor</h4>
+        <p>Muitas figuras não têm fórmula pronta. Mas podemos <strong>decompor</strong> a figura em partes conhecidas (retângulos, triângulos, trapézios), calcular cada área e <strong>somar</strong>. Outra opção: completar a figura até um retângulo e <strong>subtrair</strong> o que sobrou.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Somar ou Subtrair</h4>
+        <p>A figura em L pode ser cortada em dois retângulos ($12+24=36$), ou vista como um retângulo grande menos um recorte ($48-12=36$). Os dois caminhos dão o <strong>mesmo resultado</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 186" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figura em L calculada somando dois retângulos e subtraindo um recorte do retângulo grande" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Figura em L: duas maneiras</text><rect x="8" y="26" width="176" height="152" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><rect x="196" y="26" width="176" height="152" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><polygon points="40.0,48.0 96.0,48.0 96.0,90.0 40.0,90.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5" stroke-linejoin="round"/><polygon points="40.0,90.0 152.0,90.0 152.0,132.0 40.0,132.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><text x="68.0" y="73.0" font-size="10.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">4×3 = 12</text><text x="96.0" y="115.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">8×3 = 24</text><text x="98.0" y="36.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">somar partes</text><text x="98.0" y="156.0" font-size="12.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">12 + 24 = 36</text><polygon points="224.0,48.0 336.0,48.0 336.0,132.0 224.0,132.0" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2.5" stroke-linejoin="round"/><polygon points="280.0,48.0 336.0,48.0 336.0,90.0 280.0,90.0" fill="#fff" stroke="#C62828" stroke-width="2.5" stroke-dasharray="5 3" stroke-linejoin="round"/><text x="308.0" y="73.0" font-size="10.5" font-weight="bold" fill="#C62828" text-anchor="middle">tirar 12</text><text x="266.0" y="115.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">8×6 = 48</text><text x="286.0" y="36.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">retângulo − recorte</text><text x="286.0" y="156.0" font-size="12.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">48 − 12 = 36</text></g>
+            </svg>
+            <figcaption>Figura 1 – Soma e subtração.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Somando Partes: a Casa</h4>
+        <p>A casinha tem um retângulo e um triângulo (o telhado). A área total é a soma: $24+6=30$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Casa formada por um retângulo de 6 por 4 e um triângulo de base 6 e altura 2" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Casa: retângulo + triângulo</text><polygon points="30.0,70.0 162.0,70.0 162.0,158.0 30.0,158.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="3" stroke-linejoin="round"/><polygon points="30.0,70.0 162.0,70.0 96.0,26.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="3" stroke-linejoin="round"/><line x1="96.0" y1="26.0" x2="96.0" y2="70.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 3"/><line x1="90.0" y1="70.0" x2="90.0" y2="64.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><line x1="90.0" y1="64.0" x2="96.0" y2="64.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><text x="96.0" y="174.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="middle">6</text><text x="20.0" y="118.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="middle">4</text><text x="106.0" y="48.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="start">2</text><text x="96.0" y="119.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">6 × 4 = 24</text><text x="236.0" y="70.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="start">retângulo: 6 · 4 = 24</text><text x="236.0" y="94.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="start">triângulo: 6 · 2 ÷ 2 = 6</text><text x="236.0" y="126.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="start">total: 24 + 6 = 30</text></g>
+            </svg>
+            <figcaption>Figura 2 – Retângulo mais triângulo.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Subtraindo: o Lago</h4>
+        <p>Num terreno de $10\times7$ há um lago de $4\times3$. A área da grama é a do terreno <strong>menos</strong> a do lago: $70-12=58$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Terreno retangular de 10 por 7 com um lago de 4 por 3, área de grama 58" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Terreno com lago: tirar o lago</text><rect x="24" y="40" width="160" height="112" fill="#C8E6C9" stroke="#2E7D32" stroke-width="3"/><rect x="72" y="72" width="64" height="48" fill="#B3E5FC" stroke="#1E6FD9" stroke-width="2.5"/><text x="104.0" y="101.0" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">lago 4 × 3</text><text x="48.0" y="58.4" font-size="10.5" font-weight="normal" fill="#2E7D32" text-anchor="middle">grama</text><text x="104.0" y="168.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="middle">10</text><text x="14.0" y="100.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="middle">7</text><text x="222.0" y="70.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="start">terreno: 10 · 7 = 70</text><text x="222.0" y="94.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="start">lago: 4 · 3 = 12</text><text x="222.0" y="126.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="start">grama: 70 − 12 = 58</text></g>
+            </svg>
+            <figcaption>Figura 3 – Terreno menos lago.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Dividindo em Triângulos</h4>
+        <p>Qualquer quadrilátero pode ser dividido por uma <strong>diagonal</strong> em dois triângulos. Para cada triângulo, usamos a base e a <strong>altura perpendicular</strong>: $20+9=29$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 184" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quadrilátero dividido por uma diagonal em dois triângulos com bases e alturas indicadas" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Quadrilátero: dividir por uma diagonal</text><polygon points="30.0,150.0 206.0,150.0 162.0,40.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="3" stroke-linejoin="round"/><polygon points="30.0,150.0 162.0,40.0 30.0,84.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="3" stroke-linejoin="round"/><line x1="162.0" y1="40.0" x2="162.0" y2="150.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 3"/><line x1="156.0" y1="150.0" x2="156.0" y2="144.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><line x1="156.0" y1="144.0" x2="162.0" y2="144.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><line x1="30.0" y1="84.0" x2="30.0" y2="40.0" stroke="#1E3A5F" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 3"/><line x1="162.0" y1="40.0" x2="30.0" y2="40.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 3"/><line x1="30.0" y1="40.0" x2="36.0" y2="40.0" stroke="#1E3A5F" stroke-width="0" stroke-linecap="round"/><line x1="36.0" y1="40.0" x2="36.0" y2="46.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><line x1="36.0" y1="46.0" x2="30.0" y2="46.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><text x="22.0" y="164.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A</text><text x="214.0" y="164.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">B</text><text x="170.0" y="36.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="start">C</text><text x="20.0" y="88.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">D</text><text x="118.0" y="168.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="middle">8</text><text x="170.0" y="100.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="start">5</text><text x="95.0" y="34.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="middle">6</text><text x="14.0" y="117.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="middle">3</text><text x="236.0" y="70.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="start">ABC: 8 · 5 ÷ 2 = 20</text><text x="236.0" y="94.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="start">ACD: 3 · 6 ÷ 2 = 9</text><text x="236.0" y="126.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="start">total: 20 + 9 = 29</text></g>
+            </svg>
+            <figcaption>Figura 4 – Dois triângulos.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🏠 Plantas</h4>
+            <p>Arquitetos somam áreas de cômodos de formas variadas.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🌳 Jardins</h4>
+            <p>Área de grama é o terreno menos canteiros.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🎨 Pintura</h4>
+            <p>Parede menos porta e janela dá a área a pintar.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Figura em L</h4>
+        <p><strong>Enunciado:</strong> Um retângulo de $8\times6$ tem um recorte de $4\times3$. Qual a área da figura?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $8\cdot6-4\cdot3=48-12=\mathbf{36}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Casa</h4>
+        <p><strong>Enunciado:</strong> Casa com retângulo $6\times4$ e telhado triangular de base $6$ e altura $2$. Qual a área?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $24+\dfrac{6\cdot2}{2}=24+6=\mathbf{30}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Jardim</h4>
+        <p><strong>Enunciado:</strong> Um terreno de $10\times7$ tem um lago de $4\times3$. Qual a área da grama?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $70-12=\mathbf{58}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Dois Retângulos</h4>
+        <p><strong>Enunciado:</strong> Uma figura é formada por um retângulo $5\times2$ e outro $3\times4$. Qual a área?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $10+12=\mathbf{22}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Quadrilátero</h4>
+        <p><strong>Enunciado:</strong> Um quadrilátero é dividido em dois triângulos de áreas $20$ e $9$. Qual a área total?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $20+9=\mathbf{29}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Figura em L</h4>
+        <p><strong>Enunciado:</strong> Um retângulo de $10\times8$ tem um recorte de $5\times4$. Qual a área da figura?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $80-20=\mathbf{60}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Casa</h4>
+        <p><strong>Enunciado:</strong> Casa com retângulo $8\times5$ e telhado triangular de base $8$ e altura $3$. Qual a área?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $40+12=\mathbf{52}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Sala e Tapete</h4>
+        <p><strong>Enunciado:</strong> Uma sala de $9\times6$ tem um tapete de $4\times3$. Qual a área do piso livre?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $54-12=\mathbf{42}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Figura em T</h4>
+        <p><strong>Enunciado:</strong> Uma figura em T tem um retângulo $9\times2$ e outro $3\times4$. Qual a área?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $18+12=\mathbf{30}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Moldura</h4>
+        <p><strong>Enunciado:</strong> Um quadrado de lado $10$ tem, no centro, um quadrado de lado $6$ vazado. Qual a área da moldura?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $100-36=\mathbf{64}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Trapézio Retângulo</h4>
+        <p><strong>Enunciado:</strong> Um trapézio tem bases $10$ e $6$ e altura $4$. Decomponha em um retângulo e um triângulo e confira com a fórmula.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Retângulo $6\cdot4=24$; triângulo de base $4$ e altura $4$: $8$. Total $32$. Fórmula: $\dfrac{(10+6)\cdot4}{2}=\mathbf{32}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Parede</h4>
+        <p><strong>Enunciado:</strong> Uma parede de $6$ m por $3$ m tem uma porta de $1$ m por $2$ m e uma janela de $2$ m por $1$ m. Qual a área a pintar?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $18-2-2=\mathbf{14}\ \text{m}^2$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Tinta</h4>
+        <p><strong>Enunciado:</strong> Cada litro de tinta cobre $7$ m$^2$. Quantos litros para pintar a parede do problema anterior?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $14\div7=\mathbf{2}$ litros.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Figura em U</h4>
+        <p><strong>Enunciado:</strong> De um retângulo $9\times6$ retiramos um retângulo $5\times4$ na borda. Qual a área que sobra?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $54-20=\mathbf{34}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) Podemos dividir uma figura irregular em figuras conhecidas. &nbsp; b) Subtrair a parte que falta de um retângulo maior é um caminho possível. &nbsp; c) A área é sempre o produto das medidas externas. &nbsp; d) Uma figura pode ser decomposta de mais de um jeito.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Verdadeiro</strong>.<br>c) <strong>Falso</strong>.<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Figura em L</h4>
+        <p>Um retângulo $6\times5$ tem um recorte $2\times2$. A área da figura é</p>
+        <p>A) $24$<br>B) $26$<br>C) $30$<br>D) $34$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$30-4=26$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Casa</h4>
+        <p>Um retângulo $4\times3$ com um triângulo de base $4$ e altura $2$ no topo tem área</p>
+        <p>A) $14$<br>B) $16$<br>C) $18$<br>D) $20$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$12+4=16$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Moldura</h4>
+        <p>Um quadrado de lado $8$ com um quadrado de lado $6$ vazado no centro tem área</p>
+        <p>A) $12$<br>B) $20$<br>C) $28$<br>D) $64$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$64-36=28$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Dois Retângulos</h4>
+        <p>Dois retângulos, $6\times2$ e $2\times4$, formam uma figura de área</p>
+        <p>A) $12$<br>B) $16$<br>C) $20$<br>D) $24$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$12+8=20$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Piso Livre</h4>
+        <p>Uma sala de $5\times4$ tem um tapete de $3\times2$. A área livre é</p>
+        <p>A) $6$<br>B) $14$<br>C) $17$<br>D) $20$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$20-6=14$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
