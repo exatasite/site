@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6º Ano: Aula 6 - Múltiplos, Divisores, MMC e MDC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>6º Ano | Aula 6: Múltiplos, Divisores, MMC e MDC</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você resolve <strong>problemas com múltiplos e divisores</strong>, calcula o <strong>MMC</strong> e o <strong>MDC</strong> (por listas e por fatoração) e reconhece quando usar cada um em situações do dia a dia.</p>
+        <p>(BNCC: EF06MA06.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Múltiplos Comuns e MMC</h4>
+        <p>Os <strong>múltiplos comuns</strong> de dois números são os que aparecem nas duas listas de múltiplos. O <strong>menor múltiplo comum</strong> positivo é o <strong>MMC</strong>.</p>
+        <p>Múltiplos de $4$: $0,4,8,12,16,20,24,\ldots$ Múltiplos de $6$: $0,6,12,18,24,\ldots$ Comuns: $12,24,36,\ldots$ Logo, $\text{MMC}(4,6)=12$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 400 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reta numérica com os múltiplos de 4 e de 6 e os múltiplos comuns 12, 24 e 36" style="width:100%; max-width:480px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Múltiplos de 4 e de 6 na reta (0 a 36)</text><line x1="22.0" y1="52.0" x2="382.0" y2="52.0" stroke="#B0BEC5" stroke-width="2" stroke-linecap="round"/><line x1="22.0" y1="102.0" x2="382.0" y2="102.0" stroke="#B0BEC5" stroke-width="2" stroke-linecap="round"/><text x="10.0" y="56.0" font-size="1" font-weight="bold" fill="#1E3A5F" text-anchor="middle"></text><circle cx="22" cy="52" r="8" fill="#1E6FD9" stroke="#fff" stroke-width="1.5"/><text x="22.0" y="34.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">0</text><circle cx="62" cy="52" r="8" fill="#1E6FD9" stroke="#fff" stroke-width="1.5"/><text x="62.0" y="34.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">4</text><circle cx="102" cy="52" r="8" fill="#1E6FD9" stroke="#fff" stroke-width="1.5"/><text x="102.0" y="34.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">8</text><circle cx="142" cy="52" r="10" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/><text x="142.0" y="34.0" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="middle">12</text><circle cx="182" cy="52" r="8" fill="#1E6FD9" stroke="#fff" stroke-width="1.5"/><text x="182.0" y="34.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">16</text><circle cx="222" cy="52" r="8" fill="#1E6FD9" stroke="#fff" stroke-width="1.5"/><text x="222.0" y="34.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">20</text><circle cx="262" cy="52" r="10" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/><text x="262.0" y="34.0" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="middle">24</text><circle cx="302" cy="52" r="8" fill="#1E6FD9" stroke="#fff" stroke-width="1.5"/><text x="302.0" y="34.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">28</text><circle cx="342" cy="52" r="8" fill="#1E6FD9" stroke="#fff" stroke-width="1.5"/><text x="342.0" y="34.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">32</text><circle cx="382" cy="52" r="10" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/><text x="382.0" y="34.0" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="middle">36</text><circle cx="22" cy="102" r="8" fill="#F57C00" stroke="#fff" stroke-width="1.5"/><text x="22.0" y="128.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">0</text><circle cx="82" cy="102" r="8" fill="#F57C00" stroke="#fff" stroke-width="1.5"/><text x="82.0" y="128.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">6</text><circle cx="142" cy="102" r="10" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/><text x="142.0" y="128.0" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="middle">12</text><circle cx="202" cy="102" r="8" fill="#F57C00" stroke="#fff" stroke-width="1.5"/><text x="202.0" y="128.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">18</text><circle cx="262" cy="102" r="10" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/><text x="262.0" y="128.0" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="middle">24</text><circle cx="322" cy="102" r="8" fill="#F57C00" stroke="#fff" stroke-width="1.5"/><text x="322.0" y="128.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">30</text><circle cx="382" cy="102" r="10" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/><text x="382.0" y="128.0" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="middle">36</text><line x1="142.0" y1="62.0" x2="142.0" y2="92.0" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="262.0" y1="62.0" x2="262.0" y2="92.0" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="382.0" y1="62.0" x2="382.0" y2="92.0" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 4"/><text x="190.0" y="152.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">múltiplos comuns: 12, 24, 36, ...   o menor (≠ 0) é o MMC = 12</text><text x="190.0" y="168.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">azul: múltiplos de 4   |   laranja: múltiplos de 6</text></g>
+            </svg>
+            <figcaption>Figura 1 – Os múltiplos comuns de $4$ e $6$ coincidem em $12$, $24$ e $36$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Divisores Comuns e MDC</h4>
+        <p>Os <strong>divisores comuns</strong> são os que dividem os dois números. O <strong>maior divisor comum</strong> é o <strong>MDC</strong>.</p>
+        <p>Divisores de $12$: $1,2,3,4,6,12$. Divisores de $18$: $1,2,3,6,9,18$. Comuns: $1,2,3,6$. Logo, $\text{MDC}(12,18)=6$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 360 204" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama com os divisores de 12 e de 18 e os divisores comuns 1, 2, 3 e 6" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><circle cx="125" cy="98" r="78" fill="#1E6FD9" fill-opacity="0.25" stroke="#1E6FD9" stroke-width="3"/><circle cx="235" cy="98" r="78" fill="#F57C00" fill-opacity="0.25" stroke="#F57C00" stroke-width="3"/><text x="105.0" y="14.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="middle">Divisores de 12</text><text x="255.0" y="14.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">Divisores de 18</text><text x="88.0" y="92.0" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><text x="88.0" y="114.0" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">12</text><text x="272.0" y="92.0" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">9</text><text x="272.0" y="114.0" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">18</text><text x="180.0" y="72.0" font-size="16" font-weight="bold" fill="#2E7D32" text-anchor="middle">1   2</text><text x="180.0" y="100.0" font-size="16" font-weight="bold" fill="#2E7D32" text-anchor="middle">3   6</text><text x="180.0" y="150.0" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="middle">comuns</text><text x="180.0" y="196.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">divisores comuns: 1, 2, 3, 6   |   o maior é o MDC = 6</text></g>
+            </svg>
+            <figcaption>Figura 2 – Os divisores comuns ficam na interseção. O maior é $6$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Calculando por Fatoração</h4>
+        <p>Fatore os números em primos. Para o <strong>MMC</strong>, multiplique <strong>todos</strong> os fatores, cada um com o <strong>maior expoente</strong>. Para o <strong>MDC</strong>, multiplique só os fatores <strong>comuns</strong>, com o <strong>menor expoente</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 238" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quadro com a fatoração de 12 e 18, o MMC igual a 36 e o MDC igual a 6" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">12 = 2² · 3   e   18 = 2 · 3²</text><rect x="80.0" y="26.0" width="76.0" height="26.0" rx="5" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="118.0" y="43.2" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">fator 2</text><rect x="160.0" y="26.0" width="76.0" height="26.0" rx="5" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="198.0" y="43.2" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">fator 3</text><rect x="240.0" y="26.0" width="110.0" height="26.0" rx="5" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="295.0" y="43.2" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">resultado</text><rect x="10.0" y="58.0" width="66.0" height="30.0" rx="5" fill="#1E6FD9" stroke="#1E6FD9" stroke-width="2"/><text x="43.0" y="77.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">12</text><rect x="80.0" y="58.0" width="76.0" height="30.0" rx="5" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="118.0" y="78.2" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2²</text><rect x="160.0" y="58.0" width="76.0" height="30.0" rx="5" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="198.0" y="78.2" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3¹</text><rect x="10.0" y="94.0" width="66.0" height="30.0" rx="5" fill="#F57C00" stroke="#F57C00" stroke-width="2"/><text x="43.0" y="113.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">18</text><rect x="80.0" y="94.0" width="76.0" height="30.0" rx="5" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="118.0" y="114.2" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2¹</text><rect x="160.0" y="94.0" width="76.0" height="30.0" rx="5" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="198.0" y="114.2" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3²</text><rect x="10.0" y="130.0" width="66.0" height="30.0" rx="5" fill="#2E7D32" stroke="#2E7D32" stroke-width="2"/><text x="43.0" y="149.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">MMC</text><rect x="80.0" y="130.0" width="76.0" height="30.0" rx="5" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/><text x="118.0" y="150.2" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2²</text><rect x="160.0" y="130.0" width="76.0" height="30.0" rx="5" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/><text x="198.0" y="150.2" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3²</text><rect x="240.0" y="130.0" width="110.0" height="30.0" rx="5" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/><text x="295.0" y="149.9" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">4 · 9 = 36</text><rect x="10.0" y="166.0" width="66.0" height="30.0" rx="5" fill="#7C4DFF" stroke="#7C4DFF" stroke-width="2"/><text x="43.0" y="185.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">MDC</text><rect x="80.0" y="166.0" width="76.0" height="30.0" rx="5" fill="#EDE7F6" stroke="#7C4DFF" stroke-width="2"/><text x="118.0" y="186.2" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2¹</text><rect x="160.0" y="166.0" width="76.0" height="30.0" rx="5" fill="#EDE7F6" stroke="#7C4DFF" stroke-width="2"/><text x="198.0" y="186.2" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3¹</text><rect x="240.0" y="166.0" width="110.0" height="30.0" rx="5" fill="#EDE7F6" stroke="#7C4DFF" stroke-width="2"/><text x="295.0" y="185.9" font-size="14" font-weight="bold" fill="#7C4DFF" text-anchor="middle">2 · 3 = 6</text><text x="190.0" y="214.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">MMC: maior expoente de cada fator   |   MDC: menor expoente</text><text x="190.0" y="230.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">(MDC só com os fatores que aparecem nos dois números)</text></g>
+            </svg>
+            <figcaption>Figura 3 – $\text{MMC}(12,18)=36$ e $\text{MDC}(12,18)=6$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Relação Útil e Números Primos entre Si</h4>
+        <p>Para dois números $a$ e $b$: $\text{MMC}(a,b) \cdot \text{MDC}(a,b)=a \cdot b$. Teste: $36 \cdot 6=216=12 \cdot 18$ ✓.</p>
+        <p>Dois números cujo MDC é $1$ são <strong>primos entre si</strong> (por exemplo, $8$ e $15$). Nesse caso, $\text{MMC}=a \cdot b$.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Quando Usar Cada Um?</h4>
+        <p>Use o <strong>MMC</strong> quando algo <strong>se repete</strong> e você quer saber <strong>quando coincide</strong> (ônibus, luzes, visitas). Use o <strong>MDC</strong> quando precisa <strong>dividir em partes iguais, as maiores possíveis</strong> (ladrilhos, cortes, kits).</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 400 282" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Piso de 18 por 12 metros coberto por seis ladrilhos quadrados de 6 metros" style="width:100%; max-width:480px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Piso de 18 m por 12 m com ladrilhos quadrados de 6 m</text><rect x="34" y="26" width="252" height="168" fill="#FFF3CD" stroke="#37474F" stroke-width="2.5"/><rect x="34" y="26" width="84" height="84" fill="#1E6FD9" fill-opacity="0.8" stroke="#fff" stroke-width="3"/><text x="76.0" y="74.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">6 × 6</text><rect x="34" y="110" width="84" height="84" fill="#F57C00" fill-opacity="0.8" stroke="#fff" stroke-width="3"/><text x="76.0" y="158.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">6 × 6</text><rect x="118" y="26" width="84" height="84" fill="#F57C00" fill-opacity="0.8" stroke="#fff" stroke-width="3"/><text x="160.0" y="74.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">6 × 6</text><rect x="118" y="110" width="84" height="84" fill="#2E7D32" fill-opacity="0.8" stroke="#fff" stroke-width="3"/><text x="160.0" y="158.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">6 × 6</text><rect x="202" y="26" width="84" height="84" fill="#2E7D32" fill-opacity="0.8" stroke="#fff" stroke-width="3"/><text x="244.0" y="74.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">6 × 6</text><rect x="202" y="110" width="84" height="84" fill="#1E6FD9" fill-opacity="0.8" stroke="#fff" stroke-width="3"/><text x="244.0" y="158.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">6 × 6</text><text x="160.0" y="214.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">18 m</text><text x="16.0" y="114.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">12 m</text><text x="160.0" y="234.0" font-size="11.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">MDC(18, 12) = 6: maior ladrilho sem sobras</text><text x="160.0" y="252.0" font-size="11.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">3 × 2 = 6 ladrilhos</text></g>
+            </svg>
+            <figcaption>Figura 4 – O MDC dá o maior ladrilho quadrado que cobre o piso sem sobras.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🚌 Horários</h4>
+            <p>Dois ônibus que saem em intervalos diferentes voltam a sair juntos no MMC dos intervalos.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🧱 Pisos e Azulejos</h4>
+            <p>Para usar ladrilhos quadrados inteiros, o maior lado possível é o MDC das medidas do piso.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🎁 Kits Iguais</h4>
+            <p>Montar kits iguais sem sobras usa o MDC das quantidades.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Múltiplos Comuns</h4>
+        <p><strong>Enunciado:</strong> Escreva três múltiplos comuns de $4$ e $6$ e o MMC.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Comuns: $\mathbf{12,24,36}$. O menor: $\text{MMC}(4,6)=\mathbf{12}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: MMC por Fatoração</h4>
+        <p><strong>Enunciado:</strong> Calcule o $\text{MMC}(12,18)$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $12=2^2 \cdot 3$ e $18=2 \cdot 3^2$.<br>Maiores expoentes: $2^2$ e $3^2$. $\text{MMC}=4 \cdot 9=\mathbf{36}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: MDC por Divisores</h4>
+        <p><strong>Enunciado:</strong> Calcule o $\text{MDC}(12,18)$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Divisores comuns: $1,2,3,6$. O maior é $\mathbf{6}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Ônibus</h4>
+        <p><strong>Enunciado:</strong> O ônibus A passa a cada $12$ minutos e o B, a cada $18$. Eles passam juntos às $8$h. Quando passam juntos de novo?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            MMC$(12,18)=36$.<br>Passam juntos de novo <strong>$36$ minutos depois, às $8$h$36$min</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Cortando Cordas</h4>
+        <p><strong>Enunciado:</strong> Duas cordas, de $24$ m e $36$ m, serão cortadas em pedaços iguais, os maiores possíveis, sem sobras. Qual o tamanho do pedaço? Quantos pedaços saem?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            MDC$(24,36)=12$ m.<br>Pedaços: $\dfrac{24}{12}+\dfrac{36}{12}=2+3=\mathbf{5}$ pedaços de $12$ m.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: MMC</h4>
+        <p><strong>Enunciado:</strong> Calcule o $\text{MMC}(6,8)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $6=2 \cdot 3$ e $8=2^3$. $\text{MMC}=2^3 \cdot 3=\mathbf{24}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: MDC</h4>
+        <p><strong>Enunciado:</strong> Calcule o $\text{MDC}(20,30)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $20=2^2 \cdot 5$ e $30=2 \cdot 3 \cdot 5$. Comuns: $2$ e $5$. $\text{MDC}=2 \cdot 5=\mathbf{10}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Primos entre Si</h4>
+        <p><strong>Enunciado:</strong> Calcule o $\text{MMC}(5,7)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $5$ e $7$ são primos entre si: $\text{MMC}=5 \cdot 7=\mathbf{35}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: MDC igual a 1</h4>
+        <p><strong>Enunciado:</strong> Calcule o $\text{MDC}(14,15)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $14=2 \cdot 7$ e $15=3 \cdot 5$ não têm fator comum. $\text{MDC}=\mathbf{1}$ (primos entre si).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Luzes</h4>
+        <p><strong>Enunciado:</strong> Uma luz pisca a cada $6$ segundos e outra, a cada $10$. Piscaram juntas agora. Em quanto tempo piscam juntas de novo?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\text{MMC}(6,10)=\mathbf{30}$ segundos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Ladrilhos</h4>
+        <p><strong>Enunciado:</strong> Um piso de $240$ cm por $180$ cm será coberto por ladrilhos quadrados inteiros. Qual o maior lado possível? Quantos ladrilhos?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\text{MDC}(240,180)=60$ cm.<br>$\dfrac{240}{60}=4$ e $\dfrac{180}{60}=3$: $4 \cdot 3=\mathbf{12}$ ladrilhos de $60$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Kits</h4>
+        <p><strong>Enunciado:</strong> Um mercado tem $48$ sanduíches e $36$ sucos e quer montar o maior número de kits iguais, sem sobras. Quantos kits? O que há em cada um?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\text{MDC}(48,36)=\mathbf{12}$ kits.<br>Cada kit: $\dfrac{48}{12}=4$ sanduíches e $\dfrac{36}{12}=3$ sucos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: MMC de Três</h4>
+        <p><strong>Enunciado:</strong> Calcule o $\text{MMC}(4,6,10)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $4=2^2$, $6=2 \cdot 3$, $10=2 \cdot 5$. $\text{MMC}=2^2 \cdot 3 \cdot 5=\mathbf{60}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Número Desconhecido</h4>
+        <p><strong>Enunciado:</strong> Dois números têm $\text{MMC}=60$ e $\text{MDC}=5$. Um deles é $15$. Qual o outro?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\text{MMC} \cdot \text{MDC}=a \cdot b$: $60 \cdot 5=300=15 \cdot b \Rightarrow b=\mathbf{20}$. (Teste: $\text{MDC}(15,20)=5$ e $\text{MMC}=60$ ✓.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Visitas</h4>
+        <p><strong>Enunciado:</strong> Ana visita a avó a cada $4$ dias e Bia, a cada $6$. Hoje as duas foram. Daqui a quantos dias vão se encontrar lá?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\text{MMC}(4,6)=\mathbf{12}$ dias.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) MMC</h4>
+        <p>O $\text{MMC}(3,4)$ é</p>
+        <p>A) $1$<br>B) $7$<br>C) $12$<br>D) $24$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Primos entre si: $3 \cdot 4=12$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) MDC</h4>
+        <p>O $\text{MDC}(18,24)$ é</p>
+        <p>A) $2$<br>B) $3$<br>C) $6$<br>D) $12$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$18=2 \cdot 3^2$ e $24=2^3 \cdot 3$: $2 \cdot 3=6$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Múltiplo Comum</h4>
+        <p>O menor múltiplo comum positivo de $10$ e $15$ é</p>
+        <p>A) $5$<br>B) $25$<br>C) $30$<br>D) $150$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$10=2 \cdot 5$, $15=3 \cdot 5$: $2 \cdot 3 \cdot 5=30$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Cortando Fitas</h4>
+        <p>Duas fitas de $20$ m e $30$ m serão cortadas em pedaços iguais, os maiores possíveis. O pedaço mede</p>
+        <p>A) $2$ m<br>B) $5$ m<br>C) $10$ m<br>D) $60$ m</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$\text{MDC}(20,30)=10$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) MMC de Primos</h4>
+        <p>O $\text{MMC}(2,3,5)$ é</p>
+        <p>A) $10$<br>B) $15$<br>C) $30$<br>D) $60$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Primos distintos: $2 \cdot 3 \cdot 5=30$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
