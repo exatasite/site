@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 23 - Tabelas de Dupla Entrada e Gráficos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 23: Tabelas de Dupla Entrada e Gráficos</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Os dados podem ser organizados em <strong>tabelas de dupla entrada</strong> e apresentados em <strong>gráficos de colunas, barras, setores e linhas</strong>. Nesta aula, você aprende a <strong>escolher o gráfico mais adequado</strong>, construir um gráfico de setores e destacar a <strong>média, a mediana e a moda</strong> dos dados.</p>
+        <p>(BNCC: EF09MA22.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Tabela de Dupla Entrada</h4>
+        <p>É a tabela que <strong>cruza duas informações</strong>: uma nas linhas e outra nas colunas. Normalmente traz <strong>totais</strong> no fim de cada linha e de cada coluna, e um <strong>total geral</strong> no canto.</p>
+        <p>Exemplo (esporte preferido, por turma):</p>
+        <table style="border-collapse:collapse;margin:8px auto;text-align:center;"><tr><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Turma</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Futebol</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Vôlei</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Total</th></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">9º A</td><td style="border:1px solid #FFB74D;padding:4px 10px;">12</td><td style="border:1px solid #FFB74D;padding:4px 10px;">8</td><td style="border:1px solid #FFB74D;padding:4px 10px;">20</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">9º B</td><td style="border:1px solid #FFB74D;padding:4px 10px;">18</td><td style="border:1px solid #FFB74D;padding:4px 10px;">12</td><td style="border:1px solid #FFB74D;padding:4px 10px;">30</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">Total</td><td style="border:1px solid #FFB74D;padding:4px 10px;">30</td><td style="border:1px solid #FFB74D;padding:4px 10px;">20</td><td style="border:1px solid #FFB74D;padding:4px 10px;">50</td></tr></table>
+        <p>A soma dos totais das linhas ($20+30$) é igual à soma dos totais das colunas ($30+20$): ambas dão o total geral, $50$.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Qual Gráfico Escolher?</h4>
+        <p>Cada gráfico é melhor para um tipo de dado:</p>
+        <ul>
+            <li><strong>Colunas ou barras:</strong> comparar valores de <strong>categorias</strong> (alunos por turma, vendas por produto).</li>
+            <li><strong>Setores (pizza):</strong> mostrar <strong>partes de um todo</strong>, em porcentagem (as partes somam $100\%$).</li>
+            <li><strong>Linhas:</strong> mostrar a <strong>evolução ao longo do tempo</strong> (temperatura por dia, preço por mês).</li>
+        </ul>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Construindo um Gráfico de Setores</h4>
+        <p>O círculo todo tem $360^\circ$. Cada categoria ocupa uma parte proporcional ao seu valor:</p>
+        <p>$$\text{ângulo} = \dfrac{\text{valor}}{\text{total}} \cdot 360^\circ$$</p>
+        <p>Exemplo: frutas preferidas de $40$ alunos: maçã $20$, banana $12$, uva $8$. Maçã: $\dfrac{20}{40} \cdot 360^\circ = 180^\circ$ ($50\%$). Banana: $\dfrac{12}{40} \cdot 360^\circ = 108^\circ$ ($30\%$). Uva: $\dfrac{8}{40} \cdot 360^\circ = 72^\circ$ ($20\%$).</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfico de setores das frutas preferidas de 40 alunos: maçã 50 por cento, 180 graus; banana 30 por cento, 108 graus; uva 20 por cento, 72 graus" style="width:100%; max-width:420px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><g font-size="13" font-weight="bold" text-anchor="middle"><path d="M100 100 L100.0 20.0 A80 80 0 0 1 100.0 180.0 Z" fill="#EF5350" stroke="#fff" stroke-width="2"/><path d="M100 100 L100.0 180.0 A80 80 0 0 1 23.9 75.3 Z" fill="#FFC400" stroke="#fff" stroke-width="2"/><path d="M100 100 L23.9 75.3 A80 80 0 0 1 100.0 20.0 Z" fill="#7C4DFF" stroke="#fff" stroke-width="2"/><text x="148.0" y="104.0" fill="#fff">50%</text><text x="61.2" y="132.2" fill="#37474F">30%</text><text x="71.8" y="65.2" fill="#fff">20%</text></g><g font-size="12" fill="#1E3A5F" text-anchor="start"><rect x="205" y="62" width="14" height="14" fill="#EF5350"/><text x="226" y="74">Maçã: 50% → 180°</text><rect x="205" y="98" width="14" height="14" fill="#FFC400"/><text x="226" y="110">Banana: 30% → 108°</text><rect x="205" y="134" width="14" height="14" fill="#7C4DFF"/><text x="226" y="146">Uva: 20% → 72°</text></g><text x="310" y="40" font-size="11" font-weight="bold" fill="#7C4DFF" text-anchor="middle">40 alunos</text></g>
+            </svg>
+            <figcaption>Figura 1 – Gráfico de setores. Os ângulos $180^\circ + 108^\circ + 72^\circ$ somam $360^\circ$ e as porcentagens somam $100\%$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Medidas de Tendência Central</h4>
+        <p>Resumem um conjunto de dados com um único valor:</p>
+        <ul>
+            <li><strong>Média:</strong> soma dos valores dividida pela quantidade deles.</li>
+            <li><strong>Mediana:</strong> valor do meio, com os dados em ordem. Se a quantidade é par, é a média dos dois valores do meio.</li>
+            <li><strong>Moda:</strong> valor que mais se repete (pode haver duas ou nenhuma).</li>
+        </ul>
+        <p>Ao apresentar dados, vale <strong>destacar</strong> essas medidas junto com o gráfico.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Usando Planilhas</h4>
+        <p>Em uma planilha eletrônica (Excel, Planilhas Google), digite os dados em colunas, <strong>selecione</strong> as células, escolha <em>Inserir gráfico</em> e o tipo adequado. Depois confira o <strong>título</strong>, os <strong>rótulos</strong>, a <strong>escala</strong> (começando em zero nas barras) e as <strong>unidades</strong>. As fórmulas <code>MÉDIA</code>, <code>MED</code> e <code>MODO</code> calculam as medidas.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🛒 Comércio</h4>
+            <p>Lojas organizam vendas por produto e por mês em tabelas de dupla entrada para decidir o que comprar.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🌦️ Meteorologia</h4>
+            <p>Gráficos de linhas mostram como a temperatura muda ao longo dos dias.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🏫 Escola</h4>
+            <p>Boletins, frequência e resultados de pesquisas são resumidos em tabelas e gráficos.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Completando uma Tabela</h4>
+        <p><strong>Enunciado:</strong> A tabela mostra o esporte preferido de duas turmas. Calcule: a) o total de cada turma &nbsp; b) o total de cada esporte &nbsp; c) o total geral.<br><table style="border-collapse:collapse;margin:8px auto;text-align:center;"><tr><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Turma</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Futebol</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Vôlei</th></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">9º A</td><td style="border:1px solid #FFB74D;padding:4px 10px;">12</td><td style="border:1px solid #FFB74D;padding:4px 10px;">8</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">9º B</td><td style="border:1px solid #FFB74D;padding:4px 10px;">18</td><td style="border:1px solid #FFB74D;padding:4px 10px;">12</td></tr></table></p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) 9º A: $12+8=\mathbf{20}$. 9º B: $18+12=\mathbf{30}$.<br>b) Futebol: $12+18=\mathbf{30}$. Vôlei: $8+12=\mathbf{20}$.<br>c) Total geral: $20+30=30+20=\mathbf{50}$ alunos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Ângulos do Gráfico de Setores</h4>
+        <p><strong>Enunciado:</strong> Uma pesquisa com $50$ alunos mostrou o lanche preferido: sanduíche $20$, fruta $15$, suco $10$, bolo $5$. Calcule o ângulo de cada setor.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Cada aluno vale $\dfrac{360^\circ}{50}=7{,}2^\circ$.<br>Sanduíche: $20 \cdot 7{,}2^\circ=\mathbf{144^\circ}$ ($40\%$).<br>Fruta: $15 \cdot 7{,}2^\circ=\mathbf{108^\circ}$ ($30\%$).<br>Suco: $10 \cdot 7{,}2^\circ=\mathbf{72^\circ}$ ($20\%$).<br>Bolo: $5 \cdot 7{,}2^\circ=\mathbf{36^\circ}$ ($10\%$).<br>Conferindo: $144+108+72+36=360$. ✓</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Qual Gráfico Usar?</h4>
+        <p><strong>Enunciado:</strong> Indique o gráfico mais adequado: a) a temperatura de cada dia de uma semana &nbsp; b) a parte da renda da família gasta em moradia, alimentação, transporte e lazer &nbsp; c) o número de alunos de cada turma da escola.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Linhas</strong>: mostra a evolução no tempo.<br>b) <strong>Setores</strong>: partes de um todo.<br>c) <strong>Colunas ou barras</strong>: comparação entre categorias.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Média, Mediana e Moda</h4>
+        <p><strong>Enunciado:</strong> As notas de cinco alunos são $6$, $7$, $7$, $9$ e $10$. Calcule a média, a mediana e a moda.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Média: $\dfrac{6+7+7+9+10}{5}=\dfrac{39}{5}=\mathbf{7{,}8}$.<br>Mediana: com os dados em ordem, o do meio é o $3^\circ$: $\mathbf{7}$.<br>Moda: o valor que mais se repete é $\mathbf{7}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Porcentagem e Ângulo</h4>
+        <p><strong>Enunciado:</strong> Na tabela do R1, qual a porcentagem de alunos do 9º B que preferem futebol? Que ângulo esse grupo ocupa em um gráfico de setores do 9º B?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. $\dfrac{18}{30}=0{,}6=\mathbf{60\%}$.<br>2. Ângulo: $0{,}6 \cdot 360^\circ=\mathbf{216^\circ}$.<br>3. O vôlei ocupa $360^\circ-216^\circ=144^\circ$ ($40\%$).</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Cinema ou Teatro</h4>
+        <p><strong>Enunciado:</strong> A tabela mostra a preferência de $40$ alunos. Complete os totais e calcule a porcentagem que prefere cinema.<br><table style="border-collapse:collapse;margin:8px auto;text-align:center;"><tr><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;"></th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Cinema</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Teatro</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Total</th></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">Meninas</td><td style="border:1px solid #FFB74D;padding:4px 10px;">14</td><td style="border:1px solid #FFB74D;padding:4px 10px;">6</td><td style="border:1px solid #FFB74D;padding:4px 10px;">?</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">Meninos</td><td style="border:1px solid #FFB74D;padding:4px 10px;">11</td><td style="border:1px solid #FFB74D;padding:4px 10px;">9</td><td style="border:1px solid #FFB74D;padding:4px 10px;">?</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">Total</td><td style="border:1px solid #FFB74D;padding:4px 10px;">?</td><td style="border:1px solid #FFB74D;padding:4px 10px;">?</td><td style="border:1px solid #FFB74D;padding:4px 10px;">?</td></tr></table></p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Meninas: $20$. Meninos: $20$. Cinema: $14+11=25$. Teatro: $6+9=15$. Total geral: $40$.<br>Cinema: $\dfrac{25}{40}=0{,}625=\mathbf{62{,}5\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Três Categorias</h4>
+        <p><strong>Enunciado:</strong> Em um gráfico de setores, os dados são $30$, $20$ e $10$ (total $60$). Calcule o ângulo de cada setor.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Cada unidade vale $\dfrac{360^\circ}{60}=6^\circ$.<br>$30 \cdot 6^\circ=\mathbf{180^\circ}$; $20 \cdot 6^\circ=\mathbf{120^\circ}$; $10 \cdot 6^\circ=\mathbf{60^\circ}$.<br>Soma: $360^\circ$. ✓</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Setor de 90°</h4>
+        <p><strong>Enunciado:</strong> Em um gráfico de setores, um setor mede $90^\circ$. Que porcentagem do total ele representa? Se o total é de $200$ alunos, quantos alunos são?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{90^\circ}{360^\circ}=\dfrac{1}{4}=\mathbf{25\%}$.<br>$25\%$ de $200$ é $\mathbf{50}$ alunos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Do Ângulo para o Número</h4>
+        <p><strong>Enunciado:</strong> Em um gráfico de setores, uma categoria mede $72^\circ$ e o total é de $150$ pessoas. Qual a porcentagem e quantas pessoas ela representa?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{72^\circ}{360^\circ}=0{,}2=\mathbf{20\%}$.<br>$0{,}2 \cdot 150=\mathbf{30}$ pessoas.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Escolhendo o Gráfico</h4>
+        <p><strong>Enunciado:</strong> Indique o gráfico mais adequado: a) o preço do dólar a cada mês do ano &nbsp; b) a divisão das vendas de uma sorveteria entre os sabores, em porcentagem &nbsp; c) o número de gols marcados por cada time de um campeonato.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Linhas</strong> (evolução no tempo).<br>b) <strong>Setores</strong> (partes de um todo).<br>c) <strong>Colunas ou barras</strong> (comparação entre times).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Cinco Valores</h4>
+        <p><strong>Enunciado:</strong> Calcule a média, a mediana e a moda de $3$, $5$, $5$, $8$, $9$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Média: $\dfrac{3+5+5+8+9}{5}=\dfrac{30}{5}=\mathbf{6}$.<br>Mediana: o do meio é $\mathbf{5}$.<br>Moda: $\mathbf{5}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Duas Modas</h4>
+        <p><strong>Enunciado:</strong> Calcule a média, a mediana e a moda de $2$, $4$, $5$, $5$, $10$, $10$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Média: $\dfrac{2+4+5+5+10+10}{6}=\dfrac{36}{6}=\mathbf{6}$.<br>Mediana: a quantidade é par; a média dos dois valores do meio é $\dfrac{5+5}{2}=\mathbf{5}$.<br>Moda: $5$ e $10$ aparecem duas vezes cada, então são <strong>duas modas</strong> (conjunto bimodal).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Média com Frequência</h4>
+        <p><strong>Enunciado:</strong> Em uma prova, $2$ alunos tiraram $6$, $3$ alunos tiraram $8$ e $5$ alunos tiraram $10$. Qual a média da turma?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Soma das notas: $2 \cdot 6+3 \cdot 8+5 \cdot 10=12+24+50=86$.<br>Alunos: $2+3+5=10$.<br>Média: $\dfrac{86}{10}=\mathbf{8{,}6}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Completando a Tabela</h4>
+        <p><strong>Enunciado:</strong> Complete os valores que faltam e dê o total geral.<br><table style="border-collapse:collapse;margin:8px auto;text-align:center;"><tr><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;"></th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Gosta</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Não gosta</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Total</th></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">Turma X</td><td style="border:1px solid #FFB74D;padding:4px 10px;">15</td><td style="border:1px solid #FFB74D;padding:4px 10px;">?</td><td style="border:1px solid #FFB74D;padding:4px 10px;">25</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">Turma Y</td><td style="border:1px solid #FFB74D;padding:4px 10px;">?</td><td style="border:1px solid #FFB74D;padding:4px 10px;">8</td><td style="border:1px solid #FFB74D;padding:4px 10px;">30</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">Total</td><td style="border:1px solid #FFB74D;padding:4px 10px;">?</td><td style="border:1px solid #FFB74D;padding:4px 10px;">?</td><td style="border:1px solid #FFB74D;padding:4px 10px;">?</td></tr></table></p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Turma X: $25-15=\mathbf{10}$ não gostam. Turma Y: $30-8=\mathbf{22}$ gostam.<br>Total "gosta": $15+22=37$. Total "não gosta": $10+8=18$.<br>Total geral: $25+30=37+18=\mathbf{55}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: A Nota que Falta</h4>
+        <p><strong>Enunciado:</strong> A média de quatro provas de um aluno é $7$. Que nota ele precisa tirar na 5ª prova para que a média das cinco seja $7{,}6$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Soma das $4$ provas: $4 \cdot 7=28$.<br>Soma desejada: $5 \cdot 7{,}6=38$.<br>Nota necessária: $38-28=\mathbf{10}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Partes de um Todo</h4>
+        <p>O gráfico mais adequado para mostrar partes de um todo, em porcentagem, é o gráfico de</p>
+        <p>A) setores<br>B) linhas<br>C) dispersão<br>D) colunas duplas</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>O gráfico de setores mostra como o total é dividido entre as partes.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Ângulo do Setor</h4>
+        <p>Em um gráfico de setores, uma categoria representa $20\%$ do total. O ângulo do setor é</p>
+        <p>A) $20^\circ$<br>B) $36^\circ$<br>C) $72^\circ$<br>D) $120^\circ$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$0{,}2 \cdot 360^\circ=72^\circ$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Mediana</h4>
+        <p>A mediana de $12$, $3$, $9$, $7$ e $10$ é</p>
+        <p>A) $7$<br>B) $8{,}2$<br>C) $9$<br>D) $10$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Em ordem: $3, 7, 9, 10, 12$. O valor do meio é $9$. (O valor $8{,}2$ é a média.)</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Tabela de Dupla Entrada</h4>
+        <p>Em uma tabela de dupla entrada, a soma dos totais das linhas é igual</p>
+        <p>A) à soma dos totais das colunas<br>B) a $100$<br>C) a zero<br>D) ao maior valor da tabela</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>As duas somas dão o total geral.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Moda</h4>
+        <p>A moda de $2$, $3$, $3$, $3$, $5$, $7$, $7$ é</p>
+        <p>A) $3$<br>B) $5$<br>C) $7$<br>D) $4{,}3$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>O $3$ aparece $3$ vezes, mais que qualquer outro valor.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 17 - Distância entre Pontos e Ponto Médio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 17: Distância entre Pontos e Ponto Médio</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>No <strong>plano cartesiano</strong>, cada ponto é localizado por um par de números $(x;\, y)$. Com as coordenadas de dois pontos, é possível calcular a <strong>distância</strong> entre eles e o seu <strong>ponto médio</strong>.</p>
+        <p>A ideia central é desenhar um triângulo retângulo e aplicar o Teorema de Pitágoras (Aula 14). Com isso, calculam-se também perímetros de polígonos no plano. (BNCC: EF09MA16.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. O Plano Cartesiano</h4>
+        <p>Dois eixos perpendiculares, $x$ (horizontal, das <em>abscissas</em>) e $y$ (vertical, das <em>ordenadas</em>), cruzam-se na origem $O(0;\, 0)$. O ponto $A(1;\, 2)$ está $1$ unidade à direita e $2$ acima da origem.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Distância na Horizontal e na Vertical</h4>
+        <ul>
+            <li>Mesma ordenada (segmento horizontal): $d = |x_2 - x_1|$.</li>
+            <li>Mesma abscissa (segmento vertical): $d = |y_2 - y_1|$.</li>
+        </ul>
+        <p>Exemplo: de $(-2;\, 3)$ até $(5;\, 3)$ a distância é $|5 - (-2)| = 7$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Distância Qualquer: Triângulo Retângulo</h4>
+        <p>Para dois pontos $A$ e $B$ quaisquer, completa-se um triângulo retângulo com o ponto $C$ que tem a abscissa de um e a ordenada do outro. Os catetos são as distâncias horizontal e vertical, e $AB$ é a hipotenusa.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano cartesiano com os pontos A de coordenadas 1 e 2 e B de coordenadas 5 e 5, o triângulo retângulo ABC com catetos 4 e 3, distância 5 e ponto médio M de coordenadas 3 e 3,5" style="width:100%; max-width:340px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle">
+ <g stroke="#e3e8ee" stroke-width="1"><line x1="80" y1="195" x2="80" y2="15"/><line x1="120" y1="195" x2="120" y2="15"/><line x1="160" y1="195" x2="160" y2="15"/><line x1="200" y1="195" x2="200" y2="15"/><line x1="240" y1="195" x2="240" y2="15"/><line x1="280" y1="195" x2="280" y2="15"/><line x1="40" y1="165" x2="280" y2="165"/><line x1="40" y1="135" x2="280" y2="135"/><line x1="40" y1="105" x2="280" y2="105"/><line x1="40" y1="75" x2="280" y2="75"/><line x1="40" y1="45" x2="280" y2="45"/><line x1="40" y1="15" x2="280" y2="15"/></g>
+ <g stroke="#1E6FD9" stroke-width="1.8"><line x1="40" y1="195" x2="290" y2="195"/><line x1="40" y1="195" x2="40" y2="8"/></g>
+ <g font-size="11" fill="#1E6FD9"><text x="80" y="209">1</text><text x="120" y="209">2</text><text x="160" y="209">3</text><text x="200" y="209">4</text><text x="240" y="209">5</text><text x="280" y="209">6</text><text x="30" y="169" text-anchor="end">1</text><text x="30" y="139" text-anchor="end">2</text><text x="30" y="109" text-anchor="end">3</text><text x="30" y="79" text-anchor="end">4</text><text x="30" y="49" text-anchor="end">5</text><text x="30" y="19" text-anchor="end">6</text><text x="292" y="209">x</text><text x="32" y="12">y</text></g>
+ <polygon points="80,135 240,135 240,45" fill="#DDEBFF" stroke="none"/>
+ <line x1="80" y1="135" x2="240" y2="135" stroke="#1E6FD9" stroke-width="2.5"/>
+ <line x1="240" y1="135" x2="240" y2="45" stroke="#1E6FD9" stroke-width="2.5"/>
+ <line x1="80" y1="135" x2="240" y2="45" stroke="#F57C00" stroke-width="3"/>
+ <path d="M 230 135 L 230 125 L 240 125" fill="none" stroke="#1E6FD9" stroke-width="1.5"/>
+ <g fill="#F57C00"><circle cx="80" cy="135" r="4.5"/><circle cx="240" cy="45" r="4.5"/><circle cx="160" cy="90" r="4.5"/></g>
+ <circle cx="240" cy="135" r="4" fill="#1E6FD9"/>
+ <g font-size="12" font-weight="bold" fill="#1E6FD9"><text x="80" y="153">A(1; 2)</text><text x="240" y="36">B(5; 5)</text><text x="262" y="153">C(5; 2)</text>
+  <text x="160" y="153">4</text><text x="254" y="94">3</text></g>
+ <g font-size="12" font-weight="bold" fill="#F57C00"><text x="128" y="78">d = 5</text><text x="198" y="112">M(3; 3,5)</text></g>
+</g>
+            </svg>
+            <figcaption>Figura 1 – Os catetos medem $4$ e $3$, então $d_{AB} = \sqrt{4^2 + 3^2} = 5$. O ponto médio de $AB$ é $M(3;\, 3{,}5)$.</figcaption>
+        </figure>
+        <p>Resumindo o raciocínio em uma fórmula: $\;d_{AB} = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$. Mas o mais seguro é desenhar o triângulo e aplicar Pitágoras.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Ponto Médio</h4>
+        <p>O ponto médio $M$ de $AB$ fica a meio caminho dos extremos; suas coordenadas são a <strong>média</strong> das coordenadas de $A$ e $B$:</p>
+        <p>$$x_M = \dfrac{x_A + x_B}{2} \qquad \text{e} \qquad y_M = \dfrac{y_A + y_B}{2}$$</p>
+        <p>Se $M$ e uma extremidade são conhecidos, a outra é $x_B = 2x_M - x_A$ e $y_B = 2y_M - y_A$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. Perímetro de Polígonos no Plano</h4>
+        <ol>
+            <li>Marque os vértices no plano.</li>
+            <li>Calcule o comprimento de cada lado (horizontal, vertical ou pela hipotenusa).</li>
+            <li>Some os comprimentos.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🗺️ GPS e Mapas</h4>
+            <p>Aplicativos de mapas guardam lugares como coordenadas e calculam distâncias entre elas com a mesma ideia de Pitágoras.</p>
+        </div>
+        <div class="card" style="border-left-color: #2ecc71;">
+            <h4>🎮 Jogos Eletrônicos</h4>
+            <p>Em um jogo, cada personagem tem uma posição $(x;\, y)$. O jogo calcula a distância entre eles para saber se um ataque acerta.</p>
+        </div>
+        <div class="card" style="border-left-color: #8e44ad;">
+            <h4>📍 Encontro no Meio do Caminho</h4>
+            <p>Para dois amigos se encontrarem em um ponto equidistante, usa-se o ponto médio entre os lugares onde eles estão.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Distância entre Dois Pontos</h4>
+        <p><strong>Enunciado:</strong> Calcule a distância entre $A(1;\, 2)$ e $B(5;\, 5)$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Cateto horizontal: $|5 - 1| = 4$. Cateto vertical: $|5 - 2| = 3$.<br>2. Os pontos $A$, $B$ e $C(5;\, 2)$ formam um triângulo retângulo, e a distância $AB$ é a hipotenusa.<br>3. $d^2 = 4^2 + 3^2 = 25 \implies \mathbf{d = 5}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Distância com Negativos</h4>
+        <p><strong>Enunciado:</strong> Calcule a distância entre $P(-2;\, 1)$ e $Q(4;\, 9)$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Cateto horizontal: $|4 - (-2)| = 6$. Cateto vertical: $|9 - 1| = 8$.<br>2. $d^2 = 36 + 64 = 100 \implies \mathbf{d = 10}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Ponto Médio</h4>
+        <p><strong>Enunciado:</strong> Calcule o ponto médio de: a) $A(1;\, 2)$ e $B(5;\, 5)$ &nbsp; b) $C(-4;\, 6)$ e $D(2;\, -2)$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            O ponto médio tem como coordenadas a <strong>média</strong> das coordenadas dos extremos.<br>a) $x_M = \dfrac{1 + 5}{2} = 3$ e $y_M = \dfrac{2 + 5}{2} = 3{,}5$. $\mathbf{M(3;\, 3{,}5)}$.<br>b) $x_M = \dfrac{-4 + 2}{2} = -1$ e $y_M = \dfrac{6 + (-2)}{2} = 2$. $\mathbf{M(-1;\, 2)}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Achando um Extremo</h4>
+        <p><strong>Enunciado:</strong> O ponto $M(2;\, 3)$ é o ponto médio do segmento $AB$, com $A(-1;\, 5)$. Determine $B$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. $x_M = \dfrac{x_A + x_B}{2} \implies 2 = \dfrac{-1 + x_B}{2} \implies x_B = 5$.<br>2. $y_M = \dfrac{y_A + y_B}{2} \implies 3 = \dfrac{5 + y_B}{2} \implies y_B = 1$.<br>$\mathbf{B(5;\, 1)}$. (Conferência: média de $-1$ e $5$ é $2$ ✓; média de $5$ e $1$ é $3$ ✓.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Perímetro de um Triângulo</h4>
+        <p><strong>Enunciado:</strong> Calcule o perímetro do triângulo de vértices $A(-1;\, 1)$, $B(3;\, 1)$ e $C(3;\, 4)$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. $AB$ é horizontal: $|3 - (-1)| = 4$.<br>2. $BC$ é vertical: $|4 - 1| = 3$.<br>3. $AC$ é a hipotenusa: $AC^2 = 4^2 + 3^2 = 25 \implies AC = 5$.<br>4. Perímetro $= 4 + 3 + 5 = \mathbf{12}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Distância à Origem</h4>
+        <p><strong>Enunciado:</strong> Calcule a distância entre a origem $O(0;\, 0)$ e o ponto $A(3;\, 4)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $d^2 = 3^2 + 4^2 = 25 \implies \mathbf{d = 5}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Distância</h4>
+        <p><strong>Enunciado:</strong> Calcule a distância entre $A(1;\, 1)$ e $B(7;\, 9)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Catetos: $6$ e $8$. $d^2 = 36 + 64 = 100 \implies \mathbf{d = 10}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Distância com Negativos</h4>
+        <p><strong>Enunciado:</strong> Calcule a distância entre $A(-3;\, 2)$ e $B(2;\, -10)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Catetos: $|2 - (-3)| = 5$ e $|-10 - 2| = 12$. $d^2 = 25 + 144 = 169 \implies \mathbf{d = 13}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Segmento Horizontal</h4>
+        <p><strong>Enunciado:</strong> Calcule a distância entre $A(-2;\, 3)$ e $B(5;\, 3)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Os pontos têm a mesma ordenada: o segmento é horizontal e $d = |5 - (-2)| = \mathbf{7}$. (Não é preciso Pitágoras.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Distância Irracional</h4>
+        <p><strong>Enunciado:</strong> Calcule a distância entre $A(1;\, 2)$ e $B(4;\, 3)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Catetos: $3$ e $1$. $d^2 = 9 + 1 = 10 \implies \mathbf{d = \sqrt{10}} \approx 3{,}16$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Ponto Médio</h4>
+        <p><strong>Enunciado:</strong> Calcule o ponto médio de $A(2;\, 6)$ e $B(8;\, 10)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $x_M = \dfrac{2 + 8}{2} = 5$ e $y_M = \dfrac{6 + 10}{2} = 8$. $\mathbf{M(5;\, 8)}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Ponto Médio com Negativos</h4>
+        <p><strong>Enunciado:</strong> Calcule o ponto médio de $A(-3;\, -1)$ e $B(5;\, 7)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $x_M = \dfrac{-3 + 5}{2} = 1$ e $y_M = \dfrac{-1 + 7}{2} = 3$. $\mathbf{M(1;\, 3)}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Achando um Extremo</h4>
+        <p><strong>Enunciado:</strong> O ponto $M(1;\, -2)$ é o ponto médio de $AB$, com $A(4;\, 1)$. Determine $B$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $1 = \dfrac{4 + x_B}{2} \implies x_B = -2$. $-2 = \dfrac{1 + y_B}{2} \implies y_B = -5$. $\mathbf{B(-2;\, -5)}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Perímetro</h4>
+        <p><strong>Enunciado:</strong> Calcule o perímetro do triângulo de vértices $A(0;\, 0)$, $B(5;\, 0)$ e $C(5;\, 12)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $AB = 5$, $BC = 12$ e $AC^2 = 25 + 144 = 169 \implies AC = 13$. Perímetro $= 5 + 12 + 13 = \mathbf{30}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: O Retângulo</h4>
+        <p><strong>Enunciado:</strong> Um retângulo tem vértices $(1;\, 1)$, $(7;\, 1)$, $(7;\, 5)$ e $(1;\, 5)$. Calcule o perímetro e a diagonal.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Lados: $|7 - 1| = 6$ e $|5 - 1| = 4$. Perímetro: $2(6 + 4) = \mathbf{20}$.<br>Diagonal: $d^2 = 36 + 16 = 52 \implies d = 2\sqrt{13} \approx \mathbf{7{,}21}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Distância</h4>
+        <p>A distância entre $A(2;\, 3)$ e $B(5;\, 7)$ é</p>
+        <p>A) $4$<br>B) $5$<br>C) $7$<br>D) $25$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Catetos: $3$ e $4$; $d^2 = 9 + 16 = 25 \implies d = 5$. (A alternativa D esquece a raiz.)</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Ponto Médio</h4>
+        <p>O ponto médio do segmento de extremos $(2;\, -4)$ e $(8;\, 6)$ é</p>
+        <p>A) $(5;\, 1)$<br>B) $(10;\, 2)$<br>C) $(3;\, 5)$<br>D) $(5;\, 5)$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$x_M = \dfrac{2 + 8}{2} = 5$ e $y_M = \dfrac{-4 + 6}{2} = 1$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Segmento Vertical</h4>
+        <p>A distância entre $A(1;\, 2)$ e $B(1;\, 9)$ é</p>
+        <p>A) $7$<br>B) $8$<br>C) $\sqrt{50}$<br>D) $11$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>Mesma abscissa: segmento vertical, $d = |9 - 2| = 7$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Achando um Extremo</h4>
+        <p>O ponto $M(3;\, 4)$ é o ponto médio de $AB$, com $A(1;\, 1)$. As coordenadas de $B$ são</p>
+        <p>A) $(2;\, 3)$<br>B) $(5;\, 7)$<br>C) $(4;\, 5)$<br>D) $(7;\, 10)$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$x_B = 2 \cdot 3 - 1 = 5$ e $y_B = 2 \cdot 4 - 1 = 7$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Perímetro</h4>
+        <p>O perímetro do triângulo de vértices $(0;\, 0)$, $(6;\, 0)$ e $(6;\, 8)$ é</p>
+        <p>A) $14$<br>B) $24$<br>C) $20$<br>D) $48$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Lados: $6$, $8$ e hipotenusa $\sqrt{36 + 64} = 10$. Perímetro $= 24$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

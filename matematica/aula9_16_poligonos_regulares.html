@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 16 - Polígonos Regulares</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 16: Polígonos Regulares</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Um <strong>polígono regular</strong> tem todos os lados iguais e todos os ângulos iguais: triângulo equilátero, quadrado, pentágono e hexágono regulares são exemplos. Conhecendo o número de lados $n$, calculam-se todos os seus ângulos.</p>
+        <p>Com isso, é possível escrever um <strong>algoritmo</strong> (e um fluxograma) para construir qualquer polígono regular a partir da medida do lado. (BNCC: EF09MA15.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Polígono e Polígono Regular</h4>
+        <p>Polígono é uma figura plana fechada formada por segmentos (os lados). Os nomes: $3$ lados, triângulo; $4$, quadrilátero; $5$, pentágono; $6$, hexágono; $7$, heptágono; $8$, octógono; $9$, eneágono; $10$, decágono; $12$, dodecágono.</p>
+        <p>Um polígono é <strong>regular</strong> quando tem todos os lados iguais e todos os ângulos iguais.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Soma dos Ângulos</h4>
+        <ul>
+            <li><strong>Soma dos ângulos internos:</strong> $S_i = (n - 2) \cdot 180^\circ$. (Um polígono de $n$ lados se divide em $n - 2$ triângulos.)</li>
+            <li><strong>Soma dos ângulos externos:</strong> sempre $360^\circ$, qualquer que seja $n$.</li>
+        </ul>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Ângulos de um Polígono Regular</h4>
+        <ul>
+            <li><strong>Ângulo externo:</strong> $e = \dfrac{360^\circ}{n}$.</li>
+            <li><strong>Ângulo interno:</strong> $i = 180^\circ - e = \dfrac{(n-2) \cdot 180^\circ}{n}$.</li>
+            <li><strong>Ângulo central</strong> (vértice no centro, lados em dois vértices consecutivos): $\dfrac{360^\circ}{n}$, igual ao externo.</li>
+        </ul>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 300 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hexágono regular com ângulo central de 60 graus e ângulo interno de 120 graus" style="width:100%; max-width:320px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle">
+ <polygon points="220,100 185,160.6 115,160.6 80,100 115,39.4 185,39.4" fill="#DDEBFF" stroke="#1E6FD9" stroke-width="2.5"/>
+ <g stroke="#F57C00" stroke-width="1.5" stroke-dasharray="4 3"><line x1="150" y1="100" x2="220" y2="100"/><line x1="150" y1="100" x2="185" y2="39.4"/></g>
+ <path d="M 172 100 A 22 22 0 0 0 161 80.9" fill="none" stroke="#F57C00" stroke-width="2"/>
+ <circle cx="150" cy="100" r="3" fill="#F57C00"/>
+ <g font-size="13" font-weight="bold" fill="#F57C00"><text x="180" y="92">60°</text><text x="150" y="116">O</text></g>
+ <g font-size="13" font-weight="bold" fill="#1E6FD9"><text x="228" y="96" text-anchor="start">interno</text><text x="228" y="112" text-anchor="start">120°</text><text x="150" y="32">ℓ</text></g>
+</g>
+            </svg>
+            <figcaption>Figura 1 – Hexágono regular ($n = 6$): ângulo central e externo $\dfrac{360^\circ}{6} = 60^\circ$ e ângulo interno $180^\circ - 60^\circ = 120^\circ$.</figcaption>
+        </figure>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Diagonais</h4>
+        <p>Diagonal é o segmento que liga dois vértices não consecutivos. O número de diagonais de um polígono de $n$ lados é</p>
+        <p>$$d = \dfrac{n(n - 3)}{2}$$</p>
+        <p>(Cada vértice liga-se a $n - 3$ outros; divide-se por $2$ para não contar a mesma diagonal duas vezes.)</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. Algoritmo e Fluxograma para Construir um Polígono Regular</h4>
+        <p>Dado o lado $\ell$ e o número de lados $n$, ande e gire, como um robô: avance $\ell$, gire o ângulo <strong>externo</strong> $e = 360^\circ \div n$, e repita $n$ vezes.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 300 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fluxograma: início, ler n e lado, calcular e igual a 360 dividido por n, repetir n vezes avançar o lado e girar e, fim" style="width:100%; max-width:300px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle" font-size="13" font-weight="bold">
+ <defs><marker id="seta" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1E6FD9"/></marker></defs>
+ <g stroke="#1E6FD9" stroke-width="2" fill="none" marker-end="url(#seta)">
+  <line x1="150" y1="38" x2="150" y2="56"/><line x1="150" y1="88" x2="150" y2="108"/><line x1="150" y1="138" x2="150" y2="158"/><line x1="150" y1="212" x2="150" y2="230"/>
+ </g>
+ <rect x="100" y="10" width="100" height="28" rx="14" fill="#1E6FD9"/><text x="150" y="29" fill="#fff">Início</text>
+ <polygon points="70,58 240,58 230,88 60,88" fill="#DDEBFF" stroke="#1E6FD9" stroke-width="2"/><text x="150" y="78" fill="#1E6FD9">Ler n e ℓ</text>
+ <rect x="60" y="110" width="180" height="28" fill="#DDEBFF" stroke="#1E6FD9" stroke-width="2"/><text x="150" y="129" fill="#1E6FD9">e = 360° ÷ n</text>
+ <rect x="45" y="160" width="210" height="52" fill="#FFE9C7" stroke="#F57C00" stroke-width="2"/>
+ <text x="150" y="179" fill="#F57C00">Repita n vezes:</text><text x="150" y="199" fill="#1E6FD9">avance ℓ; gire e</text>
+ <rect x="100" y="232" width="100" height="28" rx="14" fill="#1E6FD9"/><text x="150" y="251" fill="#fff">Fim</text>
+</g>
+            </svg>
+            <figcaption>Figura 2 – Fluxograma do algoritmo. Para o quadrado ($n = 4$), $e = 90^\circ$; para o triângulo equilátero ($n = 3$), $e = 120^\circ$.</figcaption>
+        </figure>
+        <p><strong>Atenção:</strong> o giro é o ângulo <em>externo</em>, e não o interno.</p>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🐝 Favos de Abelha</h4>
+            <p>As abelhas constroem hexágonos regulares, que encaixam sem deixar espaço e economizam cera.</p>
+        </div>
+        <div class="card" style="border-left-color: #2ecc71;">
+            <h4>🏗️ Pisos e Azulejos</h4>
+            <p>Triângulos equiláteros, quadrados e hexágonos regulares recobrem o piso sem buracos, pois seus ângulos internos ($60^\circ$, $90^\circ$, $120^\circ$) completam $360^\circ$ em volta de um ponto.</p>
+        </div>
+        <div class="card" style="border-left-color: #8e44ad;">
+            <h4>🤖 Robôs e Programação</h4>
+            <p>"Avance e gire" é o comando básico de linguagens como Logo e Scratch. Para desenhar um polígono regular, o giro é $360^\circ \div n$.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Soma dos Ângulos Internos</h4>
+        <p><strong>Enunciado:</strong> Calcule a soma dos ângulos internos de: a) um pentágono &nbsp; b) um octógono &nbsp; c) um polígono de $12$ lados.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Fórmula: $S_i = (n - 2) \cdot 180^\circ$.<br>a) $(5-2) \cdot 180^\circ = \mathbf{540^\circ}$.<br>b) $(8-2) \cdot 180^\circ = \mathbf{1\,080^\circ}$.<br>c) $(12-2) \cdot 180^\circ = \mathbf{1\,800^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Ângulos de Polígonos Regulares</h4>
+        <p><strong>Enunciado:</strong> Calcule o ângulo externo e o interno de um polígono regular: a) hexágono &nbsp; b) octógono &nbsp; c) pentágono.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Externo: $e = \dfrac{360^\circ}{n}$. Interno: $i = 180^\circ - e$.<br>a) $e = \dfrac{360^\circ}{6} = \mathbf{60^\circ}$; $i = \mathbf{120^\circ}$.<br>b) $e = \dfrac{360^\circ}{8} = \mathbf{45^\circ}$; $i = \mathbf{135^\circ}$.<br>c) $e = \dfrac{360^\circ}{5} = \mathbf{72^\circ}$; $i = \mathbf{108^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Descobrindo o Polígono</h4>
+        <p><strong>Enunciado:</strong> Qual polígono regular tem ângulo externo de $30^\circ$? Quanto mede seu ângulo interno?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. $e = \dfrac{360^\circ}{n} = 30^\circ \implies n = \dfrac{360^\circ}{30^\circ} = \mathbf{12}$ lados (dodecágono regular).<br>2. $i = 180^\circ - 30^\circ = \mathbf{150^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Número de Diagonais</h4>
+        <p><strong>Enunciado:</strong> Use $d = \dfrac{n(n-3)}{2}$. Calcule as diagonais de: a) um hexágono &nbsp; b) um decágono. c) Quantos lados tem um polígono com $20$ diagonais?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $d = \dfrac{6 \cdot 3}{2} = \mathbf{9}$.<br>b) $d = \dfrac{10 \cdot 7}{2} = \mathbf{35}$.<br>c) $\dfrac{n(n-3)}{2} = 20 \implies n^2 - 3n - 40 = 0$. $\Delta = 9 + 160 = 169$; $n = \dfrac{3 \pm 13}{2}$, logo $n = 8$ (a raiz $-5$ não serve). <strong>Octógono.</strong></p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Algoritmo de Construção</h4>
+        <p><strong>Enunciado:</strong> Escreva um algoritmo para construir: a) um quadrado de lado $4$ cm &nbsp; b) um triângulo equilátero de lado $5$ cm.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Em um polígono regular de $n$ lados, repete-se: <em>avance $\ell$ e gire o ângulo externo $e = 360^\circ \div n$</em>.<br>a) $n = 4$, $e = 90^\circ$: <strong>repita 4 vezes: avance 4 cm; gire $90^\circ$</strong>.<br>b) $n = 3$, $e = 120^\circ$: <strong>repita 3 vezes: avance 5 cm; gire $120^\circ$</strong>. (Cuidado: o giro é de $120^\circ$, e não de $60^\circ$, que é o ângulo interno.)</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Soma dos Ângulos Internos</h4>
+        <p><strong>Enunciado:</strong> Calcule a soma dos ângulos internos de: a) um heptágono &nbsp; b) um decágono &nbsp; c) um polígono de $20$ lados.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $5 \cdot 180^\circ = \mathbf{900^\circ}$.<br>b) $8 \cdot 180^\circ = \mathbf{1\,440^\circ}$.<br>c) $18 \cdot 180^\circ = \mathbf{3\,240^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Ângulo Interno</h4>
+        <p><strong>Enunciado:</strong> Calcule o ângulo interno de um polígono regular: a) triângulo equilátero &nbsp; b) quadrado &nbsp; c) decágono &nbsp; d) dodecágono.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{60^\circ}$ &nbsp; b) $\mathbf{90^\circ}$.<br>c) $e = 36^\circ$, $i = \mathbf{144^\circ}$.<br>d) $e = 30^\circ$, $i = \mathbf{150^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Ângulo Externo</h4>
+        <p><strong>Enunciado:</strong> Calcule o ângulo externo de um polígono regular de: a) $5$ lados &nbsp; b) $9$ lados &nbsp; c) $18$ lados.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{72^\circ}$ &nbsp; b) $\mathbf{40^\circ}$ &nbsp; c) $\mathbf{20^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Qual Polígono?</h4>
+        <p><strong>Enunciado:</strong> Cada ângulo interno de um polígono regular mede $140^\circ$. Quantos lados ele tem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $e = 180^\circ - 140^\circ = 40^\circ \implies n = \dfrac{360^\circ}{40^\circ} = \mathbf{9}$ lados (eneágono).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Soma Conhecida</h4>
+        <p><strong>Enunciado:</strong> A soma dos ângulos internos de um polígono é $1\,260^\circ$. Quantos lados ele tem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(n - 2) \cdot 180^\circ = 1\,260^\circ \implies n - 2 = 7 \implies \mathbf{n = 9}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Diagonais</h4>
+        <p><strong>Enunciado:</strong> Calcule o número de diagonais de: a) um pentágono &nbsp; b) um octógono &nbsp; c) um polígono de $15$ lados.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\dfrac{5 \cdot 2}{2} = \mathbf{5}$.<br>b) $\dfrac{8 \cdot 5}{2} = \mathbf{20}$.<br>c) $\dfrac{15 \cdot 12}{2} = \mathbf{90}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Diagonais e Equação</h4>
+        <p><strong>Enunciado:</strong> Um polígono tem $27$ diagonais. Quantos lados ele tem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{n(n-3)}{2} = 27 \implies n^2 - 3n - 54 = 0$. $\Delta = 9 + 216 = 225$; $n = \dfrac{3 \pm 15}{2}$, logo $\mathbf{n = 9}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: O Hexágono Regular</h4>
+        <p><strong>Enunciado:</strong> Um hexágono regular tem lado $6$ cm. a) Quanto mede o ângulo central? b) Por que o raio da circunferência circunscrita também mede $6$ cm? c) Qual o perímetro?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\dfrac{360^\circ}{6} = \mathbf{60^\circ}$.<br>b) O triângulo formado pelo centro e por dois vértices consecutivos tem dois lados iguais ao raio e ângulo de $60^\circ$ entre eles; os outros dois ângulos somam $120^\circ$ e são iguais ($60^\circ$ cada). É equilátero, logo o raio vale $\mathbf{6}$ cm.<br>c) $6 \cdot 6 = \mathbf{36}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Algoritmo do Pentágono</h4>
+        <p><strong>Enunciado:</strong> Escreva o algoritmo para construir um pentágono regular de lado $3$ cm e calcule seu perímetro.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $e = \dfrac{360^\circ}{5} = 72^\circ$. <strong>Repita 5 vezes: avance 3 cm; gire $72^\circ$.</strong><br>Perímetro: $5 \cdot 3 = \mathbf{15}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Interno e Externo</h4>
+        <p><strong>Enunciado:</strong> Em um polígono regular, o ângulo interno é o triplo do ângulo externo. Quantos lados ele tem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $i = 3e$ e $i + e = 180^\circ \implies 4e = 180^\circ \implies e = 45^\circ$.<br>$n = \dfrac{360^\circ}{45^\circ} = \mathbf{8}$ lados.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Soma dos Ângulos Internos</h4>
+        <p>A soma dos ângulos internos de um hexágono é</p>
+        <p>A) $540^\circ$<br>B) $720^\circ$<br>C) $1\,080^\circ$<br>D) $360^\circ$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$(6 - 2) \cdot 180^\circ = 720^\circ$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Ângulo Interno</h4>
+        <p>O ângulo interno de um octógono regular mede</p>
+        <p>A) $108^\circ$<br>B) $120^\circ$<br>C) $135^\circ$<br>D) $45^\circ$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$e = \dfrac{360^\circ}{8} = 45^\circ$ e $i = 180^\circ - 45^\circ = 135^\circ$. (A alternativa D é o ângulo externo.)</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Número de Lados</h4>
+        <p>O ângulo externo de um polígono regular mede $36^\circ$. O número de lados é</p>
+        <p>A) $8$<br>B) $9$<br>C) $10$<br>D) $12$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$n = \dfrac{360^\circ}{36^\circ} = 10$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Diagonais</h4>
+        <p>O número de diagonais de um octógono é</p>
+        <p>A) $8$<br>B) $16$<br>C) $20$<br>D) $40$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$d = \dfrac{8 \cdot 5}{2} = 20$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Algoritmo</h4>
+        <p>Em um algoritmo para construir um triângulo equilátero de lado dado, repete-se $3$ vezes: avançar o lado e girar</p>
+        <p>A) $60^\circ$<br>B) $90^\circ$<br>C) $120^\circ$<br>D) $180^\circ$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>O giro é o ângulo externo: $\dfrac{360^\circ}{3} = 120^\circ$. A alternativa A é o ângulo interno, que não é o giro.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

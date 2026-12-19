@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 18 - Vistas Ortogonais de Figuras Espaciais</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 18: Vistas Ortogonais de Figuras Espaciais</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Um objeto de três dimensões pode ser visto de vários lados. Cada <strong>vista ortogonal</strong> é o desenho do objeto visto de frente, de cima ou de lado, sempre olhando em linha reta para uma face. Com as vistas, é possível reconhecer o objeto e até desenhá-lo em <strong>perspectiva</strong>.</p>
+        <p>(BNCC: EF09MA17.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Figuras Espaciais</h4>
+        <ul>
+            <li><strong>Poliedros</strong> (faces planas): cubo, paralelepípedo (bloco retangular), prismas e pirâmides.</li>
+            <li><strong>Corpos redondos</strong> (têm parte curva): cilindro, cone e esfera.</li>
+        </ul>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Vistas Ortogonais</h4>
+        <p>Imagine o objeto dentro de uma caixa transparente. Olhando-o em linha reta, por cada face da caixa, obtêm-se as vistas:</p>
+        <ul>
+            <li><strong>Vista frontal:</strong> de frente.</li>
+            <li><strong>Vista superior:</strong> de cima.</li>
+            <li><strong>Vista lateral:</strong> de lado (esquerda ou direita).</li>
+        </ul>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Vistas dos Sólidos Mais Comuns</h4>
+        <table>
+            <tr><th>Sólido (em pé)</th><th>Frontal</th><th>Superior</th><th>Lateral</th></tr>
+            <tr><td>Cubo</td><td>Quadrado</td><td>Quadrado</td><td>Quadrado</td></tr>
+            <tr><td>Paralelepípedo</td><td>Retângulo</td><td>Retângulo</td><td>Retângulo</td></tr>
+            <tr><td>Cilindro</td><td>Retângulo</td><td>Círculo</td><td>Retângulo</td></tr>
+            <tr><td>Cone</td><td>Triângulo</td><td>Círculo</td><td>Triângulo</td></tr>
+            <tr><td>Pirâmide de base quadrada</td><td>Triângulo</td><td>Quadrado com diagonais</td><td>Triângulo</td></tr>
+            <tr><td>Esfera</td><td>Círculo</td><td>Círculo</td><td>Círculo</td></tr>
+        </table>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Desenhando em Perspectiva</h4>
+        <p>Na <strong>perspectiva cavaleira</strong>, a face da frente é desenhada em tamanho real, e a profundidade é desenhada com linhas inclinadas (em geral $45^\circ$) e menores. Assim, vemos três faces ao mesmo tempo: a da frente, a de cima e a do lado.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 240 215" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Escada de cubinhos desenhada em perspectiva, com colunas de 3, 2 e 1 cubinhos" style="width:100%; max-width:300px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle" stroke="#37474F" stroke-width="2" stroke-linejoin="round">
+ <polygon points="90.0,60.0 104.0,46.0 104.0,86.0 90.0,100.0" fill="#FFB74D"/><polygon points="130.0,100.0 144.0,86.0 144.0,126.0 130.0,140.0" fill="#FFB74D"/><polygon points="170.0,140.0 184.0,126.0 184.0,166.0 170.0,180.0" fill="#FFB74D"/><polygon points="50.0,60.0 90.0,60.0 104.0,46.0 64.0,46.0" fill="#81C784"/><polygon points="90.0,100.0 130.0,100.0 144.0,86.0 104.0,86.0" fill="#81C784"/><polygon points="130.0,140.0 170.0,140.0 184.0,126.0 144.0,126.0" fill="#81C784"/><rect x="50" y="140" width="40" height="40" fill="#4FC3F7"/><rect x="50" y="100" width="40" height="40" fill="#4FC3F7"/><rect x="50" y="60" width="40" height="40" fill="#4FC3F7"/><rect x="90" y="140" width="40" height="40" fill="#4FC3F7"/><rect x="90" y="100" width="40" height="40" fill="#4FC3F7"/><rect x="130" y="140" width="40" height="40" fill="#4FC3F7"/>
+</g>
+<g font-family="Arial, sans-serif" text-anchor="middle" font-size="12" font-weight="bold">
+ <text x="110" y="203" fill="#1E6FD9">frente</text>
+ <text x="192" y="80.0" fill="#E65100">lado</text>
+ <text x="70" y="36" fill="#2E7D32">cima</text>
+</g>
+            </svg>
+            <figcaption>Figura 1 – Escada de cubinhos em perspectiva: faces da <span style="color:#0277BD;"><strong>frente</strong></span> em azul, de <span style="color:#2E7D32;"><strong>cima</strong></span> em verde e do <span style="color:#E65100;"><strong>lado</strong></span> em laranja.</figcaption>
+        </figure>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. As Três Vistas da Escada</h4>
+        <p>Olhando a escada da Figura 1 em linha reta, de cada lado:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 300 165" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vista frontal em escada de 6 quadradinhos, vista superior com 3 quadradinhos e vista lateral com 3 quadradinhos em coluna" style="width:100%; max-width:340px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle" stroke="#37474F" stroke-width="2"><rect x="20" y="100" width="30" height="30" fill="#4FC3F7"/><rect x="20" y="70" width="30" height="30" fill="#4FC3F7"/><rect x="20" y="40" width="30" height="30" fill="#4FC3F7"/><rect x="50" y="100" width="30" height="30" fill="#4FC3F7"/><rect x="50" y="70" width="30" height="30" fill="#4FC3F7"/><rect x="80" y="100" width="30" height="30" fill="#4FC3F7"/><rect x="130" y="100" width="30" height="30" fill="#81C784"/><rect x="160" y="100" width="30" height="30" fill="#81C784"/><rect x="190" y="100" width="30" height="30" fill="#81C784"/><rect x="243" y="100" width="30" height="30" fill="#FFB74D"/><rect x="243" y="70" width="30" height="30" fill="#FFB74D"/><rect x="243" y="40" width="30" height="30" fill="#FFB74D"/></g>
+<g font-family="Arial, sans-serif" text-anchor="middle" font-size="12" font-weight="bold">
+ <text x="65" y="152" fill="#1E6FD9">Vista frontal</text><text x="168" y="152" fill="#2E7D32">Vista superior</text><text x="258" y="152" fill="#E65100">Vista lateral</text>
+</g>
+            </svg>
+            <figcaption>Figura 2 – Frontal: $6$ quadradinhos (a escada). Superior: $3$ quadradinhos. Lateral: $3$ quadradinhos (coluna de altura $3$).</figcaption>
+        </figure>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>6. Dicas para Resolver</h4>
+        <ol>
+            <li>Escolha de que lado você está olhando e desenhe <strong>só o que se vê</strong>.</li>
+            <li>Em sólidos de cubinhos, a vista frontal mostra a <strong>maior altura</strong> de cada coluna.</li>
+            <li>Se for dada a vista superior com o número de cubinhos em cada posição, some os números para obter o total.</li>
+            <li>Linhas que se escondem atrás do objeto são tracejadas no desenho técnico.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🏠 Plantas e Projetos</h4>
+            <p>Arquitetos e engenheiros desenham uma casa em planta (vista de cima), fachada (vista de frente) e corte (vista de lado).</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🎮 Jogos e Modelos 3D</h4>
+            <p>Para criar um personagem em 3D, os artistas desenham as vistas de frente, de lado e de cima e depois "montam" o modelo.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🧱 Peças e Embalagens</h4>
+            <p>Uma peça de máquina ou uma caixa é fabricada a partir de desenhos com suas vistas ortogonais, com as medidas indicadas.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Vistas de Sólidos Geométricos</h4>
+        <p><strong>Enunciado:</strong> Descreva a forma da vista frontal, da vista superior e da vista lateral de: a) um cubo &nbsp; b) um cilindro em pé &nbsp; c) um cone em pé &nbsp; d) uma esfera.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Cubo:</strong> as três vistas são <strong>quadrados</strong>.<br>b) <strong>Cilindro em pé:</strong> frontal e lateral são <strong>retângulos</strong>; superior é um <strong>círculo</strong>.<br>c) <strong>Cone em pé:</strong> frontal e lateral são <strong>triângulos</strong> (isósceles); superior é um <strong>círculo</strong> (com um ponto no centro, o vértice).<br>d) <strong>Esfera:</strong> as três vistas são <strong>círculos</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: A Pirâmide</h4>
+        <p><strong>Enunciado:</strong> Descreva as três vistas de uma pirâmide de base quadrada, apoiada na base e vista pelos lados do quadrado.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. <strong>Frontal:</strong> um <strong>triângulo</strong> isósceles.<br>2. <strong>Lateral:</strong> também um <strong>triângulo</strong> isósceles.<br>3. <strong>Superior:</strong> um <strong>quadrado</strong> com as duas diagonais traçadas (as arestas que sobem até o vértice aparecem como diagonais).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Contando Cubinhos na Escada</h4>
+        <p><strong>Enunciado:</strong> Um sólido em forma de escada é feito de cubinhos: $3$ cubinhos na primeira coluna, $2$ na segunda e $1$ na terceira, com $1$ cubinho de profundidade. Quantos cubinhos tem? Quantos quadradinhos aparecem em cada vista?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Total de cubinhos: $3 + 2 + 1 = \mathbf{6}$.<br>2. <strong>Frontal:</strong> a própria escada, $3 + 2 + 1 = \mathbf{6}$ quadradinhos.<br>3. <strong>Superior:</strong> $3$ colunas, $1$ de profundidade: $\mathbf{3}$ quadradinhos.<br>4. <strong>Lateral:</strong> a altura máxima é $3$ e a largura é $1$: $\mathbf{3}$ quadradinhos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Cubos Empilhados</h4>
+        <p><strong>Enunciado:</strong> Quatro cubinhos formam um quadrado $2 \times 2$ no chão e um quinto cubinho é colocado sobre o cubinho do canto da frente, à esquerda. Quantos quadradinhos aparecem nas vistas frontal, superior e lateral?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. <strong>Superior:</strong> o quadrado $2 \times 2$: $\mathbf{4}$ quadradinhos.<br>2. <strong>Frontal:</strong> coluna da esquerda com altura $2$ e coluna da direita com altura $1$: $2 + 1 = \mathbf{3}$ quadradinhos.<br>3. <strong>Lateral:</strong> o mesmo raciocínio: uma coluna de altura $2$ e outra de altura $1$: $\mathbf{3}$ quadradinhos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Vistas a partir da Vista Superior</h4>
+        <p><strong>Enunciado:</strong> Na vista superior de um sólido de cubinhos, cada quadradinho traz o número de cubinhos empilhados ali. Linha de trás: $2,\ 1,\ 3$. Linha da frente: $1,\ 1,\ 2$. Quantos cubinhos tem o sólido? Qual a altura de cada coluna na vista frontal?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Total: $2 + 1 + 3 + 1 + 1 + 2 = \mathbf{10}$ cubinhos.<br>2. Na vista frontal, de cada coluna vê-se a <strong>maior</strong> altura entre a de trás e a da frente:<br>coluna 1: $\max(2, 1) = 2$; coluna 2: $\max(1, 1) = 1$; coluna 3: $\max(3, 2) = 3$.<br>Alturas: $\mathbf{2,\ 1,\ 3}$ (são $6$ quadradinhos).</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: A Lata</h4>
+        <p><strong>Enunciado:</strong> Uma lata de refrigerante em pé tem forma de cilindro. Qual a forma da vista superior? E da vista lateral?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Vista superior: <strong>círculo</strong>. Vista lateral: <strong>retângulo</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: O Chapéu de Festa</h4>
+        <p><strong>Enunciado:</strong> Um chapéu de festa tem forma de cone. Quais as formas das vistas, de cima e de frente?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            De cima: <strong>círculo</strong> (com um ponto no centro). De frente: <strong>triângulo</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Qual é o Sólido? (1)</h4>
+        <p><strong>Enunciado:</strong> As vistas frontal e lateral de um sólido são triângulos e a vista superior é um círculo. Que sólido é esse?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Um <strong>cone</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Qual é o Sólido? (2)</h4>
+        <p><strong>Enunciado:</strong> As três vistas de um sólido são retângulos (não quadrados). Que sólido pode ser?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Um <strong>paralelepípedo</strong> (bloco retangular), como uma caixa de sapatos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Qual é o Sólido? (3)</h4>
+        <p><strong>Enunciado:</strong> A vista frontal de um sólido é um triângulo e a vista superior é um quadrado com as diagonais traçadas. Que sólido é esse?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Uma <strong>pirâmide de base quadrada</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: A Fila de Cubinhos</h4>
+        <p><strong>Enunciado:</strong> Quatro cubinhos estão em fila no chão (da esquerda para a direita) e um quinto está sobre o último. Quantos quadradinhos aparecem nas vistas frontal, superior e lateral?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            <strong>Frontal:</strong> $4 + 1 = \mathbf{5}$ quadradinhos. <strong>Superior:</strong> $\mathbf{4}$ quadradinhos. <strong>Lateral:</strong> uma coluna de altura $2$: $\mathbf{2}$ quadradinhos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Escada Maior</h4>
+        <p><strong>Enunciado:</strong> Uma escada de cubinhos tem colunas de $4$, $3$, $2$ e $1$ cubinhos, com $1$ cubinho de profundidade. Quantos cubinhos tem? Quantos quadradinhos aparecem em cada vista?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Total: $4 + 3 + 2 + 1 = \mathbf{10}$ cubinhos.<br>Frontal: $\mathbf{10}$ quadradinhos. Superior: $\mathbf{4}$. Lateral: $\mathbf{4}$ (coluna de altura $4$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Vista Superior Numerada</h4>
+        <p><strong>Enunciado:</strong> Vista superior de um sólido de cubinhos. Linha de trás: $3,\ 1$. Linha da frente: $2,\ 2$. Quantos cubinhos tem o sólido? Quantos quadradinhos tem a vista frontal?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Total: $3 + 1 + 2 + 2 = \mathbf{8}$ cubinhos.<br>Frontal: coluna 1: $\max(3, 2) = 3$; coluna 2: $\max(1, 2) = 2$. Total: $3 + 2 = \mathbf{5}$ quadradinhos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Mínimo e Máximo</h4>
+        <p><strong>Enunciado:</strong> A vista frontal de um sólido de cubinhos tem a coluna da esquerda com altura $3$ e a da direita com altura $1$. A vista superior é um quadrado $2 \times 2$. Qual o menor e o maior número de cubinhos possível?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Cada uma das $4$ posições da vista superior tem pelo menos $1$ cubinho. As duas posições da direita têm exatamente $1$ cubinho cada (altura máxima $1$).<br>Na coluna da esquerda, uma posição tem $3$ e a outra tem de $1$ a $3$.<br><strong>Mínimo:</strong> $3 + 1 + 1 + 1 = \mathbf{6}$. <strong>Máximo:</strong> $3 + 3 + 1 + 1 = \mathbf{8}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Descrevendo as Vistas</h4>
+        <p><strong>Enunciado:</strong> Um sólido tem $3$ cubinhos: dois lado a lado no chão e um sobre o da esquerda. Descreva as vistas frontal, superior e lateral.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            <strong>Frontal:</strong> forma de "L" com $3$ quadradinhos (coluna esquerda com altura $2$ e coluna direita com altura $1$).<br><strong>Superior:</strong> $2$ quadradinhos lado a lado.<br><strong>Lateral:</strong> uma coluna com $2$ quadradinhos (largura $1$, altura $2$).</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Vista Superior do Cilindro</h4>
+        <p>A vista superior de um cilindro em pé é um</p>
+        <p>A) retângulo<br>B) círculo<br>C) triângulo<br>D) quadrado</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Olhando de cima para a base do cilindro, vê-se um círculo.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Qual é o Sólido?</h4>
+        <p>As vistas frontal e lateral de um sólido são triângulos e a vista superior é um círculo. O sólido é</p>
+        <p>A) cilindro<br>B) pirâmide de base quadrada<br>C) cone<br>D) esfera</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Triângulos de lado e círculo de cima: é um cone. (A pirâmide de base quadrada teria vista superior quadrada.)</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Cubinhos em Escada</h4>
+        <p>Uma escada de cubinhos tem colunas de $3$, $2$ e $1$ cubinhos, com $1$ de profundidade. O número total de cubinhos é</p>
+        <p>A) $3$<br>B) $5$<br>C) $6$<br>D) $9$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$3 + 2 + 1 = 6$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Vista Superior Numerada</h4>
+        <p>Na vista superior de um sólido de cubinhos, a linha de trás tem $1$ e $3$ e a linha da frente tem $2$ e $1$ cubinhos. O total de cubinhos é</p>
+        <p>A) $4$<br>B) $6$<br>C) $7$<br>D) $9$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$1 + 3 + 2 + 1 = 7$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Vista Superior da Pirâmide</h4>
+        <p>A vista superior de uma pirâmide de base quadrada é</p>
+        <p>A) um círculo<br>B) um triângulo<br>C) um quadrado com as duas diagonais<br>D) um retângulo sem outras linhas</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>De cima, vê-se a base quadrada e as arestas que sobem ao vértice, que aparecem como as duas diagonais.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

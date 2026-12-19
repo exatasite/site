@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8º Ano: Aula 2 - Potenciação, Radiciação e Expoente Fracionário</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>8º Ano | Aula 2: Potenciação, Radiciação e Expoente Fracionário</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>A <strong>radiciação</strong> é a operação inversa da <strong>potenciação</strong>. Toda raiz pode ser escrita como uma <strong>potência de expoente fracionário</strong>, o que facilita os cálculos. Você aprende a calcular, simplificar e estimar raízes.</p>
+        <p>(BNCC: EF08MA02.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Raiz Quadrada</h4>
+        <p>A <strong>raiz quadrada</strong> de $a$ é o número <strong>não negativo</strong> $b$ tal que $b^2=a$. Escreve-se $\sqrt{a}=b$. Exemplo: $\sqrt{49}=7$, pois $7^2=49$.</p>
+        <p>Os números $1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144$ são <strong>quadrados perfeitos</strong>: suas raízes quadradas são inteiras.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 290 138" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Três quadrados com áreas 4, 9 e 16 e lados 2, 3 e 4" style="width:100%; max-width:320px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif" text-anchor="middle"><rect x="15" y="64" width="36" height="36" fill="#DDEBFF" stroke="#1E6FD9" stroke-width="2"/><line x1="33" y1="64" x2="33" y2="100" stroke="#1E6FD9" stroke-width="0.8" opacity="0.5"/><line x1="15" y1="82" x2="51" y2="82" stroke="#1E6FD9" stroke-width="0.8" opacity="0.5"/><text x="33" y="87" font-size="14" font-weight="bold" fill="#1E3A5F">4</text><text x="33" y="116" font-size="11" fill="#37474F">área 4</text><text x="33" y="130" font-size="11" font-weight="bold" fill="#E65100">√4 = 2</text><rect x="100" y="46" width="54" height="54" fill="#FFE9C7" stroke="#1E6FD9" stroke-width="2"/><line x1="118" y1="46" x2="118" y2="100" stroke="#1E6FD9" stroke-width="0.8" opacity="0.5"/><line x1="100" y1="64" x2="154" y2="64" stroke="#1E6FD9" stroke-width="0.8" opacity="0.5"/><line x1="136" y1="46" x2="136" y2="100" stroke="#1E6FD9" stroke-width="0.8" opacity="0.5"/><line x1="100" y1="82" x2="154" y2="82" stroke="#1E6FD9" stroke-width="0.8" opacity="0.5"/><text x="127" y="78" font-size="14" font-weight="bold" fill="#1E3A5F">9</text><text x="127" y="116" font-size="11" fill="#37474F">área 9</text><text x="127" y="130" font-size="11" font-weight="bold" fill="#E65100">√9 = 3</text><rect x="205" y="28" width="72" height="72" fill="#DDF3DD" stroke="#1E6FD9" stroke-width="2"/><line x1="223" y1="28" x2="223" y2="100" stroke="#1E6FD9" stroke-width="0.8" opacity="0.5"/><line x1="205" y1="46" x2="277" y2="46" stroke="#1E6FD9" stroke-width="0.8" opacity="0.5"/><line x1="241" y1="28" x2="241" y2="100" stroke="#1E6FD9" stroke-width="0.8" opacity="0.5"/><line x1="205" y1="64" x2="277" y2="64" stroke="#1E6FD9" stroke-width="0.8" opacity="0.5"/><line x1="259" y1="28" x2="259" y2="100" stroke="#1E6FD9" stroke-width="0.8" opacity="0.5"/><line x1="205" y1="82" x2="277" y2="82" stroke="#1E6FD9" stroke-width="0.8" opacity="0.5"/><text x="241" y="69" font-size="14" font-weight="bold" fill="#1E3A5F">16</text><text x="241" y="116" font-size="11" fill="#37474F">área 16</text><text x="241" y="130" font-size="11" font-weight="bold" fill="#E65100">√16 = 4</text></g>
+            </svg>
+            <figcaption>Figura 1 – A raiz quadrada da área de um quadrado é a medida do seu lado: $\sqrt{4}=2$, $\sqrt{9}=3$ e $\sqrt{16}=4$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Raízes com Outros Índices</h4>
+        <p>A raiz de índice $n$ de $a$ é o número $b$ tal que $b^n=a$: $\sqrt[n]{a}=b \iff b^n=a$.</p>
+        <p>Exemplos: $\sqrt[3]{27}=3$, pois $3^3=27$; $\sqrt[3]{-8}=-2$; $\sqrt[4]{81}=3$, pois $3^4=81$.</p>
+        <p>A <strong>radiciação é a operação inversa da potenciação</strong>: elevar ao quadrado e tirar a raiz quadrada "desfazem" um ao outro.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Raiz como Potência de Expoente Fracionário</h4>
+        <p>Para $a>0$, a raiz pode ser escrita como potência:</p>
+        <p>$$\sqrt[n]{a^m}=a^{\frac{m}{n}}$$</p>
+        <p>Casos mais comuns: $\sqrt{a}=a^{1/2}$ e $\sqrt[3]{a}=a^{1/3}$.</p>
+        <p>Exemplos: $9^{1/2}=3$; $8^{1/3}=2$; $8^{2/3}=\left(\sqrt[3]{8}\right)^2=2^2=4$; $16^{3/4}=\left(\sqrt[4]{16}\right)^3=2^3=8$.</p>
+        <p>Com expoente negativo, inverte-se: $4^{-1/2}=\dfrac{1}{4^{1/2}}=\dfrac{1}{2}$.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Propriedades e Simplificação</h4>
+        <p>$\sqrt{a \cdot b}=\sqrt{a} \cdot \sqrt{b}$ e $\sqrt{\dfrac{a}{b}}=\dfrac{\sqrt{a}}{\sqrt{b}}$ (para $a,b>0$).</p>
+        <p>Para <strong>simplificar</strong>, procure um quadrado perfeito dentro da raiz: $\sqrt{72}=\sqrt{36 \cdot 2}=6\sqrt{2}$.</p>
+        <p>Para <strong>estimar</strong> uma raiz não exata, procure os quadrados perfeitos vizinhos: como $16<20<25$, temos $4<\sqrt{20}<5$. Testando, $4{,}5^2=20{,}25$, logo $\sqrt{20} \approx 4{,}5$.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🏠 Construção</h4>
+            <p>Se o piso quadrado de uma sala tem $25$ m², o lado mede $\sqrt{25}=5$ m. A raiz quadrada leva da área ao lado.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>📦 Embalagens</h4>
+            <p>Se uma caixa cúbica tem volume $125$ cm³, sua aresta é $\sqrt[3]{125}=5$ cm.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🧪 Ciência</h4>
+            <p>Muitas fórmulas da Física e da Química usam raízes e potências com expoente fracionário.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Calculando Raízes</h4>
+        <p><strong>Enunciado:</strong> Calcule: a) $\sqrt{49}$ &nbsp; b) $\sqrt[3]{27}$ &nbsp; c) $\sqrt[4]{16}$ &nbsp; d) $\sqrt{\dfrac{9}{25}}$</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $7^2=49$, então $\mathbf{7}$.<br>b) $3^3=27$, então $\mathbf{3}$.<br>c) $2^4=16$, então $\mathbf{2}$.<br>d) $\dfrac{\sqrt{9}}{\sqrt{25}}=\mathbf{\dfrac{3}{5}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Da Raiz para a Potência</h4>
+        <p><strong>Enunciado:</strong> Escreva como potência de expoente fracionário: a) $\sqrt{5}$ &nbsp; b) $\sqrt[3]{7^2}$ &nbsp; c) $\sqrt[5]{2^3}$</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Use $\sqrt[n]{a^m}=a^{m/n}$.<br>a) $\mathbf{5^{1/2}}$.<br>b) $\mathbf{7^{2/3}}$.<br>c) $\mathbf{2^{3/5}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Potências Fracionárias</h4>
+        <p><strong>Enunciado:</strong> Calcule: a) $25^{1/2}$ &nbsp; b) $27^{1/3}$ &nbsp; c) $8^{2/3}$ &nbsp; d) $16^{3/4}$</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $\sqrt{25}=\mathbf{5}$.<br>b) $\sqrt[3]{27}=\mathbf{3}$.<br>c) $\left(\sqrt[3]{8}\right)^2=2^2=\mathbf{4}$.<br>d) $\left(\sqrt[4]{16}\right)^3=2^3=\mathbf{8}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Simplificando e Estimando</h4>
+        <p><strong>Enunciado:</strong> a) Simplifique $\sqrt{72}$. &nbsp; b) Entre quais inteiros está $\sqrt{20}$? Dê um valor aproximado.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $72=36 \cdot 2$, então $\sqrt{72}=\sqrt{36} \cdot \sqrt{2}=\mathbf{6\sqrt{2}}$.<br>b) $16<20<25$, então $\sqrt{16}<\sqrt{20}<\sqrt{25}$, ou seja, <strong>entre $4$ e $5$</strong>. Como $4{,}5^2=20{,}25$, temos $\sqrt{20} \approx \mathbf{4{,}5}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Terreno e Caixa</h4>
+        <p><strong>Enunciado:</strong> a) Um terreno quadrado tem $144$ m². Quantos metros de cerca são necessários para cercá-lo? &nbsp; b) Uma caixa cúbica tem volume $125$ cm³. Qual a área total da superfície?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) Lado: $\sqrt{144}=12$ m. Perímetro: $4 \cdot 12=\mathbf{48}$ m.<br>b) Aresta: $\sqrt[3]{125}=5$ cm. A superfície tem $6$ faces de $5 \cdot 5=25$ cm²: $6 \cdot 25=\mathbf{150}$ cm².</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Raízes Exatas</h4>
+        <p><strong>Enunciado:</strong> Calcule: a) $\sqrt{81}$ &nbsp; b) $\sqrt{121}$ &nbsp; c) $\sqrt[3]{64}$ &nbsp; d) $\sqrt[3]{-8}$ &nbsp; e) $\sqrt[5]{32}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{9}$. b) $\mathbf{11}$. c) $\mathbf{4}$. d) $\mathbf{-2}$. e) $\mathbf{2}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Entre Dois Inteiros</h4>
+        <p><strong>Enunciado:</strong> Entre quais inteiros consecutivos estão: a) $\sqrt{30}$ &nbsp; b) $\sqrt{85}$ &nbsp; c) $\sqrt[3]{20}$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $25<30<36$: entre $\mathbf{5}$ e $\mathbf{6}$.<br>b) $81<85<100$: entre $\mathbf{9}$ e $\mathbf{10}$.<br>c) $2^3=8<20<27=3^3$: entre $\mathbf{2}$ e $\mathbf{3}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Potências Fracionárias</h4>
+        <p><strong>Enunciado:</strong> Calcule: a) $49^{1/2}$ &nbsp; b) $64^{1/3}$ &nbsp; c) $81^{1/4}$ &nbsp; d) $125^{2/3}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{7}$. b) $\mathbf{4}$. c) $\mathbf{3}$.<br>d) $\left(\sqrt[3]{125}\right)^2=5^2=\mathbf{25}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Da Potência para a Raiz</h4>
+        <p><strong>Enunciado:</strong> Escreva na forma de raiz: a) $3^{1/2}$ &nbsp; b) $5^{2/3}$ &nbsp; c) $7^{3/4}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{\sqrt{3}}$.<br>b) $\mathbf{\sqrt[3]{5^2}}=\sqrt[3]{25}$.<br>c) $\mathbf{\sqrt[4]{7^3}}=\sqrt[4]{343}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Da Raiz para a Potência</h4>
+        <p><strong>Enunciado:</strong> Escreva como potência de expoente fracionário: a) $\sqrt{11}$ &nbsp; b) $\sqrt[3]{2^5}$ &nbsp; c) $\sqrt[4]{10}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{11^{1/2}}$. b) $\mathbf{2^{5/3}}$. c) $\mathbf{10^{1/4}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Simplificando Raízes</h4>
+        <p><strong>Enunciado:</strong> Simplifique: a) $\sqrt{18}$ &nbsp; b) $\sqrt{48}$ &nbsp; c) $\sqrt{200}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\sqrt{9 \cdot 2}=\mathbf{3\sqrt{2}}$.<br>b) $\sqrt{16 \cdot 3}=\mathbf{4\sqrt{3}}$.<br>c) $\sqrt{100 \cdot 2}=\mathbf{10\sqrt{2}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Produto e Quociente</h4>
+        <p><strong>Enunciado:</strong> Calcule: a) $\sqrt{2} \cdot \sqrt{8}$ &nbsp; b) $\dfrac{\sqrt{50}}{\sqrt{2}}$ &nbsp; c) $\sqrt{3} \cdot \sqrt{12}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\sqrt{16}=\mathbf{4}$.<br>b) $\sqrt{\dfrac{50}{2}}=\sqrt{25}=\mathbf{5}$.<br>c) $\sqrt{36}=\mathbf{6}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Expoente Negativo</h4>
+        <p><strong>Enunciado:</strong> Calcule: a) $4^{-1/2}$ &nbsp; b) $27^{-1/3}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\dfrac{1}{4^{1/2}}=\mathbf{\dfrac{1}{2}}$.<br>b) $\dfrac{1}{27^{1/3}}=\mathbf{\dfrac{1}{3}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Quadrado e Cubo</h4>
+        <p><strong>Enunciado:</strong> a) Um quadrado tem área $169$ cm². Qual o seu perímetro? &nbsp; b) Um cubo tem volume $343$ cm³. Qual a medida da aresta?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) Lado: $\sqrt{169}=13$ cm. Perímetro: $4 \cdot 13=\mathbf{52}$ cm.<br>b) $\sqrt[3]{343}=\mathbf{7}$ cm, pois $7^3=343$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Estimativa</h4>
+        <p><strong>Enunciado:</strong> Aproxime $\sqrt{70}$ com uma casa decimal.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $8^2=64<70<81=9^2$, então está entre $8$ e $9$.<br>$8{,}3^2=68{,}89$ e $8{,}4^2=70{,}56$. O valor $70$ está mais perto de $70{,}56$, logo $\sqrt{70} \approx \mathbf{8{,}4}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Raiz Quadrada</h4>
+        <p>O valor de $\sqrt{144}$ é</p>
+        <p>A) $12$<br>B) $14$<br>C) $72$<br>D) $288$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$12^2=144$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Raiz Cúbica</h4>
+        <p>O valor de $\sqrt[3]{125}$ é</p>
+        <p>A) $25$<br>B) $15$<br>C) $5$<br>D) $41{,}6$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$5^3=125$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Expoente Fracionário</h4>
+        <p>O valor de $8^{2/3}$ é</p>
+        <p>A) $2$<br>B) $4$<br>C) $\dfrac{16}{3}$<br>D) $6$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$8^{2/3}=\left(\sqrt[3]{8}\right)^2=2^2=4$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Simplificação</h4>
+        <p>O número $\sqrt{50}$ é igual a</p>
+        <p>A) $5\sqrt{2}$<br>B) $25\sqrt{2}$<br>C) $10\sqrt{5}$<br>D) $2\sqrt{5}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$\sqrt{50}=\sqrt{25 \cdot 2}=5\sqrt{2}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Estimativa</h4>
+        <p>O número $\sqrt{20}$ está entre</p>
+        <p>A) $3$ e $4$<br>B) $4$ e $5$<br>C) $5$ e $6$<br>D) $10$ e $11$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$16<20<25$, então $4<\sqrt{20}<5$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

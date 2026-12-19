@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6º Ano: Aula 12 - Aproximação para Múltiplos de Potências de 10</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>6º Ano | Aula 12: Aproximação para Múltiplos de Potências de 10</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você faz <strong>estimativas</strong> e <strong>aproxima números</strong> para múltiplos de potências de $10$ (dezena, centena, milhar) usando a regra do arredondamento, e usa a aproximação para <strong>conferir contas</strong>.</p>
+        <p>(BNCC: EF06MA12.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Aproximar Números</h4>
+        <p>Muitas vezes não precisamos do valor exato. Dizer "cerca de $38\,000$ pessoas" é mais fácil que "$38\,462$ pessoas". <strong>Aproximar</strong> é trocar um número por outro, próximo e mais "redondo", um <strong>múltiplo de uma potência de $10$</strong> ($10$, $100$, $1000$...).</p>
+        <p>Múltiplos de $10$: $\ldots,380,390,400,\ldots$ Múltiplos de $100$: $\ldots,300,400,500,\ldots$</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Qual Múltiplo Está Mais Perto?</h4>
+        <p>Para aproximar, ache os dois múltiplos vizinhos e escolha o mais próximo. Se estiver bem no meio, escolhe-se o maior.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Retas numéricas mostrando 387 mais perto de 390 na dezena e mais perto de 400 na centena" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="30.0" y1="60.0" x2="350.0" y2="60.0" stroke="#37474F" stroke-width="2.5" stroke-linecap="round"/><line x1="30.0" y1="52.0" x2="30.0" y2="68.0" stroke="#37474F" stroke-width="2.5" stroke-linecap="round"/><line x1="350.0" y1="52.0" x2="350.0" y2="68.0" stroke="#37474F" stroke-width="2.5" stroke-linecap="round"/><text x="30.0" y="86.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">380</text><text x="350.0" y="86.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">390</text><line x1="190.0" y1="48.0" x2="190.0" y2="72.0" stroke="#C62828" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/><text x="190.0" y="42.0" font-size="11" font-weight="bold" fill="#C62828" text-anchor="middle">meio: 385</text><circle cx="254.0" cy="60.0" r="7" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><text x="254.0" y="86.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">387</text><path d="M254.0 50 Q302.0 20 350.0 50" fill="none" stroke="#1E6FD9" stroke-width="2.5" stroke-dasharray="1 0"/><text x="190.0" y="108.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="middle">387 está mais perto de 390: dezena → 390</text><line x1="30.0" y1="160.0" x2="350.0" y2="160.0" stroke="#37474F" stroke-width="2.5" stroke-linecap="round"/><line x1="30.0" y1="152.0" x2="30.0" y2="168.0" stroke="#37474F" stroke-width="2.5" stroke-linecap="round"/><line x1="350.0" y1="152.0" x2="350.0" y2="168.0" stroke="#37474F" stroke-width="2.5" stroke-linecap="round"/><text x="30.0" y="186.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">300</text><text x="350.0" y="186.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">400</text><line x1="190.0" y1="148.0" x2="190.0" y2="172.0" stroke="#C62828" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/><text x="190.0" y="142.0" font-size="11" font-weight="bold" fill="#C62828" text-anchor="middle">meio: 350</text><circle cx="308.4" cy="160.0" r="7" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="308.4" y="186.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">387</text><path d="M308.4 150 Q329.2 120 350.0 150" fill="none" stroke="#F57C00" stroke-width="2.5" stroke-dasharray="1 0"/><text x="190.0" y="208.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">387 está mais perto de 400: centena → 400</text></g>
+            </svg>
+            <figcaption>Figura 1 – $387 \approx 390$ (dezena) e $387 \approx 400$ (centena).</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. A Regra do Arredondamento</h4>
+        <p>Olhe o algarismo <strong>logo à direita</strong> da casa que você quer manter: se for de $0$ a $4$, a casa <strong>fica</strong>; se for de $5$ a $9$, a casa <strong>sobe uma unidade</strong>. Os algarismos seguintes viram zero.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 152" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Algarismos de 0 a 9 divididos em 0 a 4 que ficam e 5 a 9 que sobem" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Olhe o algarismo à direita da casa que você quer manter</text><circle cx="36" cy="56" r="17" fill="#2E7D32" stroke="#fff" stroke-width="2"/><text x="36.0" y="62.0" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">0</text><circle cx="70" cy="56" r="17" fill="#2E7D32" stroke="#fff" stroke-width="2"/><text x="70.0" y="62.0" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">1</text><circle cx="104" cy="56" r="17" fill="#2E7D32" stroke="#fff" stroke-width="2"/><text x="104.0" y="62.0" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">2</text><circle cx="138" cy="56" r="17" fill="#2E7D32" stroke="#fff" stroke-width="2"/><text x="138.0" y="62.0" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">3</text><circle cx="172" cy="56" r="17" fill="#2E7D32" stroke="#fff" stroke-width="2"/><text x="172.0" y="62.0" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">4</text><circle cx="206" cy="56" r="17" fill="#F57C00" stroke="#fff" stroke-width="2"/><text x="206.0" y="62.0" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">5</text><circle cx="240" cy="56" r="17" fill="#F57C00" stroke="#fff" stroke-width="2"/><text x="240.0" y="62.0" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">6</text><circle cx="274" cy="56" r="17" fill="#F57C00" stroke="#fff" stroke-width="2"/><text x="274.0" y="62.0" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">7</text><circle cx="308" cy="56" r="17" fill="#F57C00" stroke="#fff" stroke-width="2"/><text x="308.0" y="62.0" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">8</text><circle cx="342" cy="56" r="17" fill="#F57C00" stroke="#fff" stroke-width="2"/><text x="342.0" y="62.0" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">9</text><rect x="19" y="82" width="170" height="28" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/><text x="104.0" y="101.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">0 a 4: a casa fica</text><rect x="195" y="82" width="170" height="28" rx="10" fill="#FFF3E0" stroke="#F57C00" stroke-width="2"/><text x="280.0" y="101.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">5 a 9: a casa sobe 1</text><text x="190.0" y="140.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4 768 para a centena: olhe o 6 (≥ 5): 4 700 + 100 = 4 800</text></g>
+            </svg>
+            <figcaption>Figura 2 – A regra dos algarismos.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Vários Níveis de Aproximação</h4>
+        <p>O mesmo número pode ser aproximado para dezena, centena, milhar... Quanto maior a potência de $10$, mais "redondo" e menos preciso é o resultado.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Número 4768 aproximado para dezena 4770, centena 4800 e milhar 5000" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Aproximando 4 768</text><rect x="20" y="28" width="300" height="34" rx="8" fill="#1E6FD9" fill-opacity="0.18" stroke="#1E6FD9" stroke-width="2.5"/><text x="32.0" y="50.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="start">para a dezena</text><text x="306.0" y="50.0" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="end">4 770</text><rect x="20" y="72" width="250" height="34" rx="8" fill="#F57C00" fill-opacity="0.18" stroke="#F57C00" stroke-width="2.5"/><text x="32.0" y="94.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="start">para a centena</text><text x="256.0" y="94.0" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="end">4 800</text><rect x="20" y="116" width="200" height="34" rx="8" fill="#2E7D32" fill-opacity="0.18" stroke="#2E7D32" stroke-width="2.5"/><text x="32.0" y="138.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="start">para o milhar</text><text x="206.0" y="138.0" font-size="16" font-weight="bold" fill="#2E7D32" text-anchor="end">5 000</text><text x="190.0" y="172.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">quanto mais zeros, mais "redonda" e menos exata</text></g>
+            </svg>
+            <figcaption>Figura 3 – $4\,768 \approx 4\,770 \approx 4\,800 \approx 5\,000$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Estimando Contas</h4>
+        <p>Aproximar ajuda a <strong>estimar</strong> o resultado e a conferir se uma conta faz sentido.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Estimativa de 4872 mais 2139 como 5000 mais 2000 e de 48 vezes 21 como 50 vezes 20" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><rect x="10.0" y="20.0" width="170.0" height="44.0" rx="6" fill="#1E6FD9" stroke="#1E6FD9" stroke-width="2"/><text x="95.0" y="47.6" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">4 872 + 2 139</text><text x="95.0" y="86.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">↓ arredonde para o milhar</text><rect x="10.0" y="98.0" width="170.0" height="44.0" rx="6" fill="#1E6FD9" stroke="#1E6FD9" stroke-width="2"/><text x="95.0" y="125.6" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">5 000 + 2 000</text><text x="95.0" y="164.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">≈ 7 000   (exato: 7 011)</text><rect x="200.0" y="20.0" width="170.0" height="44.0" rx="6" fill="#F57C00" stroke="#F57C00" stroke-width="2"/><text x="285.0" y="47.6" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">48 × 21</text><text x="285.0" y="86.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">↓ arredonde para a dezena</text><rect x="200.0" y="98.0" width="170.0" height="44.0" rx="6" fill="#F57C00" stroke="#F57C00" stroke-width="2"/><text x="285.0" y="125.6" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">50 × 20</text><text x="285.0" y="164.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">≈ 1 000   (exato: 1 008)</text></g>
+            </svg>
+            <figcaption>Figura 4 – Estimativas e valores exatos.</figcaption>
+        </figure>
+        <p>O símbolo $\approx$ lê-se "é aproximadamente igual a". Em compras, por exemplo, arredonda-se cada preço para ver se o dinheiro dá.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🏟️ Notícias</h4>
+            <p>"O estádio recebeu cerca de 38 mil pessoas": o número foi arredondado para o milhar.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🛒 Supermercado</h4>
+            <p>Arredondar R\$ 19,90 para R\$ 20 ajuda a estimar o total da compra.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🗺️ Distâncias</h4>
+            <p>A distância de 296 km é dita "cerca de 300 km".</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Dezena e Centena</h4>
+        <p><strong>Enunciado:</strong> Aproxime $387$ para a dezena e para a centena mais próximas.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Dezena: $380$ e $390$. O $7$ é maior que $5$: $\mathbf{390}$.<br>Centena: $300$ e $400$. O $8$ é maior que $5$: $\mathbf{400}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Vários Níveis</h4>
+        <p><strong>Enunciado:</strong> Aproxime $4\,768$ para a dezena, a centena e o milhar.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Dezena: $\mathbf{4\,770}$ (olha o $8$, sobe). Centena: $\mathbf{4\,800}$ (olha o $6$, sobe). Milhar: $\mathbf{5\,000}$ (olha o $7$, sobe).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Algarismo 5</h4>
+        <p><strong>Enunciado:</strong> Aproxime $2\,450$ para a centena.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            O algarismo à direita é $5$, então sobe: $\mathbf{2\,500}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Estimando uma Soma</h4>
+        <p><strong>Enunciado:</strong> Estime $4\,872+2\,139$ arredondando para o milhar e compare com o valor exato.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $5\,000+2\,000=\mathbf{7\,000}$. Exato: $4\,872+2\,139=7\,011$. A estimativa é muito próxima.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Estimando um Produto</h4>
+        <p><strong>Enunciado:</strong> Estime $48 \cdot 21$ arredondando para a dezena.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $50 \cdot 20=\mathbf{1\,000}$. Exato: $48 \cdot 21=1\,008$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Dezena</h4>
+        <p><strong>Enunciado:</strong> Arredonde para a dezena: $52$, $58$ e $65$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $52 \approx \mathbf{50}$; $58 \approx \mathbf{60}$; $65 \approx \mathbf{70}$ (o $5$ sobe).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Centena</h4>
+        <p><strong>Enunciado:</strong> Arredonde para a centena: $749$, $750$ e $1\,249$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $749 \approx \mathbf{700}$; $750 \approx \mathbf{800}$; $1\,249 \approx \mathbf{1\,200}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Milhar</h4>
+        <p><strong>Enunciado:</strong> Arredonde para o milhar: $8\,421$ e $8\,521$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $8\,421 \approx \mathbf{8\,000}$; $8\,521 \approx \mathbf{9\,000}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Subtração</h4>
+        <p><strong>Enunciado:</strong> Estime $6\,130-1\,890$ arredondando para o milhar.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $6\,000-2\,000=\mathbf{4\,000}$. (Exato: $4\,240$.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Produto</h4>
+        <p><strong>Enunciado:</strong> Estime $31 \cdot 49$ arredondando para a dezena.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $30 \cdot 50=\mathbf{1\,500}$. (Exato: $1\,519$.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Estádio</h4>
+        <p><strong>Enunciado:</strong> Um estádio recebeu $38\,462$ pessoas. Aproxime para o milhar.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            O algarismo das centenas é $4$, então a casa fica: $\mathbf{38\,000}$ pessoas.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Intervalo</h4>
+        <p><strong>Enunciado:</strong> Quais números, arredondados para a centena, dão $500$? Dê o menor e o maior.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            O menor é $\mathbf{450}$ (o $5$ sobe) e o maior é $\mathbf{549}$ (o $4$ fica).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Compra</h4>
+        <p><strong>Enunciado:</strong> Três camisetas custam $\text{R\$}\,19{,}90$ cada. Estime o total e compare com o exato.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $20 \cdot 3=60$. Estimativa: <strong>R\$ 60</strong>.<br>Exato: $3 \cdot 19{,}90=59{,}70$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Divisão</h4>
+        <p><strong>Enunciado:</strong> Estime $896 \div 9$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $900 \div 9=\mathbf{100}$. (Exato: cerca de $99{,}6$.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) $1\,499 \approx 1\,500$ (centena) &nbsp; b) $2\,350 \approx 3\,000$ (milhar) &nbsp; c) $15 \approx 20$ (dezena)</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong> (o $9$ sobe).<br>b) <strong>Falso</strong>: o algarismo das centenas é $3$, então $2\,350 \approx 2\,000$.<br>c) <strong>Verdadeiro</strong> (o $5$ sobe).</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Centena</h4>
+        <p>Arredondando $4\,768$ para a centena, obtém-se</p>
+        <p>A) $4\,700$<br>B) $4\,770$<br>C) $4\,800$<br>D) $5\,000$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>O algarismo seguinte é $6$: sobe.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Estimativa</h4>
+        <p>Uma boa estimativa para $298+405$ é</p>
+        <p>A) $500$<br>B) $600$<br>C) $700$<br>D) $800$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$300+400=700$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Dezena</h4>
+        <p>Arredondando $653$ para a dezena, obtém-se</p>
+        <p>A) $600$<br>B) $650$<br>C) $660$<br>D) $700$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>O $3$ fica: $650$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Menor Número</h4>
+        <p>O menor número natural que, arredondado ao milhar, dá $3\,000$ é</p>
+        <p>A) $2\,000$<br>B) $2\,499$<br>C) $2\,500$<br>D) $2\,999$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$2\,500$ tem o algarismo $5$ nas centenas e sobe.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Produto</h4>
+        <p>Uma estimativa para $49 \cdot 11$ é</p>
+        <p>A) $50$<br>B) $500$<br>C) $550$<br>D) $5\,000$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$50 \cdot 10=500$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

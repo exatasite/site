@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 5 - Porcentagens Sucessivas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 5: Porcentagens Sucessivas</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Quando um valor sofre <strong>várias variações percentuais seguidas</strong>, cada porcentagem incide sobre o resultado da anterior. Por isso as taxas <strong>não se somam</strong>: seus <strong>fatores multiplicativos</strong> se multiplicam.</p>
+        <p>Aumento de $p\%$ corresponde ao fator $1 + \frac{p}{100}$ e desconto de $p\%$ ao fator $1 - \frac{p}{100}$. A taxa acumulada é o produto dos fatores menos $1$. (BNCC: EF09MA05.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Revisão: Porcentagem</h4>
+        <p>$p\%$ significa $\dfrac{p}{100}$. Assim, $25\% = \dfrac{25}{100} = 0{,}25$ e $25\%$ de $80$ é $0{,}25 \cdot 80 = 20$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Fator Multiplicativo</h4>
+        <ul>
+            <li><strong>Aumento</strong> de $p\%$: multiplica-se por $\;1 + \dfrac{p}{100}$. &nbsp; Ex.: aumento de $20\%$ ⟹ fator $\mathbf{1{,}20}$.</li>
+            <li><strong>Desconto</strong> de $p\%$: multiplica-se por $\;1 - \dfrac{p}{100}$. &nbsp; Ex.: desconto de $15\%$ ⟹ fator $\mathbf{0{,}85}$.</li>
+        </ul>
+        <p>Com o fator, a conta é uma só multiplicação: um produto de R\$ $200$ com aumento de $20\%$ passa a custar $200 \cdot 1{,}20 = 240$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Porcentagens Sucessivas</h4>
+        <p>Se um valor $V$ sofre variações com fatores $f_1, f_2, \ldots, f_k$, o valor final é</p>
+        <p>$$V_{\text{final}} = V \cdot f_1 \cdot f_2 \cdots f_k.$$</p>
+        <p>A <strong>taxa acumulada</strong> é $\;i = f_1 \cdot f_2 \cdots f_k - 1$.</p>
+        <p><em>Exemplo:</em> dois aumentos de $10\%$: $1{,}10 \cdot 1{,}10 = 1{,}21$, ou seja, aumento total de $21\%$ e <strong>não</strong> $20\%$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Aumento Seguido de Desconto (e vice-versa)</h4>
+        <p>Um aumento de $20\%$ seguido de um desconto de $20\%$ <strong>não</strong> devolve o valor original:</p>
+        <p>$1{,}20 \cdot 0{,}80 = 0{,}96 \implies$ desconto total de $4\%$.</p>
+        <p>O desconto incide sobre um valor já maior, por isso ele "tira" mais do que o aumento "pôs".</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 360 235" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfico de barras: preço inicial 100, após aumento de 20 por cento 120, após desconto de 20 por cento 96" style="width:100%; max-width:380px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle">
+                    <line x1="25" y1="200" x2="345" y2="200" stroke="#37474F" stroke-width="2"/>
+                    <rect x="50" y="50" width="60" height="150" fill="#1E6FD9" rx="3"/><text x="80" y="44" font-size="15" fill="#37474F" font-weight="bold">100</text><text x="80" y="220" font-size="13" fill="#37474F">Preço inicial</text><rect x="150" y="20" width="60" height="180" fill="#2ecc71" rx="3"/><text x="180" y="14" font-size="15" fill="#37474F" font-weight="bold">120</text><text x="180" y="220" font-size="13" fill="#37474F">Após +20%</text><rect x="250" y="56" width="60" height="144" fill="#F57C00" rx="3"/><text x="280" y="50" font-size="15" fill="#37474F" font-weight="bold">96</text><text x="280" y="220" font-size="13" fill="#37474F">Após −20%</text>
+                </g>
+            </svg>
+            <figcaption>Figura 1 – Preço $100$, depois $+20\%$ (vai a $120$) e depois $-20\%$ (vai a $96$, e não a $100$).</figcaption>
+        </figure>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. Encontrando o Valor Original</h4>
+        <p>Para desfazer uma variação, <strong>divide-se</strong> pelo fator (não se aplica a porcentagem inversa):</p>
+        <p>Preço final $= 68$ após desconto de $15\%$ ⟹ original $= \dfrac{68}{0{,}85} = 80$.</p>
+        <p><strong>Cuidado:</strong> acrescentar $15\%$ a $68$ daria $78{,}20$, que está errado, pois o desconto incidiu sobre o preço original.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>6. Juros Compostos (Educação Financeira)</h4>
+        <p>Em juros compostos, a taxa $i$ incide sobre o montante do período anterior. Com a mesma taxa repetida $n$ vezes:</p>
+        <p>$$M = C \cdot (1 + i)^{n}$$</p>
+        <p>em que $C$ é o capital aplicado e $M$ o montante. É o mesmo raciocínio das porcentagens sucessivas, só que com o mesmo fator repetido (uma potência).</p>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🛍️ Desconto sobre Desconto</h4>
+            <p>Uma promoção de "$10\%$ e mais $20\%$ de desconto" <strong>não</strong> é $30\%$ de desconto: o fator é $0{,}90 \cdot 0{,}80 = 0{,}72$, ou seja, $28\%$.</p>
+        </div>
+        <div class="card" style="border-left-color: #2ecc71;">
+            <h4>📈 Inflação Acumulada</h4>
+            <p>Taxas mensais de inflação se acumulam multiplicando os fatores de cada mês. O resultado do ano é sempre um pouco maior que a soma das taxas mensais.</p>
+        </div>
+        <div class="card" style="border-left-color: #8e44ad;">
+            <h4>🏦 Juros Compostos</h4>
+            <p>Financiamentos, cartão de crédito e investimentos usam juros compostos: o tempo passa e os juros passam a render juros, o que faz o valor crescer como uma potência.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Fator Multiplicativo</h4>
+        <p><strong>Enunciado:</strong> Escreva o fator multiplicativo de: a) aumento de $8\%$ &nbsp; b) desconto de $15\%$ &nbsp; c) aumento de $100\%$ &nbsp; d) desconto de $30\%$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $1 + 0{,}08 = \mathbf{1{,}08}$.<br>b) $1 - 0{,}15 = \mathbf{0{,}85}$.<br>c) $1 + 1 = \mathbf{2}$ (o valor dobra).<br>d) $1 - 0{,}30 = \mathbf{0{,}70}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Dois Aumentos Sucessivos</h4>
+        <p><strong>Enunciado:</strong> Um produto de R\$ $200{,}00$ sofre um aumento de $10\%$ e, em seguida, outro aumento de $10\%$. Qual é o preço final e qual foi o aumento total?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Fator de cada aumento: $1{,}10$.<br>2. Preço final: $200 \cdot 1{,}10 \cdot 1{,}10 = 200 \cdot 1{,}21 = \mathbf{R\$\ 242{,}00}$.<br>3. Fator acumulado $1{,}21$ ⟹ aumento total de $\mathbf{21\%}$ (e não $20\%$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Aumento Seguido de Desconto</h4>
+        <p><strong>Enunciado:</strong> Um preço sofre aumento de $20\%$ e depois desconto de $20\%$. Ele volta ao valor original?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Fatores: $1{,}20$ e $0{,}80$.<br>2. Fator acumulado: $1{,}20 \cdot 0{,}80 = 0{,}96$.<br>3. Como $0{,}96 = 1 - 0{,}04$, houve <strong>desconto total de $\mathbf{4\%}$</strong>: <strong>não</strong> volta ao original (um produto de R\$ $100$ passa a custar R\$ $96$).<br>4. Motivo: o desconto de $20\%$ incide sobre um valor maior, o preço já aumentado.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Dois Descontos Sucessivos</h4>
+        <p><strong>Enunciado:</strong> Uma loja dá desconto de $10\%$ e, sobre o preço já reduzido, mais $20\%$. Qual é o desconto total?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Fatores: $0{,}90$ e $0{,}80$.<br>2. Fator acumulado: $0{,}90 \cdot 0{,}80 = 0{,}72$.<br>3. Desconto total: $1 - 0{,}72 = 0{,}28$, isto é, <strong>$\mathbf{28\%}$</strong> (e não $30\%$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Descobrindo o Valor Original</h4>
+        <p><strong>Enunciado:</strong> Após um desconto de $15\%$, uma camiseta custa R\$ $68{,}00$. Qual era o preço original?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Seja $x$ o preço original. Com desconto de $15\%$: $x \cdot 0{,}85 = 68$.<br>2. $x = \dfrac{68}{0{,}85} = \mathbf{80}$.<br>3. Conferência: $80 \cdot 0{,}85 = 68$ ✓. O preço original era <strong>R\$ $80{,}00$</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Fatores Multiplicativos</h4>
+        <p><strong>Enunciado:</strong> Escreva o fator multiplicativo de: a) aumento de $25\%$ &nbsp; b) desconto de $40\%$ &nbsp; c) aumento de $3{,}5\%$ &nbsp; d) desconto de $7\%$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{1{,}25}$.<br>b) $\mathbf{0{,}60}$.<br>c) $\mathbf{1{,}035}$.<br>d) $\mathbf{0{,}93}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Aumento Salarial</h4>
+        <p><strong>Enunciado:</strong> Um salário de R\$ $2\,500{,}00$ recebeu aumento de $12\%$. Qual é o novo salário?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2\,500 \cdot 1{,}12 = \mathbf{R\$\ 2\,800{,}00}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Aumentos Sucessivos</h4>
+        <p><strong>Enunciado:</strong> Dois aumentos sucessivos, de $10\%$ e de $30\%$, equivalem a um único aumento de quanto?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $1{,}10 \cdot 1{,}30 = 1{,}43$, logo o aumento único é de $\mathbf{43\%}$ (e não $40\%$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Descontos Sucessivos</h4>
+        <p><strong>Enunciado:</strong> Dois descontos sucessivos, de $20\%$ e de $25\%$, equivalem a um único desconto de quanto?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $0{,}80 \cdot 0{,}75 = 0{,}60$, então $1 - 0{,}60 = 0{,}40$: desconto único de $\mathbf{40\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Desconto sobre Desconto</h4>
+        <p><strong>Enunciado:</strong> Um produto de R\$ $150{,}00$ recebe desconto de $10\%$ e, em seguida, outro desconto de $10\%$. Qual é o preço final?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $150 \cdot 0{,}90 \cdot 0{,}90 = 150 \cdot 0{,}81 = \mathbf{R\$\ 121{,}50}$ (desconto total de $19\%$, e não $20\%$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Aumento e Desconto de $50\%$</h4>
+        <p><strong>Enunciado:</strong> Um preço aumenta $50\%$ e depois diminui $50\%$. Qual é a variação total?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $1{,}50 \cdot 0{,}50 = 0{,}75$, então houve <strong>desconto total de $\mathbf{25\%}$</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Calculando a Taxa</h4>
+        <p><strong>Enunciado:</strong> Um produto custava R\$ $80{,}00$ e passou a custar R\$ $92{,}00$. a) Qual foi a taxa de aumento? b) Se depois aumentar mais $10\%$, quanto passa a custar?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\dfrac{92}{80} = 1{,}15$, então o aumento foi de $\mathbf{15\%}$.<br>b) $92 \cdot 1{,}10 = \mathbf{R\$\ 101{,}20}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Valor Original</h4>
+        <p><strong>Enunciado:</strong> Após um aumento de $25\%$, um produto passou a custar R\$ $150{,}00$. Qual era o preço antes do aumento?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $x \cdot 1{,}25 = 150 \implies x = \dfrac{150}{1{,}25} = \mathbf{120}$. O preço era <strong>R\$ $120{,}00$</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Inflação Acumulada</h4>
+        <p><strong>Enunciado:</strong> A inflação foi de $2\%$ em janeiro, $3\%$ em fevereiro e $5\%$ em março. Qual foi a inflação acumulada no trimestre?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $1{,}02 \cdot 1{,}03 \cdot 1{,}05 = 1{,}10313$.<br>Inflação acumulada de aproximadamente $\mathbf{10{,}31\%}$ (um pouco mais que a soma simples, $10\%$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Juros Compostos</h4>
+        <p><strong>Enunciado:</strong> Um capital de R\$ $1\,000{,}00$ é aplicado a juros compostos de $2\%$ ao mês durante $3$ meses. Qual é o montante?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $M = 1\,000 \cdot 1{,}02^{3} = 1\,000 \cdot 1{,}061208 \approx \mathbf{R\$\ 1\,061{,}21}$.<br>(Com juros simples seriam R\$ $1\,060{,}00$: nos compostos, os juros rendem juros.)</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Fator de Desconto</h4>
+        <p>O fator multiplicativo correspondente a um desconto de $18\%$ é</p>
+        <p>A) $0{,}18$<br>B) $1{,}18$<br>C) $0{,}82$<br>D) $0{,}018$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Desconto de $18\%$: $1 - 0{,}18 = 0{,}82$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Aumentos Sucessivos</h4>
+        <p>Dois aumentos sucessivos, de $20\%$ e de $50\%$, equivalem a um único aumento de</p>
+        <p>A) $70\%$<br>B) $75\%$<br>C) $80\%$<br>D) $85\%$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$1{,}20 \cdot 1{,}50 = 1{,}80$, isto é, aumento de $80\%$. (A alternativa A é a soma simples, que está errada.)</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Aumento e Desconto</h4>
+        <p>Um preço sofre aumento de $30\%$ e, em seguida, desconto de $30\%$. O resultado final é</p>
+        <p>A) o preço original<br>B) um aumento de $9\%$<br>C) um desconto de $9\%$<br>D) um desconto de $30\%$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$1{,}30 \cdot 0{,}70 = 0{,}91$, ou seja, desconto de $9\%$ em relação ao preço original.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Preço Original</h4>
+        <p>Após um desconto de $20\%$, um produto custa R\$ $120{,}00$. O preço original era</p>
+        <p>A) R\$ $144{,}00$<br>B) R\$ $150{,}00$<br>C) R\$ $140{,}00$<br>D) R\$ $96{,}00$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$x \cdot 0{,}80 = 120 \implies x = \dfrac{120}{0{,}80} = 150$. (Acrescentar $20\%$ a $120$ daria $144$, que é o erro mais comum.)</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Juros Compostos</h4>
+        <p>Um capital de R\$ $2\,000{,}00$ é aplicado a juros compostos de $10\%$ ao ano. O montante após $2$ anos é</p>
+        <p>A) R\$ $2\,400{,}00$<br>B) R\$ $2\,420{,}00$<br>C) R\$ $2\,200{,}00$<br>D) R\$ $2\,440{,}00$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$M = 2\,000 \cdot 1{,}10^2 = 2\,000 \cdot 1{,}21 = 2\,420$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

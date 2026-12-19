@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SJ6PHJ2EX1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-SJ6PHJ2EX1');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemática Fundamental II - Página Inicial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="matematica/tema_infantil.css">
+    <script type="text/javascript" id="MathJax-script" async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+</head>
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="index.html">🏠 Início</a></li>
+        <li><a href="ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="ensino_medio.html">📚 Ensino Médio</a></li>
+        <li><a href="ensino_superior.html">🎓 Ensino Superior</a></li>
+    </ul>
+</nav>
+<header>
+        <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+        <p>Aulas, Resumos e Questões do 6º ao 9º Ano</p>
+    </header>
+
+    <div class="container">
+        
+        <main class="conteudo-principal">
+            
+            <div class="secao-aula">
+                <h2>Bem-vindo(a) ao Seu Portal de Matemática!</h2>
+
+                <section class="resumo-conteudo">
+                    <h3>📚 Objetivo</h3>
+                    <p>Este espaço organiza o aprendizado de Matemática nos anos finais do Ensino Fundamental, seguindo as habilidades da BNCC. Cada aula apresenta teoria direta, 5 exercícios resolvidos, 10 exercícios propostos e 5 testes.</p>
+                    <p><strong>Navegue pelos tópicos no menu lateral para começar!</strong></p>
+                </section>
+
+                <section>
+                    <h3>Organização do Conteúdo</h3>
+                    <ul>
+                        <li>6º Ano: 28 aulas disponíveis (Números, Álgebra e Geometria); demais habilidades listadas no menu, em preparação</li>
+                        <li>8º Ano: 27 aulas disponíveis, o ano completo (Números, Álgebra, Geometria, Grandezas e Medidas, Probabilidade e Estatística)</li>
+                        <li>9º Ano: 24 aulas disponíveis, de Números Reais a Pesquisa Amostral</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3>Estrutura das Questões</h3>
+                    <p>Seguimos a padronização para facilitar sua organização:</p>
+                    <ul>
+                        <li>Questões Resolvidas (R): Foco em fixação de conceitos e demonstração de técnica passo a passo.</li>
+                        <li>Questões Propostas (P): Exercícios que acompanham gabarito e resolução detalhada (que podem ser revelados para conferência).</li>
+                        <li>Teste (T): Questões de múltipla escolha, elaboradas no estilo das provas, para treinar o assunto da aula.</li>
+                    </ul>
+                </section>
+            </div>
+        </main>
+        
+       <aside class="menu-lateral">
+<iframe src="menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+	</aside>
+
+    </div>
+<script>
+function toggleMenu() {
+    // 1. Abre/Fecha o menu global (Início, Física, Matemática)
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) {
+        menuGlobal.classList.toggle("ativo");
+    }
+    
+    // 2. Abre/Fecha o menu lateral de aulas (específico da matemática)
+    const menuLateral = document.querySelector(".menu-lateral");
+    if (menuLateral) {
+        menuLateral.classList.toggle("ativo");
+    }
+}
+</script>
+</body>
+</html>

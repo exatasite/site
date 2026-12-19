@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 22 - Gráficos da Mídia e Erros de Leitura</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 22: Gráficos da Mídia e Erros de Leitura</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Gráficos ajudam a entender dados, mas podem ser desenhados de um jeito que <strong>engana</strong> o leitor, de propósito ou por descuido. Nesta aula, você aprende a identificar <strong>escalas inadequadas, eixos cortados, figuras ampliadas, recortes de período e legendas que faltam</strong>.</p>
+        <p>(BNCC: EF09MA21.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. O Que Todo Gráfico Deve Trazer</h4>
+        <p>Para ler um gráfico com segurança, procure: <strong>título</strong> (o assunto), <strong>fonte</strong> (quem coletou os dados), <strong>unidades</strong> (reais, pessoas, graus...), <strong>escala</strong> nos eixos, <strong>legenda</strong> (o que cada cor ou símbolo significa) e o <strong>período</strong> dos dados.</p>
+        <p>Quando falta alguma dessas informações, a leitura pode ficar errada ou incompleta.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Erro Comum: Eixo que Não Começa no Zero</h4>
+        <p>Em gráficos de barras ou colunas, a <strong>altura</strong> deve ser proporcional ao valor. Se o eixo começa em um número maior que zero, a diferença entre as barras parece <strong>muito maior</strong> do que é. Os dois gráficos abaixo mostram os <strong>mesmos dados</strong> (vendas de $100$ e $104$ mil reais):</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 400 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dois gráficos de colunas com os mesmos dados, 100 e 104. No gráfico A o eixo começa em 98 e a segunda coluna parece três vezes maior. No gráfico B o eixo começa em zero e as colunas parecem quase iguais" style="width:100%; max-width:400px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif" text-anchor="middle">
+ <g font-size="11" font-weight="bold" fill="#7C4DFF"><text x="115" y="22">Gráfico A: eixo começa em 98</text><text x="315" y="22">Gráfico B: eixo começa em 0</text></g>
+ <g stroke="#37474F" stroke-width="2" fill="none"><polyline points="40,38 40,160 190,160"/><polyline points="240,38 240,160 390,160"/></g>
+ <g font-size="10" fill="#37474F" text-anchor="end"><text x="36" y="164">98</text><text x="36" y="104">102</text><text x="36" y="44">106</text><text x="236" y="164">0</text><text x="236" y="109">50</text><text x="236" y="55">100</text></g>
+ <rect x="65" y="130" width="40" height="30" fill="#42A5F5"/><rect x="125" y="70" width="40" height="90" fill="#FF8A00"/>
+ <rect x="265" y="51" width="40" height="109" fill="#42A5F5"/><rect x="325" y="47" width="40" height="113" fill="#FF8A00"/>
+ <g font-size="11" font-weight="bold" fill="#1E3A5F"><text x="85" y="125">100</text><text x="145" y="65">104</text><text x="285" y="46">100</text><text x="345" y="42">104</text></g>
+ <g font-size="11" fill="#37474F"><text x="85" y="176">Jan</text><text x="145" y="176">Fev</text><text x="285" y="176">Jan</text><text x="345" y="176">Fev</text></g>
+</g>
+            </svg>
+            <figcaption>Figura 1 – Mesmos dados, impressões diferentes. No gráfico A, as alturas são proporcionais a $100-98=2$ e $104-98=6$: a segunda barra parece <strong>3 vezes</strong> maior. No B, a diferença real é $\dfrac{104}{100}=1{,}04$, ou seja, <strong>4%</strong>.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Erro Comum: Escala Irregular</h4>
+        <p>As marcas do eixo devem ter <strong>distâncias iguais para variações iguais</strong>. Se as marcas $0, 10, 20, 50, 100$ estão igualmente espaçadas, a distância entre $20$ e $50$ (uma diferença de $30$) fica igual à distância entre $0$ e $10$ (uma diferença de $10$). As barras mostram uma relação que não é a real.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Erro Comum: Figuras no Lugar de Barras</h4>
+        <p>Em pictogramas, às vezes o desenho é ampliado nas duas direções. Se a <strong>largura e a altura dobram</strong>, a <strong>área fica 4 vezes maior</strong>, mas o valor representado apenas dobrou. Em desenhos de objetos em 3D, o <strong>volume</strong> fica $2^3=8$ vezes maior.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Erro Comum: Recorte do Período e Dados Faltando</h4>
+        <p>Mostrar só um <strong>trecho</strong> do período pode esconder a tendência geral: uma queda em três meses pode fazer parte de um crescimento no ano. Também enganam os gráficos <strong>sem unidade, sem legenda ou sem fonte</strong> e os gráficos de setores cujas porcentagens <strong>não somam $100\%$</strong>.</p>
+        <p><strong>Ao ler um gráfico, pergunte:</strong> onde o eixo começa? As marcas têm distâncias iguais? Qual o período? Qual a unidade e a fonte?</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>📰 Jornais e Sites</h4>
+            <p>Gráficos aparecem em toda notícia. Saber ler a escala evita tirar conclusões erradas.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>📣 Propagandas</h4>
+            <p>Anúncios podem usar eixos cortados para fazer uma pequena vantagem parecer enorme.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>💼 Relatórios</h4>
+            <p>Empresas e escolas apresentam resultados em gráficos, e quem decide precisa conferir a escala.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Variação Real e Aparente</h4>
+        <p><strong>Enunciado:</strong> Um gráfico de colunas tem o eixo vertical começando em $98$. As vendas de janeiro ($100$) e de fevereiro ($104$) são mostradas. a) Quantas vezes a coluna de fevereiro parece maior? &nbsp; b) De quanto foi, na verdade, o aumento?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) As alturas são proporcionais a $100-98=2$ e $104-98=6$. Razão: $\dfrac{6}{2}=\mathbf{3}$ vezes.<br>b) Aumento real: $\dfrac{104-100}{100}=\dfrac{4}{100}=\mathbf{4\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Outro Eixo Cortado</h4>
+        <p><strong>Enunciado:</strong> O eixo começa em $90$ e as colunas mostram $100$ e $120$. Compare a impressão visual com o aumento real.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Alturas: $100-90=10$ e $120-90=30$. A segunda parece $\dfrac{30}{10}=\mathbf{3}$ vezes maior.<br>2. Real: $\dfrac{120}{100}=1{,}2$, ou seja, aumento de $\mathbf{20\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Figuras Ampliadas</h4>
+        <p><strong>Enunciado:</strong> Uma propaganda usa o desenho de uma moeda para mostrar que o lucro dobrou. Para isso, dobrou a largura e a altura da moeda. Quantas vezes a área do desenho aumentou?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Se cada medida dobra, a área fica multiplicada por $2 \cdot 2=\mathbf{4}$.<br>2. Mas o lucro só dobrou: o desenho passa a impressão de um aumento de $4$ vezes.<br>3. Se as medidas triplicassem, a área seria $3 \cdot 3=9$ vezes maior.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Recorte do Período</h4>
+        <p><strong>Enunciado:</strong> As vendas mensais de uma loja foram: jan $80$, fev $85$, mar $100$, abr $120$, mai $105$, jun $90$. Um gráfico mostra só abril, maio e junho. Que impressão ele passa? O que acontece no semestre?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. De abril a junho: queda de $120$ para $90$, ou seja, $\dfrac{120-90}{120}=\dfrac{30}{120}=\mathbf{25\%}$ de queda.<br>2. No semestre: de $80$ para $90$, aumento de $\dfrac{90-80}{80}=\dfrac{10}{80}=\mathbf{12{,}5\%}$.<br>3. O recorte esconde o crescimento do semestre.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Escala Irregular</h4>
+        <p><strong>Enunciado:</strong> Um eixo tem as marcas $0, 10, 20, 50, 100$ igualmente espaçadas. A barra A chega na marca $10$ e a barra B na marca $50$. Quantas vezes B parece maior que A? Quantas vezes é, de fato?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Posições das marcas: $0 \to 0$, $10 \to 1$, $20 \to 2$, $50 \to 3$, $100 \to 4$.<br>2. Alturas: A $=1$ e B $=3$. B parece <strong>3 vezes</strong> maior.<br>3. Valores: $\dfrac{50}{10}=\mathbf{5}$ vezes. A escala esconde a diferença real.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: O Que Não Pode Faltar</h4>
+        <p><strong>Enunciado:</strong> Cite quatro informações que um gráfico bem feito deve trazer.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Quatro entre: <strong>título</strong>, <strong>fonte</strong>, <strong>unidade</strong>, <strong>escala</strong> nos eixos, <strong>legenda</strong> e <strong>período</strong> dos dados.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Eixo em 48</h4>
+        <p><strong>Enunciado:</strong> O eixo começa em $48$ e as colunas mostram $50$ e $52$. Quantas vezes a segunda parece maior? Qual o aumento real?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Alturas: $50-48=2$ e $52-48=4$. Parece $\dfrac{4}{2}=\mathbf{2}$ vezes maior.<br>Real: $\dfrac{52}{50}=1{,}04$, aumento de $\mathbf{4\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Eixo em 90</h4>
+        <p><strong>Enunciado:</strong> O eixo começa em $90$ e as colunas mostram $100$ e $150$. Quantas vezes a segunda parece maior? E quantas vezes é, de fato?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Alturas: $10$ e $60$. Parece $\dfrac{60}{10}=\mathbf{6}$ vezes maior.<br>Real: $\dfrac{150}{100}=\mathbf{1{,}5}$ vez (aumento de $50\%$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Desenho em 3D</h4>
+        <p><strong>Enunciado:</strong> Em um gráfico, o cubo que representa um valor tem aresta $2$ vezes maior que a do cubo que representa o outro valor, e o valor só dobrou. Quantas vezes o volume do cubo aumentou? E a área de uma face?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Volume: $2^3=\mathbf{8}$ vezes.<br>Área de uma face: $2^2=\mathbf{4}$ vezes.<br>O desenho exagera a diferença.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Recorte de Preços</h4>
+        <p><strong>Enunciado:</strong> O preço de um produto foi: janeiro R\$ $10{,}00$, outubro R\$ $12{,}00$, novembro R\$ $11{,}50$ e dezembro R\$ $11{,}00$. Um gráfico mostra só outubro a dezembro. Qual a variação nesse trecho? E no ano, de janeiro a dezembro?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Trecho: de R\$ $12{,}00$ para R\$ $11{,}00$: queda de $\dfrac{1}{12} \approx \mathbf{8{,}3\%}$.<br>No ano: de R\$ $10{,}00$ para R\$ $11{,}00$: aumento de $\mathbf{10\%}$.<br>O recorte mostra uma queda, mas no ano o preço subiu.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Setores que Não Fecham</h4>
+        <p><strong>Enunciado:</strong> Um gráfico de setores mostra $40\%$, $35\%$ e $30\%$. Existe algum erro? Qual?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Soma: $40+35+30=\mathbf{105\%}$. Como o total deve ser $100\%$, os dados estão errados.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Sem Unidade</h4>
+        <p><strong>Enunciado:</strong> Um gráfico tem duas barras, de valores $30$ e $60$, sem título, sem unidade e sem fonte. O que dá para afirmar e o que não dá?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            <strong>Dá:</strong> o segundo valor é o <strong>dobro</strong> do primeiro, pois $\dfrac{60}{30}=2$.<br><strong>Não dá:</strong> saber o que está sendo medido, em que unidade (unidades, mil reais, pessoas...), quando e quem coletou os dados.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Marcas Desiguais</h4>
+        <p><strong>Enunciado:</strong> Um eixo tem marcas $0, 5, 10, 50$ igualmente espaçadas. A barra A está na marca $10$ e a B na marca $50$. Quantas vezes B parece maior? E quantas vezes é, de fato?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Posições: $0 \to 0$, $5 \to 1$, $10 \to 2$, $50 \to 3$. Alturas $2$ e $3$: parece $\dfrac{3}{2}=\mathbf{1{,}5}$ vez maior.<br>Real: $\dfrac{50}{10}=\mathbf{5}$ vezes.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Gráfico de Linhas</h4>
+        <p><strong>Enunciado:</strong> O eixo vertical de um gráfico de linhas vai de $1000$ a $1020$. O valor passa de $1005$ para $1015$. a) Que fração da altura do gráfico a linha sobe? &nbsp; b) Qual a variação real em porcentagem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) Posição: $\dfrac{1005-1000}{20}=25\%$ e $\dfrac{1015-1000}{20}=75\%$. A linha sobe <strong>metade</strong> da altura ($50\%$).<br>b) Real: $\dfrac{10}{1005} \approx 0{,}0099$, cerca de <strong>$1\%$</strong>. O gráfico exagera a subida.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Onde o Eixo Começa?</h4>
+        <p><strong>Enunciado:</strong> Em um gráfico de colunas, os valores $120$ e $130$ aparecem com colunas de $3$ cm e $9$ cm de altura. Em que valor o eixo começa?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Seja $a$ o início do eixo. As alturas são proporcionais a $120-a$ e $130-a$, e a razão é $\dfrac{9}{3}=3$.<br>$130-a=3(120-a) \Rightarrow 130-a=360-3a \Rightarrow 2a=230 \Rightarrow a=\mathbf{115}$.<br>Conferindo: $120-115=5$ e $130-115=15$, razão $3$. ✓</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Erro de Leitura</h4>
+        <p>Qual situação pode induzir um leitor a erro em um gráfico de colunas?</p>
+        <p>A) o eixo vertical não começar no zero<br>B) o gráfico ter título<br>C) a fonte dos dados estar indicada<br>D) a legenda estar completa</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>Com o eixo cortado, as alturas deixam de ser proporcionais aos valores e as diferenças parecem maiores.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Quantas Vezes Parece Maior</h4>
+        <p>As colunas mostram $100$ e $104$ e o eixo começa em $98$. A segunda coluna parece maior que a primeira</p>
+        <p>A) $1{,}04$ vez<br>B) $2$ vezes<br>C) $3$ vezes<br>D) $4$ vezes</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Alturas: $100-98=2$ e $104-98=6$. Razão: $\dfrac{6}{2}=3$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Desenho Ampliado</h4>
+        <p>Para mostrar que um valor dobrou, um gráfico dobrou a largura e a altura de um desenho. A área do desenho ficou multiplicada por</p>
+        <p>A) $2$<br>B) $4$<br>C) $6$<br>D) $8$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$2 \cdot 2=4$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Aumento Real</h4>
+        <p>As colunas mostram $200$ e $220$, com o eixo começando em $190$. O aumento real do valor foi de</p>
+        <p>A) $3\%$<br>B) $10\%$<br>C) $20\%$<br>D) $200\%$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\dfrac{220-200}{200}=\dfrac{20}{200}=10\%$. (A coluna parece $3$ vezes maior, porque $\dfrac{30}{10}=3$, mas isso é efeito do eixo.)</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Recorte do Período</h4>
+        <p>Mostrar em um gráfico apenas um trecho do período estudado pode</p>
+        <p>A) esconder a tendência do período todo<br>B) deixar os dados mais completos<br>C) corrigir a escala do eixo<br>D) fazer as porcentagens somarem $100\%$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>Um trecho de queda pode fazer parte de um crescimento maior no período todo.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

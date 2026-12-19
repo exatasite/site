@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 4 - Notação Científica</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 4: Notação Científica</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>A <strong>notação científica</strong> escreve números muito grandes ou muito pequenos como o produto de um coeficiente entre $1$ e $10$ por uma potência de $10$: $N = a \times 10^{n}$, com $1 \leq a \lt 10$ e $n$ inteiro.</p>
+        <p>Com ela, multiplicar, dividir, somar e comparar números de ordens de grandeza muito diferentes fica simples, o que é essencial em ciências, tecnologia e informática. (BNCC: EF09MA04.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Potências de 10</h4>
+        <ul>
+            <li>$10^{3} = 1\,000$ &nbsp;&nbsp; $10^{6} = 1\,000\,000$ &nbsp;&nbsp; $10^{0} = 1$</li>
+            <li>$10^{-1} = 0{,}1$ &nbsp;&nbsp; $10^{-3} = 0{,}001$ &nbsp;&nbsp; $10^{-6} = 0{,}000001$</li>
+        </ul>
+        <p>Multiplicar por $10^{n}$ ($n$ positivo) desloca a vírgula $n$ casas para a <strong>direita</strong>; multiplicar por $10^{-n}$ desloca $n$ casas para a <strong>esquerda</strong>.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Notação Científica</h4>
+        <p>Um número está em notação científica quando tem a forma</p>
+        <p>$$N = a \times 10^{n}, \qquad 1 \leq a \lt 10, \; n \in \mathbb{Z}.$$</p>
+        <ul>
+            <li>$45\,000 = 4{,}5 \times 10^{4}$ &nbsp; (vírgula $4$ casas para a esquerda ⟹ $n = 4$)</li>
+            <li>$0{,}00032 = 3{,}2 \times 10^{-4}$ &nbsp; (vírgula $4$ casas para a direita ⟹ $n = -4$)</li>
+        </ul>
+        <p><strong>Regra prática:</strong> número maior que $10$ ⟹ expoente <strong>positivo</strong>; número entre $0$ e $1$ ⟹ expoente <strong>negativo</strong>. O expoente conta quantas casas a vírgula andou.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Multiplicação e Divisão</h4>
+        <ul>
+            <li>$(a \times 10^{m}) \cdot (b \times 10^{n}) = (a \cdot b) \times 10^{m+n}$</li>
+            <li>$\dfrac{a \times 10^{m}}{b \times 10^{n}} = \dfrac{a}{b} \times 10^{m-n}$</li>
+        </ul>
+        <p>Se o coeficiente ficar fora do intervalo de $1$ a $10$, ajusta-se: $12 \times 10^{3} = 1{,}2 \times 10^{4}$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Soma e Subtração</h4>
+        <p>Só se somam ou subtraem os coeficientes quando as potências de $10$ são <strong>iguais</strong>. Antes, igualam-se os expoentes:</p>
+        <p>$3 \times 10^{4} + 5 \times 10^{3} = 3 \times 10^{4} + 0{,}5 \times 10^{4} = 3{,}5 \times 10^{4}$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. Comparação e Ordem de Grandeza</h4>
+        <p>Para comparar dois números em notação científica:</p>
+        <ol>
+            <li>Compare primeiro os <strong>expoentes</strong>: o de maior expoente é maior.</li>
+            <li>Se os expoentes forem iguais, compare os <strong>coeficientes</strong>.</li>
+        </ol>
+        <p>Assim, $2 \times 10^{5} \gt 9 \times 10^{4}$ e $3 \times 10^{-2} \gt 8 \times 10^{-3}$. A <strong>ordem de grandeza</strong> de um número é a potência de $10$ que melhor o representa (em geral, a de seu expoente na notação científica).</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Escala de expoentes de 10 de menos 6 até 12 com a posição aproximada de um glóbulo vermelho, uma formiga, uma pessoa, o Monte Everest, o raio da Terra e a distância Terra-Sol" style="width:100%; max-width:400px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle">
+                    <line x1="20.0" y1="22" x2="20.0" y2="225" stroke="#d5dde5" stroke-width="1"/><text x="20.0" y="16" font-size="11" fill="#37474F">-6</text><line x1="55.6" y1="22" x2="55.6" y2="225" stroke="#d5dde5" stroke-width="1"/><text x="55.6" y="16" font-size="11" fill="#37474F">-4</text><line x1="91.1" y1="22" x2="91.1" y2="225" stroke="#d5dde5" stroke-width="1"/><text x="91.1" y="16" font-size="11" fill="#37474F">-2</text><line x1="126.7" y1="22" x2="126.7" y2="225" stroke="#d5dde5" stroke-width="1"/><text x="126.7" y="16" font-size="11" fill="#37474F">0</text><line x1="162.2" y1="22" x2="162.2" y2="225" stroke="#d5dde5" stroke-width="1"/><text x="162.2" y="16" font-size="11" fill="#37474F">2</text><line x1="197.8" y1="22" x2="197.8" y2="225" stroke="#d5dde5" stroke-width="1"/><text x="197.8" y="16" font-size="11" fill="#37474F">4</text><line x1="233.3" y1="22" x2="233.3" y2="225" stroke="#d5dde5" stroke-width="1"/><text x="233.3" y="16" font-size="11" fill="#37474F">6</text><line x1="268.9" y1="22" x2="268.9" y2="225" stroke="#d5dde5" stroke-width="1"/><text x="268.9" y="16" font-size="11" fill="#37474F">8</text><line x1="304.4" y1="22" x2="304.4" y2="225" stroke="#d5dde5" stroke-width="1"/><text x="304.4" y="16" font-size="11" fill="#37474F">10</text><line x1="340.0" y1="22" x2="340.0" y2="225" stroke="#d5dde5" stroke-width="1"/><text x="340.0" y="16" font-size="11" fill="#37474F">12</text><circle cx="35.0" cy="42" r="5" fill="#F57C00"/><text x="44.0" y="46" font-size="12.5" fill="#1E6FD9" text-anchor="start">glóbulo vermelho ≈ 7×10⁻⁶ m</text><circle cx="85.8" cy="74" r="5" fill="#F57C00"/><text x="94.8" y="78" font-size="12.5" fill="#1E6FD9" text-anchor="start">formiga ≈ 5×10⁻³ m</text><circle cx="130.8" cy="106" r="5" fill="#F57C00"/><text x="139.8" y="110" font-size="12.5" fill="#1E6FD9" text-anchor="start">pessoa ≈ 1,7×10⁰ m</text><circle cx="196.8" cy="138" r="5" fill="#F57C00"/><text x="187.8" y="142" font-size="12.5" fill="#1E6FD9" text-anchor="end">Monte Everest ≈ 8,8×10³ m</text><circle cx="247.7" cy="170" r="5" fill="#F57C00"/><text x="238.7" y="174" font-size="12.5" fill="#1E6FD9" text-anchor="end">raio da Terra ≈ 6,4×10⁶ m</text><circle cx="325.4" cy="202" r="5" fill="#F57C00"/><text x="316.4" y="206" font-size="12.5" fill="#1E6FD9" text-anchor="end">Terra–Sol ≈ 1,5×10¹¹ m</text>
+                </g>
+            </svg>
+            <figcaption>Figura 1 – O expoente de $10$ (eixo superior) mede a escala: do tamanho de uma célula até a distância entre a Terra e o Sol são cerca de $17$ expoentes.</figcaption>
+        </figure>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>6. Prefixos do Sistema Métrico</h4>
+        <ul>
+            <li><strong>quilo</strong> (k) $= 10^{3}$, &nbsp; <strong>mega</strong> (M) $= 10^{6}$, &nbsp; <strong>giga</strong> (G) $= 10^{9}$, &nbsp; <strong>tera</strong> (T) $= 10^{12}$</li>
+            <li><strong>mili</strong> (m) $= 10^{-3}$, &nbsp; <strong>micro</strong> ($\mu$) $= 10^{-6}$, &nbsp; <strong>nano</strong> (n) $= 10^{-9}$</li>
+        </ul>
+        <p><em>Exemplo:</em> $2\ \text{TB} = 2 \times 10^{12}$ bytes e $5\ \text{nm} = 5 \times 10^{-9}$ m.</p>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🚀 A Velocidade da Luz</h4>
+            <p>A luz viaja a cerca de $3 \times 10^{8}$ m/s. Em notação científica, fica fácil calcular quanto tempo ela leva para cruzar o espaço, como os cerca de $500$ s do Sol até a Terra.</p>
+        </div>
+        <div class="card" style="border-left-color: #2ecc71;">
+            <h4>🦠 O Mundo Microscópico</h4>
+            <p>Uma bactéria típica mede da ordem de $10^{-6}$ m ($1\ \mu\text{m}$). Biólogos e médicos usam expoentes negativos para descrever células e microrganismos.</p>
+        </div>
+        <div class="card" style="border-left-color: #8e44ad;">
+            <h4>💾 Dados e Armazenamento</h4>
+            <p>Um pen drive de $64$ GB guarda $64 \times 10^{9}$ bytes. Os prefixos giga e tera são potências de $10$ usadas no dia a dia da tecnologia.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Escrevendo em Notação Científica</h4>
+        <p><strong>Enunciado:</strong> Escreva em notação científica: a) $45\,000$ &nbsp; b) $0{,}00032$ &nbsp; c) $600\,000\,000$ &nbsp; d) $0{,}0705$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) A vírgula está após o último zero; deslocando-a $4$ casas para a esquerda: $\mathbf{4{,}5 \times 10^{4}}$.<br>b) Deslocando a vírgula $4$ casas para a direita: $\mathbf{3{,}2 \times 10^{-4}}$.<br>c) $\mathbf{6 \times 10^{8}}$.<br>d) Deslocando $2$ casas para a direita: $\mathbf{7{,}05 \times 10^{-2}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Voltando para a Forma Decimal</h4>
+        <p><strong>Enunciado:</strong> Escreva na forma decimal: a) $3{,}2 \times 10^{5}$ &nbsp; b) $8 \times 10^{-3}$ &nbsp; c) $1{,}05 \times 10^{-2}$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) Expoente positivo: vírgula $5$ casas para a direita: $\mathbf{320\,000}$.<br>b) Expoente negativo: vírgula $3$ casas para a esquerda: $\mathbf{0{,}008}$.<br>c) Vírgula $2$ casas para a esquerda: $\mathbf{0{,}0105}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Multiplicação</h4>
+        <p><strong>Enunciado:</strong> Calcule $(3 \times 10^{5}) \cdot (4 \times 10^{-2})$ e dê o resultado em notação científica.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Multiplicam-se os coeficientes e somam-se os expoentes: $(3 \cdot 4) \times 10^{5 + (-2)} = 12 \times 10^{3}$.<br>2. Como $12$ não está entre $1$ e $10$: $12 \times 10^3 = 1{,}2 \times 10 \times 10^3 = \mathbf{1{,}2 \times 10^{4}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Divisão</h4>
+        <p><strong>Enunciado:</strong> Calcule $\dfrac{7{,}2 \times 10^{8}}{1{,}8 \times 10^{3}}$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Dividem-se os coeficientes: $\dfrac{7{,}2}{1{,}8} = 4$.<br>2. Subtraem-se os expoentes: $10^{8-3} = 10^{5}$.<br>3. Resultado: $\mathbf{4 \times 10^{5}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: A Luz do Sol</h4>
+        <p><strong>Enunciado:</strong> A distância do Sol à Terra é de cerca de $1{,}5 \times 10^{11}$ m e a luz viaja a $3 \times 10^{8}$ m/s. Quanto tempo a luz do Sol leva para chegar à Terra?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Tempo $= \dfrac{\text{distância}}{\text{velocidade}} = \dfrac{1{,}5 \times 10^{11}}{3 \times 10^{8}}$.<br>2. $\dfrac{1{,}5}{3} = 0{,}5$ e $10^{11-8} = 10^3$, então $t = 0{,}5 \times 10^{3} = 5 \times 10^{2}$ s $= 500$ s.<br>3. Como $500\ \text{s} = 8\ \text{min}\ 20\ \text{s}$, a luz leva cerca de <strong>$\mathbf{8}$ minutos e $\mathbf{20}$ segundos</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Notação Científica</h4>
+        <p><strong>Enunciado:</strong> Escreva em notação científica: a) $7\,300\,000$ &nbsp; b) $0{,}0000042$ &nbsp; c) $150$ &nbsp; d) $0{,}5$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{7{,}3 \times 10^{6}}$.<br>b) $\mathbf{4{,}2 \times 10^{-6}}$.<br>c) $\mathbf{1{,}5 \times 10^{2}}$.<br>d) $\mathbf{5 \times 10^{-1}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Forma Decimal</h4>
+        <p><strong>Enunciado:</strong> Escreva na forma decimal: a) $2{,}5 \times 10^{4}$ &nbsp; b) $6 \times 10^{-5}$ &nbsp; c) $9{,}1 \times 10^{-1}$ &nbsp; d) $1{,}2 \times 10^{3}$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{25\,000}$.<br>b) $\mathbf{0{,}00006}$.<br>c) $\mathbf{0{,}91}$.<br>d) $\mathbf{1\,200}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Produto</h4>
+        <p><strong>Enunciado:</strong> Calcule $(2 \times 10^{-3}) \cdot (5 \times 10^{6})$ em notação científica.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(2 \cdot 5) \times 10^{-3+6} = 10 \times 10^{3} = 1 \times 10^{1} \times 10^{3} = \mathbf{1 \times 10^{4}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Quociente</h4>
+        <p><strong>Enunciado:</strong> Calcule $\dfrac{6 \times 10^{7}}{2 \times 10^{-3}}$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{6}{2} = 3$ e $10^{7-(-3)} = 10^{10}$. Resultado: $\mathbf{3 \times 10^{10}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Soma</h4>
+        <p><strong>Enunciado:</strong> Calcule $3 \times 10^{4} + 5 \times 10^{3}$ em notação científica.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Igualando os expoentes: $5 \times 10^{3} = 0{,}5 \times 10^{4}$.<br>$3 \times 10^{4} + 0{,}5 \times 10^{4} = 3{,}5 \times 10^{4}$, isto é, $\mathbf{3{,}5 \times 10^{4}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Subtração</h4>
+        <p><strong>Enunciado:</strong> Calcule $4{,}2 \times 10^{-3} - 2 \times 10^{-4}$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2 \times 10^{-4} = 0{,}2 \times 10^{-3}$.<br>$4{,}2 \times 10^{-3} - 0{,}2 \times 10^{-3} = \mathbf{4 \times 10^{-3}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Ordenando</h4>
+        <p><strong>Enunciado:</strong> Coloque em ordem crescente: $3{,}2 \times 10^{-2}$; &nbsp; $5 \times 10^{-3}$; &nbsp; $1{,}1 \times 10^{-2}$; &nbsp; $4 \times 10^{-3}$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Na forma decimal: $0{,}032$; $0{,}005$; $0{,}011$; $0{,}004$.<br>Ordem crescente: $\mathbf{4 \times 10^{-3} \lt 5 \times 10^{-3} \lt 1{,}1 \times 10^{-2} \lt 3{,}2 \times 10^{-2}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: A Luz e a Lua</h4>
+        <p><strong>Enunciado:</strong> A distância da Terra à Lua é de cerca de $3{,}84 \times 10^{8}$ m. Com a luz a $3 \times 10^{8}$ m/s, quanto tempo ela leva para ir da Terra à Lua?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $t = \dfrac{3{,}84 \times 10^{8}}{3 \times 10^{8}} = 1{,}28$ s.<br>A luz leva cerca de $\mathbf{1{,}28}$ segundo.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Glóbulos em Fila</h4>
+        <p><strong>Enunciado:</strong> Um glóbulo vermelho mede cerca de $7 \times 10^{-6}$ m. Quantos deles, aproximadamente, caberiam enfileirados em $1$ cm?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $1\ \text{cm} = 10^{-2}$ m.<br>$\dfrac{10^{-2}}{7 \times 10^{-6}} = \dfrac{10^{4}}{7} \approx 1{,}43 \times 10^{3}$.<br>Cabem cerca de $\mathbf{1\,430}$ glóbulos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Fotos no Disco</h4>
+        <p><strong>Enunciado:</strong> Um disco de armazenamento guarda $2 \times 10^{12}$ bytes e cada foto ocupa cerca de $4 \times 10^{6}$ bytes. Quantas fotos cabem no disco?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{2 \times 10^{12}}{4 \times 10^{6}} = 0{,}5 \times 10^{6} = 5 \times 10^{5}$.<br>Cabem cerca de $\mathbf{500\,000}$ fotos.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Escrevendo em Notação Científica</h4>
+        <p>O número $0{,}00045$ escrito em notação científica é</p>
+        <p>A) $4{,}5 \times 10^{-3}$<br>B) $4{,}5 \times 10^{-4}$<br>C) $45 \times 10^{-5}$<br>D) $4{,}5 \times 10^{4}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>A vírgula se desloca $4$ casas para a direita: $4{,}5 \times 10^{-4}$. A alternativa C vale o mesmo, mas $45$ não está entre $1$ e $10$, então não é notação científica.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Produto</h4>
+        <p>O resultado de $(2 \times 10^{5}) \cdot (3 \times 10^{4})$ é</p>
+        <p>A) $6 \times 10^{9}$<br>B) $5 \times 10^{9}$<br>C) $6 \times 10^{20}$<br>D) $5 \times 10^{20}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>Multiplicam-se os coeficientes ($2 \cdot 3 = 6$) e somam-se os expoentes ($5 + 4 = 9$): $6 \times 10^{9}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Quociente</h4>
+        <p>O resultado de $\dfrac{8 \times 10^{6}}{2 \times 10^{-2}}$ é</p>
+        <p>A) $4 \times 10^{4}$<br>B) $4 \times 10^{8}$<br>C) $4 \times 10^{-4}$<br>D) $16 \times 10^{4}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\dfrac{8}{2} = 4$ e $10^{6-(-2)} = 10^{8}$. Resultado: $4 \times 10^{8}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) O Maior Número</h4>
+        <p>O maior dos números abaixo é</p>
+        <p>A) $9{,}9 \times 10^{-3}$<br>B) $1{,}1 \times 10^{-2}$<br>C) $8 \times 10^{-3}$<br>D) $1 \times 10^{-3}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Em decimais: A) $0{,}0099$; B) $0{,}011$; C) $0{,}008$; D) $0{,}001$. O maior é $0{,}011 = 1{,}1 \times 10^{-2}$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Distância Percorrida pela Luz</h4>
+        <p>A luz do Sol leva cerca de $500$ s para chegar à Terra. Com a luz a $3 \times 10^{8}$ m/s, a distância Sol–Terra, em metros, é aproximadamente</p>
+        <p>A) $1{,}5 \times 10^{10}$<br>B) $1{,}5 \times 10^{11}$<br>C) $1{,}5 \times 10^{12}$<br>D) $6 \times 10^{5}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$d = v \cdot t = (3 \times 10^{8}) \cdot (5 \times 10^{2}) = 15 \times 10^{10} = 1{,}5 \times 10^{11}$ m.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

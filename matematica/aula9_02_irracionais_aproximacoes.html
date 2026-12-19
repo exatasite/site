@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 2 - Números Irracionais e Aproximações</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 2: Números Irracionais e Aproximações</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Um número <strong>irracional</strong> tem representação decimal infinita e não periódica; por isso, só conseguimos escrevê-lo <strong>de forma aproximada</strong>. Nesta aula aprendemos a limitar um irracional entre dois racionais cada vez mais próximos (aproximações por <strong>falta</strong> e por <strong>excesso</strong>), a localizá-lo na reta e a comparar números reais com segurança.</p>
+        <p>Uma ferramenta central é a comparação pelos <strong>quadrados</strong>: para números positivos, $a \lt b \iff a^2 \lt b^2$. (BNCC: EF09MA02.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Os Três Tipos de Representação Decimal</h4>
+        <ul>
+            <li><strong>Decimal exata:</strong> $0{,}125 = \frac{1}{8}$ &nbsp;⟹ racional.</li>
+            <li><strong>Dízima periódica:</strong> $0{,}2727\ldots = \frac{3}{11}$ &nbsp;⟹ racional.</li>
+            <li><strong>Infinita e não periódica:</strong> $\sqrt{2} = 1{,}41421356\ldots$ e $\pi = 3{,}14159265\ldots$ &nbsp;⟹ <strong>irracional</strong>.</li>
+        </ul>
+        <p>Como um irracional tem infinitas casas decimais sem repetição, ele nunca pode ser escrito por completo: usamos o símbolo exato ($\sqrt{2}$, $\pi$) ou uma aproximação.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Aproximação por Falta e por Excesso</h4>
+        <p>Dizer que $1{,}41 \lt \sqrt{2} \lt 1{,}42$ significa que $1{,}41$ é uma aproximação <strong>por falta</strong> (menor que $\sqrt{2}$) e $1{,}42$ é uma aproximação <strong>por excesso</strong> (maior que $\sqrt{2}$). O <strong>erro</strong> de cada uma é menor que $0{,}01$.</p>
+        <p>Quanto mais casas decimais, menor o erro:</p>
+        <ul>
+            <li>$1 \lt \sqrt{2} \lt 2$ &nbsp; (erro menor que $1$)</li>
+            <li>$1{,}4 \lt \sqrt{2} \lt 1{,}5$ &nbsp; (erro menor que $0{,}1$)</li>
+            <li>$1{,}41 \lt \sqrt{2} \lt 1{,}42$ &nbsp; (erro menor que $0{,}01$)</li>
+            <li>$1{,}414 \lt \sqrt{2} \lt 1{,}415$ &nbsp; (erro menor que $0{,}001$)</li>
+        </ul>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Como Aproximar uma Raiz Quadrada (Tentativa e Refinamento)</h4>
+        <p>Para aproximar $\sqrt{n}$:</p>
+        <ol>
+            <li>Encontre os quadrados perfeitos vizinhos de $n$ e limite a raiz entre dois inteiros.</li>
+            <li>Teste os <strong>décimos</strong> elevando ao quadrado até ficar entre dois valores consecutivos.</li>
+            <li>Repita com os <strong>centésimos</strong>, e assim por diante.</li>
+        </ol>
+        <p><em>Exemplo ($\sqrt{7}$):</em> $4 \lt 7 \lt 9 \implies 2 \lt \sqrt{7} \lt 3$; &nbsp; $2{,}6^2 = 6{,}76$ e $2{,}7^2 = 7{,}29 \implies 2{,}6 \lt \sqrt{7} \lt 2{,}7$; &nbsp; $2{,}64^2 = 6{,}9696$ e $2{,}65^2 = 7{,}0225 \implies 2{,}64 \lt \sqrt{7} \lt 2{,}65$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Localização de Irracionais na Reta Numérica</h4>
+        <p>Cada irracional ocupa um ponto da reta, entre dois racionais tão próximos quanto quisermos. Veja alguns deles:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 115" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reta numérica de 0 a 4 com os pontos raiz de 2, aproximadamente 1,41, raiz de 3, aproximadamente 1,73, raiz de 5, aproximadamente 2,24, e pi, aproximadamente 3,14" style="width:100%; max-width:400px; display:block; margin:0 auto;">
+                <line x1="15" y1="75" x2="372" y2="75" stroke="#37474F" stroke-width="2"/>
+                <polygon points="372,75 362,70 362,80" fill="#37474F"/>
+                <g stroke="#37474F" stroke-width="2">
+                    <line x1="30" y1="69" x2="30" y2="81"/><line x1="110" y1="69" x2="110" y2="81"/>
+                    <line x1="190" y1="69" x2="190" y2="81"/><line x1="270" y1="69" x2="270" y2="81"/>
+                    <line x1="350" y1="69" x2="350" y2="81"/>
+                </g>
+                <g stroke="#F57C00" stroke-width="1.5" stroke-dasharray="3 3">
+                    <line x1="143.1" y1="75" x2="143.1" y2="56"/><line x1="168.6" y1="75" x2="168.6" y2="42"/>
+                    <line x1="208.9" y1="75" x2="208.9" y2="56"/><line x1="281.3" y1="75" x2="281.3" y2="56"/>
+                </g>
+                <g fill="#F57C00">
+                    <circle cx="143.1" cy="75" r="4.5"/><circle cx="168.6" cy="75" r="4.5"/>
+                    <circle cx="208.9" cy="75" r="4.5"/><circle cx="281.3" cy="75" r="4.5"/>
+                </g>
+                <g font-family="Arial, sans-serif" font-size="14" fill="#37474F" text-anchor="middle">
+                    <text x="30" y="98">0</text><text x="110" y="98">1</text><text x="190" y="98">2</text>
+                    <text x="270" y="98">3</text><text x="350" y="98">4</text>
+                </g>
+                <g font-family="Arial, sans-serif" font-size="13" fill="#F57C00" font-weight="bold" text-anchor="middle">
+                    <text x="130" y="52">√2≈1,41</text><text x="172" y="38">√3≈1,73</text>
+                    <text x="222" y="52">√5≈2,24</text><text x="296" y="52">π≈3,14</text>
+                </g>
+            </svg>
+            <figcaption>Figura 1 – Posição aproximada de alguns números irracionais na reta numérica.</figcaption>
+        </figure>
+        <p>Entre dois números reais quaisquer sempre existem <strong>infinitos racionais e infinitos irracionais</strong>. Entre $1$ e $2$, por exemplo, estão $1{,}5$ (racional) e $\sqrt{2}$ (irracional).</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. Aproximações Racionais de $\pi$</h4>
+        <p>Como $\pi = 3{,}14159265\ldots$ é irracional, usamos aproximações racionais:</p>
+        <ul>
+            <li>$3{,}14$ &nbsp;(por <strong>falta</strong>, pois $3{,}14 \lt \pi$)</li>
+            <li>$\dfrac{22}{7} = 3{,}142857\ldots$ &nbsp;(por <strong>excesso</strong>, pois $\frac{22}{7} \gt \pi$)</li>
+        </ul>
+        <p>A escolha da aproximação depende da precisão exigida pelo problema.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>6. Comparando Números Reais com Segurança</h4>
+        <ul>
+            <li>Se $a$ e $b$ são positivos e $a \lt b$, então $\sqrt{a} \lt \sqrt{b}$.</li>
+            <li>Para comparar números <strong>positivos</strong>, podemos comparar seus <strong>quadrados</strong>: $x \lt y \iff x^2 \lt y^2$.</li>
+        </ul>
+        <p><em>Exemplo:</em> $3\sqrt{2}$ e $2\sqrt{5}$. Quadrados: $18$ e $20$. Como $18 \lt 20$, vale $3\sqrt{2} \lt 2\sqrt{5}$.</p>
+        <p><strong>Atenção:</strong> isso vale apenas para números positivos. Para negativos, a desigualdade se inverte ao comparar os quadrados.</p>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🧮 Calculadora e Arredondamento</h4>
+            <p>A tela da calculadora mostra só algumas casas de $\sqrt{2}$ ou de $\pi$: é sempre uma aproximação racional. Saber se ela é por falta ou por excesso ajuda a decidir, por exemplo, se um material vai bastar.</p>
+        </div>
+        <div class="card" style="border-left-color: #2ecc71;">
+            <h4>🏗️ Obras e Medidas na Diagonal</h4>
+            <p>O comprimento da diagonal de um piso quadrado de lado $\ell$ é $\ell\sqrt{2}$. Para comprar a quantidade certa de rodapé, tábua ou cabo, comparamos o resultado com medidas inteiras e arredondamos <em>por excesso</em>.</p>
+        </div>
+        <div class="card" style="border-left-color: #8e44ad;">
+            <h4>⭕ Quanta Precisão em $\pi$?</h4>
+            <p>Em atividades do dia a dia, $3{,}14$ costuma bastar; em projetos de engenharia e ciência, usam-se mais casas decimais, porque o erro da aproximação se acumula nas contas.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Aproximando uma Raiz</h4>
+        <p><strong>Enunciado:</strong> Determine duas aproximações decimais de $\sqrt{7}$, uma por falta e outra por excesso, com erro menor que $0{,}01$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Como $4 \lt 7 \lt 9$, temos $2 \lt \sqrt{7} \lt 3$.<br>2. Testando décimos: $2{,}6^2 = 6{,}76$ e $2{,}7^2 = 7{,}29$, logo $2{,}6 \lt \sqrt{7} \lt 2{,}7$.<br>3. Testando centésimos: $2{,}64^2 = 6{,}9696$ e $2{,}65^2 = 7{,}0225$.<br>4. Portanto $\mathbf{2{,}64 \lt \sqrt{7} \lt 2{,}65}$: $2{,}64$ é aproximação por falta e $2{,}65$ por excesso.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Estimando uma Soma</h4>
+        <p><strong>Enunciado:</strong> Estime o valor de $\sqrt{13} + \sqrt{5}$: primeiro entre dois inteiros e depois com duas casas decimais.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. $9 \lt 13 \lt 16 \implies 3 \lt \sqrt{13} \lt 4$ e $4 \lt 5 \lt 9 \implies 2 \lt \sqrt{5} \lt 3$.<br>2. Somando as desigualdades: $5 \lt \sqrt{13} + \sqrt{5} \lt 7$.<br>3. Refinando: $\sqrt{13} \approx 3{,}606$ e $\sqrt{5} \approx 2{,}236$, então a soma é aproximadamente $\mathbf{5{,}84}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Comparando Radicais pelos Quadrados</h4>
+        <p><strong>Enunciado:</strong> Compare $3\sqrt{2}$ e $2\sqrt{5}$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Os dois números são positivos, então o maior é o que tem maior quadrado.<br>2. $(3\sqrt{2})^2 = 9 \cdot 2 = 18$ e $(2\sqrt{5})^2 = 4 \cdot 5 = 20$.<br>3. Como $18 \lt 20$, temos $\mathbf{3\sqrt{2} \lt 2\sqrt{5}}$ (de fato, $4{,}24 \lt 4{,}47$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Aproximações de $\pi$</h4>
+        <p><strong>Enunciado:</strong> Sabendo que $\pi \approx 3{,}14159265$, qual aproximação é melhor: $3{,}14$ ou $\frac{22}{7}$? Cada uma é por falta ou por excesso?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. $\frac{22}{7} = 3{,}142857\ldots$<br>2. Erro de $3{,}14$: $|3{,}14 - \pi| \approx 0{,}00159$ (por <strong>falta</strong>, pois $3{,}14 \lt \pi$).<br>3. Erro de $\frac{22}{7}$: $\left|\frac{22}{7} - \pi\right| \approx 0{,}00126$ (por <strong>excesso</strong>, pois $\frac{22}{7} \gt \pi$).<br>4. Como $0{,}00126 \lt 0{,}00159$, a melhor aproximação é $\mathbf{\dfrac{22}{7}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: A Tábua na Diagonal</h4>
+        <p><strong>Enunciado:</strong> Uma tábua de $4{,}2$ m de comprimento é suficiente para cobrir a diagonal de um piso quadrado de lado $3$ m?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. A diagonal mede $d = 3\sqrt{2}$ m.<br>2. Comparando quadrados: $4{,}2^2 = 17{,}64$ e $(3\sqrt{2})^2 = 18$.<br>3. Como $17{,}64 \lt 18$, temos $4{,}2 \lt 3\sqrt{2}$ (a diagonal mede cerca de $4{,}24$ m).<br>4. Resposta: <strong>não</strong>, a tábua é curta.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Aproximação por Falta e por Excesso</h4>
+        <p><strong>Enunciado:</strong> Determine duas aproximações com duas casas decimais, por falta e por excesso, para $\sqrt{11}$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3 \lt \sqrt{11} \lt 4$; &nbsp; $3{,}3^2 = 10{,}89$ e $3{,}4^2 = 11{,}56$; &nbsp; $3{,}31^2 = 10{,}9561$ e $3{,}32^2 = 11{,}0224$.<br>Logo $\mathbf{3{,}31 \lt \sqrt{11} \lt 3{,}32}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Localização de Duas Raízes</h4>
+        <p><strong>Enunciado:</strong> Entre quais inteiros consecutivos estão $\sqrt{70}$ e $\sqrt{115}$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $64 \lt 70 \lt 81 \implies \mathbf{8 \lt \sqrt{70} \lt 9}$.<br>$100 \lt 115 \lt 121 \implies \mathbf{10 \lt \sqrt{115} \lt 11}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Simplificando e Estimando</h4>
+        <p><strong>Enunciado:</strong> Simplifique $\sqrt{20} + \sqrt{45}$ e dê um valor aproximado com duas casas decimais.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\sqrt{20} = 2\sqrt{5}$ e $\sqrt{45} = 3\sqrt{5}$, logo a soma é $\mathbf{5\sqrt{5}}$.<br>Como $\sqrt{5} \approx 2{,}236$, temos $5\sqrt{5} \approx \mathbf{11{,}18}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Comparando Radicais</h4>
+        <p><strong>Enunciado:</strong> Compare $2\sqrt{3}$ e $3\sqrt{2}$ usando os quadrados.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(2\sqrt{3})^2 = 12$ e $(3\sqrt{2})^2 = 18$. Como $12 \lt 18$, temos $\mathbf{2\sqrt{3} \lt 3\sqrt{2}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Ordenando Radicais</h4>
+        <p><strong>Enunciado:</strong> Coloque em ordem crescente: $3\sqrt{2}$, &nbsp; $2\sqrt{5}$, &nbsp; $4$, &nbsp; $\sqrt{17}$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Elevando ao quadrado: $18$, $20$, $16$ e $17$.<br>Ordem crescente: $\mathbf{4 \lt \sqrt{17} \lt 3\sqrt{2} \lt 2\sqrt{5}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Ordenando Aproximações de $\pi$</h4>
+        <p><strong>Enunciado:</strong> Coloque em ordem crescente: $3{,}14$; &nbsp; $\pi$; &nbsp; $\dfrac{22}{7}$; &nbsp; $3{,}1416$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\pi = 3{,}14159265\ldots$ e $\frac{22}{7} = 3{,}142857\ldots$<br>Ordem crescente: $\mathbf{3{,}14 \lt \pi \lt 3{,}1416 \lt \dfrac{22}{7}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> Julgue em V ou F: a) $\sqrt{2} = 1{,}41$. &nbsp; b) $1{,}41 \lt \sqrt{2} \lt 1{,}42$. &nbsp; c) Existe um número irracional entre $1$ e $2$. &nbsp; d) $3{,}14$ é irracional. &nbsp; e) $\sqrt{2} \cdot \sqrt{2}$ é racional.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>F</strong>: $1{,}41$ é só uma aproximação racional de $\sqrt{2}$.<br>b) <strong>V</strong>: $1{,}41^2 = 1{,}9881$ e $1{,}42^2 = 2{,}0164$.<br>c) <strong>V</strong>: por exemplo, $\sqrt{2} \approx 1{,}41$.<br>d) <strong>F</strong>: $3{,}14 = \frac{314}{100}$ é racional.<br>e) <strong>V</strong>: $\sqrt{2} \cdot \sqrt{2} = 2$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: A Cerca do Terreno</h4>
+        <p><strong>Enunciado:</strong> Um terreno quadrado tem área de $200\ \text{m}^2$. Calcule o perímetro, com duas casas decimais, e diga se $56$ m de cerca são suficientes.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Lado: $\ell = \sqrt{200} = 10\sqrt{2}$ m. Perímetro: $4\ell = 40\sqrt{2} \approx \mathbf{56{,}57}$ m.<br>Comparando quadrados: $56^2 = 3\,136 \lt 3\,200 = (40\sqrt{2})^2$. Resposta: <strong>não</strong>, $56$ m não bastam.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Racionais e Irracionais entre Dois Números</h4>
+        <p><strong>Enunciado:</strong> Dê dois números racionais e um irracional entre $3$ e $4$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Há infinitas respostas. Por exemplo: racionais $3{,}2$ e $\frac{7}{2}$; irracional $\sqrt{10}$, pois $9 \lt 10 \lt 16 \implies 3 \lt \sqrt{10} \lt 4$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: O Menor Natural</h4>
+        <p><strong>Enunciado:</strong> Qual é o menor número natural $n$ tal que $\sqrt{n} \gt 7{,}5$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\sqrt{n} \gt 7{,}5 \iff n \gt 7{,}5^2 = 56{,}25$.<br>O menor natural maior que $56{,}25$ é $\mathbf{n = 57}$ (de fato, $\sqrt{56} \approx 7{,}48$ e $\sqrt{57} \approx 7{,}55$).</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Entre Décimos</h4>
+        <p>O número $\sqrt{7}$ está entre</p>
+        <p>A) $2{,}5$ e $2{,}6$<br>B) $2{,}6$ e $2{,}7$<br>C) $2{,}7$ e $2{,}8$<br>D) $2{,}8$ e $2{,}9$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$2{,}6^2 = 6{,}76$ e $2{,}7^2 = 7{,}29$; como $6{,}76 \lt 7 \lt 7{,}29$, temos $2{,}6 \lt \sqrt{7} \lt 2{,}7$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) O Maior Número</h4>
+        <p>O maior dos números abaixo é</p>
+        <p>A) $4\sqrt{2}$<br>B) $3\sqrt{3}$<br>C) $5$<br>D) $\sqrt{26}$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>Quadrados: $(4\sqrt{2})^2 = 32$; $(3\sqrt{3})^2 = 27$; $5^2 = 25$; $(\sqrt{26})^2 = 26$. O maior quadrado é $32$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Por Falta ou por Excesso</h4>
+        <p>Sobre as aproximações $3{,}14$ e $\frac{22}{7}$ para o número $\pi$, é correto afirmar que</p>
+        <p>A) ambas são por excesso<br>B) $3{,}14$ é por falta e $\frac{22}{7}$ é por excesso<br>C) $3{,}14$ é por excesso e $\frac{22}{7}$ é por falta<br>D) ambas são por falta</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\pi = 3{,}14159\ldots$, então $3{,}14 \lt \pi$ (falta) e $\frac{22}{7} = 3{,}1428\ldots \gt \pi$ (excesso).</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) O Fio na Diagonal</h4>
+        <p>O menor comprimento inteiro, em metros, de um fio que cubra a diagonal de um quadrado de lado $5$ m é</p>
+        <p>A) $7$<br>B) $8$<br>C) $9$<br>D) $10$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>A diagonal mede $5\sqrt{2} \approx 7{,}07$ m. Como $7 \lt 7{,}07 \lt 8$, o fio de $7$ m é curto e o menor inteiro suficiente é $8$ m.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Quantos Valores?</h4>
+        <p>O número $\sqrt{n}$, com $n$ natural, está entre $8$ e $9$. Quantos valores de $n$ são possíveis?</p>
+        <p>A) $15$<br>B) $16$<br>C) $17$<br>D) $18$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$8 \lt \sqrt{n} \lt 9 \iff 64 \lt n \lt 81$, ou seja, $n = 65, 66, \ldots, 80$: são $80 - 65 + 1 = 16$ valores (todos dão raízes irracionais, pois não há quadrado perfeito entre $64$ e $81$).</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

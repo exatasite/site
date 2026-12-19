@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 24 - Pesquisa Amostral e Relatório</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 24: Pesquisa Amostral e Relatório</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Quando não dá para perguntar a todos, fazemos uma <strong>pesquisa amostral</strong>: escolhemos uma <strong>amostra</strong> representativa da <strong>população</strong>, coletamos os dados, calculamos <strong>média, mediana, moda e amplitude</strong>, montamos <strong>tabelas e gráficos</strong> e comunicamos tudo em um <strong>relatório</strong>.</p>
+        <p>(BNCC: EF09MA23.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. População e Amostra</h4>
+        <p><strong>População</strong> é o conjunto de <strong>todos</strong> os elementos que queremos estudar (por exemplo, todos os alunos da escola). <strong>Amostra</strong> é uma <strong>parte</strong> da população, escolhida para ser estudada.</p>
+        <p>Quando se pesquisa a população inteira, tem-se um <strong>censo</strong>. Quando é impossível ou caro pesquisar todos, faz-se uma <strong>pesquisa amostral</strong>.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Como Escolher a Amostra</h4>
+        <p>A amostra precisa ser <strong>representativa</strong>, isto é, parecida com a população. Três formas comuns:</p>
+        <ul>
+            <li><strong>Aleatória simples:</strong> sorteio, em que todos têm a mesma chance.</li>
+            <li><strong>Estratificada:</strong> a população é dividida em grupos (por exemplo, meninas e meninos) e cada grupo entra na amostra na <strong>mesma proporção</strong> em que aparece na população.</li>
+            <li><strong>Sistemática:</strong> escolhe-se um elemento a cada certo número (por exemplo, um aluno a cada $10$ da lista).</li>
+        </ul>
+        <p>Cuidado com o <strong>viés</strong>: perguntar o esporte preferido só a quem está na quadra de futebol dá uma amostra que não representa a escola.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Etapas de uma Pesquisa</h4>
+        <p>Uma pesquisa bem planejada segue estes passos:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 420 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fluxograma com cinco etapas de uma pesquisa amostral: tema e pergunta, população e amostra, coleta de dados, tabelas gráficos e medidas, relatório e conclusão" style="width:100%; max-width:400px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif" text-anchor="middle" font-size="10.5" font-weight="bold"><rect x="5" y="30" width="74" height="60" rx="10" fill="#42A5F5"/><text x="42" y="56" fill="#fff">1. Tema</text><text x="42" y="70" fill="#fff">e pergunta</text><line x1="80" y1="60" x2="87" y2="60" stroke="#37474F" stroke-width="2"/><polygon points="88,60 83,56 83,64" fill="#37474F"/><rect x="89" y="30" width="74" height="60" rx="10" fill="#43A047"/><text x="126" y="56" fill="#fff">2. População</text><text x="126" y="70" fill="#fff">e amostra</text><line x1="164" y1="60" x2="171" y2="60" stroke="#37474F" stroke-width="2"/><polygon points="172,60 167,56 167,64" fill="#37474F"/><rect x="173" y="30" width="74" height="60" rx="10" fill="#FF8A00"/><text x="210" y="56" fill="#fff">3. Coleta</text><text x="210" y="70" fill="#fff">de dados</text><line x1="248" y1="60" x2="255" y2="60" stroke="#37474F" stroke-width="2"/><polygon points="256,60 251,56 251,64" fill="#37474F"/><rect x="257" y="30" width="74" height="60" rx="10" fill="#7C4DFF"/><text x="294" y="49" fill="#fff">4. Tabelas,</text><text x="294" y="63" fill="#fff">gráficos</text><text x="294" y="77" fill="#fff">e medidas</text><line x1="332" y1="60" x2="339" y2="60" stroke="#37474F" stroke-width="2"/><polygon points="340,60 335,56 335,64" fill="#37474F"/><rect x="341" y="30" width="74" height="60" rx="10" fill="#EF5350"/><text x="378" y="56" fill="#fff">5. Relatório</text><text x="378" y="70" fill="#fff">e conclusão</text></g>
+            </svg>
+            <figcaption>Figura 1 – As cinco etapas de uma pesquisa amostral.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Medidas de Tendência Central e Amplitude</h4>
+        <p>Resumem os dados coletados:</p>
+        <ul>
+            <li><strong>Média:</strong> soma dos valores dividida pela quantidade deles.</li>
+            <li><strong>Mediana:</strong> valor do meio, com os dados em ordem (se a quantidade é par, a média dos dois do meio).</li>
+            <li><strong>Moda:</strong> valor mais frequente.</li>
+            <li><strong>Amplitude:</strong> diferença entre o maior e o menor valor.</li>
+        </ul>
+        <p>$$\text{amplitude} = \text{maior valor} - \text{menor valor}$$</p>
+        <p>A amplitude mostra o quanto os dados são <strong>espalhados</strong>: duas turmas podem ter a mesma média e amplitudes bem diferentes.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. O Relatório</h4>
+        <p>O relatório comunica os resultados. Ele traz: <strong>título</strong>, <strong>objetivo</strong> (o que se queria saber), <strong>método</strong> (população, amostra e como os dados foram coletados), <strong>resultados</strong> (tabelas, gráficos e medidas), <strong>conclusão</strong> e, se for o caso, as <strong>limitações</strong> da pesquisa. Perguntas devem ser <strong>neutras</strong>, sem induzir a resposta.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🗳️ Pesquisas de Opinião</h4>
+            <p>Institutos entrevistam algumas centenas de pessoas para estimar a opinião de milhões.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🏭 Controle de Qualidade</h4>
+            <p>Fábricas testam uma amostra dos produtos para saber se todo o lote está bom.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🩺 Saúde Pública</h4>
+            <p>Estudos com amostras de pessoas ajudam a conhecer a situação de uma cidade inteira.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: População e Amostra</h4>
+        <p><strong>Enunciado:</strong> Para saber o tempo médio de deslocamento até a escola, um professor pergunta a $80$ dos $800$ alunos. Qual é a população? Qual é a amostra? Que parte da população foi pesquisada?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            População: os <strong>$800$ alunos</strong> da escola. Amostra: os <strong>$80$ alunos</strong> consultados.<br>Parte pesquisada: $\dfrac{80}{800}=0{,}1=\mathbf{10\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Amostra Estratificada</h4>
+        <p><strong>Enunciado:</strong> Uma escola tem $600$ alunos: $360$ do Fundamental e $240$ do Médio. Para uma amostra estratificada de $50$ alunos, quantos devem ser de cada grupo?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Fundamental: $\dfrac{360}{600} \cdot 50=0{,}6 \cdot 50=\mathbf{30}$.<br>Médio: $\dfrac{240}{600} \cdot 50=0{,}4 \cdot 50=\mathbf{20}$.<br>Conferindo: $30+20=50$. ✓</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Medidas de um Conjunto</h4>
+        <p><strong>Enunciado:</strong> Os tempos de deslocamento (em minutos) de cinco alunos foram $10$, $15$, $15$, $20$ e $30$. Calcule a média, a mediana, a moda e a amplitude.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Média: $\dfrac{10+15+15+20+30}{5}=\dfrac{90}{5}=\mathbf{18}$ min.<br>Mediana: o valor do meio é $\mathbf{15}$ min.<br>Moda: $\mathbf{15}$ min.<br>Amplitude: $30-10=\mathbf{20}$ min.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Amostra Enviesada</h4>
+        <p><strong>Enunciado:</strong> Para descobrir o esporte preferido dos alunos da escola, um aluno entrevistou só quem estava na quadra de futebol. A amostra é boa? Como melhorar?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            <strong>Não é boa:</strong> quem está na quadra de futebol provavelmente gosta de futebol. A amostra é <strong>enviesada</strong> e não representa toda a escola.<br><strong>Melhorar:</strong> sortear os alunos a partir da lista de todas as turmas (amostra aleatória) ou usar amostra estratificada por turma.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Resultados para o Relatório</h4>
+        <p><strong>Enunciado:</strong> As notas de oito alunos em um trabalho foram $5$, $6$, $7$, $8$, $8$, $8$, $9$ e $9$. Calcule as medidas que entrariam no relatório.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Média: $\dfrac{5+6+7+8+8+8+9+9}{8}=\dfrac{60}{8}=\mathbf{7{,}5}$.<br>Mediana: a quantidade é par; os dois do meio são $8$ e $8$, então $\mathbf{8}$.<br>Moda: $\mathbf{8}$.<br>Amplitude: $9-5=\mathbf{4}$.<br>Conclusão possível: a nota mais comum foi $8$ e a diferença entre a maior e a menor foi de $4$ pontos.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Quanto da População</h4>
+        <p><strong>Enunciado:</strong> Em uma pesquisa sobre a merenda, uma escola com $1200$ alunos consultou $120$. Que porcentagem da população foi consultada?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{120}{1200}=0{,}1=\mathbf{10\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Amostra Sistemática</h4>
+        <p><strong>Enunciado:</strong> Uma lista tem $200$ alunos numerados de $1$ a $200$. Escolhe-se um a cada $10$, começando pelo número $4$. a) Quantos alunos entram na amostra? &nbsp; b) Quais são os três primeiros números?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\dfrac{200}{10}=\mathbf{20}$ alunos.<br>b) $\mathbf{4}$, $\mathbf{14}$ e $\mathbf{24}$. (O último é o $194$.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Meninas e Meninos</h4>
+        <p><strong>Enunciado:</strong> Uma escola tem $500$ alunos: $300$ meninas e $200$ meninos. Em uma amostra estratificada de $40$ alunos, quantas meninas e quantos meninos?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Meninas: $\dfrac{300}{500} \cdot 40=0{,}6 \cdot 40=\mathbf{24}$.<br>Meninos: $\dfrac{200}{500} \cdot 40=0{,}4 \cdot 40=\mathbf{16}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Idades</h4>
+        <p><strong>Enunciado:</strong> As idades de cinco alunos são $11$, $12$, $12$, $14$ e $16$. Calcule a média, a mediana, a moda e a amplitude.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Média: $\dfrac{65}{5}=\mathbf{13}$.<br>Mediana: $\mathbf{12}$.<br>Moda: $\mathbf{12}$.<br>Amplitude: $16-11=\mathbf{5}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Seis Valores</h4>
+        <p><strong>Enunciado:</strong> Calcule a média, a mediana, a moda e a amplitude de $4$, $6$, $6$, $8$, $8$, $10$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Média: $\dfrac{4+6+6+8+8+10}{6}=\dfrac{42}{6}=\mathbf{7}$.<br>Mediana: $\dfrac{6+8}{2}=\mathbf{7}$.<br>Moda: $6$ e $8$ (duas modas).<br>Amplitude: $10-4=\mathbf{6}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Qual Amostra é Melhor?</h4>
+        <p><strong>Enunciado:</strong> Para saber a opinião dos moradores de uma cidade sobre um novo parque, qual amostra é mais confiável? a) $100$ pessoas sorteadas em vários bairros &nbsp; b) $100$ pessoas que passam na porta do parque</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            <strong>a)</strong>. O sorteio em vários bairros dá a todos os moradores chance de participar e representa melhor a cidade. Em (b), quem passa na porta do parque provavelmente já gosta dele, o que enviesa a pesquisa.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Temperaturas</h4>
+        <p><strong>Enunciado:</strong> As temperaturas máximas de seis dias foram $22$, $26$, $31$, $19$, $24$ e $28$ (em $^\circ\mathrm{C}$). Calcule a média, a mediana, a moda e a amplitude.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Média: $\dfrac{22+26+31+19+24+28}{6}=\dfrac{150}{6}=\mathbf{25}$ $^\circ\mathrm{C}$.<br>Em ordem: $19, 22, 24, 26, 28, 31$. Mediana: $\dfrac{24+26}{2}=\mathbf{25}$ $^\circ\mathrm{C}$.<br>Moda: não há (nenhum valor se repete).<br>Amplitude: $31-19=\mathbf{12}$ $^\circ\mathrm{C}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Pergunta que Induz</h4>
+        <p><strong>Enunciado:</strong> Compare as perguntas de um questionário: (I) "Você não concorda que o recreio é muito curto?" &nbsp; (II) "O que você acha da duração do recreio: curta, adequada ou longa?" Qual é neutra? Por quê?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            A <strong>(II)</strong> é neutra: oferece as opções sem sugerir uma resposta. A (I) <strong>induz</strong> a resposta, pois já afirma que o recreio é curto e pede concordância.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Um Novo Valor</h4>
+        <p><strong>Enunciado:</strong> A média de cinco valores é $12$. Um sexto valor, igual a $18$, é incluído. Qual a nova média?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Soma dos cinco: $5 \cdot 12=60$.<br>Nova soma: $60+18=78$.<br>Nova média: $\dfrac{78}{6}=\mathbf{13}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Número de Irmãos</h4>
+        <p><strong>Enunciado:</strong> Dez alunos responderam quantos irmãos têm: $0, 1, 1, 2, 1, 0, 3, 1, 2, 1$. Monte a tabela de frequências e calcule a média, a mediana, a moda e a amplitude.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Frequências: $0 \to 2$ alunos; $1 \to 5$; $2 \to 2$; $3 \to 1$ (total $10$).<br>Média: $\dfrac{0 \cdot 2+1 \cdot 5+2 \cdot 2+3 \cdot 1}{10}=\dfrac{12}{10}=\mathbf{1{,}2}$.<br>Em ordem: $0,0,1,1,1,1,1,2,2,3$. Mediana: $\dfrac{1+1}{2}=\mathbf{1}$.<br>Moda: $\mathbf{1}$. Amplitude: $3-0=\mathbf{3}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) População e Amostra</h4>
+        <p>Em uma pesquisa amostral, a amostra é</p>
+        <p>A) uma parte da população, escolhida para ser estudada<br>B) a população inteira<br>C) o resultado da pesquisa<br>D) a média dos dados</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>A amostra é uma parte representativa da população.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Amplitude</h4>
+        <p>A amplitude do conjunto $7$, $12$, $3$, $9$ é</p>
+        <p>A) $5$<br>B) $9$<br>C) $12$<br>D) $7{,}75$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$12-3=9$. (O valor $7{,}75$ é a média.)</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Amostra Estratificada</h4>
+        <p>Uma escola tem $400$ alunos: $240$ na manhã e $160$ na tarde. Em uma amostra estratificada de $50$ alunos, quantos devem ser da tarde?</p>
+        <p>A) $15$<br>B) $20$<br>C) $25$<br>D) $30$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\dfrac{160}{400} \cdot 50=0{,}4 \cdot 50=20$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Amostra Viesada</h4>
+        <p>Para saber o esporte preferido de toda a escola, um aluno entrevistou só os integrantes do time de basquete. Essa amostra</p>
+        <p>A) é enviesada e não representa a escola<br>B) é aleatória simples<br>C) é estratificada<br>D) representa bem toda a escola</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>Os jogadores de basquete tendem a preferir basquete, então a amostra não representa a escola.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Média</h4>
+        <p>A média das idades $10$, $12$, $14$ e $16$ é</p>
+        <p>A) $12$<br>B) $13$<br>C) $14$<br>D) $15$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\dfrac{10+12+14+16}{4}=\dfrac{52}{4}=13$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

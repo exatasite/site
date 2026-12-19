@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8º Ano: Aula 24 - Frequências em Classes e Histograma</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>8º Ano | Aula 24: Frequências em Classes e Histograma</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você aprende a <strong>agrupar dados em classes</strong>, calcular a <strong>amplitude</strong> e a <strong>largura</strong>, montar a tabela de <strong>frequências</strong> (absoluta e relativa), desenhar o <strong>histograma</strong> e o <strong>polígono de frequências</strong>.</p>
+        <p>(BNCC: EF08MA24.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Dados Agrupados em Classes</h4>
+        <p>Quando há <strong>muitos valores diferentes</strong> (notas, alturas, idades), uma tabela com cada valor fica enorme. A solução é <strong>agrupar os dados em classes</strong>, que são intervalos. A <strong>frequência</strong> de uma classe é a quantidade de dados que caem nela.</p>
+        <p>Exemplo: as notas de $20$ alunos foram $2,3,4,4,5,5,5,6,6,6,6,7,7,7,7,8,8,9,9,10$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 370 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama de pontos com as 20 notas, colorido por classes de largura 2" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="40.0" y1="110.0" x2="330.0" y2="110.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><line x1="40.0" y1="106.0" x2="40.0" y2="114.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><text x="40.0" y="130.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">0</text><line x1="67.0" y1="106.0" x2="67.0" y2="114.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><text x="67.0" y="130.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">1</text><line x1="94.0" y1="106.0" x2="94.0" y2="114.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><text x="94.0" y="130.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2</text><line x1="121.0" y1="106.0" x2="121.0" y2="114.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><text x="121.0" y="130.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3</text><line x1="148.0" y1="106.0" x2="148.0" y2="114.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><text x="148.0" y="130.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><line x1="175.0" y1="106.0" x2="175.0" y2="114.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><text x="175.0" y="130.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">5</text><line x1="202.0" y1="106.0" x2="202.0" y2="114.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><text x="202.0" y="130.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">6</text><line x1="229.0" y1="106.0" x2="229.0" y2="114.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><text x="229.0" y="130.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">7</text><line x1="256.0" y1="106.0" x2="256.0" y2="114.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><text x="256.0" y="130.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">8</text><line x1="283.0" y1="106.0" x2="283.0" y2="114.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><text x="283.0" y="130.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">9</text><line x1="310.0" y1="106.0" x2="310.0" y2="114.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><text x="310.0" y="130.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">10</text><circle cx="94" cy="96" r="8" fill="#F57C00" stroke="#fff" stroke-width="1.5"/><circle cx="121" cy="96" r="8" fill="#F57C00" stroke="#fff" stroke-width="1.5"/><circle cx="148" cy="96" r="8" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/><circle cx="148" cy="79" r="8" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/><circle cx="175" cy="96" r="8" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/><circle cx="175" cy="79" r="8" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/><circle cx="175" cy="62" r="8" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/><circle cx="202" cy="96" r="8" fill="#7C4DFF" stroke="#fff" stroke-width="1.5"/><circle cx="202" cy="79" r="8" fill="#7C4DFF" stroke="#fff" stroke-width="1.5"/><circle cx="202" cy="62" r="8" fill="#7C4DFF" stroke="#fff" stroke-width="1.5"/><circle cx="202" cy="45" r="8" fill="#7C4DFF" stroke="#fff" stroke-width="1.5"/><circle cx="229" cy="96" r="8" fill="#7C4DFF" stroke="#fff" stroke-width="1.5"/><circle cx="229" cy="79" r="8" fill="#7C4DFF" stroke="#fff" stroke-width="1.5"/><circle cx="229" cy="62" r="8" fill="#7C4DFF" stroke="#fff" stroke-width="1.5"/><circle cx="229" cy="45" r="8" fill="#7C4DFF" stroke="#fff" stroke-width="1.5"/><circle cx="256" cy="96" r="8" fill="#E53935" stroke="#fff" stroke-width="1.5"/><circle cx="256" cy="79" r="8" fill="#E53935" stroke="#fff" stroke-width="1.5"/><circle cx="283" cy="96" r="8" fill="#E53935" stroke="#fff" stroke-width="1.5"/><circle cx="283" cy="79" r="8" fill="#E53935" stroke="#fff" stroke-width="1.5"/><circle cx="310" cy="96" r="8" fill="#E53935" stroke="#fff" stroke-width="1.5"/><line x1="96.0" y1="150.0" x2="146.0" y2="150.0" stroke="#F57C00" stroke-width="4" stroke-linecap="round"/><text x="121.0" y="168.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">[2, 4[</text><line x1="150.0" y1="150.0" x2="200.0" y2="150.0" stroke="#2E7D32" stroke-width="4" stroke-linecap="round"/><text x="175.0" y="168.0" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="middle">[4, 6[</text><line x1="204.0" y1="150.0" x2="254.0" y2="150.0" stroke="#7C4DFF" stroke-width="4" stroke-linecap="round"/><text x="229.0" y="168.0" font-size="11" font-weight="bold" fill="#7C4DFF" text-anchor="middle">[6, 8[</text><line x1="258.0" y1="150.0" x2="308.0" y2="150.0" stroke="#E53935" stroke-width="4" stroke-linecap="round"/><text x="283.0" y="168.0" font-size="11" font-weight="bold" fill="#E53935" text-anchor="middle">[8, 10]</text></g>
+            </svg>
+            <figcaption>Figura 1 – Cada ponto é um aluno. As cores mostram as classes $[0,2[$, $[2,4[$, $[4,6[$, $[6,8[$ e $[8,10]$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Como Montar as Classes</h4>
+        <p><strong>1º)</strong> Ache a <strong>amplitude total</strong>: maior valor menos menor valor. Aqui, $10-2=8$.</p>
+        <p><strong>2º)</strong> Escolha o <strong>número de classes</strong> (em geral de $4$ a $7$) e calcule a <strong>largura</strong>: $\dfrac{\text{amplitude}}{\text{nº de classes}}$.</p>
+        <p><strong>3º)</strong> Monte os intervalos sem sobrepor. A notação $[4,6[$ inclui o $4$ e <strong>não</strong> inclui o $6$ (ele vai para a classe seguinte).</p>
+        <p><strong>4º)</strong> Conte os dados de cada classe.</p>
+<table style="border-collapse:collapse;margin:8px auto;text-align:center;"><tr><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Classe (nota)</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Frequência</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Freq. relativa</th></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">$[0,2[$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">$0$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">$0\%$</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">$[2,4[$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">$2$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">$10\%$</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">$[4,6[$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">$5$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">$25\%$</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">$[6,8[$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">$8$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">$40\%$</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">$[8,10]$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">$5$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">$25\%$</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;"><strong>Total</strong></td><td style="border:1px solid #FFB74D;padding:4px 10px;"><strong>20</strong></td><td style="border:1px solid #FFB74D;padding:4px 10px;"><strong>100%</strong></td></tr></table>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Frequência Relativa</h4>
+        <p>A <strong>frequência relativa</strong> é a parte do total que cada classe representa: $f_r=\dfrac{\text{frequência}}{\text{total}}$. Exemplo: $\dfrac{8}{20}=0{,}40=40\%$. A soma das frequências é o total de dados, e a soma das relativas é $100\%$.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Histograma</h4>
+        <p>O <strong>histograma</strong> é o gráfico de colunas para dados em classes. As barras ficam <strong>coladas</strong>, porque as classes formam uma sequência contínua de intervalos, e a altura é a frequência.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 340 192" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Histograma das notas com frequências 0, 2, 5, 8 e 5 nas classes de largura 2" style="width:100%; max-width:420px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="44.0" y1="150.0" x2="334.0" y2="150.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><line x1="44.0" y1="150.0" x2="44.0" y2="14.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><line x1="44.0" y1="150.0" x2="324.0" y2="150.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="38.0" y="154.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">0</text><line x1="44.0" y1="118.0" x2="324.0" y2="118.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="38.0" y="122.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">2</text><line x1="44.0" y1="86.0" x2="324.0" y2="86.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="38.0" y="90.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">4</text><line x1="44.0" y1="54.0" x2="324.0" y2="54.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="38.0" y="58.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">6</text><line x1="44.0" y1="22.0" x2="324.0" y2="22.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="38.0" y="26.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">8</text><rect x="44" y="150.0" width="56" height="0.0" fill="#1E6FD9" fill-opacity="0.85" stroke="#fff" stroke-width="1.5"/><rect x="100" y="118.0" width="56" height="32.0" fill="#F57C00" fill-opacity="0.85" stroke="#fff" stroke-width="1.5"/><text x="128.0" y="113.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2</text><rect x="156" y="70.0" width="56" height="80.0" fill="#2E7D32" fill-opacity="0.85" stroke="#fff" stroke-width="1.5"/><text x="184.0" y="65.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">5</text><rect x="212" y="22.0" width="56" height="128.0" fill="#7C4DFF" fill-opacity="0.85" stroke="#fff" stroke-width="1.5"/><text x="240.0" y="17.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">8</text><rect x="268" y="70.0" width="56" height="80.0" fill="#E53935" fill-opacity="0.85" stroke="#fff" stroke-width="1.5"/><text x="296.0" y="65.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">5</text><text x="44.0" y="165.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">0</text><text x="100.0" y="165.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2</text><text x="156.0" y="165.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><text x="212.0" y="165.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">6</text><text x="268.0" y="165.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">8</text><text x="324.0" y="165.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">10</text><text x="180.0" y="184.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">notas (classes)</text><text x="12" y="85" font-size="11" fill="#1E3A5F" text-anchor="middle" transform="rotate(-90 12 85)">frequência</text></g>
+            </svg>
+            <figcaption>Figura 2 – Histograma das notas. A classe mais frequente é $[6,8[$, com $8$ alunos.</figcaption>
+        </figure>        <figure class="figura-aula">
+            <svg viewBox="0 0 380 186" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparação entre gráfico de colunas com barras separadas e histograma com barras coladas" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="95.0" y="14.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">Colunas (categorias)</text><text x="280.0" y="14.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">Histograma (classes)</text><line x1="30.0" y1="140.0" x2="170.0" y2="140.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><rect x="40" y="70" width="32" height="70" fill="#1E6FD9"/><text x="56.0" y="156.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A</text><rect x="84" y="40" width="32" height="100" fill="#F57C00"/><text x="100.0" y="156.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">B</text><rect x="128" y="90" width="32" height="50" fill="#2E7D32"/><text x="144.0" y="156.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">C</text><line x1="200.0" y1="140.0" x2="360.0" y2="140.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><rect x="205" y="100" width="38" height="40" fill="#1E6FD9" stroke="#fff"/><rect x="243" y="50" width="38" height="90" fill="#F57C00" stroke="#fff"/><rect x="281" y="70" width="38" height="70" fill="#2E7D32" stroke="#fff"/><rect x="319" y="110" width="38" height="30" fill="#7C4DFF" stroke="#fff"/><text x="205.0" y="156.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">0</text><text x="243.0" y="156.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">10</text><text x="281.0" y="156.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">20</text><text x="319.0" y="156.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">30</text><text x="357.0" y="156.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">40</text><text x="95.0" y="178.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">barras separadas</text><text x="280.0" y="178.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">barras coladas</text></g>
+            </svg>
+            <figcaption>Figura 3 – Colunas separam categorias; o histograma cola as barras das classes.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Polígono de Frequências</h4>
+        <p>Ligando os <strong>pontos médios</strong> do topo das barras, obtém-se o <strong>polígono de frequências</strong>, que mostra o formato da distribuição. Fecha-se a linha no eixo, com frequência $0$ nas pontas. O ponto médio de $[6,8[$ é $\dfrac{6+8}{2}=7$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 375 192" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Histograma com o polígono de frequências ligando os pontos médios do topo das barras" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="44.0" y1="150.0" x2="334.0" y2="150.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><line x1="44.0" y1="150.0" x2="44.0" y2="14.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><line x1="44.0" y1="150.0" x2="324.0" y2="150.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="38.0" y="154.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">0</text><line x1="44.0" y1="118.0" x2="324.0" y2="118.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="38.0" y="122.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">2</text><line x1="44.0" y1="86.0" x2="324.0" y2="86.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="38.0" y="90.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">4</text><line x1="44.0" y1="54.0" x2="324.0" y2="54.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="38.0" y="58.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">6</text><line x1="44.0" y1="22.0" x2="324.0" y2="22.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="38.0" y="26.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">8</text><rect x="44" y="150.0" width="56" height="0.0" fill="#1E6FD9" fill-opacity="0.85" stroke="#fff" stroke-width="1.5"/><rect x="100" y="118.0" width="56" height="32.0" fill="#F57C00" fill-opacity="0.85" stroke="#fff" stroke-width="1.5"/><rect x="156" y="70.0" width="56" height="80.0" fill="#2E7D32" fill-opacity="0.85" stroke="#fff" stroke-width="1.5"/><rect x="212" y="22.0" width="56" height="128.0" fill="#7C4DFF" fill-opacity="0.85" stroke="#fff" stroke-width="1.5"/><rect x="268" y="70.0" width="56" height="80.0" fill="#E53935" fill-opacity="0.85" stroke="#fff" stroke-width="1.5"/><text x="44.0" y="165.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">0</text><text x="100.0" y="165.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2</text><text x="156.0" y="165.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><text x="212.0" y="165.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">6</text><text x="268.0" y="165.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">8</text><text x="324.0" y="165.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">10</text><polyline points="16,150 72,150 128,118 184,70 240,22 296,70 352,150" fill="none" stroke="#E53935" stroke-width="3" stroke-dasharray="1 0"/><circle cx="16.0" cy="150.0" r="5" fill="#fff" stroke="#fff" stroke-width="1.2"/><circle cx="16" cy="150" r="5" fill="none" stroke="#E53935" stroke-width="2.5"/><circle cx="72.0" cy="150.0" r="5" fill="#fff" stroke="#fff" stroke-width="1.2"/><circle cx="72" cy="150" r="5" fill="none" stroke="#E53935" stroke-width="2.5"/><circle cx="128.0" cy="118.0" r="5" fill="#fff" stroke="#fff" stroke-width="1.2"/><circle cx="128" cy="118" r="5" fill="none" stroke="#E53935" stroke-width="2.5"/><circle cx="184.0" cy="70.0" r="5" fill="#fff" stroke="#fff" stroke-width="1.2"/><circle cx="184" cy="70" r="5" fill="none" stroke="#E53935" stroke-width="2.5"/><circle cx="240.0" cy="22.0" r="5" fill="#fff" stroke="#fff" stroke-width="1.2"/><circle cx="240" cy="22" r="5" fill="none" stroke="#E53935" stroke-width="2.5"/><circle cx="296.0" cy="70.0" r="5" fill="#fff" stroke="#fff" stroke-width="1.2"/><circle cx="296" cy="70" r="5" fill="none" stroke="#E53935" stroke-width="2.5"/><circle cx="352.0" cy="150.0" r="5" fill="#fff" stroke="#fff" stroke-width="1.2"/><circle cx="352" cy="150" r="5" fill="none" stroke="#E53935" stroke-width="2.5"/><text x="180.0" y="184.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">notas (classes)</text></g>
+            </svg>
+            <figcaption>Figura 4 – Polígono de frequências sobre o histograma.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🧍 Alturas da Turma</h4>
+            <p>Medir a altura de todos os alunos gera dezenas de valores. Agrupar em classes mostra o padrão.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🛒 Preços</h4>
+            <p>Lojas e sites agrupam produtos por faixas de preço, como as classes de uma tabela.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🎂 Idades</h4>
+            <p>Pesquisas do IBGE mostram a população por faixas etárias, que são classes de idade.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Largura das Classes</h4>
+        <p><strong>Enunciado:</strong> As alturas de um grupo vão de $150$ cm a $178$ cm. Quer-se $4$ classes de mesma largura. Qual a largura?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Amplitude: $178-150=28$.<br>Largura: $\dfrac{28}{4}=\mathbf{7}$ cm.<br>Classes: $[150,157[$, $[157,164[$, $[164,171[$, $[171,178]$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Tabela de Frequências</h4>
+        <p><strong>Enunciado:</strong> As idades de $12$ alunos são: $11,12,12,13,14,14,15,15,15,16,17,18$. Monte a tabela com as classes $[10,13[$, $[13,16[$ e $[16,19[$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $[10,13[$: $11,12,12$, logo $\mathbf{3}$.<br>$[13,16[$: $13,14,14,15,15,15$, logo $\mathbf{6}$.<br>$[16,19[$: $16,17,18$, logo $\mathbf{3}$.<br>Soma: $3+6+3=12$ ✓.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Frequência Relativa</h4>
+        <p><strong>Enunciado:</strong> Com os dados do R2, calcule a frequência relativa de cada classe.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{3}{12}=\mathbf{25\%}$, &nbsp; $\dfrac{6}{12}=\mathbf{50\%}$, &nbsp; $\dfrac{3}{12}=\mathbf{25\%}$.<br>Soma: $100\%$ ✓.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Lendo o Histograma</h4>
+        <p><strong>Enunciado:</strong> No histograma da Figura 2 ($20$ alunos), quantos alunos tiraram nota $6$ ou mais? Que porcentagem tirou menos de $4$?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Nota $6$ ou mais: $[6,8[$ e $[8,10]$: $8+5=\mathbf{13}$ alunos ($65\%$).<br>Menos de $4$: $0+2=2$ alunos, ou seja, $\dfrac{2}{20}=\mathbf{10\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Ponto Médio</h4>
+        <p><strong>Enunciado:</strong> Qual o ponto médio das classes $[2,4[$ e $[4,6[$ do histograma? Para que ele serve?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{2+4}{2}=\mathbf{3}$ e $\dfrac{4+6}{2}=\mathbf{5}$.<br>Os pontos médios são as posições dos vértices do <strong>polígono de frequências</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Largura</h4>
+        <p><strong>Enunciado:</strong> Os pesos de um grupo vão de $20$ kg a $68$ kg. Se forem usadas $6$ classes de mesma largura, qual será a largura?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Amplitude: $68-20=48$. &nbsp; Largura: $\dfrac{48}{6}=\mathbf{8}$ kg.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Em Que Classe?</h4>
+        <p><strong>Enunciado:</strong> Com classes de largura $5$ a partir de $0$ ($[0,5[$, $[5,10[$, $[10,15[$, $[15,20]$), em qual classe cai cada valor: $5$, $10$, $14$ e $20$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $5\in[5,10[$ &nbsp; $10\in[10,15[$ &nbsp; $14\in[10,15[$ &nbsp; $20\in[15,20]$.<br>O limite inferior pertence à classe; o superior vai para a seguinte (só a última classe é fechada nos dois lados).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Montando a Tabela</h4>
+        <p><strong>Enunciado:</strong> Dados: $2,5,7,3,8,9,4,6,1,5,7,8,3,2,6$. Monte a tabela com as classes $[0,3[$, $[3,6[$, $[6,9[$ e $[9,12[$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $[0,3[$: $2,1,2$ &nbsp;→ $\mathbf{3}$<br>$[3,6[$: $5,3,4,5,3$ &nbsp;→ $\mathbf{5}$<br>$[6,9[$: $7,8,6,7,8,6$ &nbsp;→ $\mathbf{6}$<br>$[9,12[$: $9$ &nbsp;→ $\mathbf{1}$<br>Soma: $15$ ✓.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Frequências Relativas</h4>
+        <p><strong>Enunciado:</strong> Calcule a frequência relativa de cada classe do P8 (aproxime para uma casa decimal).</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{3}{15}=\mathbf{20\%}$, &nbsp; $\dfrac{5}{15}\approx\mathbf{33{,}3\%}$, &nbsp; $\dfrac{6}{15}=\mathbf{40\%}$, &nbsp; $\dfrac{1}{15}\approx\mathbf{6{,}7\%}$.<br>Soma: $\approx100\%$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Lendo um Histograma</h4>
+        <p><strong>Enunciado:</strong> Um histograma tem as classes $[10,20[$, $[20,30[$, $[30,40[$ e $[40,50[$ com frequências $4,9,12,5$. Qual o total? Qual a classe mais frequente? Quantos têm $30$ ou mais?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Total: $4+9+12+5=\mathbf{30}$.<br>Mais frequente: $\mathbf{[30,40[}$.<br>$30$ ou mais: $12+5=\mathbf{17}$ (cerca de $56{,}7\%$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Frequência Faltando</h4>
+        <p><strong>Enunciado:</strong> Em $40$ dados, as classes têm frequências $6,12,x,8$. Calcule $x$ e a frequência relativa dessa classe.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $6+12+x+8=40 \Rightarrow x=40-26=\mathbf{14}$.<br>$\dfrac{14}{40}=\mathbf{35\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: De Porcentagem a Quantidade</h4>
+        <p><strong>Enunciado:</strong> Em uma escola de $200$ alunos, as frequências relativas das faixas de idade são $15\%$, $35\%$, $30\%$ e $20\%$. Quantos alunos há em cada faixa?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $0{,}15 \cdot 200=\mathbf{30}$, &nbsp; $0{,}35 \cdot 200=\mathbf{70}$, &nbsp; $0{,}30 \cdot 200=\mathbf{60}$, &nbsp; $0{,}20 \cdot 200=\mathbf{40}$.<br>Soma: $200$ ✓.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Barras Coladas</h4>
+        <p><strong>Enunciado:</strong> Por que as barras de um histograma ficam coladas, e as de um gráfico de colunas comum ficam separadas?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            No histograma, as classes são <strong>intervalos contínuos</strong>, um logo depois do outro, sem lacunas. No gráfico de colunas, as categorias (frutas, times) são <strong>independentes</strong> entre si.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Pontos Médios</h4>
+        <p><strong>Enunciado:</strong> Calcule o ponto médio das classes $[150,160[$ e $[160,170[$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{150+160}{2}=\mathbf{155}$ &nbsp; e &nbsp; $\dfrac{160+170}{2}=\mathbf{165}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Salários</h4>
+        <p><strong>Enunciado:</strong> Em uma empresa de $20$ pessoas, as classes de salário (em mil reais) $[1,3[$, $[3,5[$ e $[5,7[$ têm frequências $10,6,4$. Que porcentagem ganha menos de $5$ mil?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Menos de $5$ mil: $10+6=16$ pessoas.<br>$\dfrac{16}{20}=0{,}80=\mathbf{80\%}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Largura da Classe</h4>
+        <p>Os valores vão de $12$ a $52$. Para $4$ classes de mesma largura, a largura é</p>
+        <p>A) $5$<br>B) $8$<br>C) $10$<br>D) $13$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Amplitude $52-12=40$; $\dfrac{40}{4}=10$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Pertence à Classe</h4>
+        <p>Na classe $[20,30[$, o valor que pertence a ela é</p>
+        <p>A) $19$<br>B) $20$<br>C) $30$<br>D) $31$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>O limite inferior ($20$) pertence à classe; o $30$ vai para a seguinte.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Soma das Frequências</h4>
+        <p>A soma das frequências de todas as classes é igual</p>
+        <p>A) a $100$<br>B) ao número total de dados<br>C) à amplitude<br>D) à largura da classe</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Cada dado cai em uma única classe.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Frequência Relativa</h4>
+        <p>Em $24$ dados, uma classe tem frequência $6$. Sua frequência relativa é</p>
+        <p>A) $6\%$<br>B) $18\%$<br>C) $25\%$<br>D) $40\%$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$\dfrac{6}{24}=0{,}25=25\%$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Histograma</h4>
+        <p>No histograma, as barras ficam coladas porque</p>
+        <p>A) as classes são intervalos contínuos<br>B) as frequências são iguais<br>C) os dados são categorias<br>D) o eixo começa em zero</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>As classes se seguem sem lacunas.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

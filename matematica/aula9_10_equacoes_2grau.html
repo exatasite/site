@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 10 - Equações do 2º Grau</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 10: Equações do 2º Grau</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Uma <strong>equação do 2º grau</strong> é toda equação que pode ser escrita como $ax^2 + bx + c = 0$, com $a \neq 0$. Resolvê-la é encontrar os valores de $x$ que tornam a igualdade verdadeira: as <strong>raízes</strong>.</p>
+        <p>Há três caminhos: fatorar (equações incompletas), usar a <strong>fórmula de Bhaskara</strong> e usar <strong>soma e produto</strong>. (BNCC: EF09MA09.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Forma Geral e Coeficientes</h4>
+        <p>$ax^2 + bx + c = 0$, com $a \neq 0$. Os números $a$, $b$ e $c$ são os <strong>coeficientes</strong>. Em $2x^2 - 5x + 3 = 0$: $a = 2$, $b = -5$ e $c = 3$.</p>
+        <p>A equação é <strong>completa</strong> quando $b \neq 0$ e $c \neq 0$. Se $b = 0$ ou $c = 0$, é <strong>incompleta</strong>.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Equações Incompletas</h4>
+        <ul>
+            <li><strong>Com $b = 0$:</strong> $ax^2 + c = 0 \implies x^2 = -\dfrac{c}{a}$. Se o lado direito for positivo, $x = \pm\sqrt{-\dfrac{c}{a}}$; se for negativo, não há raiz real. Exemplo: $x^2 - 16 = 0 \implies x = \pm 4$.</li>
+            <li><strong>Com $c = 0$:</strong> $ax^2 + bx = 0 \implies x(ax + b) = 0$, logo $x = 0$ ou $x = -\dfrac{b}{a}$. Exemplo: $3x^2 - 12x = 0 \implies x = 0$ ou $x = 4$.</li>
+        </ul>
+        <p>Aqui entra a fatoração da Aula 9: fator comum em evidência e diferença de quadrados.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Fórmula de Bhaskara</h4>
+        <p>Para qualquer equação completa, calcula-se o <strong>discriminante</strong> $\Delta = b^2 - 4ac$ e depois</p>
+        <p>$$x = \dfrac{-b \pm \sqrt{\Delta}}{2a}$$</p>
+        <p>A fórmula vem de completar o quadrado: $ax^2 + bx + c = 0$ é reescrita como $\left(x + \dfrac{b}{2a}\right)^2 = \dfrac{\Delta}{4a^2}$, o mesmo raciocínio de quadrado da soma da Aula 9.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. O Discriminante Decide</h4>
+        <ul>
+            <li>$\Delta > 0$: <strong>duas</strong> raízes reais diferentes.</li>
+            <li>$\Delta = 0$: <strong>uma</strong> raiz real (dupla), $x = -\dfrac{b}{2a}$.</li>
+            <li>$\Delta < 0$: <strong>nenhuma</strong> raiz real, pois não existe $\sqrt{\Delta}$ em $\mathbb{R}$.</li>
+        </ul>
+        <p>As raízes são os pontos em que a parábola $y = ax^2 + bx + c$ cruza o eixo $x$:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 300 215" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parábola y igual a x ao quadrado menos 4x mais 3, cruzando o eixo x em 1 e em 3, com vértice no ponto 2, menos 1" style="width:100%; max-width:320px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle">
+ <g stroke="#bbb" stroke-width="1"><line x1="30" y1="150" x2="270" y2="150" stroke="#1E6FD9" stroke-width="1.5"/><line x1="70" y1="20" x2="70" y2="205" stroke="#1E6FD9" stroke-width="1.5"/></g>
+ <polyline points="54.0,31.0 58.0,42.8 62.0,54.0 66.0,64.8 70.0,75.0 74.0,84.8 78.0,94.0 82.0,102.8 86.0,111.0 90.0,118.8 94.0,126.0 98.0,132.8 102.0,139.0 106.0,144.8 110.0,150.0 114.0,154.8 118.0,159.0 122.0,162.8 126.0,166.0 130.0,168.8 134.0,171.0 138.0,172.8 142.0,174.0 146.0,174.8 150.0,175.0 154.0,174.8 158.0,174.0 162.0,172.8 166.0,171.0 170.0,168.8 174.0,166.0 178.0,162.8 182.0,159.0 186.0,154.8 190.0,150.0 194.0,144.7 198.0,139.0 202.0,132.8 206.0,126.0 210.0,118.8 214.0,111.0 218.0,102.7 222.0,94.0 226.0,84.8 230.0,75.0 234.0,64.8 238.0,54.0 242.0,42.8 246.0,31.0" fill="none" stroke="#1E6FD9" stroke-width="2.5"/>
+ <circle cx="110" cy="150" r="5" fill="#F57C00"/><circle cx="190" cy="150" r="5" fill="#F57C00"/>
+ <circle cx="150" cy="175" r="4" fill="#1E6FD9"/>
+ <g font-size="13" fill="#F57C00" font-weight="bold">
+  <text x="90" y="170">x₁ = 1</text><text x="212" y="170">x₂ = 3</text>
+ </g>
+ <g font-size="12" fill="#1E6FD9">
+  <text x="150" y="194">vértice (2, −1)</text>
+  <text x="262" y="140">x</text><text x="82" y="26">y</text>
+  <text x="62" y="154" text-anchor="end">0</text>
+  <text x="62" y="79" text-anchor="end">3</text>
+ </g>
+ <circle cx="70" cy="75" r="3" fill="#1E6FD9"/>
+</g>
+            </svg>
+            <figcaption>Figura 1 – A parábola $y = x^2 - 4x + 3$ cruza o eixo $x$ em $x = 1$ e $x = 3$, as raízes de $x^2 - 4x + 3 = 0$ (aqui $\Delta = 4 > 0$).</figcaption>
+        </figure>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. Soma e Produto das Raízes</h4>
+        <p>Se $x_1$ e $x_2$ são as raízes, então</p>
+        <p>$$x_1 + x_2 = -\dfrac{b}{a} \qquad \text{e} \qquad x_1 \cdot x_2 = \dfrac{c}{a}$$</p>
+        <p><em>Exemplo:</em> em $x^2 - 8x + 15 = 0$, a soma é $8$ e o produto é $15$; os números $3$ e $5$ servem, logo as raízes são $3$ e $5$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>6. Resolvendo Problemas</h4>
+        <ol>
+            <li>Escolha a incógnita $x$ e monte a equação.</li>
+            <li>Leve a equação à forma $ax^2 + bx + c = 0$ e resolva.</li>
+            <li><strong>Confira se cada raiz faz sentido no problema</strong> (por exemplo, uma medida não pode ser negativa).</li>
+        </ol>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>📐 Áreas e Dimensões</h4>
+            <p>Quando se conhece a área de um terreno e a relação entre os lados, surge uma equação do 2º grau: $x(x+3) = 40$ dá lados de $5$ m e $8$ m.</p>
+        </div>
+        <div class="card" style="border-left-color: #2ecc71;">
+            <h4>⚽ Lançamentos</h4>
+            <p>A trajetória de uma bola chutada é uma parábola. Saber quando ela volta ao chão é resolver $ax^2 + bx + c = 0$.</p>
+        </div>
+        <div class="card" style="border-left-color: #8e44ad;">
+            <h4>💰 Lucro e Preço</h4>
+            <p>Muitos problemas de lucro máximo ou de ponto de equilíbrio levam a equações do 2º grau; as raízes indicam quando o lucro é zero.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Identificando os Coeficientes</h4>
+        <p><strong>Enunciado:</strong> Escreva os coeficientes $a$, $b$ e $c$ e diga se a equação é completa ou incompleta: a) $2x^2 - 5x + 3 = 0$ &nbsp; b) $x^2 - 9 = 0$ &nbsp; c) $3x^2 + 6x = 0$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $a = 2$, $b = -5$, $c = 3$: <strong>completa</strong>.<br>b) $a = 1$, $b = 0$, $c = -9$: <strong>incompleta</strong> (sem o termo em $x$).<br>c) $a = 3$, $b = 6$, $c = 0$: <strong>incompleta</strong> (sem o termo independente).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Equações Incompletas</h4>
+        <p><strong>Enunciado:</strong> Resolva: a) $x^2 - 16 = 0$ &nbsp; b) $3x^2 - 12x = 0$ &nbsp; c) $2x^2 + 8 = 0$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $x^2 = 16 \implies x = \pm 4$. Solução: $\mathbf{S = \{-4,\ 4\}}$.<br>b) Fator comum: $3x(x - 4) = 0 \implies x = 0$ ou $x = 4$. Solução: $\mathbf{S = \{0,\ 4\}}$.<br>c) $2x^2 = -8 \implies x^2 = -4$. Nenhum número real elevado ao quadrado dá negativo: $\mathbf{S = \varnothing}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Fórmula de Bhaskara</h4>
+        <p><strong>Enunciado:</strong> Resolva $x^2 - 5x + 6 = 0$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Coeficientes: $a = 1$, $b = -5$, $c = 6$.<br>2. $\Delta = b^2 - 4ac = (-5)^2 - 4 \cdot 1 \cdot 6 = 25 - 24 = 1$.<br>3. $x = \dfrac{-b \pm \sqrt{\Delta}}{2a} = \dfrac{5 \pm 1}{2}$, logo $x = 3$ ou $x = 2$.<br>Solução: $\mathbf{S = \{2,\ 3\}}$. (Conferência: $3^2 - 15 + 6 = 0$ ✓ e $2^2 - 10 + 6 = 0$ ✓.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Analisando o Discriminante</h4>
+        <p><strong>Enunciado:</strong> Resolva: a) $x^2 - 4x + 4 = 0$ &nbsp; b) $x^2 + x + 1 = 0$ &nbsp; c) $2x^2 - x - 1 = 0$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $\Delta = 16 - 16 = 0$: uma raiz (dupla). $x = \dfrac{4}{2} = 2$. $\mathbf{S = \{2\}}$.<br>b) $\Delta = 1 - 4 = -3 < 0$: nenhuma raiz real. $\mathbf{S = \varnothing}$.<br>c) $\Delta = 1 + 8 = 9$; $x = \dfrac{1 \pm 3}{4}$, logo $x = 1$ ou $x = -\dfrac{1}{2}$. $\mathbf{S = \left\{-\dfrac{1}{2},\ 1\right\}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Problema do Retângulo</h4>
+        <p><strong>Enunciado:</strong> O comprimento de um retângulo excede a largura em $3$ m e a área é $40$ m². Quais são as dimensões?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Largura $= x$; comprimento $= x + 3$. Área: $x(x+3) = 40$.<br>2. $x^2 + 3x - 40 = 0$.<br>3. $\Delta = 9 + 160 = 169$, $\sqrt{\Delta} = 13$, $x = \dfrac{-3 \pm 13}{2}$, logo $x = 5$ ou $x = -8$.<br>4. Como a medida não pode ser negativa, $x = 5$.<br><strong>Largura $= 5$ m e comprimento $= 8$ m.</strong> (Conferência: $5 \cdot 8 = 40$ ✓.)</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Coeficientes</h4>
+        <p><strong>Enunciado:</strong> Dê os coeficientes $a$, $b$ e $c$: a) $x^2 - 7x + 10 = 0$ &nbsp; b) $4x^2 - x = 0$ &nbsp; c) $-x^2 + 9 = 0$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{a = 1,\ b = -7,\ c = 10}$.<br>b) $\mathbf{a = 4,\ b = -1,\ c = 0}$.<br>c) $\mathbf{a = -1,\ b = 0,\ c = 9}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Incompletas sem o Termo em x</h4>
+        <p><strong>Enunciado:</strong> Resolva: a) $x^2 - 25 = 0$ &nbsp; b) $2x^2 - 50 = 0$ &nbsp; c) $4x^2 - 9 = 0$ &nbsp; d) $x^2 + 4 = 0$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{S = \{-5,\ 5\}}$.<br>b) $x^2 = 25$: $\mathbf{S = \{-5,\ 5\}}$.<br>c) $x^2 = \dfrac{9}{4}$: $\mathbf{S = \left\{-\dfrac{3}{2},\ \dfrac{3}{2}\right\}}$.<br>d) $x^2 = -4$: $\mathbf{S = \varnothing}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Incompletas sem o Termo Independente</h4>
+        <p><strong>Enunciado:</strong> Resolva: a) $x^2 - 7x = 0$ &nbsp; b) $5x^2 + 10x = 0$ &nbsp; c) $3x^2 = 12x$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $x(x-7) = 0$: $\mathbf{S = \{0,\ 7\}}$.<br>b) $5x(x+2) = 0$: $\mathbf{S = \{-2,\ 0\}}$.<br>c) $3x^2 - 12x = 0 \implies 3x(x-4) = 0$: $\mathbf{S = \{0,\ 4\}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Bhaskara</h4>
+        <p><strong>Enunciado:</strong> Resolva $x^2 - 7x + 10 = 0$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\Delta = 49 - 40 = 9$; $x = \dfrac{7 \pm 3}{2}$, logo $x = 5$ ou $x = 2$.<br>$\mathbf{S = \{2,\ 5\}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Bhaskara</h4>
+        <p><strong>Enunciado:</strong> Resolva $x^2 + 2x - 8 = 0$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\Delta = 4 + 32 = 36$; $x = \dfrac{-2 \pm 6}{2}$, logo $x = 2$ ou $x = -4$.<br>$\mathbf{S = \{-4,\ 2\}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Bhaskara com $a \neq 1$</h4>
+        <p><strong>Enunciado:</strong> Resolva $2x^2 - 7x + 3 = 0$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\Delta = 49 - 24 = 25$; $x = \dfrac{7 \pm 5}{4}$, logo $x = 3$ ou $x = \dfrac{1}{2}$.<br>$\mathbf{S = \left\{\dfrac{1}{2},\ 3\right\}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Discriminante</h4>
+        <p><strong>Enunciado:</strong> Calcule o discriminante e diga quantas raízes reais tem cada equação: a) $x^2 - 6x + 9 = 0$ &nbsp; b) $x^2 + 3x + 5 = 0$ &nbsp; c) $3x^2 - 2x - 1 = 0$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\Delta = 36 - 36 = 0$: <strong>uma</strong> raiz real ($x = 3$).<br>b) $\Delta = 9 - 20 = -11$: <strong>nenhuma</strong> raiz real.<br>c) $\Delta = 4 + 12 = 16$: <strong>duas</strong> raízes reais ($x = 1$ e $x = -\dfrac{1}{3}$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Raiz Dupla</h4>
+        <p><strong>Enunciado:</strong> Determine $k$ para que $x^2 - 4x + k = 0$ tenha uma única raiz real.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Uma única raiz exige $\Delta = 0$: $16 - 4k = 0 \implies \mathbf{k = 4}$.<br>(Conferência: $x^2 - 4x + 4 = (x-2)^2$, raiz $x = 2$ ✓.)</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Soma e Produto</h4>
+        <p><strong>Enunciado:</strong> Sem usar Bhaskara, encontre as raízes: a) $x^2 - 8x + 15 = 0$ &nbsp; b) $x^2 + x - 12 = 0$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) Soma $= 8$ e produto $= 15$: os números são $3$ e $5$. $\mathbf{S = \{3,\ 5\}}$.<br>b) Soma $= -1$ e produto $= -12$: os números são $3$ e $-4$. $\mathbf{S = \{-4,\ 3\}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Problema</h4>
+        <p><strong>Enunciado:</strong> O quadrado de um número somado ao dobro desse número dá $15$. Qual é esse número?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $x^2 + 2x = 15 \implies x^2 + 2x - 15 = 0$.<br>$\Delta = 4 + 60 = 64$; $x = \dfrac{-2 \pm 8}{2}$, logo $x = 3$ ou $x = -5$.<br>O número é <strong>$3$ ou $-5$</strong>. (Conferência: $9 + 6 = 15$ ✓ e $25 - 10 = 15$ ✓.)</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Raízes</h4>
+        <p>As raízes da equação $x^2 - x - 6 = 0$ são</p>
+        <p>A) $3$ e $-2$<br>B) $-3$ e $2$<br>C) $6$ e $-1$<br>D) $2$ e $3$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$\Delta = 1 + 24 = 25$; $x = \dfrac{1 \pm 5}{2}$, logo $x = 3$ ou $x = -2$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Equação Incompleta</h4>
+        <p>O conjunto solução (nos reais) de $x^2 - 49 = 0$ é</p>
+        <p>A) $\{7\}$<br>B) $\{-7,\ 7\}$<br>C) $\{-49,\ 49\}$<br>D) $\varnothing$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$x^2 = 49 \implies x = \pm 7$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Discriminante</h4>
+        <p>O discriminante de $2x^2 - 3x + 5 = 0$ vale</p>
+        <p>A) $49$<br>B) $-31$<br>C) $31$<br>D) $-49$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\Delta = (-3)^2 - 4 \cdot 2 \cdot 5 = 9 - 40 = -31$. Como $\Delta < 0$, não há raízes reais.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Raiz Dupla</h4>
+        <p>Para que $x^2 + kx + 9 = 0$, com $k > 0$, tenha uma única raiz real, o valor de $k$ é</p>
+        <p>A) $3$<br>B) $6$<br>C) $9$<br>D) $36$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\Delta = k^2 - 36 = 0 \implies k = \pm 6$; com $k > 0$, $k = 6$. (De fato, $x^2 + 6x + 9 = (x+3)^2$.)</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Soma das Raízes</h4>
+        <p>A soma das raízes de $x^2 - 5x + 4 = 0$ é</p>
+        <p>A) $-5$<br>B) $4$<br>C) $5$<br>D) $9$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>As raízes são $1$ e $4$ (soma $= -\dfrac{b}{a} = 5$ e produto $= \dfrac{c}{a} = 4$).</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

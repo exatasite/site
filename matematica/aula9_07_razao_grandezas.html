@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 7 - Razão entre Grandezas de Espécies Diferentes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 7: Razão entre Grandezas de Espécies Diferentes</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>A <strong>razão</strong> entre duas grandezas de <strong>espécies diferentes</strong> (como distância e tempo, população e área, massa e volume) cria uma <strong>nova grandeza</strong>, medida por uma unidade composta: km/h, hab/km², g/cm³, km/L.</p>
+        <p>Essas razões descrevem "quanto de uma grandeza há para cada unidade da outra" e permitem comparar situações diferentes. (BNCC: EF09MA07.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Razão entre Grandezas</h4>
+        <p>A razão entre $a$ e $b$ ($b \neq 0$) é o quociente $\dfrac{a}{b}$.</p>
+        <ul>
+            <li>Grandezas de <strong>mesma espécie</strong> (ambas em metros, por exemplo): a razão é um número puro, como em escalas e porcentagens.</li>
+            <li>Grandezas de <strong>espécies diferentes</strong> (km e h; kg e L): a razão tem <strong>unidade composta</strong> e representa uma nova grandeza.</li>
+        </ul>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Velocidade Média</h4>
+        <p>A velocidade média é a razão entre a distância percorrida e o tempo gasto:</p>
+        <p>$$v = \dfrac{\Delta s}{\Delta t}$$</p>
+        <p>Se um carro percorre $150$ km em $2$ h, sua velocidade média é $\dfrac{150}{2} = 75$ km/h: em média, $75$ km a cada hora.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 360 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reta com marcas de 0 quilômetro e 0 hora, 75 quilômetros e 1 hora, 150 quilômetros e 2 horas; velocidade média de 75 quilômetros por hora" style="width:100%; max-width:400px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle">
+ <path d="M40 48 v-8 H320 v8" fill="none" stroke="#1E6FD9" stroke-width="2"/>
+ <text x="180" y="32" font-size="15" fill="#1E6FD9" font-weight="bold">Δs = 150 km</text>
+ <line x1="30" y1="75" x2="335" y2="75" stroke="#37474F" stroke-width="3"/>
+ <polygon points="338,75 326,69 326,81" fill="#37474F"/>
+ <g stroke="#F57C00" stroke-width="2.5"><line x1="40" y1="67" x2="40" y2="83"/><line x1="180" y1="67" x2="180" y2="83"/><line x1="320" y1="67" x2="320" y2="83"/></g>
+ <g font-size="13" fill="#37474F"><text x="40" y="99">0 km</text><text x="180" y="99">75 km</text><text x="320" y="99">150 km</text>
+ <text x="40" y="115">0 h</text><text x="180" y="115">1 h</text><text x="320" y="115">2 h</text></g>
+ <path d="M40 124 v8 H320 v-8" fill="none" stroke="#1E6FD9" stroke-width="2"/>
+ <text x="180" y="152" font-size="15" fill="#1E6FD9" font-weight="bold">Δt = 2 h</text>
+ <text x="180" y="178" font-size="16" fill="#F57C00" font-weight="bold">v = 150 ÷ 2 = 75 km/h</text>
+</g>
+            </svg>
+            <figcaption>Figura 1 – Em $2$ h percorrem-se $150$ km: a velocidade média é $\frac{150}{2} = 75$ km/h.</figcaption>
+        </figure>
+        <p>Dessa fórmula saem duas outras: $\;\Delta s = v \cdot \Delta t\;$ e $\;\Delta t = \dfrac{\Delta s}{v}$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Conversão entre km/h e m/s</h4>
+        <p>Como $1\ \text{km} = 1\,000\ \text{m}$ e $1\ \text{h} = 3\,600\ \text{s}$:</p>
+        <p>$1\ \text{m/s} = 3{,}6\ \text{km/h}$.</p>
+        <ul>
+            <li>De m/s para km/h: <strong>multiplica-se</strong> por $3{,}6$. &nbsp; Ex.: $15\ \text{m/s} = 54\ \text{km/h}$.</li>
+            <li>De km/h para m/s: <strong>divide-se</strong> por $3{,}6$. &nbsp; Ex.: $72\ \text{km/h} = 20\ \text{m/s}$.</li>
+        </ul>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Densidade Demográfica</h4>
+        <p>É a razão entre o número de habitantes e a área do território:</p>
+        <p>$$d = \dfrac{\text{população}}{\text{área}} \quad (\text{hab/km}^2)$$</p>
+        <p>Ela permite comparar regiões de tamanhos diferentes: um lugar com mais habitantes pode ser <em>menos</em> povoado se sua área for muito maior.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>5. Densidade (Massa Específica)</h4>
+        <p>É a razão entre a massa e o volume de um material:</p>
+        <p>$$\mu = \dfrac{m}{V} \quad (\text{g/cm}^3 \text{ ou kg/m}^3)$$</p>
+        <p>A água tem densidade de $1\ \text{g/cm}^3$ $(= 1\,000\ \text{kg/m}^3)$. Materiais menos densos que a água flutuam nela; os mais densos afundam.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>6. Outras Razões do Dia a Dia</h4>
+        <ul>
+            <li><strong>Consumo médio:</strong> $\dfrac{\text{distância}}{\text{combustível}}$ (km/L).</li>
+            <li><strong>Vazão:</strong> $\dfrac{\text{volume}}{\text{tempo}}$ (L/min).</li>
+            <li><strong>Preço unitário:</strong> $\dfrac{\text{preço}}{\text{quantidade}}$ (R\$/kg). Para saber a melhor compra, compare os preços <em>por unidade</em>.</li>
+        </ul>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🚗 Velocidade nas Estradas</h4>
+            <p>A velocidade média ajuda a planejar viagens: com $v = 80$ km/h, uma viagem de $240$ km leva, em média, $3$ horas. Placas e radares também usam km/h.</p>
+        </div>
+        <div class="card" style="border-left-color: #2ecc71;">
+            <h4>🏙️ Cidades Mais e Menos Povoadas</h4>
+            <p>Planejadores usam a densidade demográfica para decidir onde construir escolas, hospitais e transporte público.</p>
+        </div>
+        <div class="card" style="border-left-color: #8e44ad;">
+            <h4>⛽ Consumo e Custo da Viagem</h4>
+            <p>Conhecendo o consumo em km/L e o preço do litro, calcula-se o custo por quilômetro rodado e compara-se o gasto de veículos diferentes.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Velocidade Média</h4>
+        <p><strong>Enunciado:</strong> Um carro percorre $270$ km em $3$ horas. Qual é sua velocidade média?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $v = \dfrac{\Delta s}{\Delta t} = \dfrac{270\ \text{km}}{3\ \text{h}} = \mathbf{90\ km/h}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Conversão km/h e m/s</h4>
+        <p><strong>Enunciado:</strong> Converta: a) $72$ km/h para m/s &nbsp; b) $15$ m/s para km/h.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Como $1\ \text{km} = 1\,000$ m e $1\ \text{h} = 3\,600$ s, $\;1\ \text{km/h} = \dfrac{1\,000}{3\,600}\ \text{m/s} = \dfrac{1}{3{,}6}\ \text{m/s}$.<br>a) $72 \div 3{,}6 = \mathbf{20\ m/s}$.<br>b) $15 \cdot 3{,}6 = \mathbf{54\ km/h}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Densidade Demográfica</h4>
+        <p><strong>Enunciado:</strong> Uma cidade tem $120\,000$ habitantes em uma área de $80\ \text{km}^2$. Qual é a densidade demográfica?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $d = \dfrac{\text{população}}{\text{área}} = \dfrac{120\,000}{80} = \mathbf{1\,500\ hab/km^2}$.<br>Isso significa que, em média, há $1\,500$ habitantes em cada quilômetro quadrado.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Densidade de um Material</h4>
+        <p><strong>Enunciado:</strong> Um bloco de metal tem massa de $540$ g e volume de $200\ \text{cm}^3$. a) Qual é sua densidade? b) Qual é a massa de $50\ \text{cm}^3$ do mesmo material?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $\mu = \dfrac{m}{V} = \dfrac{540\ \text{g}}{200\ \text{cm}^3} = \mathbf{2{,}7\ g/cm^3}$.<br>b) $m = \mu \cdot V = 2{,}7 \cdot 50 = \mathbf{135\ g}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Consumo Médio</h4>
+        <p><strong>Enunciado:</strong> Um veículo percorre $420$ km consumindo $35$ L de combustível. a) Qual é o consumo médio? b) Quantos litros são necessários para $300$ km?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $\dfrac{420\ \text{km}}{35\ \text{L}} = \mathbf{12\ km/L}$.<br>b) $\dfrac{300\ \text{km}}{12\ \text{km/L}} = \mathbf{25\ L}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Velocidade Média</h4>
+        <p><strong>Enunciado:</strong> Um ciclista percorre $400$ km em $5$ horas. Qual é sua velocidade média?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $v = \dfrac{400}{5} = \mathbf{80\ km/h}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Tempo e Distância</h4>
+        <p><strong>Enunciado:</strong> a) Quanto tempo leva um carro a $90$ km/h para percorrer $360$ km? &nbsp; b) Que distância percorre um carro a $80$ km/h em $2{,}5$ h?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\Delta t = \dfrac{\Delta s}{v} = \dfrac{360}{90} = \mathbf{4\ h}$.<br>b) $\Delta s = v \cdot \Delta t = 80 \cdot 2{,}5 = \mathbf{200\ km}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Conversão de Unidades</h4>
+        <p><strong>Enunciado:</strong> Converta: a) $108$ km/h para m/s &nbsp; b) $25$ m/s para km/h.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $108 \div 3{,}6 = \mathbf{30\ m/s}$.<br>b) $25 \cdot 3{,}6 = \mathbf{90\ km/h}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Comparando Densidades Demográficas</h4>
+        <p><strong>Enunciado:</strong> Um estado tem $3\,000\,000$ habitantes em $50\,000\ \text{km}^2$ e outro tem $900\,000$ habitantes em $6\,000\ \text{km}^2$. Calcule a densidade de cada um e diga qual é mais densamente povoado.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Primeiro: $\dfrac{3\,000\,000}{50\,000} = \mathbf{60\ hab/km^2}$.<br>Segundo: $\dfrac{900\,000}{6\,000} = \mathbf{150\ hab/km^2}$.<br>O <strong>segundo</strong> é mais densamente povoado, apesar de ter menos habitantes no total.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Boia ou Afunda?</h4>
+        <p><strong>Enunciado:</strong> Um óleo tem massa de $460$ g e ocupa $500\ \text{cm}^3$. Calcule sua densidade e diga se ele flutua na água (densidade $1\ \text{g/cm}^3$).</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mu = \dfrac{460}{500} = \mathbf{0{,}92\ g/cm^3}$.<br>Como $0{,}92 \lt 1$, o óleo é menos denso que a água e <strong>flutua</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Custo por Quilômetro</h4>
+        <p><strong>Enunciado:</strong> Um carro percorre $540$ km com $45$ L de combustível, e o litro custa R\$ $6{,}00$. Qual é o consumo médio e o custo por quilômetro?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Consumo: $\dfrac{540}{45} = \mathbf{12\ km/L}$.<br>Custo por km: $\dfrac{6{,}00}{12} = \mathbf{R\$\ 0{,}50}$ por quilômetro.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Vazão</h4>
+        <p><strong>Enunciado:</strong> Uma torneira enche um balde de $12$ L em $3$ minutos. Qual é a vazão e quanto tempo leva para encher um tanque de $200$ L?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Vazão: $\dfrac{12}{3} = \mathbf{4\ L/min}$.<br>Tempo: $\dfrac{200}{4} = \mathbf{50\ min}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: A Melhor Compra</h4>
+        <p><strong>Enunciado:</strong> O pacote A tem $500$ g e custa R\$ $9{,}00$; o pacote B tem $750$ g e custa R\$ $12{,}75$. Qual é a melhor compra?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            A: $\dfrac{9{,}00}{0{,}5\ \text{kg}} = \text{R\$}\ 18{,}00$ por kg.<br>B: $\dfrac{12{,}75}{0{,}75\ \text{kg}} = \text{R\$}\ 17{,}00$ por kg.<br>A <strong>melhor compra é o pacote B</strong> (menor preço por quilo).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Velocidade Média em Dois Trechos</h4>
+        <p><strong>Enunciado:</strong> Um veículo percorre $120$ km em $1{,}5$ h e, em seguida, $80$ km em $0{,}5$ h. Qual é a velocidade média em todo o percurso? É a média das velocidades dos trechos?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Trecho 1: $\dfrac{120}{1{,}5} = 80$ km/h. &nbsp; Trecho 2: $\dfrac{80}{0{,}5} = 160$ km/h.<br>Percurso todo: $\dfrac{120 + 80}{1{,}5 + 0{,}5} = \dfrac{200}{2} = \mathbf{100\ km/h}$.<br>Não é a média das velocidades ($\frac{80 + 160}{2} = 120$ km/h), porque o tempo em cada trecho é diferente.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> Julgue em V ou F: a) $36$ km/h $= 10$ m/s. &nbsp; b) A densidade demográfica mede habitantes por quilômetro quadrado. &nbsp; c) Se a massa dobra e o volume permanece o mesmo, a densidade dobra. &nbsp; d) $1\ \text{g/cm}^3 = 1\ \text{kg/m}^3$. &nbsp; e) Quem corre $100$ m em $10$ s tem velocidade média de $10$ km/h.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>V</strong>: $36 \div 3{,}6 = 10$.<br>b) <strong>V</strong>.<br>c) <strong>V</strong>: $\mu = \frac{m}{V}$ é proporcional a $m$.<br>d) <strong>F</strong>: $1\ \text{g/cm}^3 = 1\,000\ \text{kg/m}^3$.<br>e) <strong>F</strong>: $\frac{100}{10} = 10$ m/s $= 36$ km/h.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Velocidade Média</h4>
+        <p>Um trem percorre $240$ km em $3$ horas. Sua velocidade média é</p>
+        <p>A) $60$ km/h<br>B) $70$ km/h<br>C) $80$ km/h<br>D) $90$ km/h</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$v = \dfrac{240}{3} = 80$ km/h.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Conversão de Unidades</h4>
+        <p>A velocidade de $54$ km/h equivale a</p>
+        <p>A) $12$ m/s<br>B) $15$ m/s<br>C) $18$ m/s<br>D) $20$ m/s</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$54 \div 3{,}6 = 15$ m/s.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Densidade Demográfica</h4>
+        <p>Um município tem $45\,000$ habitantes em $30\ \text{km}^2$. Sua densidade demográfica é</p>
+        <p>A) $1\,350$ hab/km$^2$<br>B) $1\,500$ hab/km$^2$<br>C) $15$ hab/km$^2$<br>D) $150$ hab/km$^2$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$d = \dfrac{45\,000}{30} = 1\,500$ hab/km$^2$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Densidade de um Corpo</h4>
+        <p>Um corpo tem massa de $600$ g e volume de $250\ \text{cm}^3$. Sua densidade é</p>
+        <p>A) $0{,}42$ g/cm$^3$<br>B) $2{,}4$ g/cm$^3$<br>C) $3{,}6$ g/cm$^3$<br>D) $150$ g/cm$^3$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\mu = \dfrac{600}{250} = 2{,}4$ g/cm$^3$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Consumo de Combustível</h4>
+        <p>Um carro faz, em média, $14$ km por litro. Para percorrer $210$ km, ele precisa de</p>
+        <p>A) $12$ L<br>B) $14$ L<br>C) $15$ L<br>D) $18$ L</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$\dfrac{210\ \text{km}}{14\ \text{km/L}} = 15$ L.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

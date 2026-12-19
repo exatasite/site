@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6º Ano: Aula 3 - Operações com Naturais e Divisão Euclidiana</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>6º Ano | Aula 3: Operações com Naturais e Divisão Euclidiana</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você resolve <strong>problemas com as quatro operações</strong> com números naturais, usando cálculo mental, escrito, estimativa e calculadora, e entende a <strong>divisão euclidiana</strong>: $D=d \cdot q+r$, com $r \lt d$.</p>
+        <p>(BNCC: EF06MA03.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. As Quatro Operações</h4>
+        <p>Com os números naturais usamos quatro operações. Cada uma resolve um tipo de situação:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 386 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quatro cartões: adição como juntar, subtração como tirar, multiplicação em filas e colunas e divisão como repartir" style="width:100%; max-width:480px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><rect x="8" y="8" width="180" height="116" rx="12" fill="#fff" stroke="#1E6FD9" stroke-width="3"/><rect x="8" y="8" width="180" height="26" rx="12" fill="#1E6FD9"/><text x="98.0" y="26.0" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Adição: juntar</text><circle cx="40.0" cy="60.0" r="6" fill="#1E6FD9" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="58.0" cy="60.0" r="6" fill="#1E6FD9" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="76.0" cy="60.0" r="6" fill="#1E6FD9" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><text x="106.0" y="64.0" font-size="16" font-weight="bold" fill="#1E3A5F" text-anchor="middle">+</text><circle cx="120.0" cy="60.0" r="6" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="138.0" cy="60.0" r="6" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><text x="98.0" y="100.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3 + 2 = 5</text><text x="98.0" y="116.0" font-size="10" font-weight="normal" fill="#1E3A5F" text-anchor="middle">(juntar quantidades)</text><rect x="198" y="8" width="180" height="116" rx="12" fill="#fff" stroke="#F57C00" stroke-width="3"/><rect x="198" y="8" width="180" height="26" rx="12" fill="#F57C00"/><text x="288.0" y="26.0" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Subtração: tirar</text><circle cx="228.0" cy="60.0" r="6" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="248.0" cy="60.0" r="6" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="268.0" cy="60.0" r="6" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="288.0" cy="60.0" r="6" fill="#F57C00" fill-opacity="0.35" stroke="#fff" stroke-width="1.2"/><circle cx="308.0" cy="60.0" r="6" fill="#F57C00" fill-opacity="0.35" stroke="#fff" stroke-width="1.2"/><line x1="281.0" y1="53.0" x2="295.0" y2="67.0" stroke="#C62828" stroke-width="2.5" stroke-linecap="round"/><line x1="295.0" y1="53.0" x2="281.0" y2="67.0" stroke="#C62828" stroke-width="2.5" stroke-linecap="round"/><line x1="301.0" y1="53.0" x2="315.0" y2="67.0" stroke="#C62828" stroke-width="2.5" stroke-linecap="round"/><line x1="315.0" y1="53.0" x2="301.0" y2="67.0" stroke="#C62828" stroke-width="2.5" stroke-linecap="round"/><text x="288.0" y="100.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">5 − 2 = 3</text><text x="288.0" y="116.0" font-size="10" font-weight="normal" fill="#1E3A5F" text-anchor="middle">(tirar ou comparar)</text><rect x="8" y="134" width="180" height="116" rx="12" fill="#fff" stroke="#2E7D32" stroke-width="3"/><rect x="8" y="134" width="180" height="26" rx="12" fill="#2E7D32"/><text x="98.0" y="152.0" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Multiplicação</text><circle cx="30.0" cy="168.0" r="6" fill="#2E7D32" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="48.0" cy="168.0" r="6" fill="#2E7D32" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="66.0" cy="168.0" r="6" fill="#2E7D32" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="84.0" cy="168.0" r="6" fill="#2E7D32" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="30.0" cy="185.0" r="6" fill="#2E7D32" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="48.0" cy="185.0" r="6" fill="#2E7D32" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="66.0" cy="185.0" r="6" fill="#2E7D32" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="84.0" cy="185.0" r="6" fill="#2E7D32" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="30.0" cy="202.0" r="6" fill="#2E7D32" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="48.0" cy="202.0" r="6" fill="#2E7D32" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="66.0" cy="202.0" r="6" fill="#2E7D32" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="84.0" cy="202.0" r="6" fill="#2E7D32" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><text x="106.0" y="182.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">3 × 4 = 12</text><text x="98.0" y="246.0" font-size="10" font-weight="normal" fill="#1E3A5F" text-anchor="middle">(grupos iguais, filas e colunas)</text><rect x="198" y="134" width="180" height="116" rx="12" fill="#fff" stroke="#7C4DFF" stroke-width="3"/><rect x="198" y="134" width="180" height="26" rx="12" fill="#7C4DFF"/><text x="288.0" y="152.0" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Divisão</text><circle cx="222.0" cy="166.0" r="6" fill="#7C4DFF" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="238.0" cy="166.0" r="6" fill="#7C4DFF" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="222.0" cy="182.0" r="6" fill="#7C4DFF" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="238.0" cy="182.0" r="6" fill="#7C4DFF" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><rect x="215" y="158" width="38" height="38" rx="6" fill="none" stroke="#7C4DFF" stroke-width="1.5" stroke-dasharray="4 3"/><circle cx="274.0" cy="166.0" r="6" fill="#7C4DFF" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="290.0" cy="166.0" r="6" fill="#7C4DFF" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="274.0" cy="182.0" r="6" fill="#7C4DFF" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="290.0" cy="182.0" r="6" fill="#7C4DFF" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><rect x="267" y="158" width="38" height="38" rx="6" fill="none" stroke="#7C4DFF" stroke-width="1.5" stroke-dasharray="4 3"/><circle cx="326.0" cy="166.0" r="6" fill="#7C4DFF" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="342.0" cy="166.0" r="6" fill="#7C4DFF" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="326.0" cy="182.0" r="6" fill="#7C4DFF" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="342.0" cy="182.0" r="6" fill="#7C4DFF" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><rect x="319" y="158" width="38" height="38" rx="6" fill="none" stroke="#7C4DFF" stroke-width="1.5" stroke-dasharray="4 3"/><text x="288.0" y="216.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">12 ÷ 3 = 4</text><text x="288.0" y="232.0" font-size="10" font-weight="normal" fill="#1E3A5F" text-anchor="middle">(repartir em grupos iguais)</text></g>
+            </svg>
+            <figcaption>Figura 1 – Ideias das quatro operações.</figcaption>
+        </figure>
+        <p>Na <strong>adição</strong>, os números são as <strong>parcelas</strong> e o resultado é a <strong>soma</strong>. Na <strong>subtração</strong>: minuendo $-$ subtraendo $=$ diferença. Na <strong>multiplicação</strong>: fatores e produto. Na <strong>divisão</strong>: dividendo, divisor, quociente e resto.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Divisão Euclidiana (com Resto)</h4>
+        <p>Nem toda divisão é exata. A divisão de $D$ por $d$ ($d \neq 0$) tem <strong>quociente $q$</strong> e <strong>resto $r$</strong>, com:</p>
+        <p>$$D=d \cdot q+r \quad \text{e} \quad 0 \le r \lt d$$</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 360 246" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Divisão de 47 por 5 com 9 grupos de 5 e resto 2, 47 igual a 5 vezes 9 mais 2" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="150.0" y="14.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">47 ÷ 5</text><rect x="14" y="28" width="86" height="32" rx="8" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><circle cx="28.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="43.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="58.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="73.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="88.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><rect x="110" y="28" width="86" height="32" rx="8" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><circle cx="124.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="139.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="154.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="169.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="184.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><rect x="206" y="28" width="86" height="32" rx="8" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><circle cx="220.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="235.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="250.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="265.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="280.0" cy="44.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><rect x="14" y="68" width="86" height="32" rx="8" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><circle cx="28.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="43.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="58.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="73.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="88.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><rect x="110" y="68" width="86" height="32" rx="8" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><circle cx="124.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="139.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="154.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="169.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="184.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><rect x="206" y="68" width="86" height="32" rx="8" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><circle cx="220.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="235.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="250.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="265.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="280.0" cy="84.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><rect x="14" y="108" width="86" height="32" rx="8" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><circle cx="28.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="43.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="58.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="73.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="88.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><rect x="110" y="108" width="86" height="32" rx="8" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><circle cx="124.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="139.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="154.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="169.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="184.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><rect x="206" y="108" width="86" height="32" rx="8" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><circle cx="220.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="235.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="250.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="265.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="280.0" cy="124.0" r="5.5" fill="#F57C00" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><text x="150.0" y="160.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">9 grupos de 5</text><circle cx="314.0" cy="60.0" r="6" fill="#1E6FD9" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><circle cx="330.0" cy="60.0" r="6" fill="#1E6FD9" fill-opacity="1" stroke="#fff" stroke-width="1.2"/><rect x="304" y="44" width="48" height="32" rx="8" fill="none" stroke="#1E6FD9" stroke-width="2" stroke-dasharray="4 3"/><text x="328.0" y="96.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="middle">sobram 2</text><rect x="14" y="176" width="330" height="44" rx="10" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2"/><text x="179.0" y="196.0" font-size="16" font-weight="bold" fill="#1E3A5F" text-anchor="middle">47 = 5 × 9 + 2</text><text x="179.0" y="213.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">dividendo = divisor × quociente + resto</text><text x="179.0" y="238.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">o resto é sempre menor que o divisor: 2 < 5</text></g>
+            </svg>
+            <figcaption>Figura 2 – $47=5 \cdot 9+2$.</figcaption>
+        </figure>
+        <p>Se $r=0$, a divisão é <strong>exata</strong> e $d$ divide $D$.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Resolvendo Problemas</h4>
+        <p>Leia, descubra <strong>o que se pede</strong> e <strong>qual operação</strong> usar. Um desenho em barras ajuda a organizar os dados.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 360 172" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Modelo de barras com Ana 35 e Bruno 35 mais 12" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="150.0" y="16.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Ana tem 35 figurinhas. Bruno tem 12 a mais.</text><rect x="60" y="30" width="210" height="34" fill="#1E6FD9" stroke="#fff" stroke-width="2"/><text x="165.0" y="52.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">Ana: 35</text><text x="48.0" y="52.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">Ana</text><rect x="60" y="76" width="210" height="34" fill="#1E6FD9" stroke="#fff" stroke-width="2"/><rect x="270" y="76" width="72" height="34" fill="#F57C00" stroke="#fff" stroke-width="2"/><text x="165.0" y="98.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">35</text><text x="306.0" y="98.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">12</text><text x="48.0" y="98.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">Bruno</text><line x1="60" y1="122" x2="342" y2="122" stroke="#37474F" stroke-width="2"/><text x="201.0" y="142.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">35 + 12 = 47 figurinhas</text><text x="201.0" y="164.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">Juntas: 35 + 47 = 82</text></g>
+            </svg>
+            <figcaption>Figura 3 – Modelo de barras.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Ordem das Operações</h4>
+        <p>Em uma expressão: primeiro as <strong>multiplicações e divisões</strong> (da esquerda para a direita), depois as <strong>adições e subtrações</strong>. Parênteses vêm antes de tudo.</p>
+        <p>Exemplo: $5+3 \cdot 4=5+12=17$, mas $(5+3) \cdot 4=8 \cdot 4=32$.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Cálculo Mental, Estimativa e Calculadora</h4>
+        <p>Para conferir um resultado, faça uma <strong>estimativa</strong>, arredondando os números.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 360 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Estimativa de 387 mais 215 arredondando para 400 mais 200 igual a 600" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="170.0" y="16.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Estimar: arredonde para a centena mais próxima</text><rect x="30" y="32" width="80" height="30" rx="15" fill="#fff" stroke="#1E6FD9" stroke-width="2.5"/><text x="70.0" y="52.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">387</text><text x="130.0" y="52.0" font-size="18" font-weight="bold" fill="#1E3A5F" text-anchor="middle">+</text><rect x="150" y="32" width="80" height="30" rx="15" fill="#fff" stroke="#F57C00" stroke-width="2.5"/><text x="190.0" y="52.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">215</text><text x="70.0" y="86.0" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">↓</text><text x="190.0" y="86.0" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="middle">↓</text><rect x="30" y="94" width="80" height="30" rx="15" fill="#fff" stroke="#1E6FD9" stroke-width="2.5"/><text x="70.0" y="114.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">400</text><text x="130.0" y="114.0" font-size="18" font-weight="bold" fill="#1E3A5F" text-anchor="middle">+</text><rect x="150" y="94" width="80" height="30" rx="15" fill="#fff" stroke="#F57C00" stroke-width="2.5"/><text x="190.0" y="114.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">200</text><text x="250.0" y="114.0" font-size="16" font-weight="bold" fill="#2E7D32" text-anchor="start">= 600</text><text x="250.0" y="52.0" font-size="16" font-weight="bold" fill="#1E3A5F" text-anchor="start">= 602</text><text x="300.0" y="52.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">(exato)</text><text x="170.0" y="150.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">600 está bem perto de 602: a conta confere!</text></g>
+            </svg>
+            <figcaption>Figura 4 – A estimativa mostra se o resultado faz sentido.</figcaption>
+        </figure>
+        <p>Use a calculadora para contas grandes, mas sempre verifique se a resposta é <strong>razoável</strong>.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🛒 Compras</h4>
+            <p>Somar preços, calcular troco e dividir uma conta entre amigos usam as quatro operações.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🚌 Transporte</h4>
+            <p>Para levar 250 pessoas em ônibus de 45 lugares, a divisão com resto mostra que sobram pessoas e é preciso mais um ônibus.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🍕 Festas</h4>
+            <p>Dividir 47 salgados entre 5 mesas dá 9 para cada, e sobram 2.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Adição</h4>
+        <p><strong>Enunciado:</strong> Calcule $348+275$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $348+275=\mathbf{623}$.<br>Conferindo: $350+275=625$, e $625-2=623$ ✓.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Subtração</h4>
+        <p><strong>Enunciado:</strong> Uma bicicleta custa $\text{R\$}\,1\,000$. Ana já guardou $\text{R\$}\,457$. Quanto falta?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $1\,000-457=\mathbf{543}$.<br>Faltam <strong>R\$ 543</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Multiplicação</h4>
+        <p><strong>Enunciado:</strong> Há $24$ caixas com $15$ lápis cada uma. Quantos lápis há ao todo?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $24 \cdot 15=24 \cdot 10+24 \cdot 5=240+120=\mathbf{360}$ lápis.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Divisão com Resto</h4>
+        <p><strong>Enunciado:</strong> Divida $47$ por $5$ e escreva a relação $D=d \cdot q+r$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $5 \cdot 9=45$, que cabe em $47$, e sobram $2$.<br>$q=\mathbf{9}$, $r=\mathbf{2}$.<br>$47=5 \cdot 9+2$ ✓ e $2<5$ ✓.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Estimativa</h4>
+        <p><strong>Enunciado:</strong> Estime $387+215$ e depois calcule o valor exato.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Estimativa: $400+200=600$.<br>Exato: $387+215=\mathbf{602}$ (bem próximo da estimativa).</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Adição</h4>
+        <p><strong>Enunciado:</strong> Calcule $5\,206+3\,874$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $5\,206+3\,874=\mathbf{9\,080}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Subtração</h4>
+        <p><strong>Enunciado:</strong> Calcule $800-356$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $800-356=\mathbf{444}$ (conferindo: $444+356=800$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Multiplicação</h4>
+        <p><strong>Enunciado:</strong> Calcule $36 \cdot 12$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $36 \cdot 12=36 \cdot 10+36 \cdot 2=360+72=\mathbf{432}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Divisão Exata</h4>
+        <p><strong>Enunciado:</strong> Calcule $144 \div 12$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $144 \div 12=\mathbf{12}$, pois $12 \cdot 12=144$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Divisão com Resto</h4>
+        <p><strong>Enunciado:</strong> Divida $83$ por $7$. Escreva $D=d \cdot q+r$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $7 \cdot 11=77$ e $83-77=6$.<br>$q=\mathbf{11}$, $r=\mathbf{6}$, e $83=7 \cdot 11+6$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Ônibus</h4>
+        <p><strong>Enunciado:</strong> Uma excursão tem $250$ pessoas. Cada ônibus leva $45$. Quantos ônibus são necessários?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $250 \div 45$: $q=5$ e $r=25$ (pois $45 \cdot 5=225$).<br>Sobram $25$ pessoas, então são necessários <strong>$\mathbf{6}$ ônibus</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Troco</h4>
+        <p><strong>Enunciado:</strong> Joana compra $6$ camisas de $\text{R\$}\,38$ cada e paga com $\text{R\$}\,250$. Quanto recebe de troco?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Total: $6 \cdot 38=228$.<br>Troco: $250-228=\mathbf{22}$, ou seja, <strong>R\$ 22</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Achando o Dividendo</h4>
+        <p><strong>Enunciado:</strong> Em uma divisão, o divisor é $5$, o quociente é $13$ e o resto é $4$. Qual o dividendo?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $D=5 \cdot 13+4=65+4=\mathbf{69}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Possíveis Restos</h4>
+        <p><strong>Enunciado:</strong> Quais os restos possíveis na divisão de um número por $6$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            O resto é menor que o divisor: $\mathbf{0,1,2,3,4,5}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Ordem das Operações</h4>
+        <p><strong>Enunciado:</strong> Calcule $5+3 \cdot 4-10 \div 2$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3 \cdot 4=12$ e $10 \div 2=5$.<br>$5+12-5=\mathbf{12}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Divisão</h4>
+        <p>O resultado de $96 \div 8$ é</p>
+        <p>A) $11$<br>B) $12$<br>C) $13$<br>D) $14$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$8 \cdot 12=96$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Resto</h4>
+        <p>O resto da divisão de $100$ por $7$ é</p>
+        <p>A) $1$<br>B) $2$<br>C) $3$<br>D) $4$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$100=7 \cdot 14+2$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Multiplicação</h4>
+        <p>O produto $25 \cdot 12$ é</p>
+        <p>A) $250$<br>B) $275$<br>C) $300$<br>D) $325$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$25 \cdot 12=250+50=300$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Subtração</h4>
+        <p>O resultado de $9\,000-2\,568$ é</p>
+        <p>A) $6\,432$<br>B) $6\,532$<br>C) $7\,432$<br>D) $6\,442$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$2\,568+6\,432=9\,000$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Divisão Euclidiana</h4>
+        <p>Na divisão de $17$ por $3$, o quociente e o resto são</p>
+        <p>A) $5$ e $1$<br>B) $5$ e $2$<br>C) $6$ e $1$<br>D) $4$ e $5$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$17=3 \cdot 5+2$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8º Ano: Aula 16 - Algoritmo para Construir Polígonos Regulares</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>8º Ano | Aula 16: Algoritmo para Construir Polígonos Regulares</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você escreve e lê <strong>algoritmos</strong> para construir polígonos regulares conhecida a medida do lado, em <strong>texto</strong> e em <strong>fluxograma</strong>. Usa o compasso para o triângulo equilátero e o quadrado e o ciclo <strong>andar e girar</strong>, com giro de $\dfrac{360^\circ}{n}$, para qualquer polígono regular.</p>
+        <p>(BNCC: EF08MA16.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. O Que É um Algoritmo?</h4>
+        <p><strong>Algoritmo</strong> é uma sequência <strong>finita</strong> de passos, em ordem, que resolve um problema. Aqui, o problema é <strong>construir um polígono regular</strong> conhecida a medida $\ell$ do lado. Podemos descrever o algoritmo <strong>por escrito</strong> ou em um <strong>fluxograma</strong>.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Triângulo Equilátero de Lado ℓ</h4>
+        <p>1. Trace o segmento $AB=\ell$. &nbsp; 2. Com o compasso aberto em $\ell$ e centro em $A$, trace um arco. &nbsp; 3. Com a <strong>mesma abertura</strong> e centro em $B$, trace outro arco, que corta o primeiro em $C$. &nbsp; 4. Ligue $C$ a $A$ e a $B$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 180 182" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Construção do triângulo equilátero de lado ℓ com dois arcos de raio ℓ que se cruzam em C" style="width:100%; max-width:280px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><polygon points="30.0,150.0 150.0,150.0 90.0,46.1" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="3" stroke-linejoin="round"/><path d="M50.8 31.8 A120 120 0 0 1 121.9 72.9" fill="none" stroke="#F57C00" stroke-width="2"/><path d="M58.1 72.9 A120 120 0 0 1 129.2 31.8" fill="none" stroke="#2E7D32" stroke-width="2"/><line x1="90.0" y1="144.0" x2="90.0" y2="156.0" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="114.8" y1="101.0" x2="125.2" y2="95.0" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="65.2" y1="101.0" x2="54.8" y2="95.0" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><circle cx="30.0" cy="150.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="18.0" y="166.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A</text><circle cx="150.0" cy="150.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="162.0" y="166.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">B</text><circle cx="90.0" cy="46.1" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="90.0" y="34.1" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">C</text><text x="90.0" y="172.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">AB = ℓ</text></g>
+            </svg>
+            <figcaption>Figura 1 – $AC=BC=AB=\ell$, então o triângulo é equilátero.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Quadrado de Lado ℓ</h4>
+        <p>1. Trace $AB=\ell$. &nbsp; 2. Em $A$, trace a <strong>perpendicular</strong> a $AB$ e marque $D$ com $AD=\ell$ (arco de raio $\ell$). &nbsp; 3. Com raio $\ell$ e centro em $D$, trace um arco; com raio $\ell$ e centro em $B$, trace outro: eles se cruzam em $C$. &nbsp; 4. Ligue $D$, $C$ e $B$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 190 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Construção do quadrado de lado ℓ com perpendicular em A e arcos de raio ℓ centrados em A, D e B" style="width:100%; max-width:280px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><polygon points="30.0,150.0 150.0,150.0 150.0,30.0 30.0,30.0" fill="#F3E5F5" stroke="#7C4DFF" stroke-width="3" stroke-linejoin="round"/><line x1="30.0" y1="166.0" x2="30.0" y2="12.0" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M-3.1 34.6 A120 120 0 0 1 63.1 34.6" fill="none" stroke="#F57C00" stroke-width="2"/><path d="M145.4 -3.1 A120 120 0 0 1 145.4 63.1" fill="none" stroke="#1E6FD9" stroke-width="2"/><path d="M116.9 34.6 A120 120 0 0 1 183.1 34.6" fill="none" stroke="#2E7D32" stroke-width="2"/><polyline points="41.0,150.0 41.0,139.0 30.0,139.0" fill="none" stroke="#C62828" stroke-width="2"/><line x1="90.0" y1="144.0" x2="90.0" y2="156.0" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="144.0" y1="90.0" x2="156.0" y2="90.0" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="90.0" y1="36.0" x2="90.0" y2="24.0" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="36.0" y1="90.0" x2="24.0" y2="90.0" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><circle cx="30.0" cy="150.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="18.0" y="166.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A</text><circle cx="150.0" cy="150.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="162.0" y="166.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">B</text><circle cx="150.0" cy="30.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="162.0" y="24.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">C</text><circle cx="30.0" cy="30.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="18.0" y="24.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">D</text></g>
+            </svg>
+            <figcaption>Figura 2 – Todos os arcos têm raio $\ell$: os quatro lados ficam congruentes.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Algoritmo Geral: Andar e Girar</h4>
+        <p>Imagine alguém que <strong>anda</strong> a distância $\ell$ e <strong>gira</strong> sempre o mesmo ângulo. Ao completar uma volta ($360^\circ$), a trajetória fecha um polígono regular de $n$ lados:</p>
+        <p>$$\text{ângulo de giro}=\dfrac{360^\circ}{n}$$</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 365 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trajetória de um triângulo com giro de 120 graus e de um quadrado com giro de 90 graus" style="width:100%; max-width:470px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><polygon points="40.0,150.0 140.0,150.0 90.0,63.4" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="3" stroke-linejoin="round"/><polygon points="97.0,150.0 85.0,155.0 85.0,145.0" fill="#1E6FD9"/><polygon points="111.5,100.6 121.8,108.5 113.2,113.5" fill="#1E6FD9"/><polygon points="61.5,112.8 63.2,99.9 71.8,104.9" fill="#1E6FD9"/><line x1="140.0" y1="150.0" x2="178.0" y2="150.0" stroke="#90A4AE" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M166.0 150.0 A26 26 0 0 0 127.0 127.5" fill="none" stroke="#C62828" stroke-width="2.5"/><text x="174.0" y="122.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="start">120°</text><circle cx="40.0" cy="150.0" r="4" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="140.0" cy="150.0" r="4" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="90.0" cy="63.4" r="4" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="90.0" y="172.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Triângulo: giro de 120°</text><polygon points="220.0,150.0 320.0,150.0 320.0,50.0 220.0,50.0" fill="#F3E5F5" stroke="#7C4DFF" stroke-width="3" stroke-linejoin="round"/><polygon points="277.0,150.0 265.0,155.0 265.0,145.0" fill="#7C4DFF"/><polygon points="320.0,93.0 325.0,105.0 315.0,105.0" fill="#7C4DFF"/><polygon points="263.0,50.0 275.0,45.0 275.0,55.0" fill="#7C4DFF"/><polygon points="220.0,107.0 215.0,95.0 225.0,95.0" fill="#7C4DFF"/><line x1="320.0" y1="150.0" x2="352.0" y2="150.0" stroke="#90A4AE" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M346.0 150.0 A26 26 0 0 0 320.0 124.0" fill="none" stroke="#C62828" stroke-width="2.5"/><text x="342.0" y="120.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="start">90°</text><circle cx="220.0" cy="150.0" r="4" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="320.0" cy="150.0" r="4" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="320.0" cy="50.0" r="4" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="220.0" cy="50.0" r="4" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="270.0" y="172.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Quadrado: giro de 90°</text></g>
+            </svg>
+            <figcaption>Figura 3 – A cada vértice, o giro é o ângulo externo: $120^\circ$ no triângulo e $90^\circ$ no quadrado.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. O Fluxograma</h4>
+        <p>O contador $k$ conta as repetições. O fluxograma repete <strong>andar</strong> e <strong>girar</strong> $n$ vezes:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 250 408" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fluxograma do algoritmo geral que repete n vezes os passos andar ℓ e girar 360 graus dividido por n" style="width:100%; max-width:300px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><ellipse cx="110" cy="20" rx="45" ry="16" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2"/><text x="110" y="25" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Início</text><line x1="110.0" y1="36.0" x2="110.0" y2="42.0" stroke="#37474F" stroke-width="2"/><polygon points="110.0,50.0 106.0,42.0 114.0,42.0" fill="#37474F"/><rect x="55" y="50" width="110" height="30" rx="4" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="110" y="70" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">k ← 1</text><line x1="110.0" y1="80.0" x2="110.0" y2="98.0" stroke="#37474F" stroke-width="2"/><polygon points="110.0,106.0 106.0,98.0 114.0,98.0" fill="#37474F"/><rect x="55" y="106" width="110" height="30" rx="4" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="110" y="126" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Andar ℓ</text><line x1="110.0" y1="136.0" x2="110.0" y2="154.0" stroke="#37474F" stroke-width="2"/><polygon points="110.0,162.0 106.0,154.0 114.0,154.0" fill="#37474F"/><rect x="55" y="162" width="110" height="30" rx="4" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="110" y="182" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Girar 360°/n</text><line x1="110.0" y1="192.0" x2="110.0" y2="210.0" stroke="#37474F" stroke-width="2"/><polygon points="110.0,218.0 106.0,210.0 114.0,210.0" fill="#37474F"/><rect x="55" y="218" width="110" height="30" rx="4" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="110" y="238" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">k ← k + 1</text><line x1="110.0" y1="248.0" x2="110.0" y2="266.0" stroke="#37474F" stroke-width="2"/><polygon points="110.0,274.0 106.0,266.0 114.0,266.0" fill="#37474F"/><polygon points="110,274 174,308 110,342 46,308" fill="#E8F5E9" stroke="#43A047" stroke-width="2"/><text x="110" y="313" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">k > n ?</text><line x1="110.0" y1="342.0" x2="110.0" y2="360.0" stroke="#37474F" stroke-width="2"/><polygon points="110.0,368.0 106.0,360.0 114.0,360.0" fill="#37474F"/><text x="118" y="360" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="start">Sim</text><ellipse cx="110" cy="384" rx="45" ry="16" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2"/><text x="110" y="389" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Fim</text><line x1="174" y1="308" x2="208" y2="308" stroke="#37474F" stroke-width="2"/><line x1="208" y1="308" x2="208" y2="121" stroke="#37474F" stroke-width="2"/><line x1="208.0" y1="121.0" x2="173.0" y2="121.0" stroke="#37474F" stroke-width="2"/><polygon points="165.0,121.0 173.0,117.0 173.0,125.0" fill="#37474F"/><text x="178" y="302" font-size="12" font-weight="bold" fill="#C62828" text-anchor="start">Não</text></g>
+            </svg>
+            <figcaption>Figura 4 – Para $n=4$ e $\ell=3$ cm: quatro vezes (andar $3$ cm, girar $90^\circ$), formando um quadrado.</figcaption>
+        </figure>
+        <p>O <strong>perímetro</strong> é $n \cdot \ell$.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🤖 Robôs e Programação</h4>
+            <p>Robôs e programas de desenho usam comandos "andar" e "girar" para traçar figuras, exatamente como este algoritmo.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🏗️ Projetos</h4>
+            <p>Canteiros e calçadas poligonais são marcados com um passo fixo e um giro fixo.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🎮 Jogos</h4>
+            <p>Jogos desenham polígonos regulares repetindo o mesmo movimento e girando o mesmo ângulo.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Ângulo de Giro</h4>
+        <p><strong>Enunciado:</strong> Qual o ângulo de giro do algoritmo para construir um pentágono regular?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{360^\circ}{5}=\mathbf{72^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Algoritmo do Quadrado</h4>
+        <p><strong>Enunciado:</strong> Descreva um algoritmo para desenhar um quadrado de lado $4$ cm.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Marque um ponto de partida. &nbsp; 2. Andar $4$ cm. &nbsp; 3. Girar $90^\circ$. &nbsp; 4. Repetir os passos 2 e 3, <strong>quatro vezes</strong> no total. &nbsp; 5. Fim: a figura fecha no ponto de partida.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Lendo o Fluxograma</h4>
+        <p><strong>Enunciado:</strong> No fluxograma da Figura 4, com $n=3$ e $\ell=5$ cm, quantas vezes se repetem os passos? Quanto vale o giro? Qual o perímetro?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            O laço repete enquanto $k \leq 3$: <strong>3 vezes</strong>.<br>Giro: $360^\circ \div 3=\mathbf{120^\circ}$. &nbsp; Perímetro: $3 \cdot 5=\mathbf{15}$ cm.<br>A figura é um triângulo equilátero de lado $5$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Triângulo com Compasso</h4>
+        <p><strong>Enunciado:</strong> Descreva a construção de um triângulo equilátero de lado $6$ cm com régua e compasso.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Trace $AB=6$ cm. &nbsp; 2. Abra o compasso em $6$ cm. &nbsp; 3. Com centro em $A$, trace um arco. &nbsp; 4. Com centro em $B$ e a mesma abertura, trace outro arco, que cruza o primeiro em $C$. &nbsp; 5. Ligue $AC$ e $BC$.<br>Como $AC=BC=AB=6$ cm, o triângulo é equilátero.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Hexágono</h4>
+        <p><strong>Enunciado:</strong> Para um hexágono regular de lado $4$ cm, qual o giro e o perímetro?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Giro: $\dfrac{360^\circ}{6}=\mathbf{60^\circ}$. &nbsp; Perímetro: $6 \cdot 4=\mathbf{24}$ cm.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Dodecágono</h4>
+        <p><strong>Enunciado:</strong> Qual o ângulo de giro para um polígono regular de $12$ lados?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{360^\circ}{12}=\mathbf{30^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Descobrindo o Polígono</h4>
+        <p><strong>Enunciado:</strong> Um algoritmo gira $40^\circ$ a cada lado. Quantos lados tem o polígono regular?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $n=\dfrac{360^\circ}{40^\circ}=\mathbf{9}$ lados (eneágono).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Descobrindo o Polígono 2</h4>
+        <p><strong>Enunciado:</strong> Um algoritmo gira $36^\circ$ a cada lado. Quantos lados tem o polígono?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $n=\dfrac{360^\circ}{36^\circ}=\mathbf{10}$ lados (decágono).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Pentágono</h4>
+        <p><strong>Enunciado:</strong> Descreva um algoritmo para um pentágono regular de lado $3$ cm. Qual o giro e o perímetro?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            1. Marque o ponto de partida. 2. Andar $3$ cm. 3. Girar $72^\circ$. 4. Repetir os passos 2 e 3, <strong>cinco vezes</strong> no total.<br>Giro: $\mathbf{72^\circ}$. Perímetro: $5 \cdot 3=\mathbf{15}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Octógono</h4>
+        <p><strong>Enunciado:</strong> Para um octógono regular, quantas repetições, qual o giro e quanto vale a soma de todos os giros?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Repetições: $\mathbf{8}$. Giro: $\dfrac{360^\circ}{8}=\mathbf{45^\circ}$.<br>Soma: $8 \cdot 45^\circ=\mathbf{360^\circ}$ (uma volta completa).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Que Figura Surge?</h4>
+        <p><strong>Enunciado:</strong> O algoritmo "andar $3$ cm; girar $90^\circ$" é repetido $4$ vezes. Que figura surge? Qual o perímetro?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Surge um <strong>quadrado</strong> de lado $3$ cm. Perímetro: $4 \cdot 3=\mathbf{12}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Que Figura Surge? 2</h4>
+        <p><strong>Enunciado:</strong> O algoritmo "andar $5$ cm; girar $120^\circ$" é repetido $3$ vezes. Que figura surge?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Surge um <strong>triângulo equilátero</strong> de lado $5$ cm (perímetro $15$ cm).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Encontrando o Erro</h4>
+        <p><strong>Enunciado:</strong> Um aluno repete "andar $4$ cm; girar $60^\circ$" apenas $5$ vezes e diz que fez um hexágono. Ele acertou?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Para o hexágono, $n=6$: são necessárias <strong>6 repetições</strong> ($6 \cdot 60^\circ=360^\circ$).<br>Com $5$ repetições, a figura <strong>não fecha</strong>: falta o último lado.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Perímetro e Ângulos</h4>
+        <p><strong>Enunciado:</strong> Um hexágono regular tem lado $7$ cm. Calcule o perímetro e a soma dos ângulos internos.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Perímetro: $6 \cdot 7=\mathbf{42}$ cm.<br>Soma dos ângulos internos: $(6-2) \cdot 180^\circ=\mathbf{720^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Ordenando os Passos</h4>
+        <p><strong>Enunciado:</strong> Ordene os passos da construção do triângulo equilátero: (a) trace arcos de raio $\ell$ em $A$ e em $B$ &nbsp; (b) trace $AB=\ell$ &nbsp; (c) ligue $C$ a $A$ e a $B$ &nbsp; (d) marque $C$ no cruzamento dos arcos</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            A ordem correta é: <strong>(b), (a), (d), (c)</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Giro</h4>
+        <p>O ângulo de giro do algoritmo para um polígono regular de $9$ lados é</p>
+        <p>A) $36^\circ$<br>B) $40^\circ$<br>C) $45^\circ$<br>D) $60^\circ$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$360^\circ \div 9=40^\circ$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Qual Polígono?</h4>
+        <p>Um algoritmo gira $72^\circ$ a cada lado. O polígono regular é o</p>
+        <p>A) quadrado<br>B) pentágono<br>C) hexágono<br>D) octógono</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$360^\circ \div 72^\circ=5$ lados.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Triângulo Equilátero</h4>
+        <p>Na construção do triângulo equilátero de lado $\ell$ com compasso, os arcos que dão o ponto $C$ têm raio</p>
+        <p>A) $\dfrac{\ell}{2}$<br>B) $\ell$<br>C) $2\ell$<br>D) qualquer medida</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$AC=BC=\ell$ garante os três lados iguais.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Perímetro</h4>
+        <p>O perímetro de um hexágono regular de lado $5$ cm é</p>
+        <p>A) $25$ cm<br>B) $30$ cm<br>C) $35$ cm<br>D) $20$ cm</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$6 \cdot 5=30$ cm.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Soma dos Giros</h4>
+        <p>Ao completar o contorno de qualquer polígono regular, a soma dos ângulos de giro é</p>
+        <p>A) $180^\circ$<br>B) $270^\circ$<br>C) $360^\circ$<br>D) depende do número de lados</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Os giros completam uma volta: $360^\circ$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

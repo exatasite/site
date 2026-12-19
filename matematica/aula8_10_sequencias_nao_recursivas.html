@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8º Ano: Aula 10 - Sequências Não Recursivas e Fluxogramas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>8º Ano | Aula 10: Sequências Não Recursivas e Fluxogramas</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Numa sequência <strong>não recursiva</strong>, cada termo vem direto de uma fórmula, o <strong>termo geral</strong> $a_n$. Você descobre a regra de sequências de números e de figuras, verifica se um número pertence a ela e lê e constrói <strong>fluxogramas</strong> que escrevem os termos.</p>
+        <p>(BNCC: EF08MA10.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Sequência e Termo Geral</h4>
+        <p>Uma <strong>sequência numérica</strong> é uma lista de números em ordem: $a_1, a_2, a_3, \ldots$ O número $a_n$ é o termo da posição $n$.</p>
+        <p>Numa sequência <strong>não recursiva</strong>, cada termo é calculado direto pela sua posição, por uma fórmula chamada <strong>termo geral</strong>. Exemplo: $a_n=3n+1$.</p>
+        <p>$a_1=3 \cdot 1+1=4$, &nbsp; $a_2=3 \cdot 2+1=7$, &nbsp; $a_{10}=3 \cdot 10+1=31$.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Descobrindo a Regra</h4>
+        <p>Observe como os termos variam:</p>
+        <ul>
+            <li><strong>Somando sempre o mesmo número $r$:</strong> $a_n=r \cdot n+(a_1-r)$. Exemplo: $5,8,11,14,\ldots$ tem $r=3$ e $a_n=3n+2$.</li>
+            <li><strong>Quadrados:</strong> $1,4,9,16,\ldots$ tem $a_n=n^2$.</li>
+            <li><strong>Potências de 2:</strong> $2,4,8,16,\ldots$ tem $a_n=2^n$.</li>
+        </ul>
+        <p><strong>Teste sempre</strong> a fórmula com os primeiros termos.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Sequências de Figuras</h4>
+        <p>Em uma fileira de quadrados feitos de palitos, cada quadrado novo usa $3$ palitos a mais:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 275 76" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fileiras de um, dois e três quadrados feitos de palitos, com 4, 7 e 10 palitos" style="width:100%; max-width:360px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif" stroke="#F57C00" stroke-width="4" stroke-linecap="round"><line x1="12" y1="14" x2="42" y2="14"/><line x1="12" y1="44" x2="42" y2="44"/><line x1="12" y1="14" x2="12" y2="44"/><line x1="42" y1="14" x2="42" y2="44"/><line x1="80" y1="14" x2="110" y2="14"/><line x1="80" y1="44" x2="110" y2="44"/><line x1="80" y1="14" x2="80" y2="44"/><line x1="110" y1="14" x2="110" y2="44"/><line x1="110" y1="14" x2="140" y2="14"/><line x1="110" y1="44" x2="140" y2="44"/><line x1="110" y1="14" x2="110" y2="44"/><line x1="140" y1="14" x2="140" y2="44"/><line x1="170" y1="14" x2="200" y2="14"/><line x1="170" y1="44" x2="200" y2="44"/><line x1="170" y1="14" x2="170" y2="44"/><line x1="200" y1="14" x2="200" y2="44"/><line x1="200" y1="14" x2="230" y2="14"/><line x1="200" y1="44" x2="230" y2="44"/><line x1="200" y1="14" x2="200" y2="44"/><line x1="230" y1="14" x2="230" y2="44"/><line x1="230" y1="14" x2="260" y2="14"/><line x1="230" y1="44" x2="260" y2="44"/><line x1="230" y1="14" x2="230" y2="44"/><line x1="260" y1="14" x2="260" y2="44"/></g><g font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle"><text x="27" y="66">4 palitos</text><text x="110" y="66">7 palitos</text><text x="215" y="66">10 palitos</text></g>
+            </svg>
+            <figcaption>Figura 1 – Com $n$ quadrados usam-se $3n+1$ palitos.</figcaption>
+        </figure>
+        <p>Termo geral: $a_n=3n+1$. Com $20$ quadrados, são $3 \cdot 20+1=61$ palitos.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Fluxograma</h4>
+        <p>Um <strong>fluxograma</strong> é um desenho que mostra, passo a passo, um algoritmo. Os símbolos são: <strong>elipse</strong> (início e fim), <strong>retângulo</strong> (cálculo ou ação), <strong>losango</strong> (decisão, com saídas Sim e Não) e <strong>setas</strong> (a ordem dos passos).</p>
+        <p>Este fluxograma escreve os $5$ primeiros termos de $a_n=3n+1$:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 250 408" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fluxograma que calcula e escreve os cinco primeiros termos de a igual a 3n mais 1" style="width:100%; max-width:300px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><ellipse cx="110" cy="20" rx="45" ry="16" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2"/><text x="110" y="25" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Início</text><line x1="110.0" y1="36.0" x2="110.0" y2="42.0" stroke="#37474F" stroke-width="2"/><polygon points="110.0,50.0 106.0,42.0 114.0,42.0" fill="#37474F"/><rect x="55" y="50" width="110" height="30" rx="4" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="110" y="70" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">n ← 1</text><line x1="110.0" y1="80.0" x2="110.0" y2="98.0" stroke="#37474F" stroke-width="2"/><polygon points="110.0,106.0 106.0,98.0 114.0,98.0" fill="#37474F"/><rect x="55" y="106" width="110" height="30" rx="4" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="110" y="126" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">a ← 3n + 1</text><line x1="110.0" y1="136.0" x2="110.0" y2="154.0" stroke="#37474F" stroke-width="2"/><polygon points="110.0,162.0 106.0,154.0 114.0,154.0" fill="#37474F"/><rect x="55" y="162" width="110" height="30" rx="4" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="110" y="182" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Escrever a</text><line x1="110.0" y1="192.0" x2="110.0" y2="210.0" stroke="#37474F" stroke-width="2"/><polygon points="110.0,218.0 106.0,210.0 114.0,210.0" fill="#37474F"/><rect x="55" y="218" width="110" height="30" rx="4" fill="#FFF3CD" stroke="#F57C00" stroke-width="2"/><text x="110" y="238" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">n ← n + 1</text><line x1="110.0" y1="248.0" x2="110.0" y2="266.0" stroke="#37474F" stroke-width="2"/><polygon points="110.0,274.0 106.0,266.0 114.0,266.0" fill="#37474F"/><polygon points="110,274 174,308 110,342 46,308" fill="#E8F5E9" stroke="#43A047" stroke-width="2"/><text x="110" y="313" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">n > 5 ?</text><line x1="110.0" y1="342.0" x2="110.0" y2="360.0" stroke="#37474F" stroke-width="2"/><polygon points="110.0,368.0 106.0,360.0 114.0,360.0" fill="#37474F"/><text x="118" y="360" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="start">Sim</text><ellipse cx="110" cy="384" rx="45" ry="16" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2"/><text x="110" y="389" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Fim</text><line x1="174" y1="308" x2="208" y2="308" stroke="#37474F" stroke-width="2"/><line x1="208" y1="308" x2="208" y2="121" stroke="#37474F" stroke-width="2"/><line x1="208.0" y1="121.0" x2="173.0" y2="121.0" stroke="#37474F" stroke-width="2"/><polygon points="165.0,121.0 173.0,117.0 173.0,125.0" fill="#37474F"/><text x="178" y="302" font-size="12" font-weight="bold" fill="#C62828" text-anchor="start">Não</text></g>
+            </svg>
+            <figcaption>Figura 2 – Resultado: $4, 7, 10, 13, 16$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. O Número Pertence à Sequência?</h4>
+        <p>Iguale o termo geral ao número e resolva. Se $n$ for um <strong>número natural</strong>, ele pertence.</p>
+        <p>Em $a_n=3n+1$: &nbsp; $3n+1=100 \Rightarrow n=33$ (<strong>pertence</strong>). &nbsp; $3n+1=50 \Rightarrow n=\dfrac{49}{3}$ (<strong>não pertence</strong>).</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🧩 Padrões</h4>
+            <p>Azulejos, mosaicos e fileiras de mesas seguem regras que a fórmula do termo geral descreve.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>💻 Programação</h4>
+            <p>Fluxogramas são a base dos algoritmos: todo programa de computador segue passos assim.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>💰 Planejamento</h4>
+            <p>Guardar um valor fixo a cada semana forma uma sequência, e o termo geral diz quanto haverá depois de $n$ semanas.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Achando o Termo Geral</h4>
+        <p><strong>Enunciado:</strong> Na sequência $2,5,8,11,\ldots$, descubra a regra, o termo geral e o $20^\circ$ termo.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Os termos aumentam de $3$ em $3$, então $r=3$.<br>$a_n=3n+(2-3)=\mathbf{3n-1}$. Conferindo: $a_1=2$ ✓ e $a_2=5$ ✓.<br>$a_{20}=3 \cdot 20-1=\mathbf{59}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Calculando Termos</h4>
+        <p><strong>Enunciado:</strong> Dada $a_n=n^2+1$, calcule os $4$ primeiros termos e $a_{10}$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $a_1=2$, $a_2=5$, $a_3=10$, $a_4=17$.<br>$a_{10}=10^2+1=\mathbf{101}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Palitos</h4>
+        <p><strong>Enunciado:</strong> Com $n$ quadrados em fileira, usam-se $3n+1$ palitos. Quantos palitos para $10$ quadrados? Quantos quadrados se fazem com $61$ palitos?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $n=10$: $3 \cdot 10+1=\mathbf{31}$ palitos.<br>$3n+1=61 \Rightarrow 3n=60 \Rightarrow n=\mathbf{20}$ quadrados.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Pertence à Sequência?</h4>
+        <p><strong>Enunciado:</strong> Os números $100$ e $150$ pertencem à sequência $a_n=4n-2$?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $4n-2=100 \Rightarrow 4n=102 \Rightarrow n=25{,}5$: <strong>não pertence</strong>.<br>$4n-2=150 \Rightarrow 4n=152 \Rightarrow n=38$: <strong>pertence</strong> (é o $38^\circ$ termo).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Lendo um Fluxograma</h4>
+        <p><strong>Enunciado:</strong> Um fluxograma faz: Início; $n \leftarrow 1$; $a \leftarrow 2n+3$; escrever $a$; $n \leftarrow n+1$; se $n>4$, vai ao Fim; senão, volta a calcular $a$. Que números ele escreve?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $n=1$: $5$. &nbsp; $n=2$: $7$. &nbsp; $n=3$: $9$. &nbsp; $n=4$: $11$.<br>Depois $n=5>4$ e o fluxograma termina.<br>Escreve: $\mathbf{5, 7, 9, 11}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Termo Geral</h4>
+        <p><strong>Enunciado:</strong> Na sequência $4,9,14,19,\ldots$, ache o termo geral e o $12^\circ$ termo.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $r=5$ e $a_n=5n+(4-5)=\mathbf{5n-1}$.<br>$a_{12}=5 \cdot 12-1=\mathbf{59}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Calculando Termos</h4>
+        <p><strong>Enunciado:</strong> Dada $a_n=2n+7$, calcule os $5$ primeiros termos e $a_{30}$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $9, 11, 13, 15, 17$.<br>$a_{30}=2 \cdot 30+7=\mathbf{67}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Fórmula com Quadrado</h4>
+        <p><strong>Enunciado:</strong> Dada $a_n=n^2-1$, calcule os $4$ primeiros termos e $a_9$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $0, 3, 8, 15$.<br>$a_9=81-1=\mathbf{80}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Potências</h4>
+        <p><strong>Enunciado:</strong> Na sequência $3,6,12,24,\ldots$ cada termo é o dobro do anterior. Que expressão dá o termo geral? Calcule $a_6$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $a_n=3 \cdot 2^{n-1}$. Conferindo: $a_1=3$, $a_2=6$, $a_3=12$ ✓.<br>$a_6=3 \cdot 2^5=3 \cdot 32=\mathbf{96}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Triângulos de Palitos</h4>
+        <p><strong>Enunciado:</strong> Uma fileira de triângulos feitos de palitos usa $3$ palitos para $1$ triângulo, $5$ para $2$ e $7$ para $3$. Ache o termo geral, os palitos para $15$ triângulos e quantos triângulos há com $51$ palitos.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Cada triângulo novo soma $2$ palitos: $a_n=\mathbf{2n+1}$.<br>$n=15$: $2 \cdot 15+1=\mathbf{31}$ palitos.<br>$2n+1=51 \Rightarrow n=\mathbf{25}$ triângulos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Pertence?</h4>
+        <p><strong>Enunciado:</strong> Na sequência $a_n=5n+3$, verifique se pertencem: a) $83$ &nbsp; b) $100$ &nbsp; c) $153$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $5n=80 \Rightarrow n=16$: <strong>pertence</strong>.<br>b) $5n=97 \Rightarrow n=19{,}4$: <strong>não pertence</strong>.<br>c) $5n=150 \Rightarrow n=30$: <strong>pertence</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Mesas do Restaurante</h4>
+        <p><strong>Enunciado:</strong> Mesas quadradas são juntadas em fila. Uma mesa acomoda $4$ pessoas, duas mesas acomodam $6$ e três mesas acomodam $8$. Ache o termo geral, as pessoas para $12$ mesas e quantas mesas são necessárias para $40$ pessoas.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Cada mesa nova soma $2$ pessoas: $a_n=\mathbf{2n+2}$.<br>$n=12$: $2 \cdot 12+2=\mathbf{26}$ pessoas.<br>$2n+2=40 \Rightarrow n=\mathbf{19}$ mesas.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Lendo um Fluxograma</h4>
+        <p><strong>Enunciado:</strong> Um fluxograma faz: Início; $n \leftarrow 1$; $a \leftarrow 4n-3$; escrever $a$; $n \leftarrow n+1$; se $n>5$, Fim; senão, volta a calcular $a$. Que números ele escreve?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $n=1$ a $5$ dá $1, 5, 9, 13, 17$.<br>Escreve: $\mathbf{1, 5, 9, 13, 17}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Construindo um Fluxograma</h4>
+        <p><strong>Enunciado:</strong> Descreva um fluxograma que escreva os $6$ primeiros termos de $a_n=2n+1$ e diga quais números ele escreve.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Início; $n \leftarrow 1$; $a \leftarrow 2n+1$; escrever $a$; $n \leftarrow n+1$; losango <em>$n>6$?</em> Se <strong>Sim</strong>, Fim; se <strong>Não</strong>, volta ao cálculo de $a$.<br>Escreve: $\mathbf{3, 5, 7, 9, 11, 13}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Poupança</h4>
+        <p><strong>Enunciado:</strong> Ana guardou R\$ $20{,}00$ na $1^{\underline{a}}$ semana e, a cada semana seguinte, guarda R\$ $5{,}00$ a mais que na anterior. Ache o termo geral, quanto guarda na $12^{\underline{a}}$ semana e em que semana guarda R\$ $100{,}00$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $a_n=5n+15$. Conferindo: $a_1=20$ ✓ e $a_2=25$ ✓.<br>$a_{12}=5 \cdot 12+15=$ <strong>R\$ $75{,}00$</strong>.<br>$5n+15=100 \Rightarrow 5n=85 \Rightarrow n=\mathbf{17}$: na <strong>$17^{\underline{a}}$ semana</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Termo Geral</h4>
+        <p>O termo geral da sequência $7,11,15,19,\ldots$ é</p>
+        <p>A) $a_n=4n+3$<br>B) $a_n=4n+7$<br>C) $a_n=7n+4$<br>D) $a_n=3n+4$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$r=4$ e $a_n=4n+(7-4)=4n+3$. Conferindo: $a_1=7$ ✓.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Calculando um Termo</h4>
+        <p>Na sequência $a_n=3n-2$, o $15^\circ$ termo é</p>
+        <p>A) $43$<br>B) $45$<br>C) $47$<br>D) $41$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$a_{15}=3 \cdot 15-2=43$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Quadrados</h4>
+        <p>Na sequência $a_n=n^2+n$, o $6^\circ$ termo é</p>
+        <p>A) $36$<br>B) $42$<br>C) $30$<br>D) $12$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$a_6=36+6=42$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Pertence à Sequência</h4>
+        <p>Qual número pertence à sequência $a_n=6n-1$?</p>
+        <p>A) $40$<br>B) $46$<br>C) $53$<br>D) $60$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$6n-1=53 \Rightarrow n=9$. Os outros não dão $n$ natural.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Símbolo do Fluxograma</h4>
+        <p>Em um fluxograma, o losango representa</p>
+        <p>A) o início do algoritmo<br>B) um cálculo<br>C) uma decisão, com saídas Sim e Não<br>D) o fim do algoritmo</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>O losango testa uma condição e leva a dois caminhos.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

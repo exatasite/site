@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8º Ano: Aula 17 - Mediatriz e Bissetriz como Lugares Geométricos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>8º Ano | Aula 17: Mediatriz e Bissetriz como Lugares Geométricos</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>A <strong>mediatriz</strong> é o lugar geométrico dos pontos equidistantes de dois pontos, e a <strong>bissetriz</strong> é o dos pontos equidistantes dos lados de um ângulo. Você usa essas ideias para resolver problemas de localização e conhece o <strong>circuncentro</strong> e o <strong>incentro</strong> do triângulo.</p>
+        <p>(BNCC: EF08MA17.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Lugar Geométrico</h4>
+        <p><strong>Lugar geométrico</strong> é o conjunto de <strong>todos os pontos</strong> (e só eles) que têm uma certa propriedade. Exemplos:</p>
+        <ul>
+            <li>os pontos a <strong>$5$ cm</strong> de um ponto $O$ formam uma <strong>circunferência</strong> de centro $O$ e raio $5$ cm;</li>
+            <li>os pontos <strong>equidistantes</strong> de dois pontos formam a <strong>mediatriz</strong>;</li>
+            <li>os pontos equidistantes dos lados de um ângulo formam a <strong>bissetriz</strong>.</li>
+        </ul>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Mediatriz: Equidistante de Dois Pontos</h4>
+        <p>A <strong>mediatriz</strong> do segmento $AB$ é o lugar geométrico dos pontos $P$ tais que $PA=PB$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mediatriz do segmento AB com dois pontos P e P linha, cada um à mesma distância de A e de B" style="width:100%; max-width:320px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="120.0" y1="8.0" x2="120.0" y2="152.0" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 4"/><line x1="30.0" y1="80.0" x2="210.0" y2="80.0" stroke="#1E3A5F" stroke-width="3.5" stroke-linecap="round"/><polyline points="131.0,80.0 131.0,69.0 120.0,69.0" fill="none" stroke="#C62828" stroke-width="2"/><line x1="75.0" y1="74.0" x2="75.0" y2="86.0" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="165.0" y1="74.0" x2="165.0" y2="86.0" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="120.0" y1="26.0" x2="30.0" y2="80.0" stroke="#1E6FD9" stroke-width="2" stroke-linecap="round"/><line x1="120.0" y1="26.0" x2="210.0" y2="80.0" stroke="#1E6FD9" stroke-width="2" stroke-linecap="round"/><line x1="80.2" y1="56.9" x2="74.1" y2="46.6" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="75.9" y1="59.4" x2="69.8" y2="49.1" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="165.9" y1="46.6" x2="159.8" y2="56.9" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="170.2" y1="49.1" x2="164.1" y2="59.4" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><circle cx="120.0" cy="26.0" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><line x1="120.0" y1="134.0" x2="30.0" y2="80.0" stroke="#1E6FD9" stroke-width="2" stroke-linecap="round"/><line x1="120.0" y1="134.0" x2="210.0" y2="80.0" stroke="#1E6FD9" stroke-width="2" stroke-linecap="round"/><line x1="76.2" y1="114.7" x2="82.4" y2="104.4" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="71.9" y1="112.1" x2="78.1" y2="101.9" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="67.6" y1="109.6" x2="73.8" y2="99.3" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="157.6" y1="104.4" x2="163.8" y2="114.7" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="161.9" y1="101.9" x2="168.1" y2="112.1" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="166.2" y1="99.3" x2="172.4" y2="109.6" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><circle cx="120.0" cy="134.0" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><text x="138.0" y="30.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="start">P</text><text x="138.0" y="142.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="start">P′</text><circle cx="30.0" cy="80.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="26.0" y="100.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A</text><circle cx="210.0" cy="80.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="214.0" y="100.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">B</text><circle cx="120.0" cy="80.0" r="4" fill="#C62828" stroke="#fff" stroke-width="1.2"/><text x="108.0" y="98.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">M</text><text x="160.0" y="170.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">PA = PB</text></g>
+            </svg>
+            <figcaption>Figura 1 – Qualquer ponto da mediatriz está à mesma distância de $A$ e de $B$: $PA=PB$.</figcaption>
+        </figure>
+        <p><strong>Em duas direções:</strong> se $PA=PB$, então $P$ está na mediatriz; se $P$ está na mediatriz, então $PA=PB$. Pontos fora dela têm $PA \neq PB$.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Bissetriz: Equidistante dos Lados</h4>
+        <p>A <strong>bissetriz</strong> de um ângulo é o lugar geométrico dos pontos que estão à <strong>mesma distância dos dois lados</strong>. A distância de um ponto a uma reta é medida pela <strong>perpendicular</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 330 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bissetriz de um ângulo com dois pontos, cada um com perpendiculares de mesmo tamanho até os lados do ângulo" style="width:100%; max-width:400px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="30.0" y1="150.0" x2="235.0" y2="150.0" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round"/><line x1="30.0" y1="150.0" x2="158.6" y2="-3.2" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round"/><line x1="30.0" y1="150.0" x2="224.9" y2="59.1" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 4"/><path d="M55.7 119.4 A40 40 0 0 1 66.3 133.1" fill="none" stroke="#C62828" stroke-width="2.5"/><path d="M73.5 129.7 A48 48 0 0 1 78.0 150.0" fill="none" stroke="#C62828" stroke-width="2.5"/><line x1="116.1" y1="109.9" x2="116.1" y2="150.0" stroke="#1E6FD9" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 3"/><line x1="116.1" y1="109.9" x2="85.3" y2="84.0" stroke="#1E6FD9" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 3"/><line x1="122.1" y1="129.9" x2="110.1" y2="129.9" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="96.9" y1="101.5" x2="104.6" y2="92.4" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><polyline points="116.1,140.0 106.1,140.0 106.1,150.0" fill="none" stroke="#C62828" stroke-width="2"/><polyline points="93.0,90.5 86.6,98.1 78.9,91.7" fill="none" stroke="#C62828" stroke-width="2"/><circle cx="116.1" cy="109.9" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="116.1" cy="150.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="85.3" cy="84.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><line x1="184.1" y1="78.2" x2="184.1" y2="150.0" stroke="#1E6FD9" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 3"/><line x1="184.1" y1="78.2" x2="129.0" y2="32.0" stroke="#1E6FD9" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 3"/><line x1="190.1" y1="111.6" x2="178.1" y2="111.6" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="190.1" y1="116.6" x2="178.1" y2="116.6" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="154.6" y1="61.3" x2="162.3" y2="52.1" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="150.8" y1="58.1" x2="158.5" y2="48.9" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><polyline points="184.1,140.0 174.1,140.0 174.1,150.0" fill="none" stroke="#C62828" stroke-width="2"/><polyline points="136.7,38.4 130.3,46.1 122.6,39.6" fill="none" stroke="#C62828" stroke-width="2"/><circle cx="184.1" cy="78.2" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="184.1" cy="150.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="129.0" cy="32.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="120.0" y="176.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="start">distâncias iguais (perpendiculares)</text><circle cx="30.0" cy="150.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="18.0" y="170.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">O</text></g>
+            </svg>
+            <figcaption>Figura 2 – Cada ponto da bissetriz tem as duas perpendiculares aos lados com a mesma medida.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Circuncentro e Incentro</h4>
+        <p>No triângulo, as <strong>três mediatrizes</strong> se encontram em um ponto $O$, o <strong>circuncentro</strong>. Como $O$ está na mediatriz de cada lado, $OA=OB=OC$: é o centro da circunferência que passa pelos três vértices.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 300 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triângulo ABC com as três mediatrizes se encontrando no centro O da circunferência que passa pelos vértices" style="width:100%; max-width:360px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><circle cx="150" cy="125" r="100" fill="#FFFDF5" stroke="#90A4AE" stroke-width="2"/><polygon points="63.4,175.0 236.6,175.0 167.4,26.5" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="3" stroke-linejoin="round"/><line x1="150.0" y1="175.0" x2="150.0" y2="125.0" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/><polyline points="159.0,175.0 159.0,166.0 150.0,166.0" fill="none" stroke="#C62828" stroke-width="2"/><line x1="106.7" y1="169.0" x2="106.7" y2="181.0" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="193.3" y1="169.0" x2="193.3" y2="181.0" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><circle cx="150.0" cy="175.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><line x1="202.0" y1="100.8" x2="150.0" y2="125.0" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/><polyline points="198.2,92.6 190.0,96.4 193.8,104.6" fill="none" stroke="#C62828" stroke-width="2"/><line x1="214.9" y1="142.7" x2="225.8" y2="137.6" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="212.8" y1="138.1" x2="223.7" y2="133.1" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="180.3" y1="68.4" x2="191.2" y2="63.4" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="178.2" y1="63.9" x2="189.1" y2="58.8" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><circle cx="202.0" cy="100.8" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><line x1="115.4" y1="100.8" x2="150.0" y2="125.0" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/><polyline points="110.2,108.1 117.6,113.3 122.8,105.9" fill="none" stroke="#C62828" stroke-width="2"/><line x1="149.2" y1="63.0" x2="139.3" y2="56.1" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="146.3" y1="67.1" x2="136.5" y2="60.2" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="143.4" y1="71.2" x2="133.6" y2="64.3" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="97.2" y1="137.2" x2="87.3" y2="130.3" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="94.3" y1="141.3" x2="84.5" y2="134.4" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><line x1="91.4" y1="145.4" x2="81.6" y2="138.5" stroke="#C62828" stroke-width="2" stroke-linecap="round"/><circle cx="115.4" cy="100.8" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="63.4" cy="175.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="49.4" y="185.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A</text><circle cx="236.6" cy="175.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="250.6" y="185.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">B</text><circle cx="167.4" cy="26.5" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="179.4" y="20.5" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">C</text><line x1="150.0" y1="125.0" x2="63.4" y2="175.0" stroke="#C62828" stroke-width="1.8" stroke-linecap="round"/><text x="110.7" y="166.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">R</text><circle cx="150.0" cy="125.0" r="5" fill="#C62828" stroke="#fff" stroke-width="1.2"/><text x="160.0" y="143.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="start">O</text></g>
+            </svg>
+            <figcaption>Figura 3 – As mediatrizes se cruzam em $O$, com $OA=OB=OC$: o raio da circunferência circunscrita.</figcaption>
+        </figure>
+        <p>As <strong>três bissetrizes</strong> se encontram em um ponto $I$, o <strong>incentro</strong>, que fica à mesma distância dos três lados: é o centro da circunferência <strong>inscrita</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 280 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triângulo ABC com as três bissetrizes se encontrando no incentro I, centro da circunferência inscrita" style="width:100%; max-width:340px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><polygon points="35.0,205.0 245.0,205.0 105.0,40.0" fill="#FFF3CD" stroke="#F57C00" stroke-width="3" stroke-linejoin="round"/><circle cx="121.4" cy="147.8" r="57.2" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2.5"/><line x1="35.0" y1="205.0" x2="121.4" y2="147.8" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/><path d="M63.0 205.0 A28 28 0 0 0 58.3 189.5" fill="none" stroke="#C62828" stroke-width="2"/><path d="M58.3 189.5 A28 28 0 0 0 45.9 179.2" fill="none" stroke="#C62828" stroke-width="2"/><line x1="245.0" y1="205.0" x2="121.4" y2="147.8" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/><path d="M213.0 205.0 A32 32 0 0 1 216.0 191.6" fill="none" stroke="#C62828" stroke-width="2"/><path d="M216.0 191.6 A32 32 0 0 1 224.3 180.6" fill="none" stroke="#C62828" stroke-width="2"/><line x1="105.0" y1="40.0" x2="121.4" y2="147.8" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/><path d="M90.9 73.1 A36 36 0 0 0 110.4 75.6" fill="none" stroke="#C62828" stroke-width="2"/><path d="M110.4 75.6 A36 36 0 0 0 128.3 67.5" fill="none" stroke="#C62828" stroke-width="2"/><line x1="121.4" y1="147.8" x2="121.4" y2="205.0" stroke="#1E6FD9" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="121.4" cy="205.0" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><polyline points="121.4,196.0 112.4,196.0 112.4,205.0" fill="none" stroke="#C62828" stroke-width="2"/><line x1="121.4" y1="147.8" x2="165.0" y2="110.8" stroke="#1E6FD9" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="165.0" cy="110.8" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><polyline points="158.2,116.6 164.0,123.5 170.9,117.6" fill="none" stroke="#C62828" stroke-width="2"/><line x1="121.4" y1="147.8" x2="68.8" y2="125.4" stroke="#1E6FD9" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="68.8" cy="125.4" r="3.5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><polyline points="77.0,129.0 80.6,120.7 72.3,117.2" fill="none" stroke="#C62828" stroke-width="2"/><circle cx="35.0" cy="205.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="21.0" y="215.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A</text><circle cx="245.0" cy="205.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="259.0" y="215.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">B</text><circle cx="105.0" cy="40.0" r="4" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="105.0" y="28.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">C</text><circle cx="121.4" cy="147.8" r="5" fill="#C62828" stroke="#fff" stroke-width="1.2"/><text x="133.4" y="152.8" font-size="13" font-weight="bold" fill="#C62828" text-anchor="start">I</text></g>
+            </svg>
+            <figcaption>Figura 4 – As bissetrizes se cruzam em $I$, que dista igualmente dos três lados.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Resolvendo Problemas</h4>
+        <p>Cada condição de distância é um lugar geométrico. A resposta é a <strong>interseção</strong> deles.</p>
+        <ul>
+            <li>Equidistante de <strong>dois pontos</strong> $\Rightarrow$ mediatriz.</li>
+            <li>Equidistante de <strong>duas retas</strong> $\Rightarrow$ bissetriz.</li>
+            <li>A uma distância <strong>fixa</strong> de um ponto $\Rightarrow$ circunferência.</li>
+        </ul>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>📍 Localização</h4>
+            <p>Para escolher um ponto à mesma distância de duas casas, usa-se a mediatriz do segmento entre elas.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🛣️ Ruas</h4>
+            <p>Um ponto à mesma distância de duas ruas que se cruzam fica na bissetriz do ângulo formado por elas.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>📡 Antenas</h4>
+            <p>Para atender três cidades com o mesmo alcance, a torre fica no circuncentro do triângulo formado por elas.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Ponto da Mediatriz</h4>
+        <p><strong>Enunciado:</strong> $P$ está na mediatriz de $AB$ e $PA=7$ cm. Quanto vale $PB$?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Todo ponto da mediatriz equidista dos extremos: $PB=\mathbf{7}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Distância ao Segmento</h4>
+        <p><strong>Enunciado:</strong> $AB=10$ cm e $P$ é um ponto da mediatriz com $PA=PB=13$ cm. Qual a distância de $P$ ao segmento $AB$?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $M$ é o ponto médio: $AM=5$ e $PM \perp AB$.<br>$PM=\sqrt{13^2-5^2}=\sqrt{144}=\mathbf{12}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Ponto da Bissetriz</h4>
+        <p><strong>Enunciado:</strong> $P$ está na bissetriz de um ângulo e dista $6$ cm de um dos lados. Qual a distância de $P$ ao outro lado?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Todo ponto da bissetriz equidista dos lados: $\mathbf{6}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: O Poço</h4>
+        <p><strong>Enunciado:</strong> Duas casas $A$ e $B$ estão a $20$ m uma da outra. Um poço fica na mediatriz de $AB$, a $24$ m do segmento. Qual a distância do poço a cada casa?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Metade da distância: $10$ m. Triângulo retângulo de catetos $10$ e $24$.<br>$d=\sqrt{10^2+24^2}=\sqrt{676}=\mathbf{26}$ m, igual para as duas casas.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Circuncentro do Triângulo Retângulo</h4>
+        <p><strong>Enunciado:</strong> Um triângulo retângulo tem catetos $6$ cm e $8$ cm. Em que ponto fica o circuncentro e quanto mede o raio da circunferência circunscrita?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Hipotenusa: $\sqrt{6^2+8^2}=10$ cm.<br>No triângulo retângulo, o circuncentro fica no <strong>ponto médio da hipotenusa</strong>.<br>Raio: $10 \div 2=\mathbf{5}$ cm (o circuncentro está a $5$ cm dos três vértices).</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Mediatriz e Equação</h4>
+        <p><strong>Enunciado:</strong> $P$ está na mediatriz de $AB$, com $PA=2x+3$ e $PB=x+9$. Calcule $x$ e $PA$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2x+3=x+9 \Rightarrow x=\mathbf{6}$. &nbsp; $PA=2 \cdot 6+3=\mathbf{15}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Distância à Mediatriz</h4>
+        <p><strong>Enunciado:</strong> $AB=16$ cm e $P$ está na mediatriz, a $6$ cm do ponto médio $M$. Calcule $PA$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $AM=8$ e $PM=6$: $PA=\sqrt{8^2+6^2}=\sqrt{100}=\mathbf{10}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Bissetriz e Equação</h4>
+        <p><strong>Enunciado:</strong> $P$ está na bissetriz de um ângulo. As distâncias aos lados são $3x-1$ e $x+5$. Calcule $x$ e a distância.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3x-1=x+5 \Rightarrow x=\mathbf{3}$. &nbsp; Distância: $3 \cdot 3-1=\mathbf{8}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Bissetriz de 64°</h4>
+        <p><strong>Enunciado:</strong> A bissetriz de um ângulo de $64^\circ$ forma que ângulos com os lados?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $64^\circ \div 2=\mathbf{32^\circ}$ com cada lado.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Circunferência</h4>
+        <p><strong>Enunciado:</strong> Qual é o lugar geométrico dos pontos do plano que distam $5$ cm de um ponto $O$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Uma <strong>circunferência</strong> de centro $O$ e raio $5$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Entre Duas Retas Paralelas</h4>
+        <p><strong>Enunciado:</strong> Duas ruas paralelas estão a $8$ m de distância. Onde ficam os pontos equidistantes das duas?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Em uma <strong>reta paralela às duas, no meio delas</strong>, a $4$ m de cada rua.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Circuncentro</h4>
+        <p><strong>Enunciado:</strong> As mediatrizes de um triângulo $ABC$ se cruzam em $O$ e $OA=9$ cm. Quanto valem $OB$ e $OC$? Qual o raio da circunferência circunscrita?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $O$ está nas três mediatrizes, então $OA=OB=OC$: $OB=OC=\mathbf{9}$ cm.<br>Raio: $\mathbf{9}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Incentro</h4>
+        <p><strong>Enunciado:</strong> O incentro $I$ de um triângulo está a $3$ cm de cada lado. Se $AB=10$ cm, qual a área do triângulo $AIB$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Base $AB=10$ e altura $=$ distância de $I$ a $AB$ $=3$.<br>Área $=\dfrac{10 \cdot 3}{2}=\mathbf{15}$ cm$^2$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Esquina</h4>
+        <p><strong>Enunciado:</strong> Duas ruas perpendiculares formam uma esquina. Um posto fica na bissetriz do ângulo da esquina, a $100$ m dela. A que distância de cada rua ele está? (Use $\sqrt{2} \approx 1{,}41$.)</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            A bissetriz forma $45^\circ$ com cada rua. A distância $d$ a uma rua satisfaz $d=100 \cdot \mathrm{sen}\,45^\circ=\dfrac{100}{\sqrt{2}}=50\sqrt{2}$.<br>$d \approx 50 \cdot 1{,}41=\mathbf{70{,}5}$ m, aproximadamente, igual para as duas ruas.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: No Plano Cartesiano</h4>
+        <p><strong>Enunciado:</strong> Dados $A(0,0)$ e $B(6,0)$, qual é a equação da mediatriz de $AB$? Que pontos dela distam $5$ de $A$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            O ponto médio é $(3,0)$ e a mediatriz é a reta vertical $\mathbf{x=3}$.<br>$P(3,y)$ com $PA=5$: $3^2+y^2=25 \Rightarrow y^2=16 \Rightarrow y=\pm 4$.<br>Pontos: $\mathbf{(3,4)}$ e $\mathbf{(3,-4)}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Mediatriz</h4>
+        <p>$P$ pertence à mediatriz de $AB$ e $PA=9$ cm. Então $PB$ vale</p>
+        <p>A) $4{,}5$ cm<br>B) $9$ cm<br>C) $18$ cm<br>D) não dá para saber</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Todo ponto da mediatriz equidista de $A$ e de $B$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Bissetriz</h4>
+        <p>A bissetriz de um ângulo é o lugar geométrico dos pontos</p>
+        <p>A) que estão a uma distância fixa do vértice<br>B) equidistantes dos dois lados do ângulo<br>C) equidistantes de dois pontos dados<br>D) de uma reta paralela a um dos lados</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>É o conjunto dos pontos que equidistam dos lados.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Circuncentro</h4>
+        <p>O ponto onde se cruzam as mediatrizes dos lados de um triângulo é equidistante</p>
+        <p>A) dos três lados<br>B) dos três vértices<br>C) apenas de dois vértices<br>D) das três alturas</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Ele está na mediatriz de cada lado, então $OA=OB=OC$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Incentro</h4>
+        <p>O ponto onde se cruzam as bissetrizes dos ângulos de um triângulo é equidistante</p>
+        <p>A) dos três vértices<br>B) dos pontos médios<br>C) dos três lados<br>D) apenas de dois lados</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Está na bissetriz de cada ângulo, logo equidista dos três lados.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Distância</h4>
+        <p>$AB=12$ cm e $P$ está na mediatriz, a $8$ cm do ponto médio de $AB$. $PA$ mede</p>
+        <p>A) $8$ cm<br>B) $10$ cm<br>C) $12$ cm<br>D) $14$ cm</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$PA=\sqrt{6^2+8^2}=10$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

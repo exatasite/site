@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9º Ano: Aula 20 - Volume de Prismas e Cilindros</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>9º Ano | Aula 20: Volume de Prismas e Cilindros</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>O <strong>volume</strong> mede o espaço que um sólido ocupa. Para prismas e cilindros, o cálculo é sempre o mesmo: a <strong>área da base</strong> multiplicada pela <strong>altura</strong>, como se o sólido fosse feito de camadas iguais empilhadas.</p>
+        <p>$$V = A_b \cdot h$$</p>
+        <p>(BNCC: EF09MA19.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. O que é Volume</h4>
+        <p>Volume é a quantidade de espaço ocupado por um sólido. A unidade básica é o <strong>metro cúbico</strong> (m³), o volume de um cubo de $1$ m de aresta. Também se usam o cm³ e o dm³.</p>
+        <p>Já a <strong>capacidade</strong> (quanto um recipiente comporta) usa o <strong>litro</strong>:</p>
+        <ul>
+            <li>$1$ dm³ $= 1$ L &nbsp; e &nbsp; $1$ cm³ $= 1$ mL;</li>
+            <li>$1$ m³ $= 1\,000$ dm³ $= 1\,000$ L.</li>
+        </ul>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>2. Volume do Prisma</h4>
+        <p>Um prisma tem duas bases iguais e paralelas, e as laterais são retângulos. Seu volume é a área da base vezes a altura:</p>
+        <p>$$V = A_b \cdot h$$</p>
+        <ul>
+            <li><strong>Cubo</strong> de aresta $a$: $V = a^3$.</li>
+            <li><strong>Paralelepípedo</strong> de dimensões $a$, $b$, $c$: $V = a \cdot b \cdot c$.</li>
+            <li><strong>Prisma triangular</strong>: $A_b = \dfrac{\text{base} \cdot \text{altura}}{2}$ e $V = A_b \cdot h$.</li>
+        </ul>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Paralelepípedo com dimensões a, b e h" style="width:100%; max-width:280px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle" stroke="#37474F" stroke-width="2" stroke-linejoin="round">
+ <polygon points="140,90 180,62 180,142 140,170" fill="#FFB74D"/>
+ <polygon points="40,90 140,90 180,62 80,62" fill="#81C784"/>
+ <rect x="40" y="90" width="100" height="80" fill="#4FC3F7"/>
+</g>
+<g font-family="Arial, sans-serif" text-anchor="middle" font-size="15" font-weight="bold" fill="#E65100">
+ <text x="90" y="190">a</text><text x="26" y="136">h</text><text x="176" y="166">b</text>
+</g>
+            </svg>
+            <figcaption>Figura 1 – No paralelepípedo, a área da base é $a \cdot b$ e a altura é $h$. Logo $V = a \cdot b \cdot h$.</figcaption>
+        </figure>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>3. Volume do Cilindro</h4>
+        <p>O cilindro tem duas bases circulares iguais. A área da base é $\pi r^2$, então</p>
+        <p>$$V = \pi r^2 \cdot h$$</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 260 165" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cilindro com raio r da base e altura h" style="width:100%; max-width:300px; display:block; margin:0 auto;">
+                <g font-family="Arial, sans-serif" text-anchor="middle" stroke="#37474F" stroke-width="2" stroke-linejoin="round">
+ <path d="M70 40 L70 130 A50 14 0 0 0 170 130 L170 40 Z" fill="#B39DDB"/>
+ <ellipse cx="120" cy="40" rx="50" ry="14" fill="#D1C4E9"/>
+</g>
+<g stroke="#E65100" stroke-width="2" stroke-dasharray="5 3"><line x1="120" y1="40" x2="170" y2="40"/></g>
+<g stroke="#E65100" stroke-width="2"><line x1="190" y1="40" x2="190" y2="130"/><line x1="184" y1="40" x2="196" y2="40"/><line x1="184" y1="130" x2="196" y2="130"/></g>
+<circle cx="120" cy="40" r="3" fill="#E65100"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" font-size="15" font-weight="bold" fill="#E65100">
+ <text x="208" y="90">h</text><text x="146" y="36" font-size="14" stroke="#fff" stroke-width="3" paint-order="stroke">r</text>
+</g>
+            </svg>
+            <figcaption>Figura 2 – Cilindro de raio $r$ e altura $h$: $V = \pi r^2 h$.</figcaption>
+        </figure>
+        <p>O resultado pode ficar em função de $\pi$ (por exemplo, $90\pi$ cm³) ou ser aproximado com $\pi \approx 3{,}14$.</p>
+    </div>
+
+    <div class="passo-teoria">
+        <h4>4. Como Resolver</h4>
+        <ol>
+            <li>Identifique a <strong>base</strong> do sólido (retângulo, triângulo, círculo...) e calcule sua área.</li>
+            <li>Identifique a <strong>altura</strong> do sólido, a distância entre as duas bases.</li>
+            <li>Multiplique: $V = A_b \cdot h$.</li>
+            <li>Confira as <strong>unidades</strong>: todas as medidas na mesma unidade; se pedir litros, converta.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🏊 Piscinas e Caixas-d'Água</h4>
+            <p>Para saber quantos litros de água cabem, calcula-se o volume em m³ e multiplica-se por $1\,000$.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🥫 Latas e Embalagens</h4>
+            <p>Latas e tambores são cilindros. Fabricantes calculam $\pi r^2 h$ para dar à lata o volume exato do produto.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🚚 Cargas e Caminhões</h4>
+            <p>O volume de uma caçamba (um paralelepípedo) diz quantos metros cúbicos de areia ou terra o caminhão carrega.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Cubo e Paralelepípedo</h4>
+        <p><strong>Enunciado:</strong> Calcule o volume de: a) um cubo de aresta $4$ cm &nbsp; b) um paralelepípedo de dimensões $5$ m, $3$ m e $2$ m.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) $V = a^3 = 4^3 = \mathbf{64}$ cm³.<br>b) $V = a \cdot b \cdot c = 5 \cdot 3 \cdot 2 = \mathbf{30}$ m³.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Prisma Triangular</h4>
+        <p><strong>Enunciado:</strong> Um prisma tem como base um triângulo retângulo de catetos $3$ cm e $4$ cm, e altura $10$ cm. Calcule o volume.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Área da base: $A_b = \dfrac{3 \cdot 4}{2} = 6$ cm².<br>2. $V = A_b \cdot h = 6 \cdot 10 = \mathbf{60}$ cm³.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Volume do Cilindro</h4>
+        <p><strong>Enunciado:</strong> Calcule o volume de um cilindro de raio $3$ cm e altura $10$ cm. (Use $\pi \approx 3{,}14$.)</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. Área da base: $A_b = \pi r^2 = \pi \cdot 3^2 = 9\pi$ cm².<br>2. $V = A_b \cdot h = 9\pi \cdot 10 = \mathbf{90\pi}$ cm³.<br>3. Com $\pi \approx 3{,}14$: $90 \cdot 3{,}14 = \mathbf{282{,}6}$ cm³.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: A Caixa-d'Água</h4>
+        <p><strong>Enunciado:</strong> Uma caixa-d'água tem forma de paralelepípedo com $2$ m de comprimento, $1{,}5$ m de largura e $1$ m de altura. Quantos litros ela comporta?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. $V = 2 \cdot 1{,}5 \cdot 1 = 3$ m³.<br>2. $1$ m³ $= 1\,000$ litros.<br>3. Capacidade: $3 \cdot 1\,000 = \mathbf{3\,000}$ litros.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Achando o Raio</h4>
+        <p><strong>Enunciado:</strong> Um cilindro tem volume $150\pi$ cm³ e altura $6$ cm. Qual é o raio da base?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1. $V = \pi r^2 h \implies 150\pi = \pi \cdot r^2 \cdot 6$.<br>2. $r^2 = \dfrac{150}{6} = 25$.<br>3. $r = \mathbf{5}$ cm.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Cubo</h4>
+        <p><strong>Enunciado:</strong> a) Calcule o volume de um cubo de aresta $7$ cm. b) Um cubo tem volume $125$ cm³. Quanto mede a aresta?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $7^3 = \mathbf{343}$ cm³.<br>b) $a^3 = 125 \implies a = \mathbf{5}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Paralelepípedo</h4>
+        <p><strong>Enunciado:</strong> Um paralelepípedo mede $8$ dm, $5$ dm e $3$ dm. Calcule o volume e a capacidade em litros ($1$ dm³ $= 1$ L).</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $V = 8 \cdot 5 \cdot 3 = \mathbf{120}$ dm³ $= \mathbf{120}$ litros.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: A Piscina</h4>
+        <p><strong>Enunciado:</strong> Uma piscina tem $10$ m de comprimento, $5$ m de largura e $1{,}6$ m de profundidade. Quantos litros de água ela comporta?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $V = 10 \cdot 5 \cdot 1{,}6 = 80$ m³ $= 80 \cdot 1\,000 = \mathbf{80\,000}$ litros.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Prisma Triangular</h4>
+        <p><strong>Enunciado:</strong> A base de um prisma é um triângulo de base $6$ cm e altura $4$ cm. A altura do prisma é $9$ cm. Calcule o volume.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $A_b = \dfrac{6 \cdot 4}{2} = 12$ cm². $V = 12 \cdot 9 = \mathbf{108}$ cm³.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Prisma de Base Quadrada</h4>
+        <p><strong>Enunciado:</strong> Um prisma tem base quadrada de lado $5$ cm e altura $12$ cm. Calcule o volume.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $A_b = 5^2 = 25$ cm². $V = 25 \cdot 12 = \mathbf{300}$ cm³.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Cilindro</h4>
+        <p><strong>Enunciado:</strong> Calcule o volume de um cilindro de raio $2$ cm e altura $7$ cm. Dê o resultado em função de $\pi$ e com $\pi \approx 3{,}14$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $V = \pi \cdot 2^2 \cdot 7 = \mathbf{28\pi}$ cm³ $\approx 28 \cdot 3{,}14 = \mathbf{87{,}92}$ cm³.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Cilindro com Diâmetro</h4>
+        <p><strong>Enunciado:</strong> Um cilindro tem diâmetro $10$ cm e altura $4$ cm. Calcule o volume ($\pi \approx 3{,}14$).</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Raio $= 5$ cm. $V = \pi \cdot 5^2 \cdot 4 = \mathbf{100\pi}$ cm³ $\approx \mathbf{314}$ cm³.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Achando a Altura</h4>
+        <p><strong>Enunciado:</strong> Um cilindro tem raio $6$ cm e volume $144\pi$ cm³. Qual é a altura?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $144\pi = \pi \cdot 36 \cdot h \implies h = \dfrac{144}{36} = \mathbf{4}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Caixa Cúbica</h4>
+        <p><strong>Enunciado:</strong> Quantos litros cabem em uma caixa cúbica de aresta $50$ cm?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $V = 50^3 = 125\,000$ cm³. Como $1$ L $= 1\,000$ cm³: $\dfrac{125\,000}{1\,000} = \mathbf{125}$ litros.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Dobrando o Raio</h4>
+        <p><strong>Enunciado:</strong> O raio da base de um cilindro é dobrado, e a altura é mantida. Por quanto fica multiplicado o volume?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Novo volume: $\pi (2r)^2 h = 4\pi r^2 h$. O volume fica multiplicado por <strong>$4$</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Volume do Cubo</h4>
+        <p>O volume de um cubo de aresta $3$ cm é</p>
+        <p>A) $9$ cm³<br>B) $18$ cm³<br>C) $27$ cm³<br>D) $81$ cm³</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$3^3 = 27$ cm³.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Volume do Paralelepípedo</h4>
+        <p>Um paralelepípedo mede $6$ m, $4$ m e $2$ m. Seu volume é</p>
+        <p>A) $12$ m³<br>B) $24$ m³<br>C) $48$ m³<br>D) $96$ m³</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$6 \cdot 4 \cdot 2 = 48$ m³.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Metros Cúbicos e Litros</h4>
+        <p>Um metro cúbico equivale a</p>
+        <p>A) $10$ litros<br>B) $100$ litros<br>C) $1\,000$ litros<br>D) $10\,000$ litros</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$1$ m³ $= 1\,000$ dm³ $= 1\,000$ L.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Volume do Cilindro</h4>
+        <p>O volume de um cilindro de raio $4$ cm e altura $5$ cm é</p>
+        <p>A) $20\pi$ cm³<br>B) $40\pi$ cm³<br>C) $80\pi$ cm³<br>D) $100\pi$ cm³</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$V = \pi \cdot 4^2 \cdot 5 = 80\pi$ cm³.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Volume de um Prisma</h4>
+        <p>Um prisma tem área da base $10$ m² e altura $6$ m. Seu volume é</p>
+        <p>A) $16$ m³<br>B) $30$ m³<br>C) $60$ m³<br>D) $120$ m³</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$V = A_b \cdot h = 10 \cdot 6 = 60$ m³.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
