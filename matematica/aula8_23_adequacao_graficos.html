@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8º Ano: Aula 23 - Adequação de Gráficos a uma Pesquisa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>8º Ano | Aula 23: Adequação de Gráficos a uma Pesquisa</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você aprende a <strong>escolher o gráfico mais adequado</strong> para os dados de uma pesquisa: <strong>colunas</strong> para comparar categorias, <strong>linhas</strong> para a variação no tempo e <strong>setores</strong> para partes de um todo. Também identifica <strong>gráficos enganosos</strong>, como os de eixo cortado.</p>
+        <p>(BNCC: EF08MA23.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Por Que Escolher o Gráfico Certo?</h4>
+        <p>Depois de coletar os dados de uma pesquisa, é preciso <strong>organizá-los</strong> e <strong>representá-los</strong>. O mesmo conjunto de dados pode ser mostrado de várias maneiras, mas <strong>cada gráfico</strong> comunica melhor um tipo de informação. Escolher o gráfico <strong>adequado</strong> evita erros de leitura.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Gráfico de Colunas (ou Barras)</h4>
+        <p><strong>Use para comparar categorias</strong> separadas: frutas, turmas, times. A altura (ou o comprimento) de cada coluna mostra a quantidade.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 330 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfico de colunas com a fruta preferida dos alunos: maçã 12, banana 18, uva 9 e laranja 15" style="width:100%; max-width:400px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="40.0" y1="150.0" x2="310.0" y2="150.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><line x1="40.0" y1="150.0" x2="40.0" y2="14.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><line x1="40.0" y1="150.0" x2="310.0" y2="150.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="34.0" y="154.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">0</text><line x1="40.0" y1="117.5" x2="310.0" y2="117.5" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="34.0" y="121.5" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">5</text><line x1="40.0" y1="85.0" x2="310.0" y2="85.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="34.0" y="89.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">10</text><line x1="40.0" y1="52.5" x2="310.0" y2="52.5" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="34.0" y="56.5" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">15</text><line x1="40.0" y1="20.0" x2="310.0" y2="20.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="34.0" y="24.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">20</text><rect x="62" y="72.0" width="40" height="78.0" fill="#1E6FD9" stroke="#fff" stroke-width="1.5"/><text x="82.0" y="67.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">12</text><text x="82.0" y="166.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Maçã</text><rect x="126" y="33.0" width="40" height="117.0" fill="#F57C00" stroke="#fff" stroke-width="1.5"/><text x="146.0" y="28.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">18</text><text x="146.0" y="166.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Banana</text><rect x="190" y="91.5" width="40" height="58.5" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/><text x="210.0" y="86.5" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">9</text><text x="210.0" y="166.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Uva</text><rect x="254" y="52.5" width="40" height="97.5" fill="#7C4DFF" stroke="#fff" stroke-width="1.5"/><text x="274.0" y="47.5" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">15</text><text x="274.0" y="166.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Laranja</text><text x="175.0" y="184.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">fruta preferida (nº de alunos)</text></g>
+            </svg>
+            <figcaption>Figura 1 – Colunas: ótimo para comparar quantidades entre categorias.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Gráfico de Linhas</h4>
+        <p><strong>Use para mostrar a variação ao longo do tempo</strong>: temperatura de cada hora, vendas de cada mês. A linha une os pontos e mostra se os valores <strong>sobem</strong>, <strong>descem</strong> ou <strong>se mantêm</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 330 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfico de linhas com as vendas de janeiro a junho, que crescem de 8 para 19 mil reais" style="width:100%; max-width:400px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="40.0" y1="150.0" x2="320.0" y2="150.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><line x1="40.0" y1="150.0" x2="40.0" y2="14.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><line x1="40.0" y1="150.0" x2="320.0" y2="150.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="34.0" y="154.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">0</text><line x1="40.0" y1="117.5" x2="320.0" y2="117.5" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="34.0" y="121.5" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">5</text><line x1="40.0" y1="85.0" x2="320.0" y2="85.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="34.0" y="89.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">10</text><line x1="40.0" y1="52.5" x2="320.0" y2="52.5" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="34.0" y="56.5" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">15</text><line x1="40.0" y1="20.0" x2="320.0" y2="20.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="34.0" y="24.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">20</text><polyline points="70.0,98.0 118.0,85.0 166.0,91.5 214.0,59.0 262.0,46.0 310.0,26.5" fill="none" stroke="#1E6FD9" stroke-width="3.5" stroke-linejoin="round"/><circle cx="70.0" cy="98.0" r="5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="70.0" y="88.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">8</text><text x="70.0" y="166.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Jan</text><circle cx="118.0" cy="85.0" r="5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="118.0" y="75.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">10</text><text x="118.0" y="166.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Fev</text><circle cx="166.0" cy="91.5" r="5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="166.0" y="81.5" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">9</text><text x="166.0" y="166.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Mar</text><circle cx="214.0" cy="59.0" r="5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="214.0" y="49.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">14</text><text x="214.0" y="166.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Abr</text><circle cx="262.0" cy="46.0" r="5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="262.0" y="36.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">16</text><text x="262.0" y="166.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Mai</text><circle cx="310.0" cy="26.5" r="5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="310.0" y="16.5" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">19</text><text x="310.0" y="166.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Jun</text><text x="180.0" y="184.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">vendas (em milhares de reais)</text></g>
+            </svg>
+            <figcaption>Figura 2 – Linhas: mostram a evolução dos dados no tempo.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Gráfico de Setores (Pizza)</h4>
+        <p><strong>Use para mostrar partes de um todo</strong>, em geral em <strong>porcentagem</strong>. O círculo representa $100\%$ e cada setor tem ângulo proporcional à parte: $25\%$ corresponde a $0{,}25 \cdot 360^\circ=90^\circ$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 330 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfico de setores com os meios de transporte até a escola: ônibus 40 por cento, a pé 25, carro 20 e bicicleta 15" style="width:100%; max-width:400px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><path d="M95 90 L95.0 20.0 A70 70 0 0 1 136.1 146.6 Z" fill="#1E6FD9" stroke="#fff" stroke-width="2.5"/><text x="136.3" y="81.6" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">40%</text><path d="M95 90 L136.1 146.6 A70 70 0 0 1 38.4 131.1 Z" fill="#F57C00" stroke="#fff" stroke-width="2.5"/><text x="88.2" y="137.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">25%</text><path d="M95 90 L38.4 131.1 A70 70 0 0 1 38.4 48.9 Z" fill="#2E7D32" stroke="#fff" stroke-width="2.5"/><text x="51.6" y="95.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">20%</text><path d="M95 90 L38.4 48.9 A70 70 0 0 1 95.0 20.0 Z" fill="#7C4DFF" stroke="#fff" stroke-width="2.5"/><text x="75.3" y="56.3" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">15%</text><rect x="195" y="46" width="16" height="16" rx="3" fill="#1E6FD9"/><text x="219.0" y="59.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">Ônibus</text><rect x="195" y="74" width="16" height="16" rx="3" fill="#F57C00"/><text x="219.0" y="87.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">A pé</text><rect x="195" y="102" width="16" height="16" rx="3" fill="#2E7D32"/><text x="219.0" y="115.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">Carro</text><rect x="195" y="130" width="16" height="16" rx="3" fill="#7C4DFF"/><text x="219.0" y="143.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">Bicicleta</text><text x="250.0" y="28.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Como vem à escola</text></g>
+            </svg>
+            <figcaption>Figura 3 – Setores: as partes somam $100\%$ ($40+25+20+15=100$).</figcaption>
+        </figure>
+        <p>Outros tipos: <strong>pictograma</strong> (com desenhos) e <strong>histograma</strong> (dados agrupados em classes, na próxima aula).</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Cuidado com Gráficos Enganosos</h4>
+        <p>Um gráfico pode <strong>distorcer</strong> a mensagem. Um erro comum é <strong>cortar o eixo</strong> vertical, sem começar do zero:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 340 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dois gráficos de colunas com os mesmos valores 50 e 52, um com eixo cortado que exagera a diferença e outro com eixo completo" style="width:100%; max-width:420px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="105.0" y="16.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">eixo cortado (48 a 54)</text><text x="265.0" y="16.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">eixo completo (0 a 60)</text><line x1="40.0" y1="150.0" x2="170.0" y2="150.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><line x1="40.0" y1="150.0" x2="40.0" y2="26.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><line x1="40.0" y1="150.0" x2="170.0" y2="150.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="35.0" y="154.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">48</text><line x1="40.0" y1="110.0" x2="170.0" y2="110.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="35.0" y="114.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">50</text><line x1="40.0" y1="70.0" x2="170.0" y2="70.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="35.0" y="74.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">52</text><line x1="40.0" y1="30.0" x2="170.0" y2="30.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="35.0" y="34.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">54</text><rect x="62" y="110" width="34" height="40" fill="#F57C00"/><text x="79.0" y="105.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">50</text><text x="79.0" y="166.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A</text><rect x="110" y="70" width="34" height="80" fill="#1E6FD9"/><text x="127.0" y="65.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">52</text><text x="127.0" y="166.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">B</text><line x1="200.0" y1="150.0" x2="330.0" y2="150.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><line x1="200.0" y1="150.0" x2="200.0" y2="26.0" stroke="#37474F" stroke-width="2" stroke-linecap="round"/><line x1="200.0" y1="150.0" x2="330.0" y2="150.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="195.0" y="154.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">0</text><line x1="200.0" y1="110.0" x2="330.0" y2="110.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="195.0" y="114.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">20</text><line x1="200.0" y1="70.0" x2="330.0" y2="70.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="195.0" y="74.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">40</text><line x1="200.0" y1="30.0" x2="330.0" y2="30.0" stroke="#E3ECF7" stroke-width="1" stroke-linecap="round"/><text x="195.0" y="34.0" font-size="10" font-weight="normal" fill="#37474F" text-anchor="end">60</text><rect x="222" y="50" width="34" height="100" fill="#F57C00"/><text x="239.0" y="45.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">50</text><text x="239.0" y="166.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A</text><rect x="270" y="46" width="34" height="104" fill="#1E6FD9"/><text x="287.0" y="41.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">52</text><text x="287.0" y="166.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">B</text></g>
+            </svg>
+            <figcaption>Figura 4 – Mesmos dados ($50$ e $52$). Com o eixo cortado, $B$ parece o dobro de $A$; na verdade, é só $4\%$ maior.</figcaption>
+        </figure>
+        <p>Outros cuidados: escalas diferentes entre os eixos, efeitos 3D que escondem valores e falta de título, de unidades ou de legenda.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>📰 Notícias</h4>
+            <p>Jornais usam gráficos o tempo todo. Saber escolher e ler o tipo certo ajuda a não ser enganado.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🗳️ Pesquisas de Opinião</h4>
+            <p>Resultados de pesquisas costumam aparecer em gráficos de setores ou de barras, com as porcentagens.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>📱 Seus Dados</h4>
+            <p>O tempo de tela do celular é mostrado em colunas por dia, e o desempenho de um jogo, em linhas ao longo do tempo.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Evolução no Tempo</h4>
+        <p><strong>Enunciado:</strong> Qual gráfico é mais adequado para mostrar a <strong>temperatura de uma cidade a cada hora do dia</strong>?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            <strong>Gráfico de linhas</strong>: mostra a variação dos valores ao longo do tempo.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Parte de um Todo</h4>
+        <p><strong>Enunciado:</strong> Qual gráfico é mais adequado para mostrar as <strong>porcentagens</strong> dos meios de transporte usados pelos alunos de uma escola?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            <strong>Gráfico de setores</strong>: cada setor é uma parte do todo ($100\%$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Comparar Categorias</h4>
+        <p><strong>Enunciado:</strong> Qual gráfico é mais adequado para comparar o <strong>número de alunos de cada turma</strong> de uma escola?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            <strong>Gráfico de colunas (ou de barras)</strong>: compara a quantidade de cada categoria.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Lendo o Setor</h4>
+        <p><strong>Enunciado:</strong> No gráfico de setores da Figura 3, $40\%$ dos $200$ alunos vão de ônibus. Quantos alunos são?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $40\% \text{ de } 200=0{,}4 \cdot 200=\mathbf{80}$ alunos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Eixo Cortado</h4>
+        <p><strong>Enunciado:</strong> Dois produtos custam $A=50$ e $B=52$. Em um gráfico de colunas com eixo de $48$ a $54$, $B$ parece o dobro de $A$. Qual a diferença real, em porcentagem?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{52}{50}=1{,}04$: $B$ é só $\mathbf{4\%}$ maior que $A$.<br>O eixo cortado <strong>exagera</strong> a diferença. Com o eixo começando em $0$, as colunas ficam quase iguais.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Qual Gráfico?</h4>
+        <p><strong>Enunciado:</strong> Indique o gráfico mais adequado: a) evolução do preço do dólar ao longo do ano &nbsp; b) gols marcados por cinco jogadores &nbsp; c) divisão do salário em moradia, alimentação, transporte e lazer (em $\%$) &nbsp; d) quantidade de chuva em cada mês</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Linhas</strong> (variação no tempo).<br>b) <strong>Colunas</strong> (comparar categorias).<br>c) <strong>Setores</strong> (partes de um todo).<br>d) <strong>Linhas</strong> ou <strong>colunas</strong> (valores por mês; as colunas também comparam bem os meses).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Lendo as Colunas</h4>
+        <p><strong>Enunciado:</strong> Na Figura 1 (maçã $12$, banana $18$, uva $9$, laranja $15$), qual a fruta preferida? Quantos alunos responderam? Que fração escolheu uva?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Preferida: <strong>banana</strong> ($18$).<br>Total: $12+18+9+15=\mathbf{54}$ alunos.<br>Uva: $\dfrac{9}{54}=\mathbf{\dfrac{1}{6}}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Setores em Números</h4>
+        <p><strong>Enunciado:</strong> Em uma escola com $400$ alunos, os transportes são: ônibus $40\%$, a pé $25\%$, carro $20\%$ e bicicleta $15\%$. Quantos alunos usam cada um?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Ônibus: $0{,}40 \cdot 400=\mathbf{160}$. &nbsp; A pé: $0{,}25 \cdot 400=\mathbf{100}$.<br>Carro: $0{,}20 \cdot 400=\mathbf{80}$. &nbsp; Bicicleta: $0{,}15 \cdot 400=\mathbf{60}$.<br>Soma: $160+100+80+60=400$ ✓.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Ângulos dos Setores</h4>
+        <p><strong>Enunciado:</strong> Para desenhar o gráfico do problema anterior, quantos graus deve ter cada setor?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Ônibus: $0{,}40 \cdot 360^\circ=\mathbf{144^\circ}$. &nbsp; A pé: $0{,}25 \cdot 360^\circ=\mathbf{90^\circ}$.<br>Carro: $0{,}20 \cdot 360^\circ=\mathbf{72^\circ}$. &nbsp; Bicicleta: $0{,}15 \cdot 360^\circ=\mathbf{54^\circ}$.<br>Soma: $144+90+72+54=360^\circ$ ✓.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Lendo as Linhas</h4>
+        <p><strong>Enunciado:</strong> Na Figura 2, as vendas foram $8,10,9,14,16,19$ (em milhares de reais, de janeiro a junho). Qual o aumento de janeiro a junho? Em que mês houve o maior crescimento em relação ao mês anterior?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Aumento: $19-8=\mathbf{11}$ mil reais.<br>Variações: Fev $+2$; Mar $-1$; Abr $+5$; Mai $+2$; Jun $+3$.<br>Maior crescimento: <strong>abril</strong> ($+5$ mil).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Gráfico Inadequado 1</h4>
+        <p><strong>Enunciado:</strong> Por que um gráfico de setores <strong>não</strong> é adequado para mostrar a temperatura de uma cidade a cada hora do dia?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Porque as temperaturas <strong>não são partes de um todo</strong> que soma $100\%$. O que interessa é a <strong>variação no tempo</strong>, que o gráfico de linhas mostra bem.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Gráfico Inadequado 2</h4>
+        <p><strong>Enunciado:</strong> Um gráfico de <strong>linhas</strong> é adequado para comparar o número de moradores de cinco bairros diferentes? Explique.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            <strong>Não é o ideal.</strong> A linha liga os pontos como se houvesse continuidade entre eles, mas bairros são categorias <strong>separadas</strong>. O gráfico de <strong>colunas</strong> é melhor.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Eixo Cortado</h4>
+        <p><strong>Enunciado:</strong> Em um gráfico, $A=80$ e $B=84$, e o eixo vertical começa em $78$. Que alturas aparecem para as colunas? Quantas vezes $B$ parece maior que $A$? Qual a diferença real em porcentagem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Alturas: $80-78=2$ e $84-78=6$.<br>$B$ parece $\dfrac{6}{2}=\mathbf{3}$ vezes maior.<br>Real: $\dfrac{84}{80}=1{,}05$, ou seja, só $\mathbf{5\%}$ maior.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Completando o Setor</h4>
+        <p><strong>Enunciado:</strong> Em um gráfico de setores, três partes valem $30\%$, $25\%$ e $10\%$. Quanto vale a quarta parte?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $100\%-(30\%+25\%+10\%)=100\%-65\%=\mathbf{35\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Esporte Favorito</h4>
+        <p><strong>Enunciado:</strong> Em uma pesquisa com $40$ alunos, o esporte favorito foi: futebol $16$, vôlei $10$, basquete $8$ e natação $6$. Que gráficos são adequados? Calcule os ângulos para o gráfico de setores.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Adequados: <strong>colunas</strong> (comparar categorias) e <strong>setores</strong> (partes do total de $40$).<br>Futebol: $\dfrac{16}{40}=40\%=\mathbf{144^\circ}$. &nbsp; Vôlei: $\dfrac{10}{40}=25\%=\mathbf{90^\circ}$.<br>Basquete: $\dfrac{8}{40}=20\%=\mathbf{72^\circ}$. &nbsp; Natação: $\dfrac{6}{40}=15\%=\mathbf{54^\circ}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Evolução no Tempo</h4>
+        <p>Para mostrar como o preço de um produto variou mês a mês durante um ano, o gráfico mais adequado é o de</p>
+        <p>A) setores<br>B) linhas<br>C) pictograma<br>D) setores em $3$D</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>O gráfico de linhas mostra a variação ao longo do tempo.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Partes do Todo</h4>
+        <p>Para representar a divisão de um orçamento em porcentagens, que somam $100\%$, o gráfico mais adequado é o de</p>
+        <p>A) linhas<br>B) colunas<br>C) setores<br>D) pontos</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>O gráfico de setores mostra as partes de um todo.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Comparar Categorias</h4>
+        <p>Para comparar o número de livros lidos por cada um de cinco alunos, o gráfico mais adequado é o de</p>
+        <p>A) linhas<br>B) setores<br>C) colunas<br>D) nenhum deles</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>As colunas comparam bem as categorias separadas.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Ângulo do Setor</h4>
+        <p>Em um gráfico de setores, uma parte de $25\%$ é representada por um setor de</p>
+        <p>A) $25^\circ$<br>B) $45^\circ$<br>C) $90^\circ$<br>D) $120^\circ$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$0{,}25 \cdot 360^\circ=90^\circ$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Gráfico Enganoso</h4>
+        <p>Um gráfico de colunas cujo eixo vertical não começa em zero pode</p>
+        <p>A) mostrar corretamente as proporções entre as colunas<br>B) exagerar as diferenças entre os valores<br>C) diminuir todos os valores<br>D) trocar a ordem das categorias</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>O eixo cortado faz pequenas diferenças parecerem grandes.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
