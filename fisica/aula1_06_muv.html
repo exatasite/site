@@ -321,15 +321,133 @@
 <section class="TESTE" id="testes">
     <h3>🎓 TESTES (T 11 a 15)</h3>
 
-    <div class="card" style="text-align:center; padding:60px 20px; background:#f8f9fa; border:2px dashed #3498db; border-radius:12px; margin-top:20px;">
-        <h2 style="color:#3498db; font-size:2.5rem; margin-bottom:15px;">
-            🚧 EM BREVE!
-        </h2>
-
-        <p style="font-size:1.2rem; color:#555;">
-            Questões de vestibulares serão disponibilizadas em breve.
+    <article class="questao">
+        <h4>T 11: (ENEM 2017) Frenagem e Distância de Parada</h4>
+        <p>Um motorista que atende a uma chamada de celular é levado à desatenção, aumentando a possibilidade de acidentes ocorrerem em razão do aumento de seu tempo de reação. Considere dois motoristas, o primeiro atento e o segundo utilizando o celular enquanto dirige. Eles aceleram seus carros inicialmente a $1,00\text{ m/s}^2$. Em resposta a uma emergência, freiam com uma desaceleração igual a $5,00\text{ m/s}^2$. O motorista atento aciona o freio à velocidade de $14,0\text{ m/s}$, enquanto o desatento, em situação análoga, leva $1,00\text{ s}$ a mais para iniciar a frenagem.</p>
+        <p>Que distância o motorista desatento percorre a mais do que o motorista atento, até a parada total dos carros?</p>
+        <p>
+            A) $2,90\text{ m}$<br>
+            B) $14,0\text{ m}$<br>
+            C) $14,5\text{ m}$<br>
+            D) $15,0\text{ m}$<br>
+            E) $17,4\text{ m}$
         </p>
-    </div>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong> Alternativa <strong>E</strong></p>
+            <p><strong>1. Motorista atento (frenagem a partir de $v_0 = 14,0\text{ m/s}$ e $a = -5,00\text{ m/s}^2$):</strong></p>
+            $$
+            \begin{aligned}
+                v^2 &= v_0^2 + 2a\Delta S_1 \\
+                0^2 &= 14^2 + 2(-5)\Delta S_1 \\
+                10\Delta S_1 &= 196 \implies \Delta S_1 = 19,6\text{ m}
+            \end{aligned}
+            $$
+            <p><strong>2. Motorista desatento (acelera por mais $1,00\text{ s}$ com $a = 1,00\text{ m/s}^2$ antes de frear):</strong></p>
+            <p>Distância durante o tempo de reação:</p>
+            $$ \Delta S_r = v_0 t + \frac{1}{2}at^2 = 14(1) + \frac{1}{2}(1)(1)^2 = 14,5\text{ m} $$
+            <p>Velocidade ao iniciar a frenagem:</p>
+            $$ v_1 = v_0 + at = 14 + 1(1) = 15,0\text{ m/s} $$
+            <p>Distância de frenagem:</p>
+            $$ 0^2 = 15^2 + 2(-5)\Delta S_f \implies 10\Delta S_f = 225 \implies \Delta S_f = 22,5\text{ m} $$
+            <p>Distância total do desatento: $\Delta S_2 = 14,5 + 22,5 = 37,0\text{ m}$.</p>
+            <p><strong>3. Diferença de distâncias:</strong></p>
+            $$ \Delta S_2 - \Delta S_1 = 37,0 - 19,6 = \mathbf{17,4\text{ m}} $$
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>T 12: (FUVEST) Frenagem e Equação de Torricelli</h4>
+        <p>Um veículo viaja em uma estrada retilínea com velocidade constante de $72\text{ km/h}$. Ao avistar um obstáculo, o motorista aciona os freios, imprimindo uma desaceleração constante de $5\text{ m/s}^2$ até parar completamente. Qual é a distância percorrida pelo veículo desde o instante em que os freios são acionados até a parada total?</p>
+        <p>
+            A) $20\text{ m}$<br>
+            B) $40\text{ m}$<br>
+            C) $50\text{ m}$<br>
+            D) $60\text{ m}$<br>
+            E) $80\text{ m}$
+        </p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong> Alternativa <strong>B</strong></p>
+            <p><strong>1. Conversão da velocidade inicial para $\text{m/s}$:</strong></p>
+            $$ v_0 = \frac{72}{3,6} = 20\text{ m/s} $$
+            <p><strong>2. Aplicação da Equação de Torricelli ($v = 0$ e $a = -5\text{ m/s}^2$):</strong></p>
+            $$
+            \begin{aligned}
+                v^2 &= v_0^2 + 2a\Delta S \\
+                0^2 &= 20^2 + 2(-5)\Delta S \\
+                10\Delta S &= 400 \implies \Delta S = \mathbf{40\text{ m}}
+            \end{aligned}
+            $$
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>T 13: (UNESP) Função Horária da Posição no MUV</h4>
+        <p>Um ponto material movimenta-se em linha reta de acordo com a função horária $S = 10 - 6t + 2t^2$, com $S$ em metros e $t$ em segundos. A velocidade inicial e a aceleração escalar desse ponto material são, respectivamente:</p>
+        <p>
+            A) $-6\text{ m/s}$ e $2\text{ m/s}^2$<br>
+            B) $10\text{ m/s}$ e $4\text{ m/s}^2$<br>
+            C) $-6\text{ m/s}$ e $4\text{ m/s}^2$<br>
+            D) $6\text{ m/s}$ e $2\text{ m/s}^2$<br>
+            E) $10\text{ m/s}$ e $-6\text{ m/s}^2$
+        </p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong> Alternativa <strong>C</strong></p>
+            <p>Comparando $S = 10 - 6t + 2t^2$ com a função horária do MUV $S = S_0 + v_0 t + \frac{1}{2}at^2$:</p>
+            <ul>
+                <li>$S_0 = 10\text{ m}$</li>
+                <li>$v_0 = \mathbf{-6\text{ m/s}}$</li>
+                <li>$\frac{1}{2}a = 2 \implies a = 2 \cdot 2 = \mathbf{4\text{ m/s}^2}$</li>
+            </ul>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>T 14: (Mackenzie-SP) Aceleração Escalar Média</h4>
+        <p>Um automóvel parte do repouso e atinge a velocidade de $108\text{ km/h}$ em $6\text{ segundos}$, mantendo uma aceleração escalar constante. A aceleração escalar desse automóvel, em $\text{m/s}^2$, é igual a:</p>
+        <p>
+            A) $3\text{ m/s}^2$<br>
+            B) $5\text{ m/s}^2$<br>
+            C) $6\text{ m/s}^2$<br>
+            D) $10\text{ m/s}^2$<br>
+            E) $18\text{ m/s}^2$
+        </p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong> Alternativa <strong>B</strong></p>
+            <p><strong>1. Conversão da velocidade final para $\text{m/s}$:</strong></p>
+            $$ v = \frac{108}{3,6} = 30\text{ m/s} $$
+            <p><strong>2. Cálculo da aceleração ($v_0 = 0$ e $t = 6\text{ s}$):</strong></p>
+            $$ a = \frac{v - v_0}{t} = \frac{30 - 0}{6} = \mathbf{5\text{ m/s}^2} $$
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>T 15: (UNICAMP) Decolagem e Equação de Torricelli</h4>
+        <p>Um avião precisa atingir uma velocidade de $60\text{ m/s}$ para decolar. Partindo do repouso e mantendo uma aceleração escalar constante de $2,0\text{ m/s}^2$, qual deve ser o comprimento mínimo da pista de decolagem?</p>
+        <p>
+            A) $450\text{ m}$<br>
+            B) $600\text{ m}$<br>
+            C) $900\text{ m}$<br>
+            D) $1\,200\text{ m}$<br>
+            E) $1\,800\text{ m}$
+        </p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong> Alternativa <strong>C</strong></p>
+            <p>Aplicando a Equação de Torricelli ($v_0 = 0$, $v = 60\text{ m/s}$ e $a = 2,0\text{ m/s}^2$):</p>
+            $$
+            \begin{aligned}
+                v^2 &= v_0^2 + 2a\Delta S \\
+                60^2 &= 0^2 + 2(2,0)\Delta S \\
+                3\,600 &= 4\Delta S \\
+                \Delta S &= \frac{3\,600}{4} = \mathbf{900\text{ m}}
+            \end{aligned}
+            $$
+        </div>
+    </article>
 </section>
 
 </div>
