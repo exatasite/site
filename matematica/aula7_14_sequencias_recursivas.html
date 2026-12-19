@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 14 - Sequências Recursivas e Não Recursivas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 14: Sequências Recursivas e Não Recursivas</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você classifica sequências em <strong>recursivas</strong> e <strong>não recursivas</strong> e reconhece que a ideia de <strong>recursão</strong> aparece na Matemática, nas artes e na literatura.</p>
+        <p>(BNCC: EF07MA14.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. O que é uma Sequência</h4>
+        <p>Sequência é uma lista de números em ordem: $a_1,a_2,a_3,\dots$ O $a_1$ é o <strong>1º termo</strong>, o $a_2$ o 2º, e assim por diante. Existem duas maneiras de descrever a regra.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Sequência Recursiva</h4>
+        <p>Na <strong>sequência recursiva</strong>, cada termo é calculado a partir do <strong>anterior</strong>, e damos o primeiro termo. Exemplo: $a_1=3$ e $a_{n+1}=2\cdot a_n$ gera $3,6,12,24,\dots$</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quatro caixas com 3, 6, 12 e 24 ligadas por setas de vezes 2" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="16.0" font-size="12.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Recursiva: comece em 3 e multiplique por 2</text><rect x="20.0" y="60.0" width="56.0" height="40.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="48.0" y="86.3" font-size="18" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3</text><text x="48.0" y="50.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">a1</text><line x1="80.0" y1="80.0" x2="105.0" y2="80.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="111.0,80.0 105.0,83.6 105.0,76.4" fill="#1E3A5F"/><text x="98.0" y="72.0" font-size="12.5" font-weight="bold" fill="#C62828" text-anchor="middle">× 2</text><rect x="115.0" y="60.0" width="56.0" height="40.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="143.0" y="86.3" font-size="18" font-weight="bold" fill="#F57C00" text-anchor="middle">6</text><text x="143.0" y="50.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">a2</text><line x1="175.0" y1="80.0" x2="200.0" y2="80.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="206.0,80.0 200.0,83.6 200.0,76.4" fill="#1E3A5F"/><text x="193.0" y="72.0" font-size="12.5" font-weight="bold" fill="#C62828" text-anchor="middle">× 2</text><rect x="210.0" y="60.0" width="56.0" height="40.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="238.0" y="86.3" font-size="18" font-weight="bold" fill="#2E7D32" text-anchor="middle">12</text><text x="238.0" y="50.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">a3</text><line x1="270.0" y1="80.0" x2="295.0" y2="80.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="301.0,80.0 295.0,83.6 295.0,76.4" fill="#1E3A5F"/><text x="288.0" y="72.0" font-size="12.5" font-weight="bold" fill="#C62828" text-anchor="middle">× 2</text><rect x="305.0" y="60.0" width="56.0" height="40.0" rx="6" fill="#fff" stroke="#7C4DFF" stroke-width="2"/><text x="333.0" y="86.3" font-size="18" font-weight="bold" fill="#7C4DFF" text-anchor="middle">24</text><text x="333.0" y="50.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">a4</text><text x="190.0" y="134.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">regra: cada termo = anterior × 2</text><text x="190.0" y="162.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">para achar o 4º, preciso do 3º</text></g>
+            </svg>
+            <figcaption>Figura 1 – Sequência recursiva.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Sequência Não Recursiva</h4>
+        <p>Na <strong>não recursiva</strong>, o termo vem direto da sua <strong>posição</strong>. Com $a_n=2n+1$, o $10^\circ$ termo é $2\cdot10+1=21$, sem calcular os anteriores.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 184" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela com posições 1 a 5 e termos 3, 5, 7, 9 e 11" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="16.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Não recursiva: a(n) = 2 · n + 1</text><rect x="14.0" y="38.0" width="60.0" height="32.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="44.0" y="58.0" font-size="11.5" font-weight="bold" fill="#fff" text-anchor="middle">posição n</text><rect x="14.0" y="84.0" width="60.0" height="32.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="44.0" y="103.8" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">termo a(n)</text><rect x="88.0" y="38.0" width="48.0" height="32.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="112.0" y="59.6" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1</text><rect x="88.0" y="84.0" width="48.0" height="32.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="112.0" y="105.6" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="middle">3</text><line x1="112.0" y1="72.0" x2="112.0" y2="82.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><rect x="146.0" y="38.0" width="48.0" height="32.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="170.0" y="59.6" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">2</text><rect x="146.0" y="84.0" width="48.0" height="32.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="170.0" y="105.6" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="middle">5</text><line x1="170.0" y1="72.0" x2="170.0" y2="82.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><rect x="204.0" y="38.0" width="48.0" height="32.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="228.0" y="59.6" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3</text><rect x="204.0" y="84.0" width="48.0" height="32.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="228.0" y="105.6" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="middle">7</text><line x1="228.0" y1="72.0" x2="228.0" y2="82.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><rect x="262.0" y="38.0" width="48.0" height="32.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="286.0" y="59.6" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">4</text><rect x="262.0" y="84.0" width="48.0" height="32.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="286.0" y="105.6" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="middle">9</text><line x1="286.0" y1="72.0" x2="286.0" y2="82.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><rect x="320.0" y="38.0" width="48.0" height="32.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="344.0" y="59.6" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">5</text><rect x="320.0" y="84.0" width="48.0" height="32.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="344.0" y="105.6" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="middle">11</text><line x1="344.0" y1="72.0" x2="344.0" y2="82.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><text x="190.0" y="146.0" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">posição 10: a(10) = 2 · 10 + 1 = 21</text><text x="190.0" y="172.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">direto, sem calcular os termos anteriores</text></g>
+            </svg>
+            <figcaption>Figura 2 – $a_n=2n+1$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Um Exemplo Famoso: Fibonacci</h4>
+        <p>Na sequência de <strong>Fibonacci</strong> cada termo é a soma dos <strong>dois</strong> anteriores: $1,1,2,3,5,8,13,21,\dots$ É recursiva, e aparece em flores, conchas e pinhas.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 172" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sequência 1, 1, 2, 3, 5, 8 com a soma dos dois anteriores sob cada termo" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="16.0" font-size="12.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Fibonacci: cada termo = soma dos dois anteriores</text><rect x="14.0" y="48.0" width="48.0" height="38.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="38.0" y="73.3" font-size="18" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1</text><rect x="74.0" y="48.0" width="48.0" height="38.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="98.0" y="73.3" font-size="18" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1</text><rect x="134.0" y="48.0" width="48.0" height="38.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="158.0" y="73.3" font-size="18" font-weight="bold" fill="#F57C00" text-anchor="middle">2</text><rect x="194.0" y="48.0" width="48.0" height="38.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="218.0" y="73.3" font-size="18" font-weight="bold" fill="#2E7D32" text-anchor="middle">3</text><rect x="254.0" y="48.0" width="48.0" height="38.0" rx="6" fill="#fff" stroke="#7C4DFF" stroke-width="2"/><text x="278.0" y="73.3" font-size="18" font-weight="bold" fill="#7C4DFF" text-anchor="middle">5</text><rect x="314.0" y="48.0" width="48.0" height="38.0" rx="6" fill="#fff" stroke="#7C4DFF" stroke-width="2"/><text x="338.0" y="73.3" font-size="18" font-weight="bold" fill="#7C4DFF" text-anchor="middle">8</text><line x1="158.0" y1="88.0" x2="158.0" y2="104.0" stroke="#F57C00" stroke-width="2" stroke-linecap="round"/><text x="158.0" y="120.0" font-size="11.5" font-weight="bold" fill="#F57C00" text-anchor="middle">1 + 1</text><line x1="218.0" y1="88.0" x2="218.0" y2="104.0" stroke="#2E7D32" stroke-width="2" stroke-linecap="round"/><text x="218.0" y="120.0" font-size="11.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">1 + 2</text><line x1="278.0" y1="88.0" x2="278.0" y2="104.0" stroke="#7C4DFF" stroke-width="2" stroke-linecap="round"/><text x="278.0" y="120.0" font-size="11.5" font-weight="bold" fill="#7C4DFF" text-anchor="middle">2 + 3</text><line x1="338.0" y1="88.0" x2="338.0" y2="104.0" stroke="#7C4DFF" stroke-width="2" stroke-linecap="round"/><text x="338.0" y="120.0" font-size="11.5" font-weight="bold" fill="#7C4DFF" text-anchor="middle">3 + 5</text><text x="190.0" y="162.0" font-size="15" font-weight="bold" fill="#C62828" text-anchor="middle">1, 1, 2, 3, 5, 8, 13, 21, 34...</text></g>
+            </svg>
+            <figcaption>Figura 3 – Fibonacci.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Recursão na Arte e na Literatura</h4>
+        <p>A recursão aparece fora da Matemática: um desenho que contém uma cópia menor de si mesmo, uma história dentro de outra história, uma foto de uma tela que mostra a mesma foto. No triângulo de Sierpinski, cada triângulo se divide em três menores, de novo e de novo.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triângulo de Sierpinski nos níveis 0, 1 e 2" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="16.0" font-size="12.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Recursão na arte: repete a mesma ideia dentro dela</text><polygon points="20.0,132.0 120.0,132.0 70.0,45.4" fill="#7C4DFF" stroke="#4527A0" stroke-width="1.2" stroke-linejoin="round"/><text x="70.0" y="156.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">nível 0</text><polygon points="140.0,132.0 190.0,132.0 165.0,88.7" fill="#7C4DFF" stroke="#4527A0" stroke-width="1.2" stroke-linejoin="round"/><polygon points="190.0,132.0 240.0,132.0 215.0,88.7" fill="#7C4DFF" stroke="#4527A0" stroke-width="1.2" stroke-linejoin="round"/><polygon points="165.0,88.7 215.0,88.7 190.0,45.4" fill="#7C4DFF" stroke="#4527A0" stroke-width="1.2" stroke-linejoin="round"/><text x="190.0" y="156.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">nível 1</text><polygon points="260.0,132.0 285.0,132.0 272.5,110.3" fill="#7C4DFF" stroke="#4527A0" stroke-width="1.2" stroke-linejoin="round"/><polygon points="285.0,132.0 310.0,132.0 297.5,110.3" fill="#7C4DFF" stroke="#4527A0" stroke-width="1.2" stroke-linejoin="round"/><polygon points="272.5,110.3 297.5,110.3 285.0,88.7" fill="#7C4DFF" stroke="#4527A0" stroke-width="1.2" stroke-linejoin="round"/><polygon points="310.0,132.0 335.0,132.0 322.5,110.3" fill="#7C4DFF" stroke="#4527A0" stroke-width="1.2" stroke-linejoin="round"/><polygon points="335.0,132.0 360.0,132.0 347.5,110.3" fill="#7C4DFF" stroke="#4527A0" stroke-width="1.2" stroke-linejoin="round"/><polygon points="322.5,110.3 347.5,110.3 335.0,88.7" fill="#7C4DFF" stroke="#4527A0" stroke-width="1.2" stroke-linejoin="round"/><polygon points="285.0,88.7 310.0,88.7 297.5,67.1" fill="#7C4DFF" stroke="#4527A0" stroke-width="1.2" stroke-linejoin="round"/><polygon points="310.0,88.7 335.0,88.7 322.5,67.1" fill="#7C4DFF" stroke="#4527A0" stroke-width="1.2" stroke-linejoin="round"/><polygon points="297.5,67.1 322.5,67.1 310.0,45.4" fill="#7C4DFF" stroke="#4527A0" stroke-width="1.2" stroke-linejoin="round"/><text x="310.0" y="156.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">nível 2</text><text x="190.0" y="180.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">cada triângulo vira 3 triângulos menores</text></g>
+            </svg>
+            <figcaption>Figura 4 – Triângulo de Sierpinski.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🌻 Natureza</h4>
+            <p>Girassóis e pinhas seguem padrões de Fibonacci.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🎨 Arte</h4>
+            <p>Fractais repetem a mesma forma em escalas menores.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>📖 Literatura</h4>
+            <p>Histórias dentro de histórias são recursão.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Recursiva</h4>
+        <p><strong>Enunciado:</strong> Dado $a_1=3$ e $a_{n+1}=2\cdot a_n$, escreva os $5$ primeiros termos.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $3,\ 6,\ 12,\ 24,\ \mathbf{48}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Não Recursiva</h4>
+        <p><strong>Enunciado:</strong> Em $a_n=2n+1$, calcule $a_5$ e $a_{10}$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $a_5=2\cdot5+1=\mathbf{11}$ e $a_{10}=2\cdot10+1=\mathbf{21}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Não Recursiva</h4>
+        <p><strong>Enunciado:</strong> Escreva os $4$ primeiros termos de $a_n=n^2$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $1,\ 4,\ 9,\ 16$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Fibonacci</h4>
+        <p><strong>Enunciado:</strong> Na sequência $1,1,2,3,5,8,13,\dots$, quais são o $8^\circ$ e o $9^\circ$ termos?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $8+13=\mathbf{21}$ e $13+21=\mathbf{34}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Recursiva</h4>
+        <p><strong>Enunciado:</strong> Dado $a_1=100$ e $a_{n+1}=a_n-15$, escreva os $4$ primeiros termos.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $100,\ 85,\ 70,\ 55$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Recursiva</h4>
+        <p><strong>Enunciado:</strong> Dado $a_1=2$ e $a_{n+1}=a_n+5$, escreva os $5$ primeiros termos.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2,\ 7,\ 12,\ 17,\ 22$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Não Recursiva</h4>
+        <p><strong>Enunciado:</strong> Em $a_n=3n-1$, escreva $a_1,a_2,a_3,a_4$ e calcule $a_{20}$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2,\ 5,\ 8,\ 11$; $a_{20}=3\cdot20-1=\mathbf{59}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Recursiva</h4>
+        <p><strong>Enunciado:</strong> Dado $a_1=1$ e $a_{n+1}=3\cdot a_n$, escreva os $5$ primeiros termos.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $1,\ 3,\ 9,\ 27,\ 81$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Parecida com Fibonacci</h4>
+        <p><strong>Enunciado:</strong> Na sequência $2,3,5,8,\dots$ cada termo é a soma dos dois anteriores. Quais são os próximos três?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $5+8=13$, $8+13=21$ e $13+21=\mathbf{34}$: $13,\ 21,\ 34$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Descobrindo a Regra</h4>
+        <p><strong>Enunciado:</strong> Em $4,8,16,32,\dots$, qual é a regra e qual é o próximo termo?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Cada termo é o anterior vezes $2$; o próximo é $\mathbf{64}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Não Recursiva</h4>
+        <p><strong>Enunciado:</strong> Em $a_n=n(n+1)$, calcule $a_1,a_2,a_3,a_4$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2,\ 6,\ 12,\ 20$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Poupança</h4>
+        <p><strong>Enunciado:</strong> Ana tem $50$ reais e guarda mais $20$ reais por semana: $a_n=50+20(n-1)$. Quanto terá na $8^\text{a}$ semana?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $a_8=50+20\cdot7=\mathbf{190}$ reais.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Pilha de Latas</h4>
+        <p><strong>Enunciado:</strong> Numa pilha de latas, as fileiras dão $1,3,6,10,\dots$ (soma-se $2$, depois $3$, depois $4$). Quais são os dois próximos termos?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Somando $5$ e depois $6$: $10+5=\mathbf{15}$ e $15+6=\mathbf{21}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Recursão na Vida</h4>
+        <p><strong>Enunciado:</strong> Dê um exemplo de recursão na arte, na literatura ou na natureza.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Resposta pessoal. Exemplos: uma imagem que contém cópias menores de si mesma, uma história dentro de outra, a samambaia e o triângulo de Sierpinski.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) A sequência de Fibonacci é recursiva. &nbsp; b) Em $a_n=4n$, $a_{10}=40$. &nbsp; c) Numa sequência recursiva é preciso dar o primeiro termo. &nbsp; d) Em $2,4,8,16$ soma-se sempre o mesmo número.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Verdadeiro</strong>.<br>c) <strong>Verdadeiro</strong>.<br>d) <strong>Falso</strong>: multiplica-se por $2$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Recursiva</h4>
+        <p>Se $a_1=5$ e $a_{n+1}=2a_n-1$, então $a_3$ vale</p>
+        <p>A) $9$<br>B) $13$<br>C) $17$<br>D) $19$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$a_2=9$ e $a_3=2\cdot9-1=17$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Não Recursiva</h4>
+        <p>Se $a_n=4n+3$, então $a_6$ vale</p>
+        <p>A) $24$<br>B) $27$<br>C) $31$<br>D) $63$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$4\cdot6+3=27$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Fibonacci</h4>
+        <p>Em $1,1,2,3,5,\dots$ (soma dos dois anteriores), o próximo termo é</p>
+        <p>A) $7$<br>B) $8$<br>C) $9$<br>D) $10$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$3+5=8$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Classificando</h4>
+        <p>Qual das sequências é dada por uma fórmula <strong>não recursiva</strong>?</p>
+        <p>A) $a_1=1$ e $a_{n+1}=a_n+2$<br>B) $a_n=n^2+1$<br>C) $1,1,2,3,5,\dots$ (soma dos dois anteriores)<br>D) $a_1=2$ e $a_{n+1}=3a_n$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>: o termo depende só da posição $n$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Fórmula</h4>
+        <p>Na sequência $2,5,8,11,\dots$ o termo geral é $a_n=3n-1$. O $10^\circ$ termo é</p>
+        <p>A) $28$<br>B) $29$<br>C) $30$<br>D) $32$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$3\cdot10-1=29$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
