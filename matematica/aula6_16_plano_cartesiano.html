@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6º Ano: Aula 16 - Plano Cartesiano (1º Quadrante)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>6º Ano | Aula 16: Plano Cartesiano (1º Quadrante)</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você aprende a usar o <strong>plano cartesiano</strong> no 1º quadrante: eixos, origem e <strong>pares ordenados</strong>, para localizar pontos e desenhar figuras.</p>
+        <p>(BNCC: EF06MA16.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Dois Eixos Perpendiculares</h4>
+        <p>O <strong>plano cartesiano</strong> tem duas retas numeradas que se cruzam em ângulo reto: o <strong>eixo x</strong> (horizontal) e o <strong>eixo y</strong> (vertical). Elas se encontram na <strong>origem</strong>, $O(0,0)$. Aqui usamos o <strong>1º quadrante</strong>, onde as coordenadas são maiores ou iguais a zero.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Par Ordenado</h4>
+        <p>Cada ponto é descrito por um <strong>par ordenado</strong> $(x,y)$. O primeiro número diz quantas unidades andar para a <strong>direita</strong> e o segundo, quantas andar para <strong>cima</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano cartesiano com o ponto A de coordenadas 4 e 3" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="36.0" y1="222.0" x2="36.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="222.0" x2="228.0" y2="222.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">0</text><text x="28.0" y="226.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">0</text><line x1="68.0" y1="222.0" x2="68.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="190.0" x2="228.0" y2="190.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="68.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">1</text><text x="28.0" y="194.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">1</text><line x1="100.0" y1="222.0" x2="100.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="158.0" x2="228.0" y2="158.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="100.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2</text><text x="28.0" y="162.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">2</text><line x1="132.0" y1="222.0" x2="132.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="126.0" x2="228.0" y2="126.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="132.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3</text><text x="28.0" y="130.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">3</text><line x1="164.0" y1="222.0" x2="164.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="94.0" x2="228.0" y2="94.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="164.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><text x="28.0" y="98.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">4</text><line x1="196.0" y1="222.0" x2="196.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="62.0" x2="228.0" y2="62.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="196.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">5</text><text x="28.0" y="66.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">5</text><line x1="228.0" y1="222.0" x2="228.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="30.0" x2="228.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="228.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">6</text><text x="28.0" y="34.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">6</text><line x1="36.0" y1="222.0" x2="242.0" y2="222.0" stroke="#37474F" stroke-width="2.5" stroke-linecap="round"/><line x1="36.0" y1="222.0" x2="36.0" y2="16.0" stroke="#37474F" stroke-width="2.5" stroke-linecap="round"/><polygon points="244,222 234,218 234,226" fill="#37474F"/><polygon points="36,14 32,24 40,24" fill="#37474F"/><text x="250.0" y="238.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">x</text><text x="22.0" y="16.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">y</text><line x1="164.0" y1="126.0" x2="164.0" y2="222.0" stroke="#F57C00" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="164.0" y1="126.0" x2="36.0" y2="126.0" stroke="#F57C00" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="164.0" cy="126.0" r="6" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="172.0" y="118.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="start">A(4, 3)</text><text x="280.0" y="70.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="start">eixo x: horizontal</text><text x="280.0" y="90.0" font-size="11" font-weight="normal" fill="#1E6FD9" text-anchor="start">(abscissas)</text><text x="280.0" y="120.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="start">eixo y: vertical</text><text x="280.0" y="140.0" font-size="11" font-weight="normal" fill="#2E7D32" text-anchor="start">(ordenadas)</text><text x="280.0" y="176.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="start">origem O(0, 0)</text><text x="30.0" y="238.0" font-size="0" font-weight="bold" fill="#C62828" text-anchor="middle">O</text></g>
+            </svg>
+            <figcaption>Figura 1 – O ponto $A(4,3)$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. A Ordem Importa</h4>
+        <p>Os pares $(3,5)$ e $(5,3)$ são <strong>pontos diferentes</strong>. Por isso o par é chamado de "ordenado".</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano cartesiano com os pontos B de coordenadas 3 e 5 e C de coordenadas 5 e 3" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="36.0" y1="222.0" x2="36.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="222.0" x2="228.0" y2="222.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">0</text><text x="28.0" y="226.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">0</text><line x1="68.0" y1="222.0" x2="68.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="190.0" x2="228.0" y2="190.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="68.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">1</text><text x="28.0" y="194.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">1</text><line x1="100.0" y1="222.0" x2="100.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="158.0" x2="228.0" y2="158.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="100.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2</text><text x="28.0" y="162.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">2</text><line x1="132.0" y1="222.0" x2="132.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="126.0" x2="228.0" y2="126.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="132.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3</text><text x="28.0" y="130.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">3</text><line x1="164.0" y1="222.0" x2="164.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="94.0" x2="228.0" y2="94.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="164.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><text x="28.0" y="98.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">4</text><line x1="196.0" y1="222.0" x2="196.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="62.0" x2="228.0" y2="62.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="196.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">5</text><text x="28.0" y="66.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">5</text><line x1="228.0" y1="222.0" x2="228.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="30.0" x2="228.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="228.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">6</text><text x="28.0" y="34.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">6</text><line x1="36.0" y1="222.0" x2="242.0" y2="222.0" stroke="#37474F" stroke-width="2.5" stroke-linecap="round"/><line x1="36.0" y1="222.0" x2="36.0" y2="16.0" stroke="#37474F" stroke-width="2.5" stroke-linecap="round"/><polygon points="244,222 234,218 234,226" fill="#37474F"/><polygon points="36,14 32,24 40,24" fill="#37474F"/><text x="250.0" y="238.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">x</text><text x="22.0" y="16.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">y</text><line x1="132.0" y1="62.0" x2="132.0" y2="222.0" stroke="#1E6FD9" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="132.0" y1="62.0" x2="36.0" y2="62.0" stroke="#1E6FD9" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="132.0" cy="62.0" r="6" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><text x="140.0" y="54.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="start">B(3, 5)</text><line x1="196.0" y1="126.0" x2="196.0" y2="222.0" stroke="#F57C00" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="196.0" y1="126.0" x2="36.0" y2="126.0" stroke="#F57C00" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="196.0" cy="126.0" r="6" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="204.0" y="118.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="start">C(5, 3)</text><text x="260.0" y="60.0" font-size="15" font-weight="bold" fill="#C62828" text-anchor="start">(3, 5) ≠ (5, 3)</text><text x="260.0" y="82.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="start">a ordem importa!</text></g>
+            </svg>
+            <figcaption>Figura 2 – $(3,5) \neq (5,3)$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Figuras no Plano</h4>
+        <p>Marcando pontos e ligando-os, desenhamos polígonos. Para o triângulo $ABC$ da figura, os vértices são $A(1,1)$, $B(5,1)$ e $C(3,4)$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triângulo com vértices A de coordenadas 1 e 1, B de coordenadas 5 e 1, C de coordenadas 3 e 4" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="36.0" y1="222.0" x2="36.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="222.0" x2="228.0" y2="222.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">0</text><text x="28.0" y="226.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">0</text><line x1="68.0" y1="222.0" x2="68.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="190.0" x2="228.0" y2="190.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="68.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">1</text><text x="28.0" y="194.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">1</text><line x1="100.0" y1="222.0" x2="100.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="158.0" x2="228.0" y2="158.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="100.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2</text><text x="28.0" y="162.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">2</text><line x1="132.0" y1="222.0" x2="132.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="126.0" x2="228.0" y2="126.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="132.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3</text><text x="28.0" y="130.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">3</text><line x1="164.0" y1="222.0" x2="164.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="94.0" x2="228.0" y2="94.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="164.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><text x="28.0" y="98.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">4</text><line x1="196.0" y1="222.0" x2="196.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="62.0" x2="228.0" y2="62.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="196.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">5</text><text x="28.0" y="66.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">5</text><line x1="228.0" y1="222.0" x2="228.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="30.0" x2="228.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="228.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">6</text><text x="28.0" y="34.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">6</text><line x1="36.0" y1="222.0" x2="242.0" y2="222.0" stroke="#37474F" stroke-width="2.5" stroke-linecap="round"/><line x1="36.0" y1="222.0" x2="36.0" y2="16.0" stroke="#37474F" stroke-width="2.5" stroke-linecap="round"/><polygon points="244,222 234,218 234,226" fill="#37474F"/><polygon points="36,14 32,24 40,24" fill="#37474F"/><text x="250.0" y="238.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">x</text><text x="22.0" y="16.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">y</text><polygon points="68,190 196,190 132,94" fill="#2E7D32" fill-opacity="0.25" stroke="#2E7D32" stroke-width="2.5"/><circle cx="68.0" cy="190.0" r="6" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><text x="62.0" y="208.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="start">A(1, 1)</text><circle cx="196.0" cy="190.0" r="6" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><text x="202.0" y="208.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="start">B(5, 1)</text><circle cx="132.0" cy="94.0" r="6" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="140.0" y="88.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="start">C(3, 4)</text><text x="260.0" y="60.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="start">Triângulo ABC</text></g>
+            </svg>
+            <figcaption>Figura 3 – Triângulo $ABC$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Pontos nos Eixos</h4>
+        <p>Se $x=0$, o ponto está no <strong>eixo y</strong>. Se $y=0$, o ponto está no <strong>eixo x</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pontos P de coordenadas 0 e 3 no eixo y, Q de coordenadas 4 e 0 no eixo x e R de coordenadas 2 e 2" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="36.0" y1="222.0" x2="36.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="222.0" x2="228.0" y2="222.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">0</text><text x="28.0" y="226.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">0</text><line x1="68.0" y1="222.0" x2="68.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="190.0" x2="228.0" y2="190.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="68.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">1</text><text x="28.0" y="194.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">1</text><line x1="100.0" y1="222.0" x2="100.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="158.0" x2="228.0" y2="158.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="100.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2</text><text x="28.0" y="162.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">2</text><line x1="132.0" y1="222.0" x2="132.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="126.0" x2="228.0" y2="126.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="132.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3</text><text x="28.0" y="130.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">3</text><line x1="164.0" y1="222.0" x2="164.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="94.0" x2="228.0" y2="94.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="164.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><text x="28.0" y="98.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">4</text><line x1="196.0" y1="222.0" x2="196.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="62.0" x2="228.0" y2="62.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="196.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">5</text><text x="28.0" y="66.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">5</text><line x1="228.0" y1="222.0" x2="228.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><line x1="36.0" y1="30.0" x2="228.0" y2="30.0" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round"/><text x="228.0" y="238.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">6</text><text x="28.0" y="34.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">6</text><line x1="36.0" y1="222.0" x2="242.0" y2="222.0" stroke="#37474F" stroke-width="2.5" stroke-linecap="round"/><line x1="36.0" y1="222.0" x2="36.0" y2="16.0" stroke="#37474F" stroke-width="2.5" stroke-linecap="round"/><polygon points="244,222 234,218 234,226" fill="#37474F"/><polygon points="36,14 32,24 40,24" fill="#37474F"/><text x="250.0" y="238.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">x</text><text x="22.0" y="16.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">y</text><circle cx="36.0" cy="126.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><text x="44.0" y="120.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="start">P(0, 3)</text><circle cx="164.0" cy="222.0" r="6" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><text x="146.0" y="210.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="start">Q(4, 0)</text><circle cx="100.0" cy="158.0" r="6" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><text x="108.0" y="150.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="start">R(2, 2)</text><text x="260.0" y="60.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="start">P está no eixo y</text><text x="260.0" y="80.0" font-size="11" font-weight="normal" fill="#2E7D32" text-anchor="start">(x = 0)</text><text x="260.0" y="110.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="start">Q está no eixo x</text><text x="260.0" y="130.0" font-size="11" font-weight="normal" fill="#1E6FD9" text-anchor="start">(y = 0)</text></g>
+            </svg>
+            <figcaption>Figura 4 – Pontos nos eixos.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🚢 Batalha Naval</h4>
+            <p>Cada tiro é um par: letra e número localizam um ponto na grade.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🗺️ Mapas</h4>
+            <p>Mapas usam grades para localizar ruas e lugares.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🎮 Jogos</h4>
+            <p>Os personagens de um jogo têm posição dada por coordenadas na tela.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Localizando um Ponto</h4>
+        <p><strong>Enunciado:</strong> Como localizar o ponto $A(4,3)$ no plano?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            A partir da origem, ande <strong>4</strong> unidades para a direita e <strong>3</strong> para cima.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: A Ordem</h4>
+        <p><strong>Enunciado:</strong> Os pontos $(2,5)$ e $(5,2)$ são o mesmo ponto?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            <strong>Não.</strong> $(2,5)$ está $2$ à direita e $5$ acima; $(5,2)$ está $5$ à direita e $2$ acima.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Pontos nos Eixos</h4>
+        <p><strong>Enunciado:</strong> Em que eixo estão $(0,4)$ e $(6,0)$?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $(0,4)$ tem $x=0$: está no <strong>eixo y</strong>.<br>$(6,0)$ tem $y=0$: está no <strong>eixo x</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Lendo Coordenadas</h4>
+        <p><strong>Enunciado:</strong> Um ponto $P$ está $2$ unidades à direita e $6$ acima da origem. Quais as coordenadas?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $P=\mathbf{(2,6)}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Comprimento de um Lado</h4>
+        <p><strong>Enunciado:</strong> Os pontos $A(1,1)$ e $B(5,1)$ têm a mesma altura. Qual a distância entre eles?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Mesma ordenada: conte as unidades no eixo x. $5-1=\mathbf{4}$ unidades.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Caminho</h4>
+        <p><strong>Enunciado:</strong> Descreva como chegar ao ponto $(2,3)$ saindo da origem.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Ande $2$ unidades para a direita e $3$ para cima.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Origem</h4>
+        <p><strong>Enunciado:</strong> Quais são as coordenadas da origem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{(0,0)}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Ordem</h4>
+        <p><strong>Enunciado:</strong> Explique a diferença entre os pontos $(1,4)$ e $(4,1)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(1,4)$: $1$ à direita e $4$ acima. $(4,1)$: $4$ à direita e $1$ acima. São pontos <strong>diferentes</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Eixos</h4>
+        <p><strong>Enunciado:</strong> Em que eixo ficam $(0,5)$ e $(7,0)$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(0,5)$ está no <strong>eixo y</strong> e $(7,0)$ está no <strong>eixo x</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Coordenadas</h4>
+        <p><strong>Enunciado:</strong> Um ponto está $3$ unidades à direita da origem e $0$ acima. Quais as coordenadas?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{(3,0)}$, no eixo x.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Retângulo</h4>
+        <p><strong>Enunciado:</strong> Três vértices de um retângulo são $A(1,1)$, $B(4,1)$ e $C(4,3)$. Qual é o quarto vértice $D$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $D$ tem a abscissa de $A$ e a ordenada de $C$: $D=\mathbf{(1,3)}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Quadrado</h4>
+        <p><strong>Enunciado:</strong> Um quadrado de lado $3$ tem um vértice na origem e lados nos eixos. Quais são os quatro vértices?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(0,0)$, $(3,0)$, $(3,3)$ e $(0,3)$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Mapa</h4>
+        <p><strong>Enunciado:</strong> Num mapa, a escola está em $(2,3)$. A padaria fica $4$ unidades à direita e $1$ acima da escola. Quais as coordenadas da padaria?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $(2+4,\ 3+1)=\mathbf{(6,4)}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Sequência</h4>
+        <p><strong>Enunciado:</strong> Os pontos $(1,1)$, $(2,2)$ e $(3,3)$ seguem um padrão. Qual é o próximo ponto?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            As duas coordenadas são iguais e crescem de $1$ em $1$: $\mathbf{(4,4)}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) $(3,5)$ fica $3$ à direita e $5$ acima. &nbsp; b) $(0,6)$ está no eixo x. &nbsp; c) $(4,2)$ e $(2,4)$ são o mesmo ponto. &nbsp; d) A origem é $(0,0)$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Falso</strong>: $x=0$, então está no eixo y.<br>c) <strong>Falso</strong>: a ordem importa.<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Coordenadas</h4>
+        <p>O ponto $5$ unidades à direita e $2$ acima da origem é</p>
+        <p>A) $(2,5)$<br>B) $(5,2)$<br>C) $(7,0)$<br>D) $(0,7)$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Primeiro vem o deslocamento horizontal.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Eixos</h4>
+        <p>O ponto $(0,4)$ está sobre</p>
+        <p>A) o eixo x<br>B) o eixo y<br>C) a origem<br>D) nenhum eixo</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Com $x=0$, o ponto está no eixo y.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Retângulo</h4>
+        <p>Um retângulo tem vértices $A(1,1)$, $B(5,1)$ e $C(5,3)$. O vértice $D$ é</p>
+        <p>A) $(1,3)$<br>B) $(3,1)$<br>C) $(5,5)$<br>D) $(3,3)$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$D$ tem a abscissa de $A$ e a ordenada de $C$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Par Ordenado</h4>
+        <p>O ponto de abscissa $2$ e ordenada $6$ é</p>
+        <p>A) $(6,2)$<br>B) $(8,0)$<br>C) $(2,6)$<br>D) $(0,8)$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Abscissa é o $x$ e ordenada é o $y$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Eixo x</h4>
+        <p>O ponto $(4,0)$ está sobre</p>
+        <p>A) o eixo y<br>B) o eixo x<br>C) a origem<br>D) o ponto $(0,4)$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Com $y=0$, o ponto está no eixo x.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
