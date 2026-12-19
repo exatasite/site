@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6º Ano: Aula 29 - Perímetro e Área do Quadrado</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>6º Ano | Aula 29: Perímetro e Área do Quadrado</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você analisa como mudam o <strong>perímetro</strong> e a <strong>área</strong> de um quadrado quando o lado é <strong>ampliado ou reduzido</strong> na mesma razão, e entende que o perímetro é proporcional ao lado, mas a área não é.</p>
+        <p>(BNCC: EF06MA29.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Perímetro e Área do Quadrado</h4>
+        <p>Num quadrado de lado $\ell$: o <strong>perímetro</strong> é $P=4\ell$ e a <strong>área</strong> é $A=\ell \cdot \ell=\ell^2$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quadrados de lado 1, 2 e 3 com perímetro 4, 8 e 12 e área 1, 4 e 9" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Quadrados de lados 1, 2 e 3</text><rect x="40" y="98" width="22" height="22" fill="#BBDEFB"/><rect x="40" y="98" width="22" height="22" fill="none" stroke="#1E6FD9" stroke-width="3"/><text x="51.0" y="138.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">lado 1</text><text x="51.0" y="154.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">P = 4</text><text x="51.0" y="170.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">A = 1</text><rect x="110" y="76" width="44" height="44" fill="#FFE0B2"/><line x1="132.0" y1="76.0" x2="132.0" y2="120.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><line x1="110.0" y1="98.0" x2="154.0" y2="98.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><rect x="110" y="76" width="44" height="44" fill="none" stroke="#F57C00" stroke-width="3"/><text x="132.0" y="138.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">lado 2</text><text x="132.0" y="154.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">P = 8</text><text x="132.0" y="170.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">A = 4</text><rect x="210" y="54" width="66" height="66" fill="#C8E6C9"/><line x1="232.0" y1="54.0" x2="232.0" y2="120.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><line x1="210.0" y1="76.0" x2="276.0" y2="76.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><line x1="254.0" y1="54.0" x2="254.0" y2="120.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><line x1="210.0" y1="98.0" x2="276.0" y2="98.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><rect x="210" y="54" width="66" height="66" fill="none" stroke="#2E7D32" stroke-width="3"/><text x="243.0" y="138.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">lado 3</text><text x="243.0" y="154.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">P = 12</text><text x="243.0" y="170.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">A = 9</text></g>
+            </svg>
+            <figcaption>Figura 1 – $P=4\ell$ e $A=\ell^2$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Quando o Lado Dobra</h4>
+        <p>Se o lado <strong>dobra</strong>, o perímetro <strong>dobra</strong> ($\times 2$), mas a área fica <strong>$4$ vezes maior</strong> ($\times 4$).</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela de lados 1, 2 e 4 com perímetros 4, 8 e 16 e áreas 1, 4 e 16" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">O que acontece quando o lado dobra</text><rect x="20.0" y="22.0" width="90.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="65.0" y="39.5" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">lado</text><rect x="115.0" y="22.0" width="90.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="160.0" y="39.5" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">perímetro</text><rect x="210.0" y="22.0" width="90.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="255.0" y="39.5" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">área</text><rect x="20.0" y="54.0" width="90.0" height="30.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="65.0" y="74.2" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1</text><rect x="115.0" y="54.0" width="90.0" height="30.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="160.0" y="74.2" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="middle">4</text><rect x="210.0" y="54.0" width="90.0" height="30.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="255.0" y="74.2" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1</text><text x="65.0" y="103.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">× 2</text><text x="160.0" y="103.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">× 2</text><text x="255.0" y="103.0" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">× 4</text><rect x="20.0" y="106.0" width="90.0" height="30.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="65.0" y="126.2" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="middle">2</text><rect x="115.0" y="106.0" width="90.0" height="30.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="160.0" y="126.2" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="middle">8</text><rect x="210.0" y="106.0" width="90.0" height="30.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="255.0" y="126.2" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="middle">4</text><text x="65.0" y="155.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">× 2</text><text x="160.0" y="155.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">× 2</text><text x="255.0" y="155.0" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">× 4</text><rect x="20.0" y="158.0" width="90.0" height="30.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="65.0" y="178.2" font-size="15" font-weight="bold" fill="#2E7D32" text-anchor="middle">4</text><rect x="115.0" y="158.0" width="90.0" height="30.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="160.0" y="178.2" font-size="15" font-weight="bold" fill="#2E7D32" text-anchor="middle">16</text><rect x="210.0" y="158.0" width="90.0" height="30.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="255.0" y="178.2" font-size="15" font-weight="bold" fill="#2E7D32" text-anchor="middle">16</text><text x="335.0" y="88.0" font-size="11" font-weight="bold" fill="#C62828" text-anchor="middle">área</text><text x="335.0" y="102.0" font-size="11" font-weight="bold" fill="#C62828" text-anchor="middle">cresce</text><text x="335.0" y="116.0" font-size="11" font-weight="bold" fill="#C62828" text-anchor="middle">mais!</text></g>
+            </svg>
+            <figcaption>Figura 2 – Lado $\times 2$: perímetro $\times 2$, área $\times 4$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Ampliando por Qualquer Fator</h4>
+        <p>Se o lado é multiplicado por $k$, o perímetro é multiplicado por $k$ (<strong>proporcional</strong> ao lado) e a área é multiplicada por $k \cdot k=k^2$ (<strong>não é proporcional</strong>).</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 172" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quadrado de lado 2 ampliado três vezes, mostrando que cabem 9 quadrados de área 4" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Ampliando o lado 3 vezes</text><rect x="30" y="100" width="28" height="28" fill="#BBDEFB"/><line x1="44.0" y1="100.0" x2="44.0" y2="128.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><line x1="30.0" y1="114.0" x2="58.0" y2="114.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><rect x="30" y="100" width="28" height="28" fill="none" stroke="#1E6FD9" stroke-width="3"/><text x="44.0" y="148.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">lado 2</text><text x="44.0" y="162.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">A = 4</text><text x="88.0" y="118.0" font-size="16" font-weight="bold" fill="#2E7D32" text-anchor="middle">× 3</text><polygon points="104,126 120,126 120,121 130,129 120,137 120,132 104,132" fill="#2E7D32"/><rect x="140" y="44" width="84" height="84" fill="#FFE0B2"/><line x1="154.0" y1="44.0" x2="154.0" y2="128.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><line x1="140.0" y1="58.0" x2="224.0" y2="58.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><line x1="168.0" y1="44.0" x2="168.0" y2="128.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><line x1="140.0" y1="72.0" x2="224.0" y2="72.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><line x1="182.0" y1="44.0" x2="182.0" y2="128.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><line x1="140.0" y1="86.0" x2="224.0" y2="86.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><line x1="196.0" y1="44.0" x2="196.0" y2="128.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><line x1="140.0" y1="100.0" x2="224.0" y2="100.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><line x1="210.0" y1="44.0" x2="210.0" y2="128.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><line x1="140.0" y1="114.0" x2="224.0" y2="114.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><rect x="140" y="44" width="84" height="84" fill="none" stroke="#F57C00" stroke-width="3"/><rect x="140" y="44" width="28" height="28" fill="#FFCC80"/><rect x="140" y="44" width="28" height="28" fill="none" stroke="#F57C00" stroke-width="1.5"/><rect x="140" y="72" width="28" height="28" fill="none" stroke="#F57C00" stroke-width="1.5"/><rect x="140" y="100" width="28" height="28" fill="#FFCC80"/><rect x="140" y="100" width="28" height="28" fill="none" stroke="#F57C00" stroke-width="1.5"/><rect x="168" y="44" width="28" height="28" fill="none" stroke="#F57C00" stroke-width="1.5"/><rect x="168" y="72" width="28" height="28" fill="#FFCC80"/><rect x="168" y="72" width="28" height="28" fill="none" stroke="#F57C00" stroke-width="1.5"/><rect x="168" y="100" width="28" height="28" fill="none" stroke="#F57C00" stroke-width="1.5"/><rect x="196" y="44" width="28" height="28" fill="#FFCC80"/><rect x="196" y="44" width="28" height="28" fill="none" stroke="#F57C00" stroke-width="1.5"/><rect x="196" y="72" width="28" height="28" fill="none" stroke="#F57C00" stroke-width="1.5"/><rect x="196" y="100" width="28" height="28" fill="#FFCC80"/><rect x="196" y="100" width="28" height="28" fill="none" stroke="#F57C00" stroke-width="1.5"/><rect x="140" y="44" width="84" height="84" fill="none" stroke="#F57C00" stroke-width="3"/><text x="182.0" y="148.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">lado 6</text><text x="182.0" y="162.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">A = 36</text><text x="240.0" y="60.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">lado × 3</text><text x="240.0" y="84.0" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="start">perímetro × 3: 8 → 24</text><text x="240.0" y="108.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="start">área × 9: 4 → 36</text><text x="240.0" y="132.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">cabem 9 quadrados</text><text x="240.0" y="146.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">de área 4</text></g>
+            </svg>
+            <figcaption>Figura 3 – Lado $\times 3$: área $\times 9$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Reduzindo</h4>
+        <p>Se o lado é reduzido à metade, o perímetro fica pela metade e a área fica $4$ vezes menor, pois cabem $4$ quadrados do tamanho novo no quadrado antigo.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quadrado de lado 8 reduzido para lado 4, com área dividida por 4" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Reduzindo o lado à metade</text><rect x="30" y="40" width="88" height="88" fill="#ECEFF1"/><rect x="30" y="40" width="44" height="44" fill="#C8E6C9"/><line x1="74.0" y1="40.0" x2="74.0" y2="128.0" stroke="#2E7D32" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="30.0" y1="84.0" x2="118.0" y2="84.0" stroke="#2E7D32" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><rect x="30" y="40" width="88" height="88" fill="none" stroke="#2E7D32" stroke-width="3"/><text x="52.0" y="64.0" font-size="18" font-weight="bold" fill="#2E7D32" text-anchor="middle">4</text><text x="74.0" y="146.0" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="middle">lado 8</text><text x="74.0" y="160.0" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="middle">A = 64</text><text x="140.0" y="60.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">lado ÷ 2: 8 → 4</text><text x="140.0" y="84.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="start">perímetro ÷ 2: 32 → 16</text><text x="140.0" y="108.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="start">área ÷ 4: 64 → 16</text><text x="140.0" y="132.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">cabem 4 quadrados</text><text x="140.0" y="146.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">de lado 4 no maior</text></g>
+            </svg>
+            <figcaption>Figura 4 – Lado $\div 2$: área $\div 4$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Resumo</h4>
+        <ul>
+          <li>Lado $\times 2$: perímetro $\times 2$ e área $\times 4$.</li>
+          <li>Lado $\times 3$: perímetro $\times 3$ e área $\times 9$.</li>
+          <li>Lado $\div 2$: perímetro $\div 2$ e área $\div 4$.</li>
+        </ul>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🧱 Pisos</h4>
+            <p>Dobrando o lado de uma sala quadrada, precisa-se de 4 vezes mais piso.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🍕 Pizzas</h4>
+            <p>Pizzas quadradas maiores rendem bem mais que o aumento do lado sugere.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🖼️ Fotos</h4>
+            <p>Ao ampliar uma foto quadrada, a área de papel cresce mais que o lado.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Quadrado</h4>
+        <p><strong>Enunciado:</strong> Um quadrado tem lado $5$ cm. Calcule o perímetro e a área.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $P=4 \cdot 5=\mathbf{20}$ cm. $A=5 \cdot 5=\mathbf{25\ cm^2}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Lado Dobrado</h4>
+        <p><strong>Enunciado:</strong> O lado de um quadrado vai de $3$ cm para $6$ cm. Compare perímetros e áreas.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $P$: $12 \to 24$ (<strong>$\times 2$</strong>). $A$: $9 \to 36$ (<strong>$\times 4$</strong>).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Lado Triplicado</h4>
+        <p><strong>Enunciado:</strong> O lado vai de $4$ cm para $12$ cm. Compare perímetros e áreas.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $P$: $16 \to 48$ (<strong>$\times 3$</strong>). $A$: $16 \to 144$ (<strong>$\times 9$</strong>).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Lado Reduzido</h4>
+        <p><strong>Enunciado:</strong> O lado vai de $10$ cm para $5$ cm. Compare perímetros e áreas.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $P$: $40 \to 20$ (<strong>$\div 2$</strong>). $A$: $100 \to 25$ (<strong>$\div 4$</strong>).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Pelo Perímetro</h4>
+        <p><strong>Enunciado:</strong> Um quadrado tem perímetro $24$ m. Qual a área?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Lado: $24 \div 4=6$ m. Área: $6 \cdot 6=\mathbf{36\ m^2}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Quadrado</h4>
+        <p><strong>Enunciado:</strong> Um quadrado tem lado $7$ m. Calcule $P$ e $A$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $P=\mathbf{28}$ m e $A=\mathbf{49\ m^2}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Lado × 4</h4>
+        <p><strong>Enunciado:</strong> O lado de um quadrado de $2$ cm é multiplicado por $4$. Quais os novos $P$ e $A$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Lado $8$: $P=32$ ($4$ vezes maior que $8$) e $A=64$ ($16$ vezes maior que $4$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Lado × 5</h4>
+        <p><strong>Enunciado:</strong> O lado é multiplicado por $5$. Por quanto ficam multiplicados o perímetro e a área?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Perímetro $\times 5$ e área $\times 25$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Lado ÷ 2</h4>
+        <p><strong>Enunciado:</strong> Um quadrado de lado $12$ é reduzido à metade. Compare $P$ e $A$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $P$: $48 \to 24$. $A$: $144 \to 36$ (<strong>$\div 4$</strong>).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Pelo Perímetro</h4>
+        <p><strong>Enunciado:</strong> Um quadrado tem perímetro $40$ cm. Qual a área? E se o lado dobrar?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Lado $10$: $A=100\ \text{cm}^2$. Dobrando, a área fica $4 \cdot 100=\mathbf{400\ cm^2}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Cerca</h4>
+        <p><strong>Enunciado:</strong> Um terreno quadrado tem $20$ m de lado. Quantos metros de cerca a mais são necessários se o lado dobrar?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $P$: $80 \to 160$. A mais: <strong>$80$ m</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Piso</h4>
+        <p><strong>Enunciado:</strong> Uma sala quadrada de $4$ m de lado usa $16$ peças de $1\ \text{m}^2$. Quantas peças para uma sala de $8$ m de lado?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $A=8 \cdot 8=64$. São <strong>$64$ peças</strong> (e não $32$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Tabela</h4>
+        <p><strong>Enunciado:</strong> Calcule a área de quadrados de lado $1,2,3,4,5$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{1,\ 4,\ 9,\ 16,\ 25}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Pela Área</h4>
+        <p><strong>Enunciado:</strong> Um quadrado tem área $81\ \text{cm}^2$. Qual o perímetro?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Lado $9$ (pois $9 \cdot 9=81$). $P=4 \cdot 9=\mathbf{36}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) Dobrando o lado, o perímetro dobra. &nbsp; b) Dobrando o lado, a área dobra. &nbsp; c) Triplicando o lado, a área fica $9$ vezes maior. &nbsp; d) Dividindo o lado por $2$, a área fica dividida por $2$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Falso</strong>: fica $4$ vezes maior.<br>c) <strong>Verdadeiro</strong>.<br>d) <strong>Falso</strong>: fica dividida por $4$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Perímetro</h4>
+        <p>O perímetro de um quadrado de lado $6$ cm é</p>
+        <p>A) $12$ cm<br>B) $24$ cm<br>C) $36$ cm<br>D) $18$ cm</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$4 \cdot 6=24$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Lado Dobrado</h4>
+        <p>Dobrando o lado de um quadrado, o perímetro fica</p>
+        <p>A) igual<br>B) multiplicado por $2$<br>C) multiplicado por $4$<br>D) multiplicado por $8$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Lado Dobrado</h4>
+        <p>Dobrando o lado de um quadrado, a área fica</p>
+        <p>A) multiplicada por $2$<br>B) multiplicada por $3$<br>C) multiplicada por $4$<br>D) igual</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$2 \cdot 2=4$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Lado × 3</h4>
+        <p>O lado vai de $3$ cm para $9$ cm. A área fica</p>
+        <p>A) $3$ vezes maior<br>B) $6$ vezes maior<br>C) $9$ vezes maior<br>D) $27$ vezes maior</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$3 \cdot 3=9$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Reduzindo</h4>
+        <p>O lado de $10$ cm é reduzido à metade. A nova área é</p>
+        <p>A) $50\ \text{cm}^2$<br>B) $25\ \text{cm}^2$<br>C) $20\ \text{cm}^2$<br>D) $100\ \text{cm}^2$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Lado $5$: $5 \cdot 5=25$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
