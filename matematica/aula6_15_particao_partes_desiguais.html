@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6º Ano: Aula 15 - Partição de um Todo em Duas Partes Desiguais</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>6º Ano | Aula 15: Partição de um Todo em Duas Partes Desiguais</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você resolve problemas de <strong>partilha</strong> de uma quantidade em <strong>duas partes desiguais</strong>, conhecida a relação entre elas (o dobro, a razão, a diferença), usando o <strong>método das barras</strong>.</p>
+        <p>(BNCC: EF06MA15.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Partilha em Partes Desiguais</h4>
+        <p>Às vezes dividimos uma quantidade em <strong>duas partes que não são iguais</strong>, mas que têm uma <strong>relação</strong>: "uma é o dobro da outra", "uma tem $10$ a mais", "estão na razão de $2$ para $3$". Um desenho de <strong>barras</strong> ajuda a resolver.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Uma Parte é Múltipla da Outra</h4>
+        <p>Se A é o dobro de B, então A tem $2$ partes e B tem $1$. Juntas, são $3$ partes iguais. Divida o total por $3$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Barras mostrando 60 dividido em 3 partes iguais de 20, com A uma parte e B duas partes" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">60 reais: uma parte é o dobro da outra</text><rect x="40" y="26" width="300" height="30" rx="6" fill="#fff" stroke="#1E3A5F" stroke-width="2.5"/><text x="190.0" y="47.0" font-size="15" font-weight="bold" fill="#1E3A5F" text-anchor="middle">total = 60</text><text x="30.0" y="98.0" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="end">A</text><rect x="40.0" y="76" width="100.0" height="34" fill="#1E6FD9" stroke="#fff" stroke-width="2.5"/><text x="90.0" y="99.0" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">20</text><text x="30.0" y="148.0" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="end">B</text><rect x="40.0" y="126" width="100.0" height="34" fill="#F57C00" stroke="#fff" stroke-width="2.5"/><text x="90.0" y="149.0" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">20</text><rect x="140.0" y="126" width="100.0" height="34" fill="#F57C00" stroke="#fff" stroke-width="2.5"/><text x="190.0" y="149.0" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">20</text><text x="190.0" y="188.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3 partes iguais: 60 ÷ 3 = 20</text><text x="190.0" y="208.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">A = 20   e   B = 2 · 20 = 40</text></g>
+            </svg>
+            <figcaption>Figura 1 – $60$ em partes de $20$ e $40$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Partes na Razão Dada</h4>
+        <p>Na razão de $2$ para $3$, A tem $2$ partes e B tem $3$. O total tem $2+3=5$ partes iguais.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 184" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Barras com 2 e 3 partes iguais de 10 para o total 50" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">50 na razão de 2 para 3</text><text x="30.0" y="52.0" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="end">A</text><rect x="40.0" y="30" width="60.0" height="34" fill="#1E6FD9" stroke="#fff" stroke-width="2.5"/><text x="70.0" y="53.0" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">10</text><rect x="100.0" y="30" width="60.0" height="34" fill="#1E6FD9" stroke="#fff" stroke-width="2.5"/><text x="130.0" y="53.0" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">10</text><text x="30.0" y="102.0" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="end">B</text><rect x="40.0" y="80" width="60.0" height="34" fill="#F57C00" stroke="#fff" stroke-width="2.5"/><text x="70.0" y="103.0" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">10</text><rect x="100.0" y="80" width="60.0" height="34" fill="#F57C00" stroke="#fff" stroke-width="2.5"/><text x="130.0" y="103.0" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">10</text><rect x="160.0" y="80" width="60.0" height="34" fill="#F57C00" stroke="#fff" stroke-width="2.5"/><text x="190.0" y="103.0" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">10</text><text x="190.0" y="148.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2 + 3 = 5 partes: 50 ÷ 5 = 10</text><text x="190.0" y="170.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">A = 2 · 10 = 20   e   B = 3 · 10 = 30</text></g>
+            </svg>
+            <figcaption>Figura 2 – Razão $2:3$ em $50$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Uma Parte Tem Mais que a Outra</h4>
+        <p>Quando A tem $10$ a mais que B, tire esses $10$ do total. O que sobra é dividido em <strong>duas partes iguais</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 184" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Barras mostrando A com 10 a mais que B, total 50, resultando em 20 e 30" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Total 50, e A tem 10 a mais que B</text><text x="30.0" y="52.0" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="end">B</text><rect x="40" y="30" width="140" height="34" fill="#F57C00" stroke="#fff" stroke-width="2.5"/><text x="110.0" y="52.0" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">20</text><text x="30.0" y="102.0" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="end">A</text><rect x="40" y="80" width="140" height="34" fill="#1E6FD9" stroke="#fff" stroke-width="2.5"/><text x="110.0" y="102.0" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">20</text><rect x="180" y="80" width="70" height="34" fill="#C62828" stroke="#fff" stroke-width="2.5"/><text x="215.0" y="102.0" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">+10</text><text x="190.0" y="150.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">tire os 10 a mais: 50 − 10 = 40</text><text x="190.0" y="170.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">40 ÷ 2 = 20  →  B = 20  e  A = 30</text></g>
+            </svg>
+            <figcaption>Figura 3 – $B=20$ e $A=30$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. O Método</h4>
+        <p>Sempre confira: some as duas partes e veja se dá o total, e verifique a relação pedida.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quatro passos: desenhar barras, contar partes, dividir o total, calcular e conferir" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Método das barras em 4 passos</text><rect x="50.0" y="26.0" width="280.0" height="32.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="190.0" y="47.2" font-size="15" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1. Desenhe as barras</text><polygon points="184,59 196,59 190,65" fill="#1E3A5F"/><rect x="50.0" y="66.0" width="280.0" height="32.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="190.0" y="87.2" font-size="15" font-weight="bold" fill="#F57C00" text-anchor="middle">2. Conte as partes iguais</text><polygon points="184,99 196,99 190,105" fill="#1E3A5F"/><rect x="50.0" y="106.0" width="280.0" height="32.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="190.0" y="127.2" font-size="15" font-weight="bold" fill="#2E7D32" text-anchor="middle">3. Divida o total</text><polygon points="184,139 196,139 190,145" fill="#1E3A5F"/><rect x="50.0" y="146.0" width="280.0" height="32.0" rx="6" fill="#fff" stroke="#C62828" stroke-width="2"/><text x="190.0" y="167.2" font-size="15" font-weight="bold" fill="#C62828" text-anchor="middle">4. Calcule e confira</text></g>
+            </svg>
+            <figcaption>Figura 4 – Passos para resolver.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🍕 Dividir a Pizza</h4>
+            <p>Dividir pedaços entre dois amigos, um comendo o dobro do outro.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>💰 Mesada</h4>
+            <p>Dividir uma quantia de modo que um irmão receba mais que o outro.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>⚽ Treino</h4>
+            <p>Dividir um time em dois grupos de tamanhos diferentes.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Uma é o Dobro</h4>
+        <p><strong>Enunciado:</strong> Divida $60$ em duas partes, sendo uma o dobro da outra.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            São $1+2=3$ partes iguais: $60 \div 3=20$.<br>Partes: $\mathbf{20}$ e $2 \cdot 20=\mathbf{40}$.<br>Conferência: $20+40=60$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Razão</h4>
+        <p><strong>Enunciado:</strong> Divida $50$ em duas partes na razão de $2$ para $3$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $2+3=5$ partes: $50 \div 5=10$.<br>Partes: $2 \cdot 10=\mathbf{20}$ e $3 \cdot 10=\mathbf{30}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Diferença</h4>
+        <p><strong>Enunciado:</strong> Dois números somam $70$ e um tem $12$ a mais que o outro. Quais são?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Tire $12$: $70-12=58$. Dividindo por $2$: $29$.<br>Os números são $\mathbf{29}$ e $29+12=\mathbf{41}$. Conferência: $29+41=70$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Dinheiro</h4>
+        <p><strong>Enunciado:</strong> Ana e Bia dividiram $\text{R\$}\,80$. Ana recebeu o triplo de Bia. Quanto cada uma recebeu?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            São $1+3=4$ partes: $80 \div 4=20$.<br>Bia: <strong>R\$ 20</strong>. Ana: $3 \cdot 20=$ <strong>R\$ 60</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Metade</h4>
+        <p><strong>Enunciado:</strong> Tiago tem $36$ figurinhas divididas em dois álbuns. Um álbum tem a metade do outro. Quantas há em cada um?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Um tem $1$ parte e o outro $2$: $36 \div 3=12$.<br>Álbuns: $\mathbf{12}$ e $\mathbf{24}$ figurinhas.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Dobro</h4>
+        <p><strong>Enunciado:</strong> Divida $45$ em duas partes, uma o dobro da outra.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $45 \div 3=15$. Partes: $\mathbf{15}$ e $\mathbf{30}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Quádruplo</h4>
+        <p><strong>Enunciado:</strong> Divida $100$ em duas partes, uma o quádruplo da outra.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $1+4=5$ partes: $100 \div 5=20$. Partes: $\mathbf{20}$ e $\mathbf{80}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Metade</h4>
+        <p><strong>Enunciado:</strong> Divida $84$ em duas partes, uma a metade da outra.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $84 \div 3=28$. Partes: $\mathbf{28}$ e $\mathbf{56}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Razão</h4>
+        <p><strong>Enunciado:</strong> Divida $56$ na razão de $3$ para $4$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3+4=7$ partes: $56 \div 7=8$. Partes: $\mathbf{24}$ e $\mathbf{32}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Razão</h4>
+        <p><strong>Enunciado:</strong> Divida $75$ na razão de $1$ para $4$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $75 \div 5=15$. Partes: $\mathbf{15}$ e $\mathbf{60}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Diferença</h4>
+        <p><strong>Enunciado:</strong> Dois números somam $90$ e um excede o outro em $14$. Quais são?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $90-14=76$ e $76 \div 2=38$. Números: $\mathbf{38}$ e $\mathbf{52}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Idades</h4>
+        <p><strong>Enunciado:</strong> Dois irmãos têm juntos $30$ anos, e um é $6$ anos mais velho. Quais as idades?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $30-6=24$ e $24 \div 2=12$. Idades: $\mathbf{12}$ e $\mathbf{18}$ anos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Balas</h4>
+        <p><strong>Enunciado:</strong> Pedro e Rita dividiram $120$ balas. Pedro ficou com o dobro de Rita. Quantas balas cada um recebeu?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $120 \div 3=40$. Rita: $\mathbf{40}$. Pedro: $\mathbf{80}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Turma</h4>
+        <p><strong>Enunciado:</strong> Numa sala de $35$ alunos, para cada $3$ meninas há $2$ meninos. Quantas meninas e quantos meninos?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3+2=5$ partes: $35 \div 5=7$. Meninas: $\mathbf{21}$. Meninos: $\mathbf{14}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) $30$ em partes $10$ e $20$ (uma o dobro). &nbsp; b) $40$ em partes $15$ e $25$ (diferença $10$). &nbsp; c) $60$ em partes $15$ e $45$ (uma o triplo). &nbsp; d) $36$ em partes $18$ e $24$ (diferença $6$).</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Verdadeiro</strong>: $15+25=40$ e $25-15=10$.<br>c) <strong>Verdadeiro</strong>.<br>d) <strong>Falso</strong>: $18+24=42$. As partes corretas são $15$ e $21$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Dobro</h4>
+        <p>Dividindo $60$ em duas partes, uma o dobro da outra, a maior parte é</p>
+        <p>A) $20$<br>B) $30$<br>C) $40$<br>D) $45$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$60 \div 3=20$ e $2 \cdot 20=40$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Triplo</h4>
+        <p>Dividindo $80$ em duas partes, uma o triplo da outra, a menor parte é</p>
+        <p>A) $20$<br>B) $27$<br>C) $40$<br>D) $60$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$80 \div 4=20$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Diferença</h4>
+        <p>Dois números somam $50$ e um tem $10$ a mais. O maior é</p>
+        <p>A) $20$<br>B) $25$<br>C) $30$<br>D) $40$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$(50-10) \div 2=20$ e $20+10=30$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Razão</h4>
+        <p>Dividindo $100$ na razão de $2$ para $3$, a maior parte é</p>
+        <p>A) $40$<br>B) $50$<br>C) $60$<br>D) $75$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$100 \div 5=20$ e $3 \cdot 20=60$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Metade</h4>
+        <p>A soma de dois números é $72$ e um é a metade do outro. O menor é</p>
+        <p>A) $12$<br>B) $24$<br>C) $36$<br>D) $48$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$72 \div 3=24$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
