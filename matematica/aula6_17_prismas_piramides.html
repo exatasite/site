@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6º Ano: Aula 17 - Prismas e Pirâmides</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>6º Ano | Aula 17: Prismas e Pirâmides</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você reconhece <strong>prismas</strong> e <strong>pirâmides</strong>, identifica faces, arestas e vértices, relaciona esses números com o polígono da base e estuda suas <strong>planificações</strong>.</p>
+        <p>(BNCC: EF06MA17.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Sólidos Geométricos</h4>
+        <p>Prismas e pirâmides são <strong>poliedros</strong>: sólidos formados só por superfícies planas. Os elementos de um poliedro são: <strong>faces</strong> (as superfícies planas), <strong>arestas</strong> (onde duas faces se encontram) e <strong>vértices</strong> (os "cantos").</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Prismas</h4>
+        <p>Um <strong>prisma</strong> tem <strong>duas bases iguais e paralelas</strong> e faces laterais que são retângulos (ou paralelogramos). O nome vem da base: prisma triangular, quadrangular, pentagonal...</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prisma retangular com vértice, aresta e face indicados" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><polygon points="40.0,100.0 180.0,100.0 240.0,55.0 100.0,55.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><polygon points="180.0,100.0 180.0,180.0 240.0,135.0 240.0,55.0" fill="#C8E6C9" stroke="#2E7D32" stroke-width="2.5" stroke-linejoin="round"/><polygon points="40.0,100.0 180.0,100.0 180.0,180.0 40.0,180.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5" stroke-linejoin="round"/><line x1="40.0" y1="180.0" x2="100.0" y2="135.0" stroke="#78909C" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="100.0" y1="135.0" x2="240.0" y2="135.0" stroke="#78909C" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="100.0" y1="135.0" x2="100.0" y2="55.0" stroke="#78909C" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/><circle cx="40.0" cy="100.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="180.0" cy="100.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="180.0" cy="180.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="40.0" cy="180.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="100.0" cy="55.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="240.0" cy="55.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="240.0" cy="135.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="100.0" cy="135.0" r="4" fill="#B0BEC5" stroke="#fff" stroke-width="1.2"/><text x="275.0" y="44.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="start">vértice</text><line x1="272.0" y1="40.0" x2="245.0" y2="52.0" stroke="#C62828" stroke-width="1.5" stroke-linecap="round"/><text x="275.0" y="100.0" font-size="13" font-weight="bold" fill="#7C4DFF" text-anchor="start">aresta</text><line x1="272.0" y1="96.0" x2="242.0" y2="96.0" stroke="#7C4DFF" stroke-width="1.5" stroke-linecap="round"/><text x="110.0" y="150.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">face</text><text x="275.0" y="170.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">tracejado:</text><text x="275.0" y="186.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">parte escondida</text></g>
+            </svg>
+            <figcaption>Figura 1 – Elementos de um prisma.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Pirâmides</h4>
+        <p>Uma <strong>pirâmide</strong> tem <strong>uma base</strong> e faces laterais triangulares que se encontram em um ponto, o <strong>vértice</strong> do topo.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pirâmide de base quadrada com vértice do topo, face lateral, aresta e base indicados" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><polygon points="40.0,160.0 170.0,160.0 240.0,130.0 110.0,130.0" fill="#C8E6C9" stroke="#2E7D32" stroke-width="2.5" stroke-linejoin="round"/><polygon points="140.0,30.0 40.0,160.0 170.0,160.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5" stroke-linejoin="round"/><polygon points="140.0,30.0 170.0,160.0 240.0,130.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><line x1="40.0" y1="160.0" x2="110.0" y2="130.0" stroke="#78909C" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="110.0" y1="130.0" x2="240.0" y2="130.0" stroke="#78909C" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="140.0" y1="30.0" x2="110.0" y2="130.0" stroke="#78909C" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/><circle cx="140.0" cy="30.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="40.0" cy="160.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="170.0" cy="160.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="240.0" cy="130.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="110.0" cy="130.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="160.0" y="26.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="start">vértice (topo)</text><text x="266.0" y="86.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="start">face lateral</text><line x1="263.0" y1="88.0" x2="188.0" y2="108.0" stroke="#1E6FD9" stroke-width="1.5" stroke-linecap="round"/><text x="266.0" y="156.0" font-size="12" font-weight="bold" fill="#7C4DFF" text-anchor="start">aresta</text><line x1="263.0" y1="152.0" x2="207.0" y2="146.0" stroke="#7C4DFF" stroke-width="1.5" stroke-linecap="round"/><text x="105.0" y="182.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">base</text></g>
+            </svg>
+            <figcaption>Figura 2 – Elementos de uma pirâmide.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Planificações</h4>
+        <p>A <strong>planificação</strong> é o sólido "aberto" sobre um plano. A do prisma triangular tem $2$ triângulos e $3$ retângulos.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 400 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Planificação de prisma triangular com dois triângulos e três retângulos" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><polygon points="120.0,62.0 180.0,62.0 150.0,10.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5" stroke-linejoin="round"/><polygon points="120.0,132.0 180.0,132.0 150.0,184.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5" stroke-linejoin="round"/><polygon points="60.0,62.0 120.0,62.0 120.0,132.0 60.0,132.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><polygon points="120.0,62.0 180.0,62.0 180.0,132.0 120.0,132.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><polygon points="180.0,62.0 240.0,62.0 240.0,132.0 180.0,132.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><text x="150.0" y="46.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">base</text><text x="150.0" y="154.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">base</text><text x="90.0" y="102.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">face</text><text x="150.0" y="102.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">face</text><text x="210.0" y="102.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">face</text><text x="255.0" y="60.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="start">2 triângulos (bases)</text><text x="255.0" y="84.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="start">+ 3 retângulos</text><text x="255.0" y="108.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="start">(faces laterais)</text><text x="255.0" y="142.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="start">= 5 faces</text></g>
+            </svg>
+            <figcaption>Figura 3 – Planificação de um prisma triangular.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Contando V, F e A</h4>
+        <p>Se a base tem $n$ lados:</p>
+        <ul>
+          <li><strong>Prisma:</strong> $V=2n$, $F=n+2$, $A=3n$.</li>
+          <li><strong>Pirâmide:</strong> $V=n+1$, $F=n+1$, $A=2n$.</li>
+        </ul>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 214" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela com vértices, faces e arestas de cubo, prisma triangular e pirâmides" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Contando os elementos</text><rect x="10.0" y="22.0" width="155.0" height="28.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="87.5" y="40.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">Sólido</text><rect x="170.0" y="22.0" width="55.0" height="28.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="197.5" y="40.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">V</text><rect x="230.0" y="22.0" width="55.0" height="28.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="257.5" y="40.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">F</text><rect x="290.0" y="22.0" width="55.0" height="28.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="317.5" y="40.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">A</text><rect x="10.0" y="56.0" width="155.0" height="28.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="87.5" y="74.2" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="middle">Cubo</text><rect x="170.0" y="56.0" width="55.0" height="28.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="197.5" y="74.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">8</text><rect x="230.0" y="56.0" width="55.0" height="28.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="257.5" y="74.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">6</text><rect x="290.0" y="56.0" width="55.0" height="28.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="317.5" y="74.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">12</text><rect x="10.0" y="90.0" width="155.0" height="28.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="87.5" y="108.2" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">Prisma triangular</text><rect x="170.0" y="90.0" width="55.0" height="28.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="197.5" y="108.9" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">6</text><rect x="230.0" y="90.0" width="55.0" height="28.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="257.5" y="108.9" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">5</text><rect x="290.0" y="90.0" width="55.0" height="28.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="317.5" y="108.9" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">9</text><rect x="10.0" y="124.0" width="155.0" height="28.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="87.5" y="142.2" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">Pirâmide quadrangular</text><rect x="170.0" y="124.0" width="55.0" height="28.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="197.5" y="142.9" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">5</text><rect x="230.0" y="124.0" width="55.0" height="28.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="257.5" y="142.9" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">5</text><rect x="290.0" y="124.0" width="55.0" height="28.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="317.5" y="142.9" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">8</text><rect x="10.0" y="158.0" width="155.0" height="28.0" rx="6" fill="#fff" stroke="#C62828" stroke-width="2"/><text x="87.5" y="176.2" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">Pirâmide triangular</text><rect x="170.0" y="158.0" width="55.0" height="28.0" rx="6" fill="#fff" stroke="#C62828" stroke-width="2"/><text x="197.5" y="176.9" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">4</text><rect x="230.0" y="158.0" width="55.0" height="28.0" rx="6" fill="#fff" stroke="#C62828" stroke-width="2"/><text x="257.5" y="176.9" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">4</text><rect x="290.0" y="158.0" width="55.0" height="28.0" rx="6" fill="#fff" stroke="#C62828" stroke-width="2"/><text x="317.5" y="176.9" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">6</text><text x="190.0" y="206.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">V = vértices   F = faces   A = arestas</text></g>
+            </svg>
+            <figcaption>Figura 4 – Vértices, faces e arestas.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>📦 Caixas</h4>
+            <p>Caixas de sapato e de leite são prismas. Suas planificações viram embalagens.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🔺 Pirâmides do Egito</h4>
+            <p>As grandes pirâmides têm base quadrada e quatro faces triangulares.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🎲 Dados</h4>
+            <p>Um dado é um cubo: 6 faces, 12 arestas e 8 vértices.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Prisma Pentagonal</h4>
+        <p><strong>Enunciado:</strong> Quantos vértices, faces e arestas tem um prisma de base pentagonal?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $n=5$: $V=2 \cdot 5=\mathbf{10}$; $F=5+2=\mathbf{7}$; $A=3 \cdot 5=\mathbf{15}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Pirâmide Hexagonal</h4>
+        <p><strong>Enunciado:</strong> Quantos vértices, faces e arestas tem uma pirâmide de base hexagonal?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $n=6$: $V=6+1=\mathbf{7}$; $F=6+1=\mathbf{7}$; $A=2 \cdot 6=\mathbf{12}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Cubo</h4>
+        <p><strong>Enunciado:</strong> O cubo é um prisma de base quadrada. Quantos elementos tem?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $n=4$: $V=8$, $F=6$ e $A=12$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Qual é o Sólido?</h4>
+        <p><strong>Enunciado:</strong> Qual sólido tem $5$ faces e $5$ vértices?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Uma <strong>pirâmide quadrangular</strong>: $n+1=5$ e $n=4$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Planificação</h4>
+        <p><strong>Enunciado:</strong> Uma planificação tem $2$ hexágonos e $6$ retângulos. Que sólido ela forma?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Um <strong>prisma hexagonal</strong>, com $V=12$, $F=8$ e $A=18$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Prisma Triangular</h4>
+        <p><strong>Enunciado:</strong> Dê $V$, $F$ e $A$ de um prisma triangular.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $V=\mathbf{6}$, $F=\mathbf{5}$, $A=\mathbf{9}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Pirâmide Triangular</h4>
+        <p><strong>Enunciado:</strong> Dê $V$, $F$ e $A$ de uma pirâmide triangular.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $V=\mathbf{4}$, $F=\mathbf{4}$, $A=\mathbf{6}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Caixa</h4>
+        <p><strong>Enunciado:</strong> Uma caixa de sapatos é um prisma retangular. Quantas faces, arestas e vértices tem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $F=\mathbf{6}$, $A=\mathbf{12}$ e $V=\mathbf{8}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Pirâmide Pentagonal</h4>
+        <p><strong>Enunciado:</strong> Dê $V$, $F$ e $A$ de uma pirâmide pentagonal.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $V=\mathbf{6}$, $F=\mathbf{6}$, $A=\mathbf{10}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Prisma Octogonal</h4>
+        <p><strong>Enunciado:</strong> Dê $V$, $F$ e $A$ de um prisma octogonal.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $n=8$: $V=\mathbf{16}$, $F=\mathbf{10}$, $A=\mathbf{24}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Pelas Arestas</h4>
+        <p><strong>Enunciado:</strong> Um prisma tem $21$ arestas. Qual a base, quantos vértices e quantas faces?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3n=21$, então $n=7$: base <strong>heptagonal</strong>, $V=\mathbf{14}$, $F=\mathbf{9}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Pelos Vértices</h4>
+        <p><strong>Enunciado:</strong> Uma pirâmide tem $8$ vértices. Qual a base, quantas faces e quantas arestas?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $n+1=8$, então $n=7$: base <strong>heptagonal</strong>, $F=\mathbf{8}$, $A=\mathbf{14}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Planificação</h4>
+        <p><strong>Enunciado:</strong> Quais figuras formam a planificação de uma pirâmide quadrangular?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $1$ quadrado (base) e $4$ triângulos (faces laterais): $\mathbf{5}$ faces.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Caixa de Papelão</h4>
+        <p><strong>Enunciado:</strong> Numa caixa retangular, as faces opostas são iguais. Quantos pares de faces iguais há?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $6$ faces formam $\mathbf{3}$ pares de faces iguais.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) Toda pirâmide tem uma só base. &nbsp; b) Um prisma tem o mesmo número de vértices em cima e embaixo. &nbsp; c) A pirâmide quadrangular tem $6$ faces. &nbsp; d) O cubo tem $12$ arestas.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Verdadeiro</strong>.<br>c) <strong>Falso</strong>: tem $5$ faces.<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Arestas</h4>
+        <p>Um prisma triangular tem quantas arestas?</p>
+        <p>A) $6$<br>B) $9$<br>C) $12$<br>D) $5$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$A=3 \cdot 3=9$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Faces</h4>
+        <p>Uma pirâmide hexagonal tem quantas faces?</p>
+        <p>A) $6$<br>B) $7$<br>C) $8$<br>D) $12$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$F=6+1=7$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Vértices</h4>
+        <p>Um prisma pentagonal tem quantos vértices?</p>
+        <p>A) $5$<br>B) $7$<br>C) $10$<br>D) $15$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$V=2 \cdot 5=10$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Qual é o Sólido?</h4>
+        <p>Um sólido tem $8$ vértices, $12$ arestas e $6$ faces. Ele é</p>
+        <p>A) uma pirâmide octogonal<br>B) um prisma quadrangular<br>C) uma pirâmide hexagonal<br>D) um prisma triangular</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$n=4$: $V=8$, $F=6$ e $A=12$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Planificação</h4>
+        <p>Uma planificação com $1$ pentágono e $5$ triângulos forma</p>
+        <p>A) um prisma pentagonal<br>B) uma pirâmide pentagonal<br>C) uma pirâmide hexagonal<br>D) um cubo</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Uma base e faces laterais triangulares.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
