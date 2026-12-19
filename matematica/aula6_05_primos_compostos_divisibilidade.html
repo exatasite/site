@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6º Ano: Aula 5 - Primos, Compostos e Divisibilidade</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>6º Ano | Aula 5: Primos, Compostos e Divisibilidade</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você revê <strong>múltiplos e divisores</strong>, classifica números em <strong>primos e compostos</strong> (crivo de Eratóstenes), usa os <strong>critérios de divisibilidade</strong> e faz a <strong>fatoração em primos</strong>.</p>
+        <p>(BNCC: EF06MA05.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Múltiplos e Divisores</h4>
+        <p>Os <strong>múltiplos</strong> de um número são os resultados da multiplicação dele pelos naturais: múltiplos de $7$: $0,7,14,21,28,\ldots$ Se $a$ é múltiplo de $b$, então $b$ é <strong>divisor</strong> de $a$ (a divisão é exata). Exemplo: $21=7 \cdot 3$, logo $7$ e $3$ dividem $21$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Os divisores de 12 vistos como retângulos de bolinhas 1 por 12, 2 por 6 e 3 por 4" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Divisores de 12: formas de montar 12 bolinhas em retângulo</text><circle cx="20" cy="40" r="5" fill="#1E6FD9"/><circle cx="33" cy="40" r="5" fill="#1E6FD9"/><circle cx="46" cy="40" r="5" fill="#1E6FD9"/><circle cx="59" cy="40" r="5" fill="#1E6FD9"/><circle cx="72" cy="40" r="5" fill="#1E6FD9"/><circle cx="85" cy="40" r="5" fill="#1E6FD9"/><circle cx="98" cy="40" r="5" fill="#1E6FD9"/><circle cx="111" cy="40" r="5" fill="#1E6FD9"/><circle cx="124" cy="40" r="5" fill="#1E6FD9"/><circle cx="137" cy="40" r="5" fill="#1E6FD9"/><circle cx="150" cy="40" r="5" fill="#1E6FD9"/><circle cx="163" cy="40" r="5" fill="#1E6FD9"/><text x="98.0" y="66.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1 × 12</text><circle cx="20" cy="86" r="5" fill="#F57C00"/><circle cx="33" cy="86" r="5" fill="#F57C00"/><circle cx="46" cy="86" r="5" fill="#F57C00"/><circle cx="59" cy="86" r="5" fill="#F57C00"/><circle cx="72" cy="86" r="5" fill="#F57C00"/><circle cx="85" cy="86" r="5" fill="#F57C00"/><circle cx="20" cy="99" r="5" fill="#F57C00"/><circle cx="33" cy="99" r="5" fill="#F57C00"/><circle cx="46" cy="99" r="5" fill="#F57C00"/><circle cx="59" cy="99" r="5" fill="#F57C00"/><circle cx="72" cy="99" r="5" fill="#F57C00"/><circle cx="85" cy="99" r="5" fill="#F57C00"/><text x="58.0" y="128.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">2 × 6</text><circle cx="190" cy="86" r="5" fill="#2E7D32"/><circle cx="203" cy="86" r="5" fill="#2E7D32"/><circle cx="216" cy="86" r="5" fill="#2E7D32"/><circle cx="229" cy="86" r="5" fill="#2E7D32"/><circle cx="190" cy="99" r="5" fill="#2E7D32"/><circle cx="203" cy="99" r="5" fill="#2E7D32"/><circle cx="216" cy="99" r="5" fill="#2E7D32"/><circle cx="229" cy="99" r="5" fill="#2E7D32"/><circle cx="190" cy="112" r="5" fill="#2E7D32"/><circle cx="203" cy="112" r="5" fill="#2E7D32"/><circle cx="216" cy="112" r="5" fill="#2E7D32"/><circle cx="229" cy="112" r="5" fill="#2E7D32"/><text x="212.0" y="140.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">3 × 4</text><text x="190.0" y="178.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">1, 2, 3, 4, 6 e 12 são os divisores de 12</text></g>
+            </svg>
+            <figcaption>Figura 1 – Cada retângulo mostra um par de divisores de $12$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Números Primos e Compostos</h4>
+        <p>Um número natural maior que $1$ é <strong>primo</strong> se tem <strong>exatamente dois divisores</strong>: $1$ e ele mesmo. Se tem mais de dois divisores, é <strong>composto</strong>.</p>
+        <p>Exemplos: $7$ é primo (divisores $1$ e $7$). $12$ é composto (divisores $1,2,3,4,6,12$). O número $1$ tem um só divisor, então não é primo nem composto. O $2$ é o <strong>único primo par</strong>.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Crivo de Eratóstenes</h4>
+        <p>Para achar os primos até $50$: risque o $1$; mantenha o $2$ e risque seus múltiplos; mantenha o $3$ e risque seus múltiplos; e assim com $5$ e $7$. Os que sobram são primos.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 392 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela de 1 a 50 com os 15 números primos em verde e os compostos em laranja" style="width:100%; max-width:490px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><rect x="10.0" y="10.0" width="34.0" height="28.0" rx="4" fill="#ECEFF1" stroke="#90A4AE" stroke-width="1.6"/><text x="27.0" y="28.9" font-size="14" font-weight="bold" fill="#607D8B" text-anchor="middle">1</text><rect x="46.0" y="10.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="63.0" y="28.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">2</text><rect x="82.0" y="10.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="99.0" y="28.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">3</text><rect x="118.0" y="10.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="135.0" y="28.6" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">4</text><rect x="154.0" y="10.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="171.0" y="28.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">5</text><rect x="190.0" y="10.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="207.0" y="28.6" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">6</text><rect x="226.0" y="10.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="243.0" y="28.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">7</text><rect x="262.0" y="10.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="279.0" y="28.6" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">8</text><rect x="298.0" y="10.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="315.0" y="28.6" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">9</text><rect x="334.0" y="10.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="351.0" y="28.6" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">10</text><rect x="10.0" y="42.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="27.0" y="60.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">11</text><rect x="46.0" y="42.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="63.0" y="60.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">12</text><rect x="82.0" y="42.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="99.0" y="60.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">13</text><rect x="118.0" y="42.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="135.0" y="60.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">14</text><rect x="154.0" y="42.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="171.0" y="60.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">15</text><rect x="190.0" y="42.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="207.0" y="60.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">16</text><rect x="226.0" y="42.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="243.0" y="60.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">17</text><rect x="262.0" y="42.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="279.0" y="60.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">18</text><rect x="298.0" y="42.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="315.0" y="60.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">19</text><rect x="334.0" y="42.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="351.0" y="60.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">20</text><rect x="10.0" y="74.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="27.0" y="92.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">21</text><rect x="46.0" y="74.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="63.0" y="92.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">22</text><rect x="82.0" y="74.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="99.0" y="92.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">23</text><rect x="118.0" y="74.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="135.0" y="92.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">24</text><rect x="154.0" y="74.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="171.0" y="92.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">25</text><rect x="190.0" y="74.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="207.0" y="92.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">26</text><rect x="226.0" y="74.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="243.0" y="92.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">27</text><rect x="262.0" y="74.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="279.0" y="92.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">28</text><rect x="298.0" y="74.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="315.0" y="92.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">29</text><rect x="334.0" y="74.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="351.0" y="92.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">30</text><rect x="10.0" y="106.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="27.0" y="124.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">31</text><rect x="46.0" y="106.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="63.0" y="124.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">32</text><rect x="82.0" y="106.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="99.0" y="124.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">33</text><rect x="118.0" y="106.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="135.0" y="124.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">34</text><rect x="154.0" y="106.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="171.0" y="124.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">35</text><rect x="190.0" y="106.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="207.0" y="124.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">36</text><rect x="226.0" y="106.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="243.0" y="124.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">37</text><rect x="262.0" y="106.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="279.0" y="124.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">38</text><rect x="298.0" y="106.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="315.0" y="124.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">39</text><rect x="334.0" y="106.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="351.0" y="124.5" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">40</text><rect x="10.0" y="138.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="27.0" y="156.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">41</text><rect x="46.0" y="138.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="63.0" y="156.6" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">42</text><rect x="82.0" y="138.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="99.0" y="156.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">43</text><rect x="118.0" y="138.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="135.0" y="156.6" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">44</text><rect x="154.0" y="138.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="171.0" y="156.6" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">45</text><rect x="190.0" y="138.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="207.0" y="156.6" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">46</text><rect x="226.0" y="138.0" width="34.0" height="28.0" rx="4" fill="#2E7D32" stroke="#2E7D32" stroke-width="1.6"/><text x="243.0" y="156.9" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">47</text><rect x="262.0" y="138.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="279.0" y="156.6" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">48</text><rect x="298.0" y="138.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="315.0" y="156.6" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">49</text><rect x="334.0" y="138.0" width="34.0" height="28.0" rx="4" fill="#FFE9C7" stroke="#FFB74D" stroke-width="1.6"/><text x="351.0" y="156.6" font-size="13" font-weight="normal" fill="#8D6E63" text-anchor="middle">50</text><rect x="12" y="180" width="16" height="14" rx="3" fill="#2E7D32"/><text x="34.0" y="192.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="start">primos (15)</text><rect x="110" y="180" width="16" height="14" rx="3" fill="#FFE9C7" stroke="#FFB74D"/><text x="132.0" y="192.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="start">compostos</text><rect x="206" y="180" width="16" height="14" rx="3" fill="#ECEFF1" stroke="#90A4AE"/><text x="228.0" y="192.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="start">1: nem primo nem composto</text></g>
+            </svg>
+            <figcaption>Figura 2 – Os primos até $50$: $2,3,5,7,11,13,17,19,23,29,31,37,41,43,47$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Critérios de Divisibilidade</h4>
+        <p>Estas regras mostram se um número é divisível por outro sem fazer a divisão:</p>
+<table style="border-collapse:collapse;margin:8px auto;text-align:center;"><tr><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Divisível por</th><th style="border:1px solid #FFB74D;padding:4px 10px; background:#FFF3CD;color:#1E3A5F;font-weight:bold;">Critério</th></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">$2$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">termina em $0,2,4,6$ ou $8$</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">$3$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">soma dos algarismos divisível por $3$</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">$4$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">os dois últimos algarismos formam um número divisível por $4$ (ou são $00$)</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">$5$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">termina em $0$ ou $5$</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">$6$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">é divisível por $2$ e por $3$</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">$9$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">soma dos algarismos divisível por $9$</td></tr><tr><td style="border:1px solid #FFB74D;padding:4px 10px;">$10$</td><td style="border:1px solid #FFB74D;padding:4px 10px;">termina em $0$</td></tr></table>        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Soma dos algarismos de 4716 igual a 18, múltiplo de 3 e de 9" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="18.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Critério do 3 e do 9: some os algarismos</text><rect x="50.0" y="30.0" width="50.0" height="48.0" rx="4" fill="#fff" stroke="#1E6FD9" stroke-width="1.6"/><text x="75.0" y="63.8" font-size="28" font-weight="bold" fill="#1E6FD9" text-anchor="middle">4</text><rect x="120.0" y="30.0" width="50.0" height="48.0" rx="4" fill="#fff" stroke="#1E6FD9" stroke-width="1.6"/><text x="145.0" y="63.8" font-size="28" font-weight="bold" fill="#1E6FD9" text-anchor="middle">7</text><rect x="190.0" y="30.0" width="50.0" height="48.0" rx="4" fill="#fff" stroke="#1E6FD9" stroke-width="1.6"/><text x="215.0" y="63.8" font-size="28" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1</text><rect x="260.0" y="30.0" width="50.0" height="48.0" rx="4" fill="#fff" stroke="#1E6FD9" stroke-width="1.6"/><text x="285.0" y="63.8" font-size="28" font-weight="bold" fill="#1E6FD9" text-anchor="middle">6</text><text x="110.0" y="62.0" font-size="20" font-weight="bold" fill="#1E3A5F" text-anchor="middle">+</text><text x="180.0" y="62.0" font-size="20" font-weight="bold" fill="#1E3A5F" text-anchor="middle">+</text><text x="250.0" y="62.0" font-size="20" font-weight="bold" fill="#1E3A5F" text-anchor="middle">+</text><text x="190.0" y="116.0" font-size="16" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4 + 7 + 1 + 6 = 18</text><text x="100.0" y="146.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">18 é múltiplo de 3 ✓</text><text x="285.0" y="146.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">18 é múltiplo de 9 ✓</text><text x="190.0" y="176.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">logo 4 716 é divisível por 3 e por 9</text></g>
+            </svg>
+            <figcaption>Figura 3 – $4+7+1+6=18$: $4\,716$ é divisível por $3$ e por $9$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Fatoração em Primos</h4>
+        <p>Todo número composto pode ser escrito como <strong>produto de primos</strong>, de modo único. A <strong>árvore de fatores</strong> ajuda a achar essa fatoração:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 300 212" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Árvore de fatores de 60 com os primos 2, 2, 3 e 5" style="width:100%; max-width:380px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><line x1="150.0" y1="34.0" x2="90.0" y2="86.0" stroke="#90A4AE" stroke-width="2.5" stroke-linecap="round"/><line x1="150.0" y1="34.0" x2="210.0" y2="86.0" stroke="#90A4AE" stroke-width="2.5" stroke-linecap="round"/><line x1="90.0" y1="86.0" x2="60.0" y2="142.0" stroke="#90A4AE" stroke-width="2.5" stroke-linecap="round"/><line x1="90.0" y1="86.0" x2="120.0" y2="142.0" stroke="#90A4AE" stroke-width="2.5" stroke-linecap="round"/><line x1="210.0" y1="86.0" x2="180.0" y2="142.0" stroke="#90A4AE" stroke-width="2.5" stroke-linecap="round"/><line x1="210.0" y1="86.0" x2="240.0" y2="142.0" stroke="#90A4AE" stroke-width="2.5" stroke-linecap="round"/><circle cx="150" cy="28" r="18" fill="#fff" stroke="#1E6FD9" stroke-width="2.5"/><text x="150.0" y="34.0" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">60</text><circle cx="90" cy="86" r="18" fill="#fff" stroke="#1E6FD9" stroke-width="2.5"/><text x="90.0" y="92.0" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">6</text><circle cx="210" cy="86" r="18" fill="#fff" stroke="#1E6FD9" stroke-width="2.5"/><text x="210.0" y="92.0" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">10</text><circle cx="60" cy="142" r="18" fill="#2E7D32" stroke="#2E7D32" stroke-width="2.5"/><text x="60.0" y="148.0" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">2</text><circle cx="120" cy="142" r="18" fill="#2E7D32" stroke="#2E7D32" stroke-width="2.5"/><text x="120.0" y="148.0" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">3</text><circle cx="180" cy="142" r="18" fill="#2E7D32" stroke="#2E7D32" stroke-width="2.5"/><text x="180.0" y="148.0" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">2</text><circle cx="240" cy="142" r="18" fill="#2E7D32" stroke="#2E7D32" stroke-width="2.5"/><text x="240.0" y="148.0" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">5</text><text x="150.0" y="186.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">60 = 2 · 2 · 3 · 5 = 2² · 3 · 5</text><text x="150.0" y="204.0" font-size="11" font-weight="normal" fill="#2E7D32" text-anchor="middle">os círculos verdes são os fatores primos</text></g>
+            </svg>
+            <figcaption>Figura 4 – $60=2^2 \cdot 3 \cdot 5$.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🔐 Segurança Digital</h4>
+            <p>Senhas e criptografia usam números primos muito grandes, pois é difícil fatorá-los.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🧮 Conferir Contas</h4>
+            <p>Os critérios de divisibilidade ajudam a saber se uma divisão será exata, sem calcular.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🧱 Montar Retângulos</h4>
+            <p>Os divisores mostram de quantas formas é possível arrumar uma quantidade em filas iguais.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Divisores</h4>
+        <p><strong>Enunciado:</strong> Escreva todos os divisores de $18$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $18=1 \cdot 18=2 \cdot 9=3 \cdot 6$.<br>Divisores: $\mathbf{1,2,3,6,9,18}$ ($6$ divisores).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Primo ou Composto?</h4>
+        <p><strong>Enunciado:</strong> Classifique $37$ e $51$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $37$ não é divisível por $2$, $3$ nem $5$, e $7 \cdot 7=49>37$: é <strong>primo</strong>.<br>$51$: $5+1=6$ é múltiplo de $3$, então $51=3 \cdot 17$: <strong>composto</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Critérios</h4>
+        <p><strong>Enunciado:</strong> O número $4\,716$ é divisível por $2$, $3$, $4$, $5$, $6$ e $9$?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $2$: termina em $6$ ✓. $3$: soma $18$ ✓. $4$: $16$ ✓. $5$: não termina em $0$ ou $5$ ✗. $6$: por $2$ e $3$ ✓. $9$: soma $18$ ✓.<br>É divisível por $\mathbf{2,3,4,6}$ e $\mathbf{9}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Fatoração</h4>
+        <p><strong>Enunciado:</strong> Fatore $60$ em primos.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $60=6 \cdot 10=(2 \cdot 3) \cdot (2 \cdot 5)$.<br>$60=\mathbf{2^2 \cdot 3 \cdot 5}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Algarismo Que Falta</h4>
+        <p><strong>Enunciado:</strong> Qual algarismo $x$ torna $52x$ divisível por $9$?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Soma: $5+2+x=7+x$ deve ser múltiplo de $9$.<br>$7+x=9 \Rightarrow x=\mathbf{2}$. O número é $522$ ($522 \div 9=58$).</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Múltiplos</h4>
+        <p><strong>Enunciado:</strong> Escreva os múltiplos de $7$ menores que $50$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{0,7,14,21,28,35,42,49}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Divisores de 24</h4>
+        <p><strong>Enunciado:</strong> Escreva todos os divisores de $24$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{1,2,3,4,6,8,12,24}$ ($8$ divisores).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Classifique</h4>
+        <p><strong>Enunciado:</strong> Classifique em primo ou composto: $29$, $33$, $41$, $49$, $57$, $91$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $29$: <strong>primo</strong>. $33=3 \cdot 11$: composto. $41$: <strong>primo</strong>. $49=7 \cdot 7$: composto. $57=3 \cdot 19$: composto. $91=7 \cdot 13$: composto.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Critérios do 1 230</h4>
+        <p><strong>Enunciado:</strong> Verifique se $1\,230$ é divisível por $2,3,4,5,6,9$ e $10$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2$ ✓ (termina em $0$). $3$ ✓ (soma $6$). $4$ ✗ ($30$ não é múltiplo de $4$). $5$ ✓. $6$ ✓. $9$ ✗ (soma $6$). $10$ ✓.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Fatore 84</h4>
+        <p><strong>Enunciado:</strong> Fatore $84$ em primos.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $84=4 \cdot 21=2 \cdot 2 \cdot 3 \cdot 7$, ou seja, $\mathbf{2^2 \cdot 3 \cdot 7}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Fatore 120</h4>
+        <p><strong>Enunciado:</strong> Fatore $120$ em primos.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $120=8 \cdot 15=2^3 \cdot 3 \cdot 5$. Resposta: $\mathbf{2^3 \cdot 3 \cdot 5}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Dois Critérios</h4>
+        <p><strong>Enunciado:</strong> Qual algarismo $x$ torna $45x$ divisível por $2$ e por $3$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Por $2$: $x$ par. Por $3$: $4+5+x=9+x$ múltiplo de $3$.<br>Pares que servem: $x=0$ ($9$) e $x=6$ ($15$). Resposta: $\mathbf{x=0}$ ou $\mathbf{x=6}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) Todo número par é composto. &nbsp; b) O número $1$ é primo. &nbsp; c) O $2$ é o único primo par.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Falso</strong>: $2$ é par e primo. &nbsp; b) <strong>Falso</strong>: $1$ tem um só divisor. &nbsp; c) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Primos até 20</h4>
+        <p><strong>Enunciado:</strong> Quantos números primos há entre $1$ e $20$? Quais são?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2,3,5,7,11,13,17,19$: <strong>$\mathbf{8}$ primos</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Quantos Divisores?</h4>
+        <p><strong>Enunciado:</strong> Quantos divisores tem um número primo? Dê um exemplo.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            <strong>Exatamente dois</strong>: $1$ e ele mesmo. Exemplo: $13$ tem divisores $1$ e $13$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Número Primo</h4>
+        <p>Qual destes números é primo?</p>
+        <p>A) $21$<br>B) $27$<br>C) $31$<br>D) $39$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$21=3 \cdot 7$, $27=3 \cdot 9$ e $39=3 \cdot 13$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Critério do 3</h4>
+        <p>Qual número é divisível por $3$?</p>
+        <p>A) $1\,234$<br>B) $4\,521$<br>C) $2\,002$<br>D) $5\,000$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$4+5+2+1=12$, múltiplo de $3$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Fatoração</h4>
+        <p>A fatoração de $36$ em primos é</p>
+        <p>A) $2 \cdot 18$<br>B) $2^2 \cdot 3^2$<br>C) $6^2$<br>D) $2^3 \cdot 3$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$36=4 \cdot 9=2^2 \cdot 3^2$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Divisores</h4>
+        <p>O número de divisores de $10$ é</p>
+        <p>A) $2$<br>B) $3$<br>C) $4$<br>D) $5$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$1,2,5,10$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Critério do 9</h4>
+        <p>Para $73x$ ser divisível por $9$, o algarismo $x$ deve ser</p>
+        <p>A) $2$<br>B) $5$<br>C) $8$<br>D) $9$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$7+3+x=10+x=18 \Rightarrow x=8$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
