@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6º Ano: Aula 11 - Operações com Números Decimais</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>6º Ano | Aula 11: Operações com Números Decimais</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você resolve problemas com as <strong>quatro operações com números decimais</strong>, aprende a alinhar a vírgula, a contar casas decimais na multiplicação, a dividir decimais e a multiplicar e dividir por $10$, $100$ e $1000$, com e sem calculadora.</p>
+        <p>(BNCC: EF06MA11.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Adição e Subtração</h4>
+        <p>Escreva os números com a <strong>vírgula embaixo da vírgula</strong> (completando com zeros, se preciso) e opere como com naturais. A vírgula do resultado fica alinhada.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 320 204" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Soma 3,45 mais 12,70 igual a 16,15 com vírgulas alinhadas" style="width:100%; max-width:420px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="160.0" y="14.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Alinhe a vírgula embaixo da vírgula</text><rect x="50.0" y="26.0" width="44.0" height="40.0" rx="5" fill="#F5F5F5" stroke="#CFD8DC" stroke-width="1.8"/><text x="72.0" y="53.0" font-size="20" font-weight="bold" fill="#1E6FD9" text-anchor="middle"></text><rect x="94.0" y="26.0" width="44.0" height="40.0" rx="5" fill="#fff" stroke="#1E6FD9" stroke-width="1.8"/><text x="116.0" y="53.0" font-size="20" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3</text><text x="146.0" y="60.0" font-size="26" font-weight="bold" fill="#C62828" text-anchor="middle">,</text><rect x="154.0" y="26.0" width="44.0" height="40.0" rx="5" fill="#fff" stroke="#1E6FD9" stroke-width="1.8"/><text x="176.0" y="53.0" font-size="20" font-weight="bold" fill="#1E6FD9" text-anchor="middle">4</text><rect x="198.0" y="26.0" width="44.0" height="40.0" rx="5" fill="#fff" stroke="#1E6FD9" stroke-width="1.8"/><text x="220.0" y="53.0" font-size="20" font-weight="bold" fill="#1E6FD9" text-anchor="middle">5</text><text x="36.0" y="108.0" font-size="24" font-weight="bold" fill="#1E3A5F" text-anchor="end">+</text><rect x="50.0" y="76.0" width="44.0" height="40.0" rx="5" fill="#fff" stroke="#F57C00" stroke-width="1.8"/><text x="72.0" y="103.0" font-size="20" font-weight="bold" fill="#F57C00" text-anchor="middle">1</text><rect x="94.0" y="76.0" width="44.0" height="40.0" rx="5" fill="#fff" stroke="#F57C00" stroke-width="1.8"/><text x="116.0" y="103.0" font-size="20" font-weight="bold" fill="#F57C00" text-anchor="middle">2</text><text x="146.0" y="110.0" font-size="26" font-weight="bold" fill="#C62828" text-anchor="middle">,</text><rect x="154.0" y="76.0" width="44.0" height="40.0" rx="5" fill="#fff" stroke="#F57C00" stroke-width="1.8"/><text x="176.0" y="103.0" font-size="20" font-weight="bold" fill="#F57C00" text-anchor="middle">7</text><rect x="198.0" y="76.0" width="44.0" height="40.0" rx="5" fill="#fff" stroke="#F57C00" stroke-width="1.8"/><text x="220.0" y="103.0" font-size="20" font-weight="bold" fill="#F57C00" text-anchor="middle">0</text><text x="36.0" y="158.0" font-size="24" font-weight="bold" fill="#1E3A5F" text-anchor="end">=</text><rect x="50.0" y="126.0" width="44.0" height="40.0" rx="5" fill="#fff" stroke="#2E7D32" stroke-width="1.8"/><text x="72.0" y="153.0" font-size="20" font-weight="bold" fill="#2E7D32" text-anchor="middle">1</text><rect x="94.0" y="126.0" width="44.0" height="40.0" rx="5" fill="#fff" stroke="#2E7D32" stroke-width="1.8"/><text x="116.0" y="153.0" font-size="20" font-weight="bold" fill="#2E7D32" text-anchor="middle">6</text><text x="146.0" y="160.0" font-size="26" font-weight="bold" fill="#C62828" text-anchor="middle">,</text><rect x="154.0" y="126.0" width="44.0" height="40.0" rx="5" fill="#fff" stroke="#2E7D32" stroke-width="1.8"/><text x="176.0" y="153.0" font-size="20" font-weight="bold" fill="#2E7D32" text-anchor="middle">1</text><rect x="198.0" y="126.0" width="44.0" height="40.0" rx="5" fill="#fff" stroke="#2E7D32" stroke-width="1.8"/><text x="220.0" y="153.0" font-size="20" font-weight="bold" fill="#2E7D32" text-anchor="middle">5</text><line x1="162" y1="22" x2="162" y2="172" stroke="#C62828" stroke-width="2.5" stroke-dasharray="5 4"/><text x="160.0" y="196.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">3,45 + 12,70 = 16,15  (complete com zeros: 12,7 = 12,70)</text></g>
+            </svg>
+            <figcaption>Figura 1 – $3{,}45+12{,}70=16{,}15$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Multiplicação</h4>
+        <p>Multiplique como naturais, ignorando as vírgulas. No resultado, coloque tantas <strong>casas decimais</strong> quantas há <strong>somadas</strong> nos dois fatores.</p>
+        <p>Exemplo: $2{,}5 \cdot 1{,}2$. $25 \cdot 12=300$. Os fatores têm $1+1=2$ casas, então $3{,}00=3$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Grade de 100 quadradinhos mostrando que 0,3 vezes 0,4 é 12 quadradinhos, igual a 0,12" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="100.0" y="14.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="middle">0,3 × 0,4: 3 décimos de 4 décimos</text><rect x="30" y="24" width="15" height="15" fill="#2E7D32" stroke="#fff" stroke-width="1"/><rect x="45" y="24" width="15" height="15" fill="#2E7D32" stroke="#fff" stroke-width="1"/><rect x="60" y="24" width="15" height="15" fill="#2E7D32" stroke="#fff" stroke-width="1"/><rect x="75" y="24" width="15" height="15" fill="#2E7D32" stroke="#fff" stroke-width="1"/><rect x="90" y="24" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="105" y="24" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="120" y="24" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="135" y="24" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="150" y="24" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="165" y="24" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="30" y="39" width="15" height="15" fill="#2E7D32" stroke="#fff" stroke-width="1"/><rect x="45" y="39" width="15" height="15" fill="#2E7D32" stroke="#fff" stroke-width="1"/><rect x="60" y="39" width="15" height="15" fill="#2E7D32" stroke="#fff" stroke-width="1"/><rect x="75" y="39" width="15" height="15" fill="#2E7D32" stroke="#fff" stroke-width="1"/><rect x="90" y="39" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="105" y="39" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="120" y="39" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="135" y="39" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="150" y="39" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="165" y="39" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="30" y="54" width="15" height="15" fill="#2E7D32" stroke="#fff" stroke-width="1"/><rect x="45" y="54" width="15" height="15" fill="#2E7D32" stroke="#fff" stroke-width="1"/><rect x="60" y="54" width="15" height="15" fill="#2E7D32" stroke="#fff" stroke-width="1"/><rect x="75" y="54" width="15" height="15" fill="#2E7D32" stroke="#fff" stroke-width="1"/><rect x="90" y="54" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="105" y="54" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="120" y="54" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="135" y="54" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="150" y="54" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="165" y="54" width="15" height="15" fill="#FFCC80" stroke="#fff" stroke-width="1"/><rect x="30" y="69" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="45" y="69" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="60" y="69" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="75" y="69" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="90" y="69" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="105" y="69" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="69" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="69" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="69" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="69" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="84" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="45" y="84" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="60" y="84" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="75" y="84" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="90" y="84" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="105" y="84" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="84" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="84" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="84" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="84" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="99" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="45" y="99" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="60" y="99" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="75" y="99" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="90" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="105" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="99" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="114" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="45" y="114" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="60" y="114" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="75" y="114" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="90" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="105" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="114" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="129" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="45" y="129" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="60" y="129" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="75" y="129" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="90" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="105" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="129" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="144" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="45" y="144" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="60" y="144" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="75" y="144" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="90" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="105" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="144" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="159" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="45" y="159" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="60" y="159" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="75" y="159" width="15" height="15" fill="#90CAF9" stroke="#fff" stroke-width="1"/><rect x="90" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="105" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="120" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="135" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="150" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="165" y="159" width="15" height="15" fill="#ECEFF1" stroke="#fff" stroke-width="1"/><rect x="30" y="24" width="150" height="150" fill="none" stroke="#1E3A5F" stroke-width="2"/><text x="215.0" y="60.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="start">verde: 12 quadradinhos</text><text x="215.0" y="82.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="start">de 100 = 0,12</text><text x="215.0" y="112.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">3 × 4 = 12</text><text x="215.0" y="134.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">1 + 1 = 2 casas decimais</text><text x="215.0" y="154.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="start">0,3 × 0,4 = 0,12</text></g>
+            </svg>
+            <figcaption>Figura 2 – $0{,}3 \cdot 0{,}4=0{,}12$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Multiplicar e Dividir por 10, 100 e 1000</h4>
+        <p>Multiplicar por $10$, $100$, $1000$ move a vírgula para a <strong>direita</strong>. Dividir move para a <strong>esquerda</strong>, uma casa para cada zero.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cadeias que mostram a vírgula andando para a direita ao multiplicar por 10 e para a esquerda ao dividir por 10" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">Multiplicar por 10, 100, 1000: a vírgula anda para a direita</text><rect x="10" y="26" width="70" height="30" rx="15" fill="#fff" stroke="#1E6FD9" stroke-width="2.5"/><text x="45.0" y="46.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3,14</text><text x="110.0" y="46.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">×10 →</text><rect x="140" y="26" width="70" height="30" rx="15" fill="#fff" stroke="#1E6FD9" stroke-width="2.5"/><text x="175.0" y="46.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">31,4</text><text x="240.0" y="46.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">×10 →</text><rect x="270" y="26" width="70" height="30" rx="15" fill="#fff" stroke="#1E6FD9" stroke-width="2.5"/><text x="305.0" y="46.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">314</text><text x="190.0" y="92.0" font-size="11.5" font-weight="bold" fill="#F57C00" text-anchor="middle">Dividir por 10, 100, 1000: a vírgula anda para a esquerda</text><rect x="10" y="104" width="70" height="30" rx="15" fill="#fff" stroke="#F57C00" stroke-width="2.5"/><text x="45.0" y="124.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">45,6</text><text x="110.0" y="124.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">÷10 →</text><rect x="140" y="104" width="70" height="30" rx="15" fill="#fff" stroke="#F57C00" stroke-width="2.5"/><text x="175.0" y="124.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">4,56</text><text x="240.0" y="124.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">÷10 →</text><rect x="270" y="104" width="78" height="30" rx="15" fill="#fff" stroke="#F57C00" stroke-width="2.5"/><text x="309.0" y="124.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">0,456</text><text x="190.0" y="166.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">o número de casas movidas é o número de zeros</text></g>
+            </svg>
+            <figcaption>Figura 3 – A vírgula anda uma casa por zero.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Divisão</h4>
+        <p>Para dividir por um decimal, multiplique o dividendo e o divisor pela <strong>mesma potência de $10$</strong> até o divisor ficar natural. Depois, divida normalmente.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 166" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Divisão 7,5 por 0,5 transformada em 75 por 5, igual a 15" style="width:100%; max-width:460px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Divisão de decimais: torne o divisor natural</text><rect x="20" y="30" width="120" height="44" rx="10" fill="#fff" stroke="#1E6FD9" stroke-width="3"/><text x="80.0" y="58.0" font-size="17" font-weight="bold" fill="#1E6FD9" text-anchor="middle">7,5 ÷ 0,5</text><text x="190.0" y="48.0" font-size="14" font-weight="bold" fill="#7C4DFF" text-anchor="middle">× 10</text><polygon points="162,58 176,58 176,64 190,56 176,48 176,54 162,54" fill="#7C4DFF" transform="translate(0 6)"/><text x="190.0" y="92.0" font-size="10.5" font-weight="normal" fill="#7C4DFF" text-anchor="middle">nos dois números</text><rect x="240" y="30" width="120" height="44" rx="10" fill="#fff" stroke="#2E7D32" stroke-width="3"/><text x="300.0" y="58.0" font-size="17" font-weight="bold" fill="#2E7D32" text-anchor="middle">75 ÷ 5</text><text x="300.0" y="106.0" font-size="20" font-weight="bold" fill="#2E7D32" text-anchor="middle">= 15</text><text x="190.0" y="138.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">Multiplicar dividendo e divisor pelo mesmo número</text><text x="190.0" y="154.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">não muda o quociente.</text></g>
+            </svg>
+            <figcaption>Figura 4 – $7{,}5 \div 0{,}5=75 \div 5=15$.</figcaption>
+        </figure>
+        <p>Se a divisão não terminar, coloque a vírgula no quociente e acrescente zeros ao resto: $12{,}6 \div 4=3{,}15$.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Calculadora e Estimativa</h4>
+        <p>Na calculadora, a vírgula é um <strong>ponto</strong> e é fácil errar uma tecla. Estime antes: $3{,}9 \cdot 2{,}1 \approx 4 \cdot 2=8$. Se o visor mostrar $82$ ou $0{,}8$, há erro de vírgula.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🛒 Supermercado</h4>
+            <p>Preços têm centavos: somar, multiplicar por quantidades e calcular troco usa números decimais.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>⛽ Combustível</h4>
+            <p>O litro de gasolina custa algo como R\$ 5,80. Para 20 L, multiplica-se 5,80 por 20.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>📏 Medidas</h4>
+            <p>Dividir uma corda de 15,6 m em pedaços de 1,3 m é uma divisão de decimais.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Adição</h4>
+        <p><strong>Enunciado:</strong> Calcule $3{,}45+12{,}7$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $3{,}45+12{,}70=\mathbf{16{,}15}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Subtração</h4>
+        <p><strong>Enunciado:</strong> Calcule $10-3{,}68$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $10{,}00-3{,}68=\mathbf{6{,}32}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Multiplicação</h4>
+        <p><strong>Enunciado:</strong> Calcule $2{,}5 \cdot 1{,}2$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $25 \cdot 12=300$. São $2$ casas decimais: $3{,}00=\mathbf{3}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Divisão</h4>
+        <p><strong>Enunciado:</strong> Calcule $7{,}5 \div 0{,}5$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Multiplicando por $10$: $75 \div 5=\mathbf{15}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Compras</h4>
+        <p><strong>Enunciado:</strong> Três cadernos custam $\text{R\$}\,12{,}50$ cada. Pagando com uma nota de $\text{R\$}\,50$, qual o troco?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $3 \cdot 12{,}50=37{,}50$.<br>Troco: $50-37{,}50=\mathbf{12{,}50}$, ou seja, <strong>R\$ 12,50</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Adição</h4>
+        <p><strong>Enunciado:</strong> Calcule $0{,}75+2{,}4$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $0{,}75+2{,}40=\mathbf{3{,}15}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Subtração</h4>
+        <p><strong>Enunciado:</strong> Calcule $15{,}2-7{,}85$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $15{,}20-7{,}85=\mathbf{7{,}35}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Multiplicação por Natural</h4>
+        <p><strong>Enunciado:</strong> Calcule $4{,}6 \cdot 3$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $46 \cdot 3=138$, com $1$ casa: $\mathbf{13{,}8}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Multiplicação</h4>
+        <p><strong>Enunciado:</strong> Calcule $0{,}6 \cdot 0{,}7$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $6 \cdot 7=42$ e são $2$ casas: $\mathbf{0{,}42}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Divisão por Natural</h4>
+        <p><strong>Enunciado:</strong> Calcule $12{,}6 \div 4$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $12{,}6 \div 4=\mathbf{3{,}15}$ ($4 \cdot 3{,}15=12{,}6$).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Divisão</h4>
+        <p><strong>Enunciado:</strong> Calcule $9 \div 0{,}25$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Multiplicando por $100$: $900 \div 25=\mathbf{36}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Potências de 10</h4>
+        <p><strong>Enunciado:</strong> Calcule: a) $3{,}14 \cdot 100$ &nbsp; b) $45{,}6 \div 1000$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) $\mathbf{314}$. &nbsp; b) $\mathbf{0{,}0456}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Gasolina</h4>
+        <p><strong>Enunciado:</strong> O litro de gasolina custa $\text{R\$}\,5{,}80$. Quanto custam $20$ litros?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $5{,}80 \cdot 20=\mathbf{116{,}00}$, ou seja, <strong>R\$ 116,00</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Pedaços de Corda</h4>
+        <p><strong>Enunciado:</strong> Uma corda de $15{,}6$ m será cortada em pedaços de $1{,}3$ m. Quantos pedaços saem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $15{,}6 \div 1{,}3=156 \div 13=\mathbf{12}$ pedaços.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Lanche</h4>
+        <p><strong>Enunciado:</strong> Rui compra $3$ pães a $\text{R\$}\,0{,}75$ e $2$ sucos a $\text{R\$}\,3{,}50$. Paga com $\text{R\$}\,20$. Qual o troco?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Pães: $3 \cdot 0{,}75=2{,}25$. Sucos: $2 \cdot 3{,}50=7{,}00$.<br>Total: $9{,}25$. Troco: $20-9{,}25=\mathbf{10{,}75}$, ou seja, <strong>R\$ 10,75</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Adição</h4>
+        <p>$2{,}5+0{,}75$ é igual a</p>
+        <p>A) $2{,}80$<br>B) $3{,}25$<br>C) $3{,}00$<br>D) $2{,}575$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$2{,}50+0{,}75=3{,}25$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Subtração</h4>
+        <p>$6{,}4-2{,}75$ é igual a</p>
+        <p>A) $4{,}35$<br>B) $3{,}65$<br>C) $4{,}65$<br>D) $3{,}75$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$6{,}40-2{,}75=3{,}65$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Multiplicação</h4>
+        <p>$0{,}5 \cdot 0{,}8$ é igual a</p>
+        <p>A) $4$<br>B) $0{,}4$<br>C) $0{,}04$<br>D) $1{,}3$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$5 \cdot 8=40$ com $2$ casas: $0{,}40=0{,}4$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Divisão</h4>
+        <p>$4{,}8 \div 0{,}6$ é igual a</p>
+        <p>A) $0{,}8$<br>B) $8$<br>C) $80$<br>D) $2{,}88$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$48 \div 6=8$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Potência de 10</h4>
+        <p>$7{,}2 \cdot 100$ é igual a</p>
+        <p>A) $72$<br>B) $0{,}072$<br>C) $720$<br>D) $7\,200$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>A vírgula anda $2$ casas para a direita.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
