@@ -238,16 +238,89 @@
 <section class="TESTE" id="testes">
     <h3>🎓 TESTES (T 11 a 15)</h3>
 
-    <div class="card" style="text-align:center; padding:60px 20px; background:#f8f9fa; border:2px dashed #3498db; border-radius:12px; margin-top:20px;">
-        <h2 style="color:#3498db; font-size:2.5rem; margin-bottom:15px;">
-            🚧 EM BREVE!
-       </h2>
-
-        <p style="font-size:1.2rem; color:#555;">
-           Questões de vestibulares serão disponibilizadas em breve.
+    <article class="questao">
+        <h4>T 11: (AFA) Encontro de Veículos em Sentidos Opostos</h4>
+        <p>Considere dois veículos deslocando-se em sentidos opostos em uma mesma rodovia. Um veículo tem velocidade escalar de $72\text{ km/h}$ e o outro de $108\text{ km/h}$, em módulo. Um passageiro, viajando no veículo mais lento, cronometra o tempo até que se cruzem e encontra $30\text{ s}$. A distância de separação inicial, em $\text{km}$, era de:</p>
+        <p>
+            A) $0,5\text{ km}$<br>
+            B) $1,5\text{ km}$<br>
+            C) $2,0\text{ km}$<br>
+            D) $2,5\text{ km}$
         </p>
-    </div>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong> Alternativa <strong>B</strong>. Convertendo: $v_1 = 20\text{ m/s}$ e $v_2 = 30\text{ m/s}$. Como se aproximam: $d = (v_1 + v_2) \cdot t = 50 \cdot 30 = 1500\text{ m} = \mathbf{1,5\text{ km}}$.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>T 12: (Unitau) Passagem pela Origem na Função Horária</h4>
+        <p>Um automóvel percorre uma estrada com função horária $S = -40 + 80t$, sendo $S$ em $\text{km}$ e $t$ em horas. O automóvel passa pelo $\text{km}$ zero após:</p>
+        <p>
+            A) $1,0\text{ h}$<br>
+            B) $1,5\text{ h}$<br>
+            C) $0,5\text{ h}$<br>
+            D) $2,0\text{ h}$
+        </p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong> Alternativa <strong>C</strong>. Fazendo $S = 0$: $0 = -40 + 80t \implies t = \frac{40}{80} = \mathbf{0,5\text{ h}}$.</p>
+        </div>
+    </article>
+
+
+
+    <article class="questao">
+        <h4>T 13: (Mackenzie-SP) Interpretação da Função Horária</h4>
+        <p>Uma partícula descreve um movimento uniforme. A função horária dos espaços, com unidades do Sistema Internacional de Unidades, é: $s = -2,0 + 5,0 \cdot t$. Nesse caso, podemos afirmar que a velocidade escalar da partícula é:</p>
+        <p>
+            A) $-2\text{ m/s}$ e o movimento é retrógrado.<br>
+            B) $-2\text{ m/s}$ e o movimento é progressivo.<br>
+            C) $5,0\text{ m/s}$ e o movimento é progressivo.<br>
+            D) $5,0\text{ m/s}$ e o movimento é retrógrado.<br>
+            E) $-2,5\text{ m/s}$ e o movimento é retrógrado.
+        </p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong> Alternativa <strong>C</strong>. Comparando $s = -2,0 + 5,0t$ com a função horária do MU ($s = s_0 + v \cdot t$), temos $s_0 = -2,0\text{ m}$ e $v = 5,0\text{ m/s}$. Como $v > 0$, o movimento é progressivo.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>T 14: (Unitau) Ultrapassagem de um Trem</h4>
+        <p>Uma motocicleta com velocidade constante de $20\text{ m/s}$ ultrapassa um trem de comprimento $100\text{ m}$ e velocidade $15\text{ m/s}$. A duração da ultrapassagem é:</p>
+        <p>
+            A) $5\text{ s}$<br>
+            B) $15\text{ s}$<br>
+            C) $20\text{ s}$<br>
+            D) $25\text{ s}$
+        </p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong> Alternativa <strong>C</strong>. Velocidade relativa entre os móveis (mesmo sentido): $v_{\text{rel}} = 20 - 15 = 5\text{ m/s}$. O deslocamento relativo corresponde ao comprimento do trem ($100\text{ m}$): $t = \frac{100}{5} = \mathbf{20\text{ s}}$.</p>
+        </div>
+    </article>
+
+    <article class="questao">
+        <h4>T 15: (PUC-SP) Encontro de Partículas em Sentidos Opostos</h4>
+        <p>Duas bolas de dimensões desprezíveis se aproximam uma da outra, executando movimentos retilíneos e uniformes. Sabendo-se que as bolas possuem velocidades de $2\text{ m/s}$ e $3\text{ m/s}$ e que, no instante $t = 0$, a distância entre elas é de $15\text{ m}$, podemos afirmar que o instante da colisão é:</p>
+<figure class="figura-aula">
+            <img src="../imagens_fisica/aula1_05_T15.png" alt="Figura da questão T15 ">
+        </figure>
+        <p>
+            A) $1\text{ s}$<br>
+            B) $2\text{ s}$<br>
+            C) $3\text{ s}$<br>
+            D) $4\text{ s}$
+        </p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong> Alternativa <strong>C</strong>. Como se aproximam em sentidos opostos, a velocidade relativa é $v_{\text{rel}} = 2 + 3 = 5\text{ m/s}$. O tempo até a colisão é $t = \frac{d}{v_{\text{rel}}} = \frac{15}{5} = \mathbf{3\text{ s}}$.</p>
+        </div>
+    </article>
+
 </section>
+
 </div>
 </main>
 
