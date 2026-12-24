@@ -1,13 +1,13 @@
 <!DOCTYPE html>
+
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>1º Ano: Aula 08 - Queda Livre e Lançamento Vertical</title>
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../estilo.css">
-    
-    <script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>1º Ano: Aula 08 - Queda Livre e Lançamento Vertical</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="../estilo.css" rel="stylesheet"/>
+<script>
         MathJax = {
             tex: {
                 inlineMath: [['$', '$'], ['\\(', '\\)']],
@@ -16,226 +16,272 @@
             }
         };
     </script>
-    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-</head>
-
+<script async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>
+.figura-aula, .grafico-queda { margin: 24px auto; max-width: 900px; text-align:center; }
+.figura-aula svg, .grafico-queda svg { display:block; width:100%; height:auto; border-radius:14px; background:#f8fafc; box-shadow:0 5px 18px rgba(30,55,75,.08); }
+.figura-destaque { padding:14px; border:1px solid #dce6ee; border-radius:16px; background:#fff; }
+.figura-destaque figcaption { max-width:760px; margin:12px auto 2px; }
+.figura-aula figcaption, .grafico-queda figcaption { margin-top:9px; color:#52616b; font-size:.92rem; line-height:1.45; }
+.ilustracao-aula { margin:18px 0; }
+.bloco-graficos-queda { margin-top:28px; padding:22px; background:#f4f7fa; border-radius:16px; border:1px solid #dce4eb; }
+.bloco-graficos-queda h4 { text-align:center; }
+.grade-graficos-queda { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; align-items:start; }
+.grafico-queda { background:#fff; border:1px solid #dce4eb; border-radius:14px; padding:12px; box-shadow:0 3px 12px rgba(30,55,75,.05); }
+.grafico-queda figcaption { font-size:.86rem; }
+</style></head>
 <body>
 <button class="menu-toggle" onclick="toggleMenu()">☰</button>
-
-<nav id="menu-principal" class="nav-global">
-    <ul>
-        <li><a href="../index.html">🏠 Início</a></li>
-        <li><a href="../ensino_medio.html">📚 Ensino Médio</a></li>
-        <li><a href="../ensino_superior.html">🎓 Ensino Superior</a></li>
-    </ul>
+<nav class="nav-global" id="menu-principal">
+<ul>
+<li><a href="../index.html">🏠 Início</a></li>
+<li><a href="../ensino_medio.html">📚 Ensino Médio</a></li>
+<li><a href="../ensino_superior.html">🎓 Ensino Superior</a></li>
+</ul>
 </nav>
-
 <header id="topo">
-    <h1>FÍSICA EM</h1>
-    <p>1º Ano | Aula 08: Queda Livre e Lançamento Vertical</p>
-    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+<h1>FÍSICA EM</h1>
+<p>1º Ano | Aula 08: Queda Livre e Lançamento Vertical</p>
+<button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
 </header>
-
 <div class="container">
-
 <main class="conteudo-principal">
-
 <div class="secao-aula">
- <div class="container-resumo" id="resumo">
-    <h3>📚 Resumo </h3>
-    <section class="resumo-conteudo">
-        <p>A <strong>Queda Livre</strong> e o <strong>Lançamento Vertical</strong> são casos particulares do Movimento Uniformemente Variado (MUV) sujeitos exclusivamente à aceleração da gravidade local ($g \approx 9,8\text{ m/s}^2$ ou $10\text{ m/s}^2$), desconsiderando a resistência do ar.</p>
-        <p>Na <strong>Queda Livre</strong>, o corpo é abandonado do repouso ($v_0 = 0$) e acelera em direção ao solo. No <strong>Lançamento Vertical</strong>, o corpo possui velocidade inicial ($v_0 \neq 0$), atingindo a <strong>altura máxima</strong> no instante em que sua velocidade se anula instantaneamente ($v = 0$).</p>
-    </section>
+<div class="container-resumo" id="resumo">
+<h3>📚 Resumo </h3>
+<section class="resumo-conteudo">
+<p>A <strong>Queda Livre</strong> e o <strong>Lançamento Vertical</strong> são casos particulares do Movimento Uniformemente Variado (MUV) sujeitos exclusivamente à aceleração da gravidade local ($g \approx 9,8\text{ m/s}^2$ ou $10\text{ m/s}^2$), desconsiderando a resistência do ar.</p>
+<p>Na <strong>Queda Livre</strong>, o corpo é abandonado do repouso ($v_0 = 0$) e acelera em direção ao solo. No <strong>Lançamento Vertical</strong>, o corpo possui velocidade inicial ($v_0 \neq 0$), atingindo a <strong>altura máxima</strong> no instante em que sua velocidade se anula instantaneamente ($v = 0$).</p>
+</section>
 </div>
-
 <section class="conteudo-teorico-completo" id="teoria">
-    <div class="passo-teoria">
-        <h3>📖 Queda Livre e Lançamento Vertical</h3>
-        <h4>1. Conceito e Hipótese do Vácuo</h4>
-        <p>Na ausência de resistência do ar (no vácuo), todos os corpos, independentemente de suas massas ou formatos, caem sob a ação da gravidade com a exata mesma aceleração ($g$).</p>
-        <p>Adotando um referencial orientado verticalmente para cima:</p>
-        <ul>
-            <li>A aceleração possui sinal negativo: $a = -g$.</li>
-            <li>A aceleração da gravidade atua sempre para baixo, em direção ao centro da Terra.</li>
-        </ul>
-    </div>
+<div class="passo-teoria">
+<h3>📖 Queda Livre e Lançamento Vertical</h3>
+<h4>1. Conceito e Hipótese do Vácuo</h4>
+<p>Na ausência de resistência do ar (no vácuo), todos os corpos, independentemente de suas massas ou formatos, caem sob a ação da gravidade com a exata mesma aceleração ($g$).</p>
+<p>A orientação do eixo vertical é uma escolha. As figuras a seguir comparam as duas convenções: sentido positivo para cima e sentido positivo para baixo.</p>
+<ul>
+<li>Com o eixo positivo para cima: $a = -g$.</li>
+<li>Com o eixo positivo para baixo: $a = +g$.</li>
+<li>Fisicamente, a aceleração da gravidade aponta sempre para baixo, em direção ao centro da Terra.</li>
+</ul>
 
-    <div class="passo-teoria">
-        <h4>2. Queda Livre ($v_0 = 0$)</h4>
-        <p>Quando um corpo é abandonado de uma altura $h$ sem velocidade inicial:</p>
-        <ul>
-            <li><strong>Velocidade de impacto:</strong> $v = \sqrt{2gh}$ (obtida por Torricelli).</li>
-            <li><strong>Tempo de queda:</strong> $t = \sqrt{\frac{2h}{g}}$.</li>
-            <li><strong>Altura percorrida:</strong> $h = \frac{1}{2}gt^2$.</li>
-        </ul>
-    </div>
+<div class="ilustracao-aula">
+<figure class="figura-aula">
+    <img src="../imagens_fisica/aula1_08_queda_torre.png" alt=Experimento tradicionalmente associado a Galileu torre de Pizza">
+    <figcaption>Figura 1: Representação do experimento tradicionalmente associado a Galileu. </figcaption>
+</figure>
 
-    <div class="passo-teoria">
-        <h4>3. Lançamento Vertical para Cima ($v_0 > 0$)</h4>
-        <p>O movimento é dividido em duas etapas simétricas:</p>
-        <ul>
-            <li><strong>Subida:</strong> Movimento retardado ($v > 0$ e $a = -g$), onde a velocidade diminui até $v = 0$.
-                <br>• <em>Tempo de subida:</em> $t_s = \frac{v_0}{g}$.
-                <br>• <em>Altura máxima:</em> $h_{\text{máx}} = \frac{v_0^2}{2g}$.
+</div>
+</div>
+<div class="passo-teoria">
+<h4>2. Queda Livre ($v_0 = 0$)</h4>
+<p>Quando um corpo é abandonado de uma altura $h$ sem velocidade inicial:</p>
+<ul>
+<li><strong>Velocidade de impacto:</strong> $v = \sqrt{2gh}$ (obtida por Torricelli).</li>
+<li><strong>Tempo de queda:</strong> $t = \sqrt{\frac{2h}{g}}$.</li>
+<li><strong>Altura percorrida:</strong> $h = \frac{1}{2}gt^2$.</li>
+</ul>
+<figure class="figura-aula">
+    <img src="../imagens_fisica/aula1_08_queda_livre.png" alt="Queda Livre: comparação das convenções de eixo vertical positivo para cima e para baixo">
+    <figcaption>Figura 2: Queda livre ($v_0 = 0$) sob as duas convenções de orientação do eixo vertical.</figcaption>
+</figure>
+
+</div>
+<div class="passo-teoria">
+<h4>3. Lançamento Vertical para Cima</h4>
+<p>O sinal da velocidade inicial depende da orientação do eixo: $v_0 &gt; 0$ quando o sentido positivo é para cima e $v_0 &lt; 0$ quando o sentido positivo é para baixo. As expressões de tempo e altura máxima podem ser escritas em termos dos módulos das grandezas.</p>
+<p>O movimento é dividido em duas etapas simétricas:</p>
+<ul>
+<li><strong>Subida:</strong> Movimento retardado ($v &gt; 0$ e $a = -g$), onde a velocidade diminui até $v = 0$.
+                <br/>• <em>Tempo de subida:</em> $t_s = \frac{v_0}{g}$.
+                <br/>• <em>Altura máxima:</em> $h_{\text{máx}} = \frac{v_0^2}{2g}$.
             </li>
-            <li><strong>Descida:</strong> Movimento acelerado ($v < 0$ e $a = -g$), idêntico à queda livre.</li>
-            <li><strong>Propriedades de Simetria:</strong>
-                <br>1. O tempo de subida é igual ao tempo de descida ($t_s = t_d$).
-                <br>2. O módulo da velocidade ao retornar ao ponto de partida é igual ao módulo da velocidade de lançamento ($|v| = v_0$).
+<li><strong>Descida:</strong> Movimento acelerado ($v &lt; 0$ e $a = -g$), idêntico à queda livre.</li>
+<li><strong>Propriedades de Simetria:</strong>
+<br/>1. O tempo de subida é igual ao tempo de descida ($t_s = t_d$).
+                <br/>2. O módulo da velocidade ao retornar ao ponto de partida é igual ao módulo da velocidade de lançamento ($|v| = v_0$).
             </li>
-        </ul>
-        <figure class="figura-aula figura-grande">
-            <img src="../imagens_fisica/aula1_08_lancamento_vertical.png" alt="Simetria do Lançamento Vertical e Queda Livre">
-            <figcaption>Figura 1: Etapas de subida e descida no lançamento vertical sem resistência do ar.</figcaption>
-        </figure>
-    </div>
+</ul>
+<figure class="figura-aula">
+    <img src="../imagens_fisica/aula1_08_lancamento_vertical.png" alt="Lançamento Vertical para Cima: comparação das convenções de eixo vertical positivo para cima e para baixo">
+    <figcaption>Figura 3: Lançamento vertical para cima sob as duas convenções de orientação do eixo vertical.</figcaption>
+</figure>
+
+<div class="bloco-graficos-queda">
+<h4>Como variam posição, velocidade e aceleração?</h4>
+<p>Nos gráficos abaixo, adota-se o sentido positivo para cima; por isso, a aceleração é constante e igual a −g. Se o eixo positivo fosse orientado para baixo, os sinais de posição e velocidade seriam definidos de outra forma, e a aceleração seria +g.</p>
+<div class="grade-graficos-queda">
+<figure class="grafico-queda"><svg viewBox="0 0 360 250" role="img" aria-label="Gráfico da posição em função do tempo, parábola côncava para baixo"><defs><pattern id="gridS" width="35" height="30" patternUnits="userSpaceOnUse"><path d="M35 0H0V30" fill="none" stroke="#e5ebf0" stroke-width="1"/></pattern></defs><rect x="48" y="20" width="285" height="185" fill="url(#gridS)"/><path d="M48 20V205H335" fill="none" stroke="#34495e" stroke-width="2.5"/><path d="M58 180 Q190 -65 320 180" fill="none" stroke="#2478b7" stroke-width="4"/><path d="M190 77V205" stroke="#8296a8" stroke-dasharray="5 4"/><circle cx="190" cy="57" r="5" fill="#2478b7"/><text x="199" y="57" fill="#2478b7" font-size="12" font-weight="700">altura máxima</text><text x="340" y="250" font-size="13">t</text><text x="28" y="18" font-size="13">s</text><text x="190" y="235" text-anchor="middle" font-size="12" fill="#52616b">tempo</text></svg><figcaption><strong>Posição × tempo (s × t)</strong><br/>Parábola com concavidade para baixo. A inclinação é a velocidade.</figcaption></figure>
+<figure class="grafico-queda"><svg viewBox="0 0 360 250" role="img" aria-label="Gráfico da velocidade em função do tempo, reta decrescente"><defs><pattern id="gridV" width="35" height="30" patternUnits="userSpaceOnUse"><path d="M35 0H0V30" fill="none" stroke="#e5ebf0" stroke-width="1"/></pattern></defs><rect x="48" y="20" width="285" height="185" fill="url(#gridV)"/><path d="M48 20V205H335" fill="none" stroke="#34495e" stroke-width="2.5"/><path d="M48 114H335" stroke="#8296a8" stroke-dasharray="5 4"/><path d="M58 42L320 184" fill="none" stroke="#c34e42" stroke-width="4"/><circle cx="190" cy="114" r="5" fill="#c34e42"/><text x="198" y="104" fill="#c34e42" font-size="12" font-weight="700">v = 0</text><text x="340" y="210" font-size="13">t</text><text x="28" y="18" font-size="13">v</text><text x="190" y="235" text-anchor="middle" font-size="12" fill="#52616b">tempo</text></svg><figcaption><strong>Velocidade × tempo (v × t)</strong><br/>Reta decrescente. No ponto mais alto, a velocidade é zero.</figcaption></figure>
+
+<figure class="grafico-queda">
+  <svg viewBox="0 0 360 250" role="img"
+       aria-label="Gráfico da aceleração em função do tempo, constante e negativa">
+    <defs>
+      <pattern id="gridA" width="35" height="30"
+               patternUnits="userSpaceOnUse">
+        <path d="M35 0H0V30" fill="none"
+              stroke="#e5ebf0" stroke-width="1"/>
+      </pattern>
+    </defs>
+
+    <rect x="48" y="20" width="285" height="185"
+          fill="url(#gridA)"/>
+
+    <path d="M48 20V205H335"
+          fill="none" stroke="#34495e" stroke-width="2.5"/>
+
+    <path d="M48 72H335"
+          stroke="#8296a8" stroke-dasharray="5 4"/>
+
+    <path d="M48 72H333"
+          fill="none" stroke="#2e8b68" stroke-width="4"/>
+
+    <text x="190" y="57" text-anchor="middle"
+          fill="#2e8b68" font-size="14" font-weight="700">
+      a = |−g|
+    </text>
+
+    <text x="340" y="210" font-size="13">t</text>
+    <text x="28" y="18" font-size="13">a</text>
+
+    <text x="190" y="235" text-anchor="middle"
+          font-size="12" fill="#52616b">tempo</text>
+  </svg>
+
+  <figcaption>
+    <strong>Aceleração × tempo (a × t)</strong><br/>
+    Reta horizontal abaixo do zero: a aceleração é constante e aponta para baixo.
+  </figcaption>
+</figure>
 </section>
 
 <section class="aplicacoes-reais" id="aplicacoes">
-    <h3>💡 Física em Ação</h3>
-    <div class="cards-aplicacao">
-        <div class="card">
-            <h4>🌌 Experimento da Pena e da Esfera no Vácuo</h4>
-            <p>Em câmaras de vácuo gigantes da NASA, uma pena e uma bola de boliche soltas da mesma altura atingem o chão no mesmo milissegundo, comprovando a teoria galileana da queda livre.</p>
-        </div>
-        <div class="card" style="border-left-color: #2ecc71;">
-            <h4>🏀 Basquete e "Hang Time"</h4>
-            <p>Atletas parecem "flutuar" no topo do salto porque, perto da altura máxima, a velocidade vertical é muito baixa ($v \approx 0$), fazendo o jogador passar mais tempo na fase superior do movimento.</p>
-        </div>
-    </div>
+<h3>💡 Física em Ação</h3>
+<div class="cards-aplicacao">
+<div class="card">
+<h4>🌌 Experimento da Pena e da Esfera no Vácuo</h4>
+<p>Em câmaras de vácuo gigantes da NASA, uma pena e uma bola de boliche soltas da mesma altura atingem o chão no mesmo milissegundo, comprovando a teoria galileana da queda livre.</p>
+</div>
+<div class="card" style="border-left-color: #2ecc71;">
+<h4>🏀 Basquete e "Hang Time"</h4>
+<p>Atletas parecem "flutuar" no topo do salto porque, perto da altura máxima, a velocidade vertical é muito baixa ($v \approx 0$), fazendo o jogador passar mais tempo na fase superior do movimento.</p>
+</div>
+</div>
 </section>
-
 <section class="questoes-resolvidas" id="resolvidas">
-    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
-    
-    <article class="questao">
-        <h4>R 1: Tempo de Queda Livre</h4>
-        <p><strong>Enunciado:</strong> Um objeto é abandonado do topo de um edifício de $45\text{ m}$ de altura em relação ao solo. Desprezando a resistência do ar e adotando $g = 10\text{ m/s}^2$, quanto tempo o objeto demora para atingir o chão?</p>
-        <div class="resolucao-bloco">
-            <p><strong>Resolução:</strong><br>
-            Trata-se de uma Queda Livre ($v_0 = 0$).<br>
+<h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+<article class="questao">
+<h4>R 1: Tempo de Queda Livre</h4>
+<p><strong>Enunciado:</strong> Um objeto é abandonado do topo de um edifício de $45\text{ m}$ de altura em relação ao solo. Desprezando a resistência do ar e adotando $g = 10\text{ m/s}^2$, quanto tempo o objeto demora para atingir o chão?</p>
+<div class="resolucao-bloco">
+<p><strong>Resolução:</strong><br/>
+            Trata-se de uma Queda Livre ($v_0 = 0$).<br/>
             $h = \frac{1}{2}gt^2 \implies 45 = \frac{1}{2}(10)t^2 \implies 45 = 5t^2 \implies t^2 = 9 \implies t = \mathbf{3\text{ s}}$.</p>
-        </div>
-    </article>
-
-    <article class="questao">
-        <h4>R 2: Velocidade de Impacto no Solo</h4>
-        <p><strong>Enunciado:</strong> Qual a velocidade com que o objeto da questão anterior (R 1) atinge o solo?</p>
-        <div class="resolucao-bloco">
-            <p><strong>Resolução:</strong><br>
-            Podemos usar a função da velocidade ($v = g \cdot t$) ou Torricelli ($v = \sqrt{2gh}$):<br>
+</div>
+</article>
+<article class="questao">
+<h4>R 2: Velocidade de Impacto no Solo</h4>
+<p><strong>Enunciado:</strong> Qual a velocidade com que o objeto da questão anterior (R 1) atinge o solo?</p>
+<div class="resolucao-bloco">
+<p><strong>Resolução:</strong><br/>
+            Podemos usar a função da velocidade ($v = g \cdot t$) ou Torricelli ($v = \sqrt{2gh}$):<br/>
             $v = g \cdot t = 10 \cdot 3 = \mathbf{30\text{ m/s}}$.</p>
-        </div>
-    </article>
-
-    <article class="questao">
-        <h4>R 3: Altura Máxima no Lançamento Vertical</h4>
-        <p><strong>Enunciado:</strong> Uma pedra é lançada verticalmente para cima com velocidade inicial $v_0 = 20\text{ m/s}$. Calcule a altura máxima atingida. (Considere $g = 10\text{ m/s}^2$).</p>
-        <div class="resolucao-bloco">
-            <p><strong>Resolução:</strong><br>
-            Na altura máxima, a velocidade instantânea é nula ($v = 0$). Usando Torricelli:<br>
+</div>
+</article>
+<article class="questao">
+<h4>R 3: Altura Máxima no Lançamento Vertical</h4>
+<p><strong>Enunciado:</strong> Uma pedra é lançada verticalmente para cima com velocidade inicial $v_0 = 20\text{ m/s}$. Calcule a altura máxima atingida. (Considere $g = 10\text{ m/s}^2$).</p>
+<div class="resolucao-bloco">
+<p><strong>Resolução:</strong><br/>
+            Na altura máxima, a velocidade instantânea é nula ($v = 0$). Usando Torricelli:<br/>
             $v^2 = v_0^2 - 2g \cdot h_{\text{máx}} \implies 0^2 = 20^2 - 2(10)h_{\text{máx}} \implies 20h_{\text{máx}} = 400 \implies h_{\text{máx}} = \mathbf{20\text{ m}}$.</p>
-        </div>
-    </article>
-
-    <article class="questao">
-        <h4>R 4: Tempo Total no Ar</h4>
-        <p><strong>Enunciado:</strong> Para a pedra lançada no problema R 3 ($v_0 = 20\text{ m/s}$), determine o tempo total em que ela permanece no ar até retornar ao ponto de lançamento.</p>
-        <div class="resolucao-bloco">
-            <p><strong>Resolução:</strong><br>
-            Calculamos o tempo de subida ($t_s$):<br>
-            $v = v_0 - g \cdot t_s \implies 0 = 20 - 10t_s \implies t_s = 2\text{ s}$.<br>
-            Pela simetria do movimento, o tempo total é o dobro do tempo de subida:<br>
+</div>
+</article>
+<article class="questao">
+<h4>R 4: Tempo Total no Ar</h4>
+<p><strong>Enunciado:</strong> Para a pedra lançada no problema R 3 ($v_0 = 20\text{ m/s}$), determine o tempo total em que ela permanece no ar até retornar ao ponto de lançamento.</p>
+<div class="resolucao-bloco">
+<p><strong>Resolução:</strong><br/>
+            Calculamos o tempo de subida ($t_s$):<br/>
+            $v = v_0 - g \cdot t_s \implies 0 = 20 - 10t_s \implies t_s = 2\text{ s}$.<br/>
+            Pela simetria do movimento, o tempo total é o dobro do tempo de subida:<br/>
             $t_{\text{total}} = 2 \cdot t_s = 2 \cdot 2 = \mathbf{4\text{ s}}$.</p>
-        </div>
-    </article>
-
-    <article class="questao">
-        <h4>R 5: Lançamento de Sacada</h4>
-        <p><strong>Enunciado:</strong> Uma bola é lançada verticalmente para cima a partir de uma sacada com $v_0 = 10\text{ m/s}$. Sabendo que a sacada fica a $15\text{ m}$ do solo, qual a velocidade da bola ao atingir o solo?</p>
-        <div class="resolucao-bloco">
-            <p><strong>Resolução:</strong><br>
-            Orientando a trajetória para cima com origem no solo ($S_0 = 15\text{ m}$, $S = 0\text{ m}$, $a = -g = -10\text{ m/s}^2$):<br>
-            $\Delta S = S - S_0 = 0 - 15 = -15\text{ m}$.<br>
-            Aplicando Torricelli:<br>
+</div>
+</article>
+<article class="questao">
+<h4>R 5: Lançamento de Sacada</h4>
+<p><strong>Enunciado:</strong> Uma bola é lançada verticalmente para cima a partir de uma sacada com $v_0 = 10\text{ m/s}$. Sabendo que a sacada fica a $15\text{ m}$ do solo, qual a velocidade da bola ao atingir o solo?</p>
+<div class="resolucao-bloco">
+<p><strong>Resolução:</strong><br/>
+            Orientando a trajetória para cima com origem no solo ($S_0 = 15\text{ m}$, $S = 0\text{ m}$, $a = -g = -10\text{ m/s}^2$):<br/>
+            $\Delta S = S - S_0 = 0 - 15 = -15\text{ m}$.<br/>
+            Aplicando Torricelli:<br/>
             $v^2 = v_0^2 + 2a\Delta S \implies v^2 = 10^2 + 2(-10)(-15) = 100 + 300 = 400 \implies v = \sqrt{400} = \mathbf{20\text{ m/s}}$ (em módulo).</p>
-        </div>
-    </article>
+</div>
+</article>
 </section>
-
 <section class="questoes-propostas" id="propostas">
-    <h3>✍️ 5 Questões Propostas (P 6 a 10)</h3>
-
-    <article class="questao">
-        <h4>P 6: Queda de Gotas d'Água</h4>
-        <p><strong>Enunciado:</strong> Uma gota de água cai do teto de um banheiro a uma altura de $3,2\text{ m}$ em relação ao chão. Desprezando o atrito e adotando $g = 10\text{ m/s}^2$, calcule o tempo de queda da gota.</p>
-        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
-        <div class="gabarito-resolucao">
-            <p><strong>Resolução:</strong> $h = \frac{1}{2}gt^2 \implies 3,2 = 5t^2 \implies t^2 = 0,64 \implies t = \mathbf{0,8\text{ s}}$.</p>
-        </div>
-    </article>
-
-    <article class="questao">
-        <h4>P 7: Velocidade Inicial para Atingir Altura</h4>
-        <p><strong>Enunciado:</strong> Um malabarista quer lançar uma bola verticalmente para cima para que atinja exatamente $5\text{ m}$ de altura máxima. Com qual velocidade inicial ele deve lançar a bola? ($g = 10\text{ m/s}^2$).</p>
-        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
-        <div class="gabarito-resolucao">
-            <p><strong>Resolução:</strong> $v^2 = v_0^2 - 2gh_{\text{máx}} \implies 0 = v_0^2 - 2(10)(5) \implies v_0^2 = 100 \implies v_0 = \mathbf{10\text{ m/s}}$.</p>
-        </div>
-    </article>
-
-    <article class="questao">
-        <h4>P 8: Posição no Meio da Subida</h4>
-        <p><strong>Enunciado:</strong> Um objeto é projetado verticalmente para cima com velocidade de $30\text{ m/s}$ ($g = 10\text{ m/s}^2$). Em qual posição o objeto estará no instante $t = 2\text{ s}$?</p>
-        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
-        <div class="gabarito-resolucao">
-            <p><strong>Resolução:</strong> $h = v_0 \cdot t - \frac{1}{2}g \cdot t^2 = 30(2) - \frac{1}{2}(10)(2)^2 = 60 - 20 = \mathbf{40\text{ m}}$.</p>
-        </div>
-    </article>
-
-    <article class="questao">
-        <h4>P 9: Velocidade e Tempo no Ponto Mais Alto</h4>
-        <p><strong>Enunciado:</strong> Qual é a velocidade e a aceleração de um corpo no ponto mais alto de sua trajetória em um lançamento vertical para cima?</p>
-        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
-        <div class="gabarito-resolucao">
-            <p><strong>Resolução:</strong> No ponto mais alto, a <strong>velocidade é nula ($v = 0$)</strong>, pois o móvel inverte seu sentido. Porém, a <strong>aceleração é constante e igual à da gravidade ($a = g \approx 10\text{ m/s}^2$, apontando para baixo)</strong>.</p>
-        </div>
-    </article>
-
-    <article class="questao">
-        <h4>P 10: Comparação de Massas na Queda Livre</h4>
-        <p><strong>Enunciado:</strong> Duas esferas maciças, uma de ferro com $5\text{ kg}$ e outra de alumínio com $1\text{ kg}$, são abandonadas simultaneamente da mesma altura no vácuo. Qual atinge o solo primeiro?</p>
-        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
-        <div class="gabarito-resolucao">
-            <p><strong>Resolução:</strong> No vácuo, a aceleração de queda depende apenas da gravidade local ($g$). Como ambas partem do repouso da mesma altura sob a mesma aceleração, <strong>ambas atingem o solo exatamente juntas</strong>.</p>
-        </div>
-    </article>
+<h3>✍️ 5 Questões Propostas (P 6 a 10)</h3>
+<article class="questao">
+<h4>P 6: Queda de Gotas d'Água</h4>
+<p><strong>Enunciado:</strong> Uma gota de água cai do teto de um banheiro a uma altura de $3,2\text{ m}$ em relação ao chão. Desprezando o atrito e adotando $g = 10\text{ m/s}^2$, calcule o tempo de queda da gota.</p>
+<button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+<div class="gabarito-resolucao">
+<p><strong>Resolução:</strong> $h = \frac{1}{2}gt^2 \implies 3,2 = 5t^2 \implies t^2 = 0,64 \implies t = \mathbf{0,8\text{ s}}$.</p>
+</div>
+</article>
+<article class="questao">
+<h4>P 7: Velocidade Inicial para Atingir Altura</h4>
+<p><strong>Enunciado:</strong> Um malabarista quer lançar uma bola verticalmente para cima para que atinja exatamente $5\text{ m}$ de altura máxima. Com qual velocidade inicial ele deve lançar a bola? ($g = 10\text{ m/s}^2$).</p>
+<button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+<div class="gabarito-resolucao">
+<p><strong>Resolução:</strong> $v^2 = v_0^2 - 2gh_{\text{máx}} \implies 0 = v_0^2 - 2(10)(5) \implies v_0^2 = 100 \implies v_0 = \mathbf{10\text{ m/s}}$.</p>
+</div>
+</article>
+<article class="questao">
+<h4>P 8: Posição no Meio da Subida</h4>
+<p><strong>Enunciado:</strong> Um objeto é projetado verticalmente para cima com velocidade de $30\text{ m/s}$ ($g = 10\text{ m/s}^2$). Em qual posição o objeto estará no instante $t = 2\text{ s}$?</p>
+<button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+<div class="gabarito-resolucao">
+<p><strong>Resolução:</strong> $h = v_0 \cdot t - \frac{1}{2}g \cdot t^2 = 30(2) - \frac{1}{2}(10)(2)^2 = 60 - 20 = \mathbf{40\text{ m}}$.</p>
+</div>
+</article>
+<article class="questao">
+<h4>P 9: Velocidade e Tempo no Ponto Mais Alto</h4>
+<p><strong>Enunciado:</strong> Qual é a velocidade e a aceleração de um corpo no ponto mais alto de sua trajetória em um lançamento vertical para cima?</p>
+<button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+<div class="gabarito-resolucao">
+<p><strong>Resolução:</strong> No ponto mais alto, a <strong>velocidade é nula ($v = 0$)</strong>, pois o móvel inverte seu sentido. Porém, a <strong>aceleração é constante e igual à da gravidade ($a = g \approx 10\text{ m/s}^2$, apontando para baixo)</strong>.</p>
+</div>
+</article>
+<article class="questao">
+<h4>P 10: Comparação de Massas na Queda Livre</h4>
+<p><strong>Enunciado:</strong> Duas esferas maciças, uma de ferro com $5\text{ kg}$ e outra de alumínio com $1\text{ kg}$, são abandonadas simultaneamente da mesma altura no vácuo. Qual atinge o solo primeiro?</p>
+<button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+<div class="gabarito-resolucao">
+<p><strong>Resolução:</strong> No vácuo, a aceleração de queda depende apenas da gravidade local ($g$). Como ambas partem do repouso da mesma altura sob a mesma aceleração, <strong>ambas atingem o solo exatamente juntas</strong>.</p>
+</div>
+</article>
 </section>
-
 <section class="TESTE" id="testes">
-    <h3>🎓 TESTES (T 11 a 15)</h3>
-
-    <div class="card" style="text-align:center; padding:60px 20px; background:#f8f9fa; border:2px dashed #3498db; border-radius:12px; margin-top:20px;">
-        <h2 style="color:#3498db; font-size:2.5rem; margin-bottom:15px;">
+<h3>🎓 TESTES (T 11 a 15)</h3>
+<div class="card" style="text-align:center; padding:60px 20px; background:#f8f9fa; border:2px dashed #3498db; border-radius:12px; margin-top:20px;">
+<h2 style="color:#3498db; font-size:2.5rem; margin-bottom:15px;">
             🚧 EM BREVE!
         </h2>
-
-        <p style="font-size:1.2rem; color:#555;">
+<p style="font-size:1.2rem; color:#555;">
             Questões de vestibulares serão disponibilizadas em breve.
         </p>
-    </div>
+</div>
 </section>
-
 </div>
 </main>
-
 <aside class="menu-lateral">
-    <iframe src="../menu_fisica.html" style="width:100%; border:none; height:600px;"></iframe>
+<iframe src="../menu_fisica.html" style="width:100%; border:none; height:600px;"></iframe>
 </aside>
-
 </div>
-
 <script>
 function toggleGabarito(botao) {
     const gabarito = botao.nextElementSibling;
@@ -337,7 +383,6 @@ document.addEventListener('keydown', function(event) {
     }
 });
 </script>
-
 <style>
     body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
     body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
@@ -358,16 +403,15 @@ document.addEventListener('keydown', function(event) {
     .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
     #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
 </style>
-
 <div class="controles-slides">
-    <div id="slide-info-serie" class="info-lateral"></div>
-    <div class="botoes-centrais">
-        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
-        <span id="contador-slide"></span>
-        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
-        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
-    </div>
-    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+<div class="info-lateral" id="slide-info-serie"></div>
+<div class="botoes-centrais">
+<button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+<span id="contador-slide"></span>
+<button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+<button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+</div>
+<div class="info-lateral" id="slide-info-aula" style="text-align: right;"></div>
 </div>
 </body>
 </html>
