@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 37 - Gráficos de Setores na Mídia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 37: Gráficos de Setores na Mídia</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você <strong>interpreta e analisa</strong> dados apresentados em <strong>gráficos de setores</strong> divulgados pela mídia e entende <strong>quando é conveniente</strong> utilizá-los.</p>
+        <p>(BNCC: EF07MA37.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. O Gráfico de Setores</h4>
+        <p>O <strong>gráfico de setores</strong> (ou "de pizza") é um círculo dividido em fatias. Cada <strong>setor</strong> mostra a parte de um todo: quanto maior a fatia, maior a porcentagem. A soma de todos os setores é sempre $100\%$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfico de setores com ônibus 40 por cento, a pé 30, carro 20 e bicicleta 10" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Como você vai à escola?</text><polygon points="110.0,102.0 110.0,36.0 113.3,36.1 116.6,36.3 119.9,36.7 123.2,37.3 126.4,38.1 129.6,39.0 132.7,40.0 135.8,41.3 138.8,42.6 141.8,44.2 144.7,45.8 147.4,47.6 150.1,49.6 152.7,51.7 155.2,53.9 157.5,56.2 159.8,58.7 161.9,61.2 163.9,63.9 165.7,66.6 167.4,69.5 169.0,72.4 170.4,75.4 171.7,78.5 172.8,81.6 173.7,84.8 174.5,88.0 175.1,91.3 175.6,94.6 175.9,97.9 176.0,101.2 176.0,104.5 175.7,107.8 175.4,111.1 174.8,114.4 174.1,117.6 173.3,120.8 172.2,124.0 171.1,127.1 169.7,130.1 168.2,133.1 166.6,136.0 164.8,138.8 162.9,141.5 160.9,144.1 158.7,146.6 156.4,149.0 154.0,151.2 151.4,153.4 148.8,155.4" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5" stroke-linejoin="round"/><text x="148.9" y="93.4" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">40%</text><polygon points="110.0,102.0 148.8,155.4 146.1,157.3 143.3,159.0 140.4,160.6 137.5,162.0 134.5,163.3 131.4,164.4 128.3,165.4 125.1,166.2 121.9,166.9 118.7,167.4 115.5,167.8 112.2,168.0 108.9,168.0 105.6,167.9 102.4,167.6 99.1,167.1 95.9,166.5 92.7,165.7 89.6,164.8 86.5,163.7 83.5,162.4 80.5,161.1 77.6,159.5 74.8,157.8 72.1,156.0 69.5,154.1 66.9,152.0 64.5,149.8 62.2,147.5 60.0,145.1 57.9,142.5 56.0,139.9 54.2,137.2 52.5,134.4 50.9,131.5 49.6,128.5 48.3,125.5 47.2,122.4" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><text x="97.4" y="144.9" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">30%</text><polygon points="110.0,102.0 47.2,122.4 46.3,119.3 45.6,116.2 44.9,113.1 44.5,110.0 44.2,106.8 44.0,103.6 44.0,100.4 44.2,97.2 44.5,94.0 44.9,90.9 45.6,87.8 46.3,84.7 47.2,81.6 48.3,78.6 49.5,75.6 50.8,72.7 52.3,69.9 53.9,67.2 55.7,64.5 57.6,61.9 59.6,59.4 61.7,57.1 63.9,54.8 66.2,52.6 68.7,50.5 71.2,48.6" fill="#C8E6C9" stroke="#2E7D32" stroke-width="2.5" stroke-linejoin="round"/><text x="71.1" y="93.4" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">20%</text><polygon points="110.0,102.0 71.2,48.6 73.6,46.9 76.1,45.3 78.7,43.9 81.4,42.5 84.1,41.3 86.8,40.2 89.6,39.2 92.4,38.4 95.3,37.7 98.2,37.1 101.1,36.6 104.1,36.3 107.0,36.1 110.0,36.0" fill="#E1BEE7" stroke="#7C4DFF" stroke-width="2.5" stroke-linejoin="round"/><text x="97.4" y="67.1" font-size="13" font-weight="bold" fill="#7C4DFF" text-anchor="middle">10%</text><rect x="226.0" y="51.0" width="18.0" height="18.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5"/><text x="252.0" y="66.0" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="start">ônibus – 40%</text><rect x="226.0" y="81.0" width="18.0" height="18.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5"/><text x="252.0" y="96.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="start">a pé – 30%</text><rect x="226.0" y="111.0" width="18.0" height="18.0" fill="#C8E6C9" stroke="#2E7D32" stroke-width="2.5"/><text x="252.0" y="126.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="start">carro – 20%</text><rect x="226.0" y="141.0" width="18.0" height="18.0" fill="#E1BEE7" stroke="#7C4DFF" stroke-width="2.5"/><text x="252.0" y="156.0" font-size="12" font-weight="bold" fill="#7C4DFF" text-anchor="start">bicicleta – 10%</text><text x="300.0" y="176.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">total: 100%</text></g>
+            </svg>
+            <figcaption>Figura 1 – Gráfico de setores.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Porcentagem e Ângulo</h4>
+        <p>O círculo inteiro tem $360^\circ$ e representa $100\%$. Então cada $1\%$ vale $3{,}6^\circ$. Assim, $50\%$ é meio círculo ($180^\circ$), $25\%$ é um quarto ($90^\circ$) e $10\%$ é $36^\circ$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Círculos com setores de 100, 50, 25 e 10 por cento e seus ângulos" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Porcentagem e ângulo do setor</text><circle cx="52.0" cy="88.0" r="34.0" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2.5"/><circle cx="52.0" cy="88.0" r="34.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="3"/><text x="52.0" y="148.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">100%</text><text x="52.0" y="168.0" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">= 360°</text><circle cx="142.0" cy="88.0" r="34.0" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2.5"/><polygon points="142.0,88.0 142.0,54.0 143.7,54.0 145.4,54.2 147.1,54.4 148.8,54.7 150.5,55.1 152.2,55.6 153.8,56.1 155.4,56.8 157.0,57.5 158.5,58.3 160.0,59.1 161.4,60.1 162.8,61.1 164.1,62.2 165.4,63.4 166.6,64.6 167.8,65.9 168.9,67.2 169.9,68.6 170.9,70.0 171.7,71.5 172.5,73.0 173.2,74.6 173.9,76.2 174.4,77.8 174.9,79.5 175.3,81.2 175.6,82.9 175.8,84.6 176.0,86.3 176.0,88.0 176.0,89.7 175.8,91.4 175.6,93.1 175.3,94.8 174.9,96.5 174.4,98.2 173.9,99.8 173.2,101.4 172.5,103.0 171.7,104.5 170.9,106.0 169.9,107.4 168.9,108.8 167.8,110.1 166.6,111.4 165.4,112.6 164.1,113.8 162.8,114.9 161.4,115.9 160.0,116.9 158.5,117.7 157.0,118.5 155.4,119.2 153.8,119.9 152.2,120.4 150.5,120.9 148.8,121.3 147.1,121.6 145.4,121.8 143.7,122.0 142.0,122.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="3" stroke-linejoin="round"/><text x="142.0" y="148.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">50%</text><text x="142.0" y="168.0" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">= 180°</text><circle cx="232.0" cy="88.0" r="34.0" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2.5"/><polygon points="232.0,88.0 232.0,54.0 233.7,54.0 235.3,54.2 237.0,54.4 238.6,54.7 240.3,55.0 241.9,55.5 243.5,56.0 245.0,56.6 246.5,57.3 248.0,58.0 249.5,58.8 250.9,59.7 252.3,60.7 253.6,61.7 254.8,62.8 256.0,64.0 257.2,65.2 258.3,66.4 259.3,67.7 260.3,69.1 261.2,70.5 262.0,72.0 262.7,73.5 263.4,75.0 264.0,76.5 264.5,78.1 265.0,79.7 265.3,81.4 265.6,83.0 265.8,84.7 266.0,86.3 266.0,88.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="3" stroke-linejoin="round"/><text x="232.0" y="148.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">25%</text><text x="232.0" y="168.0" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">= 90°</text><circle cx="322.0" cy="88.0" r="34.0" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2.5"/><polygon points="322.0,88.0 322.0,54.0 323.5,54.0 325.0,54.1 326.6,54.3 328.1,54.5 329.6,54.9 331.0,55.2 332.5,55.7 333.9,56.2 335.4,56.7 336.8,57.4 338.1,58.1 339.4,58.8 340.7,59.6 342.0,60.5" fill="#FFE0B2" stroke="#F57C00" stroke-width="3" stroke-linejoin="round"/><text x="322.0" y="148.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">10%</text><text x="322.0" y="168.0" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">= 36°</text><text x="190.0" y="194.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">1% = 3,6°  →  ângulo = porcentagem × 3,6°</text></g>
+            </svg>
+            <figcaption>Figura 2 – Ângulo do setor.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Lendo e Calculando</h4>
+        <p>A porcentagem sozinha não diz a quantidade: precisamos saber o <strong>total</strong>. Se $200$ alunos foram consultados, $40\%$ são $0{,}40\cdot200=80$ alunos. Compare setores pelo tamanho e confirme os números.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfico de setores de 200 alunos com a quantidade de alunos em cada setor" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Lendo o gráfico: 200 alunos</text><polygon points="90.0,102.0 90.0,40.0 93.1,40.1 96.2,40.3 99.3,40.7 102.4,41.2 105.4,41.9 108.4,42.8 111.4,43.8 114.3,44.9 117.1,46.2 119.9,47.7 122.6,49.2 125.2,50.9 127.7,52.8 130.1,54.7 132.4,56.8 134.7,59.0 136.8,61.3 138.7,63.7 140.6,66.2 142.3,68.8 144.0,71.5 145.4,74.2 146.7,77.0 147.9,79.9 149.0,82.8 149.9,85.8 150.6,88.9 151.2,91.9 151.6,95.0 151.9,98.1 152.0,101.2 152.0,104.3 151.8,107.4 151.4,110.5 150.9,113.6 150.2,116.7 149.4,119.7 148.5,122.6 147.4,125.5 146.1,128.4 144.7,131.2 143.2,133.9 141.5,136.5 139.7,139.1 137.8,141.5 135.7,143.9 133.6,146.1 131.3,148.2 128.9,150.3 126.4,152.2" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5" stroke-linejoin="round"/><text x="126.6" y="94.1" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="middle">40%</text><polygon points="90.0,102.0 126.4,152.2 123.9,153.9 121.3,155.5 118.6,157.0 115.8,158.4 113.0,159.6 110.1,160.6 107.2,161.6 104.2,162.3 101.2,163.0 98.2,163.5 95.1,163.8 92.0,164.0 89.0,164.0 85.9,163.9 82.8,163.6 79.8,163.2 76.8,162.6 73.8,161.8 70.8,161.0 67.9,159.9 65.1,158.8 62.3,157.5 59.6,156.0 57.0,154.5 54.4,152.8 51.9,150.9 49.5,149.0 47.3,146.9 45.1,144.7 43.0,142.5 41.1,140.1 39.2,137.6 37.5,135.0 36.0,132.4 34.5,129.7 33.2,126.9 32.1,124.1 31.0,121.2" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><text x="78.1" y="142.6" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">30%</text><polygon points="90.0,102.0 31.0,121.2 30.2,118.3 29.5,115.4 28.9,112.4 28.5,109.5 28.2,106.5 28.0,103.5 28.0,100.5 28.2,97.5 28.5,94.5 28.9,91.6 29.5,88.6 30.2,85.7 31.0,82.8 32.0,80.0 33.2,77.2 34.4,74.5 35.8,71.9 37.3,69.3 39.0,66.8 40.7,64.4 42.6,62.0 44.6,59.8 46.7,57.6 48.9,55.6 51.2,53.7 53.6,51.8" fill="#C8E6C9" stroke="#2E7D32" stroke-width="2.5" stroke-linejoin="round"/><text x="53.4" y="94.1" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">20%</text><polygon points="90.0,102.0 53.6,51.8 55.8,50.3 58.2,48.8 60.6,47.4 63.1,46.1 65.6,45.0 68.2,44.0 70.8,43.0 73.5,42.2 76.2,41.6 78.9,41.0 81.7,40.6 84.4,40.2 87.2,40.1 90.0,40.0" fill="#E1BEE7" stroke="#7C4DFF" stroke-width="2.5" stroke-linejoin="round"/><text x="78.1" y="69.4" font-size="12" font-weight="bold" fill="#7C4DFF" text-anchor="middle">10%</text><rect x="184.0" y="45.0" width="18.0" height="18.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5"/><text x="210.0" y="60.0" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="start">ônibus: 40% de 200</text><text x="210.0" y="75.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">= 80 alunos</text><rect x="184.0" y="77.0" width="18.0" height="18.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5"/><text x="210.0" y="92.0" font-size="11.5" font-weight="bold" fill="#F57C00" text-anchor="start">a pé: 30% de 200</text><text x="210.0" y="107.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">= 60 alunos</text><rect x="184.0" y="109.0" width="18.0" height="18.0" fill="#C8E6C9" stroke="#2E7D32" stroke-width="2.5"/><text x="210.0" y="124.0" font-size="11.5" font-weight="bold" fill="#2E7D32" text-anchor="start">carro: 20% de 200</text><text x="210.0" y="139.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">= 40 alunos</text><rect x="184.0" y="141.0" width="18.0" height="18.0" fill="#E1BEE7" stroke="#7C4DFF" stroke-width="2.5"/><text x="210.0" y="156.0" font-size="11.5" font-weight="bold" fill="#7C4DFF" text-anchor="start">bicicleta: 10% de 200</text><text x="210.0" y="171.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">= 20 alunos</text></g>
+            </svg>
+            <figcaption>Figura 3 – Da porcentagem à quantidade.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Quando Usar</h4>
+        <p>O gráfico de setores é bom para mostrar <strong>partes de um todo</strong> com <strong>poucas categorias</strong>. Para <strong>comparar valores</strong> ou mostrar uma <strong>mudança ao longo do tempo</strong>, o gráfico de barras ou de linhas é mais adequado.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 184" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfico de setores para partes de um todo e gráfico de barras para comparar valores" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Qual gráfico usar?</text><rect x="8" y="26" width="170" height="152" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><rect x="202" y="26" width="170" height="152" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><polygon points="93.0,86.0 93.0,46.0 95.0,46.1 97.0,46.2 99.1,46.5 101.1,46.8 103.0,47.3 105.0,47.8 106.9,48.5 108.8,49.2 110.6,50.1 112.4,51.0 114.2,52.1 115.9,53.2 117.5,54.4 119.1,55.6 120.6,57.0 122.0,58.4 123.4,59.9 124.6,61.5 125.8,63.1 126.9,64.8 128.0,66.6 128.9,68.4 129.8,70.2 130.5,72.1 131.2,74.0 131.7,76.0 132.2,77.9 132.5,79.9 132.8,82.0 132.9,84.0 133.0,86.0 132.9,88.0 132.8,90.0 132.5,92.1 132.2,94.1 131.7,96.0 131.2,98.0 130.5,99.9 129.8,101.8 128.9,103.6 128.0,105.4 126.9,107.2 125.8,108.9 124.6,110.5 123.4,112.1 122.0,113.6 120.6,115.0 119.1,116.4 117.5,117.6 115.9,118.8 114.2,119.9 112.4,121.0 110.6,121.9 108.8,122.8 106.9,123.5 105.0,124.2 103.0,124.7 101.1,125.2 99.1,125.5 97.0,125.8 95.0,125.9 93.0,126.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5" stroke-linejoin="round"/><text x="117.8" y="90.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">50%</text><polygon points="93.0,86.0 93.0,126.0 91.0,126.0 89.0,125.8 87.1,125.6 85.1,125.2 83.2,124.8 81.3,124.2 79.4,123.6 77.5,122.9 75.7,122.1 74.0,121.2 72.2,120.2 70.6,119.1 69.0,118.0 67.4,116.7 65.9,115.4 64.5,114.0 63.1,112.6 61.8,111.1 60.6,109.5 59.5,107.9 58.5,106.2 57.5,104.5 56.6,102.7 55.9,100.8 55.2,99.0 54.6,97.1 54.1,95.2 53.7,93.2 53.3,91.3 53.1,89.3 53.0,87.3 53.0,85.3 53.1,83.4 53.3,81.4 53.5,79.4 53.9,77.5 54.4,75.5 55.0,73.6" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><text x="72.9" y="104.6" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">30%</text><polygon points="93.0,86.0 55.0,73.6 55.6,71.8 56.3,70.0 57.1,68.3 58.0,66.6 59.0,64.9 60.1,63.3 61.2,61.7 62.4,60.2 63.7,58.8 65.1,57.4 66.5,56.1 68.0,54.8 69.5,53.6 71.1,52.5 72.7,51.5 74.4,50.6 76.1,49.7 77.9,49.0 79.7,48.3 81.6,47.7 83.4,47.2 85.3,46.7 87.2,46.4 89.1,46.2 91.1,46.0 93.0,46.0" fill="#C8E6C9" stroke="#2E7D32" stroke-width="2.5" stroke-linejoin="round"/><text x="78.4" y="69.9" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="middle">20%</text><text x="93.0" y="146.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">partes de um todo</text><text x="93.0" y="164.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">(soma 100%)</text><rect x="218.0" y="100.0" width="24.0" height="30.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5"/><rect x="258.0" y="75.0" width="24.0" height="55.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5"/><rect x="298.0" y="90.0" width="24.0" height="40.0" fill="#C8E6C9" stroke="#2E7D32" stroke-width="2.5"/><rect x="338.0" y="60.0" width="24.0" height="70.0" fill="#E1BEE7" stroke="#7C4DFF" stroke-width="2.5"/><line x1="212.0" y1="130.0" x2="366.0" y2="130.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="289.0" y="146.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">comparar valores</text><text x="289.0" y="164.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">ou ver mudança no tempo</text><text x="93.0" y="44.0" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">gráfico de setores</text><text x="289.0" y="44.0" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">gráfico de barras</text></g>
+            </svg>
+            <figcaption>Figura 4 – Setores ou barras?</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Cuidado com a Mídia</h4>
+        <p>Jornais, sites e TV usam muito esse gráfico. Antes de tirar conclusões, verifique: as <strong>fatias somam $100\%$</strong>? Está indicado o <strong>total</strong> e a <strong>fonte</strong>? A <strong>pergunta</strong> da pesquisa está clara? Gráficos em 3D ou com fatias destacadas podem <strong>distorcer</strong> o que vemos.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>📰 Jornais</h4>
+            <p>Pesquisas de opinião aparecem em gráficos de setores.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🍽️ Orçamento</h4>
+            <p>Mostra para onde vai cada parte do dinheiro.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>📱 Tempo de tela</h4>
+            <p>Divide o dia em atividades.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Ângulo</h4>
+        <p><strong>Enunciado:</strong> Quantos graus tem o setor de $25\%$?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $25\cdot3{,}6=\mathbf{90^\circ}$ (um quarto do círculo).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Quantidade</h4>
+        <p><strong>Enunciado:</strong> Em $240$ pessoas, $50\%$ preferem azul. Quantas são?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $0{,}5\cdot240=\mathbf{120}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Porcentagem</h4>
+        <p><strong>Enunciado:</strong> Um setor mede $72^\circ$. Qual a porcentagem?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $72\div3{,}6=\mathbf{20\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Soma</h4>
+        <p><strong>Enunciado:</strong> Um gráfico traz setores de $35\%$, $25\%$ e $30\%$. Quanto falta para os outros?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $35+25+30=90$. Faltam $\mathbf{10\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Quantidade</h4>
+        <p><strong>Enunciado:</strong> Em $200$ alunos, $40\%$ vão de ônibus. Quantos são?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $0{,}4\cdot200=\mathbf{80}$ alunos.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Ângulo</h4>
+        <p><strong>Enunciado:</strong> Qual o ângulo do setor de $20\%$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $20\cdot3{,}6=\mathbf{72^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Ângulo</h4>
+        <p><strong>Enunciado:</strong> Qual o ângulo do setor de $10\%$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{36^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Porcentagem</h4>
+        <p><strong>Enunciado:</strong> Um setor mede $180^\circ$. Qual a porcentagem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $180\div3{,}6=\mathbf{50\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Porcentagem</h4>
+        <p><strong>Enunciado:</strong> Um setor mede $108^\circ$. Qual a porcentagem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $108\div3{,}6=\mathbf{30\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Quantidade</h4>
+        <p><strong>Enunciado:</strong> Em $500$ pessoas, $30\%$ gostam de música. Quantas são?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $0{,}3\cdot500=\mathbf{150}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Dois Setores</h4>
+        <p><strong>Enunciado:</strong> Numa pesquisa com $200$ pessoas, um setor tem $25\%$ e outro $15\%$. Quantas pessoas em cada um?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $0{,}25\cdot200=\mathbf{50}$ e $0{,}15\cdot200=\mathbf{30}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Erro no Gráfico</h4>
+        <p><strong>Enunciado:</strong> Um gráfico de setores mostra $55\%$, $30\%$ e $20\%$. Há algum problema?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $55+30+20=105$: a soma passa de $100\%$. <strong>Há erro</strong> nos dados ou no gráfico.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Construindo</h4>
+        <p><strong>Enunciado:</strong> Em $60$ alunos, $50\%$ preferem futebol, $30\%$ vôlei e $20\%$ outros. Quantos alunos em cada grupo? Quais os ângulos dos setores?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Futebol: $30$ alunos, $180^\circ$. Vôlei: $18$ alunos, $108^\circ$. Outros: $12$ alunos, $72^\circ$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Escolhendo o Gráfico</h4>
+        <p><strong>Enunciado:</strong> Que gráfico é mais adequado para mostrar a temperatura de cada mês do ano? Por quê?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            O de <strong>barras</strong> ou de <strong>linhas</strong>: queremos comparar valores ao longo do tempo, e não partes de um todo.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) A soma dos setores é $100\%$. &nbsp; b) O setor de $25\%$ mede $90^\circ$. &nbsp; c) O gráfico de setores é o melhor para mostrar evolução no tempo. &nbsp; d) O setor maior representa a categoria maior.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Verdadeiro</strong>.<br>c) <strong>Falso</strong>.<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Ângulo</h4>
+        <p>O setor de $50\%$ mede</p>
+        <p>A) $90^\circ$<br>B) $120^\circ$<br>C) $180^\circ$<br>D) $360^\circ$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Quantidade</h4>
+        <p>$15\%$ de $200$ pessoas correspondem a</p>
+        <p>A) $15$<br>B) $20$<br>C) $30$<br>D) $150$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$0{,}15\cdot200=30$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Porcentagem</h4>
+        <p>Um setor de $90^\circ$ representa</p>
+        <p>A) $10\%$<br>B) $25\%$<br>C) $50\%$<br>D) $90\%$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Soma</h4>
+        <p>Num gráfico de setores, a soma das porcentagens é</p>
+        <p>A) $50\%$<br>B) $90\%$<br>C) $100\%$<br>D) $360\%$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Quando Usar</h4>
+        <p>O gráfico de setores é adequado para mostrar</p>
+        <p>A) partes de um todo<br>B) a variação da temperatura no tempo<br>C) a posição de cidades<br>D) o crescimento de uma planta</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

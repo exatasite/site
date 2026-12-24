@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 23 - Ângulos entre Paralelas e Transversal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 23: Ângulos entre Paralelas e Transversal</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você verifica as <strong>relações entre os ângulos</strong> formados por retas <strong>paralelas cortadas por uma transversal</strong>, com e sem o uso de programas de geometria dinâmica.</p>
+        <p>(BNCC: EF07MA23.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Paralelas e Transversal</h4>
+        <p>Quando uma reta <strong>transversal</strong> $t$ corta duas retas <strong>paralelas</strong> $a$ e $b$, ela forma $8$ ângulos. Eles só têm <strong>duas medidas</strong> diferentes: um agudo e um obtuso, que somam $180^\circ$ (são <strong>suplementares</strong>). Os ângulos opostos pelo vértice são iguais.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Duas retas paralelas cortadas por uma transversal com os oito ângulos numerados" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Paralelas a e b cortadas por t</text><line x1="30.0" y1="62.0" x2="250.0" y2="62.0" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round"/><line x1="30.0" y1="142.0" x2="250.0" y2="142.0" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round"/><line x1="168.7" y1="22.0" x2="94.0" y2="182.0" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/><polyline points="224,56 230,62 224,68" fill="none" stroke="#1E3A5F" stroke-width="2"/><polyline points="224,136 230,142 224,148" fill="none" stroke="#1E3A5F" stroke-width="2"/><text x="36.0" y="54.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">a</text><text x="36.0" y="134.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">b</text><text x="180.0" y="26.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="start">t</text><text x="136.0" y="44.1" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">1</text><text x="171.9" y="52.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">2</text><text x="128.1" y="80.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3</text><text x="164.0" y="87.9" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">4</text><text x="98.7" y="124.1" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">5</text><text x="134.6" y="132.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">6</text><text x="90.8" y="160.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">7</text><text x="126.7" y="167.9" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">8</text><text x="268.0" y="86.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">mesma cor =</text><text x="268.0" y="102.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">mesma medida</text><text x="268.0" y="128.0" font-size="11.5" font-weight="normal" fill="#2E7D32" text-anchor="start">8 ângulos,</text><text x="268.0" y="144.0" font-size="11.5" font-weight="normal" fill="#2E7D32" text-anchor="start">só 2 medidas</text></g>
+            </svg>
+            <figcaption>Figura 1 – Os oito ângulos.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Ângulos Correspondentes</h4>
+        <p><strong>Correspondentes</strong> estão na <strong>mesma posição</strong> em cada paralela (por exemplo, ambos acima e à direita da transversal). Quando as retas são paralelas, os correspondentes são <strong>iguais</strong>: $1=5$, $2=6$, $3=7$, $4=8$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pares de ângulos correspondentes de 65 e 115 graus nas duas paralelas" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Correspondentes: ficam na mesma posição</text><line x1="30.0" y1="62.0" x2="250.0" y2="62.0" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round"/><line x1="30.0" y1="142.0" x2="250.0" y2="142.0" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round"/><line x1="168.7" y1="22.0" x2="94.0" y2="182.0" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/><polyline points="224,56 230,62 224,68" fill="none" stroke="#1E3A5F" stroke-width="2"/><polyline points="224,136 230,142 224,148" fill="none" stroke="#1E3A5F" stroke-width="2"/><text x="36.0" y="54.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">a</text><text x="36.0" y="134.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">b</text><text x="180.0" y="26.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="start">t</text><polygon points="150.0,62.0 176.0,62.0 176.0,60.7 175.9,59.4 175.7,58.2 175.5,56.9 175.2,55.7 174.9,54.4 174.5,53.2 174.0,52.0 173.5,50.8 172.9,49.7 172.3,48.6 171.6,47.5 170.8,46.4 170.0,45.4 169.2,44.5 168.3,43.5 167.4,42.7 166.4,41.8 165.4,41.0 164.3,40.3 163.3,39.6 162.1,39.0 161.0,38.4" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="1.8" stroke-linejoin="round"/><polygon points="150.0,62.0 161.0,38.4 159.8,37.9 158.6,37.5 157.3,37.1 156.1,36.7 154.8,36.4 153.5,36.2 152.2,36.1 150.9,36.0 149.6,36.0 148.3,36.1 147.0,36.2 145.7,36.4 144.4,36.6 143.2,36.9 141.9,37.3 140.7,37.7 139.5,38.2 138.3,38.8 137.1,39.4 136.0,40.1 134.9,40.8 133.9,41.6 132.9,42.4 131.9,43.3 131.0,44.2 130.2,45.2 129.3,46.2 128.6,47.3 127.9,48.4 127.2,49.5 126.6,50.7 126.1,51.8 125.6,53.1 125.2,54.3 124.8,55.5 124.5,56.8 124.3,58.1 124.1,59.4 124.0,60.7 124.0,62.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="1.8" stroke-linejoin="round"/><text x="186.3" y="42.9" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">65°</text><text x="126.9" y="29.7" font-size="11.5" font-weight="bold" fill="#F57C00" text-anchor="middle">115°</text><polygon points="112.7,142.0 138.7,142.0 138.7,140.7 138.6,139.4 138.4,138.2 138.2,136.9 137.9,135.7 137.6,134.4 137.2,133.2 136.7,132.0 136.2,130.8 135.6,129.7 135.0,128.6 134.3,127.5 133.5,126.4 132.7,125.4 131.9,124.5 131.0,123.5 130.1,122.7 129.1,121.8 128.1,121.0 127.0,120.3 126.0,119.6 124.8,119.0 123.7,118.4" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="1.8" stroke-linejoin="round"/><polygon points="112.7,142.0 123.7,118.4 122.5,117.9 121.3,117.5 120.0,117.1 118.8,116.7 117.5,116.4 116.2,116.2 114.9,116.1 113.6,116.0 112.3,116.0 111.0,116.1 109.7,116.2 108.4,116.4 107.1,116.6 105.9,116.9 104.6,117.3 103.4,117.7 102.2,118.2 101.0,118.8 99.8,119.4 98.7,120.1 97.6,120.8 96.6,121.6 95.6,122.4 94.6,123.3 93.7,124.2 92.9,125.2 92.0,126.2 91.3,127.3 90.6,128.4 89.9,129.5 89.3,130.7 88.8,131.8 88.3,133.1 87.9,134.3 87.5,135.5 87.2,136.8 87.0,138.1 86.8,139.4 86.7,140.7 86.7,142.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="1.8" stroke-linejoin="round"/><text x="149.0" y="122.9" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">65°</text><text x="89.6" y="109.7" font-size="11.5" font-weight="bold" fill="#F57C00" text-anchor="middle">115°</text><text x="266.0" y="100.0" font-size="11.5" font-weight="bold" fill="#C62828" text-anchor="start">correspondentes</text><text x="266.0" y="118.0" font-size="11.5" font-weight="bold" fill="#C62828" text-anchor="start">são iguais</text></g>
+            </svg>
+            <figcaption>Figura 2 – Correspondentes.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Ângulos Alternos</h4>
+        <p><strong>Alternos internos</strong> estão <strong>entre as paralelas</strong>, em lados opostos da transversal: $3=6$ e $4=5$. <strong>Alternos externos</strong> estão fora das paralelas, em lados opostos: $1=8$ e $2=7$. Em ambos os casos, nas paralelas, são <strong>iguais</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pares de ângulos alternos internos iguais de 65 e 115 graus" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Alternos internos: lados opostos, dentro</text><line x1="30.0" y1="62.0" x2="250.0" y2="62.0" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round"/><line x1="30.0" y1="142.0" x2="250.0" y2="142.0" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round"/><line x1="168.7" y1="22.0" x2="94.0" y2="182.0" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/><polyline points="224,56 230,62 224,68" fill="none" stroke="#1E3A5F" stroke-width="2"/><polyline points="224,136 230,142 224,148" fill="none" stroke="#1E3A5F" stroke-width="2"/><text x="36.0" y="54.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">a</text><text x="36.0" y="134.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">b</text><text x="180.0" y="26.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="start">t</text><polygon points="150.0,62.0 124.0,62.0 124.0,63.3 124.1,64.6 124.3,65.8 124.5,67.1 124.8,68.3 125.1,69.6 125.5,70.8 126.0,72.0 126.5,73.2 127.1,74.3 127.7,75.4 128.4,76.5 129.2,77.6 130.0,78.6 130.8,79.5 131.7,80.5 132.6,81.3 133.6,82.2 134.6,83.0 135.7,83.7 136.7,84.4 137.9,85.0 139.0,85.6" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="1.8" stroke-linejoin="round"/><polygon points="112.7,142.0 138.7,142.0 138.7,140.7 138.6,139.4 138.4,138.2 138.2,136.9 137.9,135.7 137.6,134.4 137.2,133.2 136.7,132.0 136.2,130.8 135.6,129.7 135.0,128.6 134.3,127.5 133.5,126.4 132.7,125.4 131.9,124.5 131.0,123.5 130.1,122.7 129.1,121.8 128.1,121.0 127.0,120.3 126.0,119.6 124.8,119.0 123.7,118.4" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="1.8" stroke-linejoin="round"/><polygon points="150.0,62.0 139.0,85.6 140.2,86.1 141.4,86.5 142.7,86.9 143.9,87.3 145.2,87.6 146.5,87.8 147.8,87.9 149.1,88.0 150.4,88.0 151.7,87.9 153.0,87.8 154.3,87.6 155.6,87.4 156.8,87.1 158.1,86.7 159.3,86.3 160.5,85.8 161.7,85.2 162.9,84.6 164.0,83.9 165.1,83.2 166.1,82.4 167.1,81.6 168.1,80.7 169.0,79.8 169.8,78.8 170.7,77.8 171.4,76.7 172.1,75.6 172.8,74.5 173.4,73.3 173.9,72.2 174.4,70.9 174.8,69.7 175.2,68.5 175.5,67.2 175.7,65.9 175.9,64.6 176.0,63.3 176.0,62.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="1.8" stroke-linejoin="round"/><polygon points="112.7,142.0 123.7,118.4 122.5,117.9 121.3,117.5 120.0,117.1 118.8,116.7 117.5,116.4 116.2,116.2 114.9,116.1 113.6,116.0 112.3,116.0 111.0,116.1 109.7,116.2 108.4,116.4 107.1,116.6 105.9,116.9 104.6,117.3 103.4,117.7 102.2,118.2 101.0,118.8 99.8,119.4 98.7,120.1 97.6,120.8 96.6,121.6 95.6,122.4 94.6,123.3 93.7,124.2 92.9,125.2 92.0,126.2 91.3,127.3 90.6,128.4 89.9,129.5 89.3,130.7 88.8,131.8 88.3,133.1 87.9,134.3 87.5,135.5 87.2,136.8 87.0,138.1 86.8,139.4 86.7,140.7 86.7,142.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="1.8" stroke-linejoin="round"/><text x="113.7" y="89.1" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">65°</text><text x="149.0" y="122.9" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">65°</text><text x="173.1" y="102.3" font-size="11.5" font-weight="bold" fill="#F57C00" text-anchor="middle">115°</text><text x="89.6" y="109.7" font-size="11.5" font-weight="bold" fill="#F57C00" text-anchor="middle">115°</text><text x="266.0" y="100.0" font-size="11.5" font-weight="bold" fill="#C62828" text-anchor="start">alternos internos</text><text x="266.0" y="118.0" font-size="11.5" font-weight="bold" fill="#C62828" text-anchor="start">são iguais</text></g>
+            </svg>
+            <figcaption>Figura 3 – Alternos internos.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Ângulos Colaterais</h4>
+        <p><strong>Colaterais internos</strong> estão entre as paralelas, no <strong>mesmo lado</strong> da transversal: $3+5=180^\circ$ e $4+6=180^\circ$. Eles são <strong>suplementares</strong>. O mesmo vale para os colaterais externos.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 198" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dois ângulos colaterais internos de 65 e 115 graus somando 180 graus" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Colaterais internos: mesmo lado, dentro</text><line x1="30.0" y1="62.0" x2="250.0" y2="62.0" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round"/><line x1="30.0" y1="142.0" x2="250.0" y2="142.0" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round"/><line x1="168.7" y1="22.0" x2="94.0" y2="182.0" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/><polyline points="224,56 230,62 224,68" fill="none" stroke="#1E3A5F" stroke-width="2"/><polyline points="224,136 230,142 224,148" fill="none" stroke="#1E3A5F" stroke-width="2"/><text x="36.0" y="54.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">a</text><text x="36.0" y="134.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">b</text><text x="180.0" y="26.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="start">t</text><polygon points="150.0,62.0 124.0,62.0 124.0,63.3 124.1,64.6 124.3,65.8 124.5,67.1 124.8,68.3 125.1,69.6 125.5,70.8 126.0,72.0 126.5,73.2 127.1,74.3 127.7,75.4 128.4,76.5 129.2,77.6 130.0,78.6 130.8,79.5 131.7,80.5 132.6,81.3 133.6,82.2 134.6,83.0 135.7,83.7 136.7,84.4 137.9,85.0 139.0,85.6" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="1.8" stroke-linejoin="round"/><polygon points="112.7,142.0 123.7,118.4 122.5,117.9 121.3,117.5 120.0,117.1 118.8,116.7 117.5,116.4 116.2,116.2 114.9,116.1 113.6,116.0 112.3,116.0 111.0,116.1 109.7,116.2 108.4,116.4 107.1,116.6 105.9,116.9 104.6,117.3 103.4,117.7 102.2,118.2 101.0,118.8 99.8,119.4 98.7,120.1 97.6,120.8 96.6,121.6 95.6,122.4 94.6,123.3 93.7,124.2 92.9,125.2 92.0,126.2 91.3,127.3 90.6,128.4 89.9,129.5 89.3,130.7 88.8,131.8 88.3,133.1 87.9,134.3 87.5,135.5 87.2,136.8 87.0,138.1 86.8,139.4 86.7,140.7 86.7,142.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="1.8" stroke-linejoin="round"/><text x="113.7" y="89.1" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">65°</text><text x="89.6" y="109.7" font-size="11.5" font-weight="bold" fill="#F57C00" text-anchor="middle">115°</text><text x="266.0" y="100.0" font-size="11.5" font-weight="bold" fill="#C62828" text-anchor="start">colaterais internos</text><text x="266.0" y="118.0" font-size="11.5" font-weight="bold" fill="#C62828" text-anchor="start">somam 180°</text><text x="190.0" y="184.0" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">65° + 115° = 180°</text></g>
+            </svg>
+            <figcaption>Figura 4 – Colaterais internos.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Usando as Relações</h4>
+        <p>Com as relações escrevemos equações. Se dois alternos internos medem $x+20$ e $2x-10$, então $x+20=2x-10$, logo $x=30$ e cada ângulo mede $50^\circ$. A relação também vale ao contrário: se os correspondentes são iguais, as retas são paralelas. Em programas como o GeoGebra, arraste a transversal e veja que os pares continuam iguais.</p>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🛣️ Ruas</h4>
+            <p>Ruas paralelas cortadas por uma avenida formam esses ângulos.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🪜 Escadas</h4>
+            <p>Os degraus e as laterais de uma escada são paralelos.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🎼 Pauta</h4>
+            <p>As linhas da pauta musical são paralelas e cortadas pelas hastes.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Correspondentes</h4>
+        <p><strong>Enunciado:</strong> Duas paralelas são cortadas por uma transversal. Um ângulo mede $65^\circ$. Quanto mede seu correspondente?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Correspondentes são iguais: $\mathbf{65^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Alternos Internos</h4>
+        <p><strong>Enunciado:</strong> Um dos alternos internos mede $115^\circ$. Quanto mede o outro?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Iguais: $\mathbf{115^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Colaterais Internos</h4>
+        <p><strong>Enunciado:</strong> Um dos colaterais internos mede $65^\circ$. Quanto mede o outro?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Somam $180^\circ$: $180-65=\mathbf{115^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Opostos pelo Vértice</h4>
+        <p><strong>Enunciado:</strong> Um ângulo mede $65^\circ$. Quanto mede o ângulo oposto pelo vértice?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Opostos pelo vértice são iguais: $\mathbf{65^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Equação</h4>
+        <p><strong>Enunciado:</strong> Dois correspondentes, entre paralelas, medem $x+20$ e $2x-10$. Calcule $x$ e os ângulos.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $x+20=2x-10$, logo $x=30$. Os ângulos medem $\mathbf{50^\circ}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Correspondentes</h4>
+        <p><strong>Enunciado:</strong> Entre paralelas, um ângulo mede $70^\circ$. Qual a medida do seu correspondente e a do ângulo adjacente a ele (que forma uma reta com ele)?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Correspondente: $\mathbf{70^\circ}$. Adjacente: $180-70=\mathbf{110^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Alternos Externos</h4>
+        <p><strong>Enunciado:</strong> Um dos alternos externos mede $110^\circ$. Quanto mede o outro?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{110^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Colaterais Internos</h4>
+        <p><strong>Enunciado:</strong> Dois colaterais internos medem $x+40$ e $2x+20$. Calcule $x$ e os dois ângulos.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3x+60=180$, $x=40$. Os ângulos medem $\mathbf{80^\circ}$ e $\mathbf{100^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Alternos Internos</h4>
+        <p><strong>Enunciado:</strong> Dois alternos internos medem $3x-10$ e $x+40$. Calcule $x$ e o ângulo.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3x-10=x+40$, $x=25$. O ângulo mede $\mathbf{65^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Os Oito Ângulos</h4>
+        <p><strong>Enunciado:</strong> Entre paralelas cortadas por uma transversal, um ângulo mede $50^\circ$. Quais as medidas dos outros sete?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Quatro ângulos medem $\mathbf{50^\circ}$ (contando o dado) e quatro medem $\mathbf{130^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Será que São Paralelas?</h4>
+        <p><strong>Enunciado:</strong> Dois correspondentes medem $70^\circ$ e $75^\circ$. As retas podem ser paralelas?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Não: se fossem paralelas, os correspondentes seriam iguais. <strong>Não são paralelas.</strong></p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Ruas</h4>
+        <p><strong>Enunciado:</strong> Uma avenida corta duas ruas paralelas formando um ângulo agudo de $40^\circ$. Qual a medida dos ângulos obtusos?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $180-40=\mathbf{140^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Correspondentes</h4>
+        <p><strong>Enunciado:</strong> Dois correspondentes entre paralelas medem $2x+10$ e $3x-20$. Calcule $x$ e o ângulo.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $2x+10=3x-20$, $x=30$. O ângulo mede $\mathbf{70^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Alternos Externos</h4>
+        <p><strong>Enunciado:</strong> Dois alternos externos medem $5x$ e $4x+12$. Calcule $x$ e o ângulo.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $5x=4x+12$, $x=12$. O ângulo mede $\mathbf{60^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) Entre paralelas, correspondentes são iguais. &nbsp; b) Colaterais internos somam $180^\circ$. &nbsp; c) Alternos internos somam $180^\circ$. &nbsp; d) Ângulos opostos pelo vértice são iguais.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Verdadeiro</strong>.<br>c) <strong>Falso</strong>: são iguais.<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Correspondentes</h4>
+        <p>Entre paralelas, o correspondente de um ângulo de $80^\circ$ mede</p>
+        <p>A) $80^\circ$<br>B) $100^\circ$<br>C) $10^\circ$<br>D) $180^\circ$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Colaterais Internos</h4>
+        <p>Um dos colaterais internos mede $110^\circ$. O outro mede</p>
+        <p>A) $110^\circ$<br>B) $90^\circ$<br>C) $70^\circ$<br>D) $250^\circ$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Equação</h4>
+        <p>Dois alternos internos medem $x+30$ e $2x-5$. O valor de $x$ é</p>
+        <p>A) $25$<br>B) $35$<br>C) $45$<br>D) $65$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$x+30=2x-5$, $x=35$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Alternos Internos</h4>
+        <p>Entre paralelas, os alternos internos são</p>
+        <p>A) suplementares<br>B) iguais<br>C) complementares<br>D) sempre retos</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Adjacentes</h4>
+        <p>Um ângulo mede $130^\circ$. O ângulo adjacente a ele (que forma uma reta com ele) mede</p>
+        <p>A) $40^\circ$<br>B) $50^\circ$<br>C) $130^\circ$<br>D) $230^\circ$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$180-130=50$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

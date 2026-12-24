@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 6 - Problemas com a Mesma Estrutura</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 6: Problemas com a Mesma Estrutura</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você reconhece que problemas de contextos diferentes, mas com a <strong>mesma estrutura</strong>, podem ser resolvidos pelos <strong>mesmos procedimentos</strong>.</p>
+        <p>(BNCC: EF07MA06.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Mesma Estrutura, Mesmo Procedimento</h4>
+        <p>Problemas de contextos diferentes podem ter a <strong>mesma estrutura</strong>. Se você descobre a estrutura, usa o <strong>mesmo procedimento</strong>. Por exemplo: cadernos, arroz e ingressos têm preço de $1$ e uma quantidade, e o total é uma <strong>multiplicação</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 202" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela com cadernos, arroz e ingressos mostrando que o total é preço de um vezes quantidade" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Três situações, a mesma estrutura</text><rect x="14.0" y="24.0" width="110.0" height="28.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="69.0" y="42.2" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">situação</text><rect x="128.0" y="24.0" width="80.0" height="28.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="168.0" y="42.2" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">preço de 1</text><rect x="212.0" y="24.0" width="84.0" height="28.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="254.0" y="42.2" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">quantidade</text><rect x="300.0" y="24.0" width="80.0" height="28.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="340.0" y="42.2" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">total</text><rect x="14.0" y="58.0" width="110.0" height="32.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="69.0" y="78.5" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">cadernos</text><rect x="128.0" y="58.0" width="80.0" height="32.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="168.0" y="78.5" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">12</text><rect x="212.0" y="58.0" width="84.0" height="32.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="254.0" y="78.5" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3</text><rect x="300.0" y="58.0" width="80.0" height="32.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="340.0" y="78.5" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">36</text><rect x="14.0" y="96.0" width="110.0" height="32.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="69.0" y="116.5" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">kg de arroz</text><rect x="128.0" y="96.0" width="80.0" height="32.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="168.0" y="116.5" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">6</text><rect x="212.0" y="96.0" width="84.0" height="32.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="254.0" y="116.5" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">5</text><rect x="300.0" y="96.0" width="80.0" height="32.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="340.0" y="116.5" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">30</text><rect x="14.0" y="134.0" width="110.0" height="32.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="69.0" y="154.6" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">ingressos</text><rect x="128.0" y="134.0" width="80.0" height="32.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="168.0" y="154.6" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">15</text><rect x="212.0" y="134.0" width="84.0" height="32.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="254.0" y="154.6" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">4</text><rect x="300.0" y="134.0" width="80.0" height="32.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="340.0" y="154.6" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">60</text><text x="190.0" y="190.0" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">total = preço de 1 × quantidade</text></g>
+            </svg>
+            <figcaption>Figura 1 – Total $=$ preço de $1$ $\times$ quantidade.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Estrutura Parte e Todo</h4>
+        <p>Quando juntamos partes para formar um todo, a estrutura é $\text{parte}+\text{parte}=\text{todo}$. Se falta o todo, <strong>soma</strong>; se falta uma parte, <strong>subtrai</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 206" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Duas barras mostrando 18 mais 25 igual a total desconhecido e 18 mais desconhecido igual a 43" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Modelo de barras: parte + parte = total</text><text x="10.0" y="32.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">A</text><rect x="60" y="56" width="100.8" height="30" rx="4" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5"/><text x="110.4" y="76.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">18</text><rect x="160.8" y="56" width="140.0" height="30" rx="4" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5"/><text x="230.8" y="76.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">25</text><line x1="60.0" y1="48.0" x2="300.8" y2="48.0" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round"/><line x1="60.0" y1="44.0" x2="60.0" y2="52.0" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round"/><line x1="300.8" y1="44.0" x2="300.8" y2="52.0" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round"/><text x="180.4" y="43.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">total: ?</text><text x="10.0" y="128.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">B</text><rect x="60" y="152" width="100.8" height="30" rx="4" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5"/><text x="110.4" y="172.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">18</text><rect x="160.8" y="152" width="140.0" height="30" rx="4" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5"/><text x="230.8" y="172.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">?</text><line x1="60.0" y1="144.0" x2="300.8" y2="144.0" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round"/><line x1="60.0" y1="140.0" x2="60.0" y2="148.0" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round"/><line x1="300.8" y1="140.0" x2="300.8" y2="148.0" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round"/><text x="180.4" y="139.0" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">total: 43</text><text x="190.0" y="100.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">João 18 + Ana 25 = ?</text><text x="190.0" y="196.0" font-size="12.5" font-weight="bold" fill="#C62828" text-anchor="middle">sei o total e uma parte: 43 − 18 = 25</text></g>
+            </svg>
+            <figcaption>Figura 2 – Modelo de barras.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Estrutura de Proporção</h4>
+        <p>Quando várias unidades custam um valor total, o procedimento é o mesmo: <strong>achar o valor de $1$</strong> (dividindo) e <strong>multiplicar</strong> pela quantidade desejada.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dois problemas diferentes de proporção resolvidos pelos mesmos dois passos: dividir e multiplicar" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Achar o valor de 1 e depois multiplicar</text><text x="100.0" y="40.0" font-size="10.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3 canetas custam 9 reais</text><rect x="14.0" y="52.0" width="172.0" height="34.0" rx="6" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2"/><text x="100.0" y="73.0" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1 caneta: 9 ÷ 3 = 3</text><line x1="100.0" y1="88.0" x2="100.0" y2="97.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="100.0,104.0 95.8,97.0 104.2,97.0" fill="#1E3A5F"/><rect x="14.0" y="106.0" width="172.0" height="34.0" rx="6" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2"/><text x="100.0" y="127.0" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">5 canetas: 5 · 3 = 15</text><line x1="100.0" y1="142.0" x2="100.0" y2="151.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="100.0,158.0 95.8,151.0 104.2,151.0" fill="#1E3A5F"/><rect x="50.0" y="160.0" width="100.0" height="28.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="100.0" y="178.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">15 reais</text><text x="286.0" y="40.0" font-size="10.5" font-weight="bold" fill="#F57C00" text-anchor="middle">4 kg de tomate custam 20 reais</text><rect x="200.0" y="52.0" width="172.0" height="34.0" rx="6" fill="#FFF3E0" stroke="#F57C00" stroke-width="2"/><text x="286.0" y="73.0" font-size="11.5" font-weight="bold" fill="#F57C00" text-anchor="middle">1 kg: 20 ÷ 4 = 5</text><line x1="286.0" y1="88.0" x2="286.0" y2="97.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="286.0,104.0 281.8,97.0 290.2,97.0" fill="#1E3A5F"/><rect x="200.0" y="106.0" width="172.0" height="34.0" rx="6" fill="#FFF3E0" stroke="#F57C00" stroke-width="2"/><text x="286.0" y="127.0" font-size="11.5" font-weight="bold" fill="#F57C00" text-anchor="middle">7 kg: 7 · 5 = 35</text><line x1="286.0" y1="142.0" x2="286.0" y2="151.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="286.0,158.0 281.8,151.0 290.2,151.0" fill="#1E3A5F"/><rect x="236.0" y="160.0" width="100.0" height="28.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="286.0" y="178.9" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">35 reais</text></g>
+            </svg>
+            <figcaption>Figura 3 – Dividir e depois multiplicar.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Estrutura de Comparação</h4>
+        <p>Para saber <strong>quanto a mais</strong> ou <strong>quanto a menos</strong>, subtraímos: se Rafa tem $35$ figurinhas e Lia tem $22$, Rafa tem $35-22=13$ a mais.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Reconhecendo a Estrutura</h4>
+        <p>Antes de calcular, pergunte: o que se repete? o que é parte e o que é todo? o que se compara? Os passos abaixo ajudam.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cinco passos para reconhecer a estrutura de um problema" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Como reconhecer a estrutura</text><circle cx="30" cy="40" r="12" fill="#1E6FD9"/><text x="30.0" y="45.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">1</text><rect x="52.0" y="26.0" width="310.0" height="28.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="207.0" y="44.0" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">Leia e ache os dados</text><circle cx="30" cy="74" r="12" fill="#F57C00"/><text x="30.0" y="79.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">2</text><rect x="52.0" y="60.0" width="310.0" height="28.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="207.0" y="78.0" font-size="11.5" font-weight="bold" fill="#F57C00" text-anchor="middle">Descubra o que se pede</text><circle cx="30" cy="108" r="12" fill="#2E7D32"/><text x="30.0" y="113.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">3</text><rect x="52.0" y="94.0" width="310.0" height="28.0" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/><text x="207.0" y="112.0" font-size="11.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">Identifique a estrutura (total, repetição, comparação)</text><circle cx="30" cy="142" r="12" fill="#C62828"/><text x="30.0" y="147.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">4</text><rect x="52.0" y="128.0" width="310.0" height="28.0" rx="6" fill="#fff" stroke="#C62828" stroke-width="2"/><text x="207.0" y="146.0" font-size="11.5" font-weight="bold" fill="#C62828" text-anchor="middle">Escolha a operação e resolva</text><circle cx="30" cy="176" r="12" fill="#7C4DFF"/><text x="30.0" y="181.0" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">5</text><rect x="52.0" y="162.0" width="310.0" height="28.0" rx="6" fill="#fff" stroke="#7C4DFF" stroke-width="2"/><text x="207.0" y="180.0" font-size="11.5" font-weight="bold" fill="#7C4DFF" text-anchor="middle">Confira com outra situação parecida</text></g>
+            </svg>
+            <figcaption>Figura 4 – Passos para resolver.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🛒 Compras</h4>
+            <p>Em qualquer compra repetida, o total é preço × quantidade.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🍳 Receitas</h4>
+            <p>Aumentar uma receita usa a mesma estrutura de proporção.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🚗 Viagens</h4>
+            <p>Distâncias repetidas e partes de um percurso seguem estruturas conhecidas.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Repetição</h4>
+        <p><strong>Enunciado:</strong> Cada caderno custa $12$ reais. Quanto custam $3$ cadernos?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $3\cdot12=\mathbf{36}$ reais.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Mesma Estrutura</h4>
+        <p><strong>Enunciado:</strong> O quilo do arroz custa $6$ reais. Quanto custam $5$ kg?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Mesma estrutura: $5\cdot6=\mathbf{30}$ reais.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Mesma Estrutura</h4>
+        <p><strong>Enunciado:</strong> Cada ingresso custa $15$ reais. Quanto custam $4$ ingressos?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $4\cdot15=\mathbf{60}$ reais.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Parte e Todo</h4>
+        <p><strong>Enunciado:</strong> João tem $18$ figurinhas e Ana tem $25$. Quantas têm juntos?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $18+25=\mathbf{43}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Parte e Todo</h4>
+        <p><strong>Enunciado:</strong> Numa caixa há $43$ bolas, $18$ são azuis. Quantas não são azuis?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $43-18=\mathbf{25}$ bolas.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Repetição</h4>
+        <p><strong>Enunciado:</strong> Há $7$ pacotes com $8$ figurinhas cada. Quantas figurinhas há?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $7\cdot8=\mathbf{56}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Mesma Estrutura</h4>
+        <p><strong>Enunciado:</strong> Há $6$ caixas com $9$ ovos cada. Quantos ovos há? Qual a estrutura em comum com o problema anterior?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $6\cdot9=\mathbf{54}$. Estrutura: <strong>grupos iguais</strong> (repetição).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Valor de 1</h4>
+        <p><strong>Enunciado:</strong> $4$ kg de tomate custam $20$ reais. Quanto custam $7$ kg?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $20\div4=5$ e $7\cdot5=\mathbf{35}$ reais.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Valor de 1</h4>
+        <p><strong>Enunciado:</strong> $3$ canetas custam $9$ reais. Quanto custam $5$ canetas?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $9\div3=3$ e $5\cdot3=\mathbf{15}$ reais.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Parte e Todo</h4>
+        <p><strong>Enunciado:</strong> Numa turma de $120$ alunos há $45$ meninos. Quantas meninas?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $120-45=\mathbf{75}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Comparação</h4>
+        <p><strong>Enunciado:</strong> Rafa tem $35$ figurinhas e Lia tem $22$. Quantas Rafa tem a mais?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $35-22=\mathbf{13}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Divisão</h4>
+        <p><strong>Enunciado:</strong> Tenho $20$ kg de farinha e uso $4$ kg por semana. Para quantas semanas dá?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $20\div4=\mathbf{5}$ semanas.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Trocando os Números</h4>
+        <p><strong>Enunciado:</strong> Troque os dados de "cada caderno custa $12$ reais; $3$ cadernos" para "cada livro custa $25$ reais; $4$ livros" e resolva.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Mesmo procedimento: $4\cdot25=\mathbf{100}$ reais.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Criando</h4>
+        <p><strong>Enunciado:</strong> Crie um problema com a mesma estrutura de $7\cdot8=56$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Por exemplo: "Em $7$ prateleiras há $8$ livros em cada. Quantos livros há?"</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) Contextos diferentes podem ter a mesma estrutura. &nbsp; b) O procedimento depende só do contexto. &nbsp; c) Em proporção, acha-se o valor de $1$ e multiplica-se. &nbsp; d) Sabendo o todo e uma parte, subtrai-se para achar a outra.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Falso</strong>: depende da estrutura.<br>c) <strong>Verdadeiro</strong>.<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Repetição</h4>
+        <p>Há $6$ caixas com $8$ lápis cada. O total de lápis é</p>
+        <p>A) $14$<br>B) $42$<br>C) $48$<br>D) $68$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Parte e Todo</h4>
+        <p>Um total de $50$ pessoas tem $18$ crianças. Os adultos são</p>
+        <p>A) $22$<br>B) $32$<br>C) $68$<br>D) $42$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$50-18=32$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Proporção</h4>
+        <p>$3$ kg de arroz custam $12$ reais. $5$ kg custam, em reais,</p>
+        <p>A) $15$<br>B) $18$<br>C) $20$<br>D) $60$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$12\div3=4$ e $5\cdot4=20$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Mesma Estrutura</h4>
+        <p>Tem a mesma estrutura de "$4$ pacotes com $6$ balas cada":</p>
+        <p>A) $5$ caixas com $9$ lápis cada<br>B) $20$ lápis divididos em $2$ grupos<br>C) $4$ balas a mais que $6$<br>D) $4$ mais $6$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>Grupos iguais.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Comparação</h4>
+        <p>Ana tem $40$ reais e Bia tem $27$ reais. Ana tem a mais, em reais,</p>
+        <p>A) $11$<br>B) $13$<br>C) $17$<br>D) $67$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

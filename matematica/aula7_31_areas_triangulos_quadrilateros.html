@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 31 - Áreas de Triângulos e Quadriláteros</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 31: Áreas de Triângulos e Quadriláteros</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você estabelece <strong>expressões para o cálculo da área</strong> de triângulos e quadriláteros (retângulo, paralelogramo, trapézio e losango) e resolve problemas com elas.</p>
+        <p>(BNCC: EF07MA31.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Retângulo e Quadrado</h4>
+        <p>A área de um retângulo é <strong>base vezes altura</strong>: $A=b\cdot h$. No quadrado de lado $l$, base e altura são iguais, então $A=l\cdot l=l^2$. Essas duas áreas são o ponto de partida para as outras figuras.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Paralelogramo</h4>
+        <p>Recorte o triângulo da esquerda e cole-o à direita: o paralelogramo vira um <strong>retângulo</strong> de mesma base $b$ e mesma altura $h$. Logo $A=b\cdot h$. A altura é <strong>perpendicular</strong> à base, e não o lado inclinado.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Paralelogramo que vira retângulo ao mover um triângulo, com área base vezes altura" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Do paralelogramo ao retângulo</text><rect x="8" y="26" width="170" height="152" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><rect x="196" y="26" width="176" height="152" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><polygon points="30.0,150.0 130.0,150.0 160.0,80.0 60.0,80.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="3" stroke-linejoin="round"/><polygon points="30.0,150.0 60.0,150.0 60.0,80.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><line x1="60.0" y1="80.0" x2="60.0" y2="150.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 3"/><line x1="54.0" y1="150.0" x2="54.0" y2="144.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><line x1="54.0" y1="144.0" x2="60.0" y2="144.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><text x="80.0" y="168.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">b</text><text x="70.0" y="122.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">h</text><polygon points="260.0,150.0 360.0,150.0 360.0,80.0 260.0,80.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="3" stroke-linejoin="round"/><polygon points="330.0,150.0 360.0,150.0 360.0,80.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><line x1="260.0" y1="80.0" x2="260.0" y2="150.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 3"/><line x1="266.0" y1="150.0" x2="266.0" y2="144.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><line x1="266.0" y1="144.0" x2="260.0" y2="144.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><text x="310.0" y="168.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">b</text><text x="252.0" y="120.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="end">h</text><text x="184.0" y="92.0" font-size="22" font-weight="bold" fill="#F57C00" text-anchor="middle">⇒</text><text x="93.0" y="193.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">paralelogramo</text><text x="284.0" y="193.0" font-size="11.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">retângulo: A = b · h</text></g>
+            </svg>
+            <figcaption>Figura 1 – Paralelogramo e retângulo.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Triângulo</h4>
+        <p>Dois triângulos iguais formam um paralelogramo. Como o paralelogramo tem $b\cdot h$, cada triângulo tem a metade: $A=\dfrac{b\cdot h}{2}$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dois triângulos iguais formando um paralelogramo, cada triângulo com metade da área" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Dois triângulos iguais formam um paralelogramo</text><rect x="8" y="26" width="170" height="152" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><rect x="196" y="26" width="176" height="152" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><polygon points="30.0,150.0 130.0,150.0 100.0,80.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="3" stroke-linejoin="round"/><line x1="100.0" y1="80.0" x2="100.0" y2="150.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 3"/><line x1="94.0" y1="150.0" x2="94.0" y2="144.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><line x1="94.0" y1="144.0" x2="100.0" y2="144.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><text x="80.0" y="168.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">b</text><text x="108.0" y="122.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">h</text><polygon points="220.0,150.0 320.0,150.0 350.0,80.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="3" stroke-linejoin="round"/><polygon points="220.0,150.0 350.0,80.0 250.0,80.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="3" stroke-linejoin="round"/><line x1="220.0" y1="150.0" x2="350.0" y2="80.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><text x="270.0" y="168.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">b</text><text x="93.0" y="193.0" font-size="11.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">triângulo: A = b · h ÷ 2</text><text x="284.0" y="193.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">paralelogramo = 2 triângulos</text></g>
+            </svg>
+            <figcaption>Figura 2 – Triângulo é metade do paralelogramo.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Trapézio</h4>
+        <p>Dois trapézios iguais, um virado de ponta-cabeça, formam um paralelogramo de base $B+b$ e altura $h$. Cada trapézio tem a metade: $A=\dfrac{(B+b)\cdot h}{2}$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dois trapézios iguais formando um paralelogramo de base B mais b" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Dois trapézios iguais formam um paralelogramo</text><rect x="8" y="26" width="170" height="152" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><rect x="196" y="26" width="176" height="152" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><polygon points="20.0,150.0 120.0,150.0 95.0,90.0 45.0,90.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="3" stroke-linejoin="round"/><line x1="45.0" y1="90.0" x2="45.0" y2="150.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 3"/><line x1="51.0" y1="150.0" x2="51.0" y2="144.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><line x1="51.0" y1="144.0" x2="45.0" y2="144.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round"/><text x="70.0" y="168.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="middle">B</text><text x="70.0" y="82.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">b</text><text x="52.0" y="126.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="start">h</text><polygon points="200.0,150.0 300.0,150.0 275.0,90.0 225.0,90.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="3" stroke-linejoin="round"/><polygon points="275.0,90.0 300.0,150.0 350.0,150.0 375.0,90.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="3" stroke-linejoin="round"/><text x="275.0" y="168.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="middle">B + b</text><line x1="200.0" y1="150.0" x2="225.0" y2="90.0" stroke="#1E6FD9" stroke-width="3" stroke-linecap="round"/><text x="93.0" y="193.0" font-size="11.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">trapézio: A = (B + b) · h ÷ 2</text><text x="284.0" y="193.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="middle">base = B + b</text></g>
+            </svg>
+            <figcaption>Figura 3 – Trapézio é metade do paralelogramo.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Losango</h4>
+        <p>As diagonais do losango, $D$ (maior) e $d$ (menor), formam um retângulo $D\times d$ à sua volta. O losango ocupa exatamente <strong>metade</strong>: $A=\dfrac{D\cdot d}{2}$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Losango dentro de um retângulo formado por suas diagonais, ocupando metade da área" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">O losango é metade do retângulo D × d</text><rect x="30" y="40" width="160" height="100" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><polygon points="110.0,40.0 190.0,90.0 110.0,140.0 30.0,90.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="3" stroke-linejoin="round"/><line x1="30.0" y1="90.0" x2="190.0" y2="90.0" stroke="#F57C00" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 3"/><line x1="110.0" y1="40.0" x2="110.0" y2="140.0" stroke="#C62828" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 3"/><text x="110.0" y="160.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">D (diagonal maior)</text><text x="110.0" y="32.0" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">d (diagonal menor)</text><text x="214.0" y="70.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="start">área do retângulo</text><text x="214.0" y="88.0" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="start">D · d</text><text x="214.0" y="116.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="start">losango = metade:</text><text x="214.0" y="138.0" font-size="15" font-weight="bold" fill="#C62828" text-anchor="start">A = D · d ÷ 2</text><text x="114.0" y="80.0" font-size="1" font-weight="bold" fill="#1E3A5F" text-anchor="middle"></text></g>
+            </svg>
+            <figcaption>Figura 4 – Losango.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🏡 Terrenos</h4>
+            <p>Terrenos de formas variadas têm a área calculada por essas fórmulas.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🪁 Pipas</h4>
+            <p>A pipa é um losango: área pelas diagonais.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🧱 Pisos</h4>
+            <p>Quanto de piso comprar? Área do cômodo.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Retângulo</h4>
+        <p><strong>Enunciado:</strong> Qual a área de um retângulo de $8$ cm por $5$ cm?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $8\cdot5=\mathbf{40}\ \text{cm}^2$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Paralelogramo</h4>
+        <p><strong>Enunciado:</strong> Um paralelogramo tem base $10$ cm e altura $6$ cm. Qual a área?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $10\cdot6=\mathbf{60}\ \text{cm}^2$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Triângulo</h4>
+        <p><strong>Enunciado:</strong> Um triângulo tem base $12$ cm e altura $5$ cm. Qual a área?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{12\cdot5}{2}=\mathbf{30}\ \text{cm}^2$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Trapézio</h4>
+        <p><strong>Enunciado:</strong> Um trapézio tem bases $9$ cm e $5$ cm e altura $4$ cm. Qual a área?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{(9+5)\cdot4}{2}=\dfrac{56}{2}=\mathbf{28}\ \text{cm}^2$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Losango</h4>
+        <p><strong>Enunciado:</strong> Um losango tem diagonais de $10$ cm e $6$ cm. Qual a área?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{10\cdot6}{2}=\mathbf{30}\ \text{cm}^2$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Quadrado</h4>
+        <p><strong>Enunciado:</strong> Qual a área de um quadrado de lado $7$ cm?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $7^2=\mathbf{49}\ \text{cm}^2$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Paralelogramo</h4>
+        <p><strong>Enunciado:</strong> Um paralelogramo tem base $9$ cm e altura $4$ cm. Qual a área?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $9\cdot4=\mathbf{36}\ \text{cm}^2$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Triângulo</h4>
+        <p><strong>Enunciado:</strong> Um triângulo tem base $15$ cm e altura $8$ cm. Qual a área?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{15\cdot8}{2}=\mathbf{60}\ \text{cm}^2$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Trapézio</h4>
+        <p><strong>Enunciado:</strong> Um trapézio tem bases $12$ cm e $8$ cm e altura $5$ cm. Qual a área?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{(12+8)\cdot5}{2}=\mathbf{50}\ \text{cm}^2$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Losango</h4>
+        <p><strong>Enunciado:</strong> Um losango tem diagonais de $14$ cm e $9$ cm. Qual a área?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{14\cdot9}{2}=\mathbf{63}\ \text{cm}^2$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Altura do Retângulo</h4>
+        <p><strong>Enunciado:</strong> Um retângulo de área $72$ cm$^2$ tem base $9$ cm. Qual a altura?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $72\div9=\mathbf{8}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Altura do Triângulo</h4>
+        <p><strong>Enunciado:</strong> Um triângulo de área $24$ cm$^2$ tem base $8$ cm. Qual a altura?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{8\cdot h}{2}=24\Rightarrow4h=24\Rightarrow h=\mathbf{6}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Triângulo Retângulo</h4>
+        <p><strong>Enunciado:</strong> Um triângulo retângulo tem catetos de $6$ cm e $8$ cm. Qual a área? (Um cateto é a altura do outro.)</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{6\cdot8}{2}=\mathbf{24}\ \text{cm}^2$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Terreno</h4>
+        <p><strong>Enunciado:</strong> Um terreno em forma de trapézio tem bases de $30$ m e $20$ m e altura de $12$ m. Qual a área?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{(30+20)\cdot12}{2}=\mathbf{300}\ \text{m}^2$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) A área do paralelogramo é $b\cdot h$. &nbsp; b) A área do triângulo é $b\cdot h$. &nbsp; c) A área do losango é $D\cdot d\div2$. &nbsp; d) A área do trapézio é $(B+b)\cdot h\div2$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Falso</strong>: é $b\cdot h\div2$.<br>c) <strong>Verdadeiro</strong>.<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Paralelogramo</h4>
+        <p>Um paralelogramo de base $7$ cm e altura $4$ cm tem área de</p>
+        <p>A) $11\ \text{cm}^2$<br>B) $14\ \text{cm}^2$<br>C) $28\ \text{cm}^2$<br>D) $56\ \text{cm}^2$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Triângulo</h4>
+        <p>Um triângulo de base $10$ cm e altura $6$ cm tem área de</p>
+        <p>A) $16\ \text{cm}^2$<br>B) $30\ \text{cm}^2$<br>C) $60\ \text{cm}^2$<br>D) $120\ \text{cm}^2$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Trapézio</h4>
+        <p>Um trapézio de bases $8$ cm e $4$ cm e altura $5$ cm tem área de</p>
+        <p>A) $30\ \text{cm}^2$<br>B) $40\ \text{cm}^2$<br>C) $60\ \text{cm}^2$<br>D) $160\ \text{cm}^2$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$12\cdot5\div2=30$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Losango</h4>
+        <p>Um losango de diagonais $12$ cm e $5$ cm tem área de</p>
+        <p>A) $17\ \text{cm}^2$<br>B) $30\ \text{cm}^2$<br>C) $60\ \text{cm}^2$<br>D) $120\ \text{cm}^2$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Quadrado</h4>
+        <p>Um quadrado de perímetro $20$ cm tem área de</p>
+        <p>A) $20\ \text{cm}^2$<br>B) $25\ \text{cm}^2$<br>C) $40\ \text{cm}^2$<br>D) $100\ \text{cm}^2$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Lado $5$ cm; $5^2=25$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

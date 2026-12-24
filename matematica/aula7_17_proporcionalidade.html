@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 17 - Proporcionalidade Direta e Inversa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 17: Proporcionalidade Direta e Inversa</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você reconhece <strong>grandezas direta e inversamente proporcionais</strong> e as representa por <strong>sentenças algébricas</strong>.</p>
+        <p>(BNCC: EF07MA17.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Grandezas que Dependem Uma da Outra</h4>
+        <p>Duas grandezas podem variar juntas: o preço depende dos quilos comprados, e o tempo de um trabalho depende de quantas pessoas trabalham. Vamos ver os dois tipos mais comuns de relação: <strong>direta</strong> e <strong>inversa</strong>.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Proporcionalidade Direta</h4>
+        <p>Duas grandezas são <strong>diretamente proporcionais</strong> quando, se uma <strong>dobra</strong>, a outra <strong>dobra</strong>; se uma cai à metade, a outra também. A razão $\dfrac yx$ é sempre a mesma, e escrevemos $y=k\cdot x$. Se o quilo do arroz custa $6$ reais, $y=6x$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 202" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela de quilos de arroz 1, 2 e 3 com preços 6, 12 e 18" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="16.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Arroz a 6 reais o quilo</text><rect x="14.0" y="34.0" width="100.0" height="30.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="64.0" y="53.4" font-size="12.5" font-weight="bold" fill="#fff" text-anchor="middle">x (kg)</text><rect x="14.0" y="92.0" width="100.0" height="30.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="64.0" y="111.4" font-size="12.5" font-weight="bold" fill="#fff" text-anchor="middle">y (reais)</text><rect x="134.0" y="34.0" width="60.0" height="30.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="164.0" y="54.6" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">1</text><rect x="134.0" y="92.0" width="60.0" height="30.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="164.0" y="112.6" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="middle">6</text><line x1="164.0" y1="66.0" x2="164.0" y2="90.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/><rect x="214.0" y="34.0" width="60.0" height="30.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="244.0" y="54.6" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">2</text><rect x="214.0" y="92.0" width="60.0" height="30.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="244.0" y="112.6" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="middle">12</text><line x1="244.0" y1="66.0" x2="244.0" y2="90.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/><rect x="294.0" y="34.0" width="60.0" height="30.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="324.0" y="54.6" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3</text><rect x="294.0" y="92.0" width="60.0" height="30.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="324.0" y="112.6" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="middle">18</text><line x1="324.0" y1="66.0" x2="324.0" y2="90.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/><text x="190.0" y="146.0" font-size="12.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">x dobra (1 → 2) e y dobra (6 → 12)</text><text x="190.0" y="168.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">y ÷ x = 6 sempre (constante)</text><text x="190.0" y="190.0" font-size="15" font-weight="bold" fill="#C62828" text-anchor="middle">y = 6 · x</text></g>
+            </svg>
+            <figcaption>Figura 1 – Tabela direta.</figcaption>
+        </figure>        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfico com reta saindo da origem passando pelos pontos 1 e 6, 2 e 12, 3 e 18" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Grandezas diretas: reta pela origem</text><line x1="46.0" y1="150.0" x2="340.0" y2="150.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><line x1="46.0" y1="150.0" x2="46.0" y2="22.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><line x1="116.0" y1="146.0" x2="116.0" y2="154.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="116.0" y="168.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">1</text><line x1="186.0" y1="146.0" x2="186.0" y2="154.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="186.0" y="168.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2</text><line x1="256.0" y1="146.0" x2="256.0" y2="154.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="256.0" y="168.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">3</text><line x1="326.0" y1="146.0" x2="326.0" y2="154.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="326.0" y="168.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><line x1="42.0" y1="120.0" x2="50.0" y2="120.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="38.0" y="124.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="end">6</text><line x1="42.0" y1="90.0" x2="50.0" y2="90.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="38.0" y="94.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="end">12</text><line x1="42.0" y1="60.0" x2="50.0" y2="60.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="38.0" y="64.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="end">18</text><line x1="42.0" y1="30.0" x2="50.0" y2="30.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="38.0" y="34.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="end">24</text><line x1="46.0" y1="150.0" x2="326.0" y2="30.0" stroke="#1E6FD9" stroke-width="3.5" stroke-linecap="round"/><circle cx="116.0" cy="120.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="186.0" cy="90.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="256.0" cy="60.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><text x="336.0" y="184.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="end">x (kg)</text><text x="54.0" y="26.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">y (reais)</text><text x="270.0" y="102.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="start">y = 6x</text></g>
+            </svg>
+            <figcaption>Figura 2 – Gráfico direto: reta pela origem.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Proporcionalidade Inversa</h4>
+        <p>Duas grandezas são <strong>inversamente proporcionais</strong> quando, se uma <strong>dobra</strong>, a outra cai <strong>à metade</strong>. O produto $x\cdot y$ é sempre o mesmo, e escrevemos $y=\dfrac kx$. Se $2$ pessoas pintam uma parede em $12$ dias, o trabalho vale $24$ pessoas-dia e $y=\dfrac{24}{x}$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 202" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela com 2, 4 e 6 pessoas e 12, 6 e 4 dias" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="16.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2 a 6 pessoas pintando uma parede</text><rect x="14.0" y="34.0" width="100.0" height="30.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="64.0" y="53.4" font-size="12.5" font-weight="bold" fill="#fff" text-anchor="middle">x (pessoas)</text><rect x="14.0" y="92.0" width="100.0" height="30.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="64.0" y="111.4" font-size="12.5" font-weight="bold" fill="#fff" text-anchor="middle">y (dias)</text><rect x="134.0" y="34.0" width="60.0" height="30.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="164.0" y="54.6" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">2</text><rect x="134.0" y="92.0" width="60.0" height="30.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="164.0" y="112.6" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="middle">12</text><line x1="164.0" y1="66.0" x2="164.0" y2="90.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/><rect x="214.0" y="34.0" width="60.0" height="30.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="244.0" y="54.6" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">4</text><rect x="214.0" y="92.0" width="60.0" height="30.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="244.0" y="112.6" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="middle">6</text><line x1="244.0" y1="66.0" x2="244.0" y2="90.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/><rect x="294.0" y="34.0" width="60.0" height="30.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="324.0" y="54.6" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">6</text><rect x="294.0" y="92.0" width="60.0" height="30.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="324.0" y="112.6" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="middle">4</text><line x1="324.0" y1="66.0" x2="324.0" y2="90.0" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/><text x="190.0" y="146.0" font-size="12.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">x dobra (2 → 4) e y cai pela metade (12 → 6)</text><text x="190.0" y="168.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="middle">x · y = 24 sempre (constante)</text><text x="190.0" y="190.0" font-size="15" font-weight="bold" fill="#C62828" text-anchor="middle">y = 24 ÷ x</text></g>
+            </svg>
+            <figcaption>Figura 3 – Tabela inversa.</figcaption>
+        </figure>        <figure class="figura-aula">
+            <svg viewBox="0 0 380 202" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfico com curva descendente passando pelos pontos 2 e 12, 4 e 6, 6 e 4, 8 e 3" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Grandezas inversas: curva que desce</text><line x1="46.0" y1="160.0" x2="354.0" y2="160.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><line x1="46.0" y1="160.0" x2="46.0" y2="20.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><line x1="122.0" y1="156.0" x2="122.0" y2="164.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="122.0" y="178.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">2</text><line x1="198.0" y1="156.0" x2="198.0" y2="164.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="198.0" y="178.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">4</text><line x1="274.0" y1="156.0" x2="274.0" y2="164.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="274.0" y="178.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">6</text><line x1="350.0" y1="156.0" x2="350.0" y2="164.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="350.0" y="178.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">8</text><line x1="42.0" y1="127.0" x2="50.0" y2="127.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="38.0" y="131.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="end">6</text><line x1="42.0" y1="94.0" x2="50.0" y2="94.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="38.0" y="98.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="end">12</text><line x1="42.0" y1="61.0" x2="50.0" y2="61.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="38.0" y="65.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="end">18</text><line x1="42.0" y1="28.0" x2="50.0" y2="28.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="38.0" y="32.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="end">24</text><path d="M84.0 28.0 L93.5 54.4 L103.0 72.0 L112.5 84.6 L122.0 94.0 L131.5 101.3 L141.0 107.2 L150.5 112.0 L160.0 116.0 L169.5 119.4 L179.0 122.3 L188.5 124.8 L198.0 127.0 L207.5 128.9 L217.0 130.7 L226.5 132.2 L236.0 133.6 L245.5 134.9 L255.0 136.0 L264.5 137.0 L274.0 138.0 L283.5 138.9 L293.0 139.7 L302.5 140.4 L312.0 141.1 L321.5 141.8 L331.0 142.4 L340.5 143.0 L350.0 143.5" fill="none" stroke="#F57C00" stroke-width="3.5"/><circle cx="122.0" cy="94.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="198.0" cy="127.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="274.0" cy="138.0" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="350.0" cy="143.5" r="6" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><text x="350.0" y="194.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="end">x (pessoas)</text><text x="6.0" y="14.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">y (dias)</text><text x="220.0" y="80.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="start">y = 24 ÷ x</text></g>
+            </svg>
+            <figcaption>Figura 4 – Gráfico inverso: curva que desce.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. A Constante de Proporcionalidade</h4>
+        <ul>
+          <li>Direta: $\dfrac yx=k$, ou $y=kx$. Ache $k$ com um par de valores.</li>
+          <li>Inversa: $x\cdot y=k$, ou $y=\dfrac kx$.</li>
+          <li>Depois de achar $k$, calcule qualquer outro valor pela sentença.</li>
+        </ul>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Como Reconhecer</h4>
+        <ul>
+          <li>Mais de uma, <strong>mais</strong> da outra: <strong>direta</strong> (mais canetas, mais reais).</li>
+          <li>Mais de uma, <strong>menos</strong> da outra: <strong>inversa</strong> (mais velocidade, menos tempo).</li>
+          <li>Nem toda relação é proporcional: em $y=x+3$, dobrar $x$ não dobra $y$.</li>
+        </ul>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🛒 Mercado</h4>
+            <p>Preço e quantidade comprada são diretamente proporcionais.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🚗 Viagem</h4>
+            <p>Mais velocidade, menos tempo: grandezas inversas.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>👷 Obras</h4>
+            <p>Mais operários, menos dias para terminar.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Direta</h4>
+        <p><strong>Enunciado:</strong> O quilo de arroz custa $6$ reais. Quanto custam $5$ kg?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $y=6\cdot5=\mathbf{30}$ reais.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Constante</h4>
+        <p><strong>Enunciado:</strong> Em $x=2,4,6$ temos $y=10,20,30$. A relação é direta ou inversa? Qual a sentença?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac yx=5$ sempre: <strong>direta</strong>, $y=5x$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Inversa</h4>
+        <p><strong>Enunciado:</strong> Duas pessoas pintam uma parede em $12$ dias. Em quantos dias $6$ pessoas pintam?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $x\cdot y=2\cdot12=24$; $y=24\div6=\mathbf{4}$ dias.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Reconhecendo</h4>
+        <p><strong>Enunciado:</strong> Diga se é direta ou inversa: a) comprar mais canetas e pagar mais; b) aumentar a velocidade e gastar menos tempo.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>direta</strong>.<br>b) <strong>inversa</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Sentença</h4>
+        <p><strong>Enunciado:</strong> Se $y=8x$, calcule $y$ para $x=7$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $y=8\cdot7=\mathbf{56}$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Direta</h4>
+        <p><strong>Enunciado:</strong> Um carro gasta $1$ litro a cada $12$ km. Quantos litros gasta em $60$ km?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $60\div12=\mathbf{5}$ litros.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Inversa</h4>
+        <p><strong>Enunciado:</strong> Três torneiras enchem um tanque em $20$ minutos. Em quanto tempo $5$ torneiras iguais enchem?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3\cdot20=60$; $60\div5=\mathbf{12}$ minutos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Reconhecendo</h4>
+        <p><strong>Enunciado:</strong> Para $x=1,2,3$ temos $y=12,6,4$. A relação é direta ou inversa? Ache a constante.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $x\cdot y=12$ sempre: <strong>inversa</strong>, $y=\dfrac{12}{x}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Direta</h4>
+        <p><strong>Enunciado:</strong> Uma impressora imprime $15$ páginas por minuto. Quantas imprime em $8$ minutos?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $15\cdot8=\mathbf{120}$ páginas.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Inversa</h4>
+        <p><strong>Enunciado:</strong> Quatro operários constroem um muro em $9$ dias. Quantos dias levam $6$ operários?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $4\cdot9=36$; $36\div6=\mathbf{6}$ dias.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Constante</h4>
+        <p><strong>Enunciado:</strong> $y$ é diretamente proporcional a $x$ e $y=45$ quando $x=9$. Ache $k$ e calcule $y$ para $x=13$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $k=45\div9=5$; $y=5\cdot13=\mathbf{65}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Velocidade e Tempo</h4>
+        <p><strong>Enunciado:</strong> A $60$ km/h uma viagem leva $3$ h. Quanto leva a $90$ km/h?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Distância: $60\cdot3=180$ km; $180\div90=\mathbf{2}$ h.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Receita</h4>
+        <p><strong>Enunciado:</strong> Uma receita usa $2$ ovos para $6$ pessoas. Quantos ovos para $9$ pessoas?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Direta: $2\div6=\dfrac13$ ovo por pessoa; $9\cdot\dfrac13=\mathbf{3}$ ovos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Classificando</h4>
+        <p><strong>Enunciado:</strong> Classifique cada relação: a) $y=4x$ &nbsp; b) $x\cdot y=10$ &nbsp; c) $y=x+3$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>direta</strong>.<br>b) <strong>inversa</strong>.<br>c) <strong>nem direta nem inversa</strong>: para $x=0$ já dá $y=3$, e dobrar $x$ não dobra $y$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) Na direta, se $x$ dobra, $y$ dobra. &nbsp; b) Na inversa, $x\cdot y$ é constante. &nbsp; c) $y=x+5$ é direta. &nbsp; d) Seis pessoas fazem em metade do tempo de três (inversa).</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Verdadeiro</strong>.<br>c) <strong>Falso</strong>.<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Direta</h4>
+        <p>Se $4$ kg custam $24$ reais, $7$ kg custam, em reais,</p>
+        <p>A) $36$<br>B) $42$<br>C) $28$<br>D) $48$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$24\div4=6$ e $6\cdot7=42$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Inversa</h4>
+        <p>Cinco máquinas fazem um serviço em $12$ h. Dez máquinas iguais fazem em</p>
+        <p>A) $24$ h<br>B) $6$ h<br>C) $12$ h<br>D) $10$ h</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$5\cdot12=60$; $60\div10=6$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Sentença</h4>
+        <p>Qual sentença representa grandezas <strong>inversamente</strong> proporcionais?</p>
+        <p>A) $y=3x$<br>B) $x\cdot y=18$<br>C) $y=x+2$<br>D) $y=\dfrac x5$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>: o produto é constante.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Gráfico</h4>
+        <p>O gráfico de grandezas diretamente proporcionais é</p>
+        <p>A) uma reta passando pela origem<br>B) uma curva que desce<br>C) uma reta que não passa pela origem<br>D) um único ponto</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Velocidade</h4>
+        <p>A $80$ km/h um trajeto leva $3$ h. A $120$ km/h leva</p>
+        <p>A) $2$ h<br>B) $4$ h<br>C) $4{,}5$ h<br>D) $5$ h</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$80\cdot3=240$; $240\div120=2$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

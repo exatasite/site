@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 22 - Circunferências e Lugar Geométrico</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 22: Circunferências e Lugar Geométrico</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você constrói <strong>circunferências</strong> com o <strong>compasso</strong> e as reconhece como <strong>lugar geométrico</strong> de pontos a uma distância dada de um ponto fixo.</p>
+        <p>(BNCC: EF07MA22.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Circunferência e Compasso</h4>
+        <p>A <strong>circunferência</strong> é o conjunto dos pontos do plano que estão à <strong>mesma distância</strong> de um ponto fixo, o <strong>centro</strong> $O$. Essa distância é o <strong>raio</strong>. Com o <strong>compasso</strong> fixamos a ponta seca no centro, abrimos a medida do raio e giramos o lápis. O <strong>diâmetro</strong> é uma corda que passa pelo centro: $d=2r$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circunferência com centro, raio, diâmetro e corda destacados" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Elementos da circunferência</text><circle cx="110" cy="104" r="64" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="3"/><line x1="46.0" y1="104.0" x2="174.0" y2="104.0" stroke="#F57C00" stroke-width="3" stroke-linecap="round"/><line x1="110.0" y1="104.0" x2="151.1" y2="55.0" stroke="#C62828" stroke-width="3" stroke-linecap="round"/><line x1="49.9" y1="125.9" x2="142.0" y2="159.4" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/><circle cx="49.9" cy="125.9" r="3.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="142.0" cy="159.4" r="3.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="151.1" cy="55.0" r="3.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="46.0" cy="104.0" r="3.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="174.0" cy="104.0" r="3.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="110.0" cy="104.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="106.0" y="95.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="end">O</text><text x="144.0" y="74.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="start">r</text><text x="214.0" y="52.0" font-size="12.5" font-weight="bold" fill="#1E3A5F" text-anchor="start">O: centro</text><text x="214.0" y="76.0" font-size="12.5" font-weight="bold" fill="#C62828" text-anchor="start">r: raio</text><text x="214.0" y="100.0" font-size="12.5" font-weight="bold" fill="#F57C00" text-anchor="start">d = 2r: diâmetro</text><text x="214.0" y="124.0" font-size="12.5" font-weight="bold" fill="#2E7D32" text-anchor="start">corda: liga dois</text><text x="214.0" y="140.0" font-size="12.5" font-weight="bold" fill="#2E7D32" text-anchor="start">pontos da curva</text><text x="190.0" y="184.0" font-size="11.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">raio: do centro à circunferência</text></g>
+            </svg>
+            <figcaption>Figura 1 – Elementos da circunferência.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Lugar Geométrico</h4>
+        <p><strong>Lugar geométrico</strong> é o conjunto de todos os pontos que têm uma certa propriedade, e só eles. Os pontos que estão a $3$ cm de $O$ formam uma circunferência de centro $O$ e raio $3$ cm: a circunferência é o lugar geométrico dessa propriedade.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 198" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circunferência com pontos a 3 cm do centro e dois pontos fora, marcados com x" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Lugar geométrico: pontos a 3 cm de O</text><circle cx="190" cy="104" r="58" fill="none" stroke="#1E6FD9" stroke-width="3"/><line x1="190.0" y1="104.0" x2="244.5" y2="84.2" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="244.5" cy="84.2" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><line x1="190.0" y1="104.0" x2="214.5" y2="51.4" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="214.5" cy="51.4" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><line x1="190.0" y1="104.0" x2="170.2" y2="49.5" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="170.2" cy="49.5" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><line x1="190.0" y1="104.0" x2="137.4" y2="79.5" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="137.4" cy="79.5" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><line x1="190.0" y1="104.0" x2="135.5" y2="123.8" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="135.5" cy="123.8" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><line x1="190.0" y1="104.0" x2="165.5" y2="156.6" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="165.5" cy="156.6" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><line x1="190.0" y1="104.0" x2="209.8" y2="158.5" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="209.8" cy="158.5" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><line x1="190.0" y1="104.0" x2="242.6" y2="128.5" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="242.6" cy="128.5" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="190.0" cy="104.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="186.0" y="120.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="end">O</text><text x="210.0" y="100.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">3 cm</text><text x="300.0" y="56.0" font-size="18" font-weight="bold" fill="#C62828" text-anchor="middle">×</text><text x="300.0" y="74.0" font-size="10.5" font-weight="normal" fill="#C62828" text-anchor="middle">longe demais</text><text x="80.0" y="150.0" font-size="18" font-weight="bold" fill="#C62828" text-anchor="middle">×</text><text x="80.0" y="168.0" font-size="10.5" font-weight="normal" fill="#C62828" text-anchor="middle">perto demais</text><text x="190.0" y="188.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">todos os pontos que servem formam uma circunferência</text></g>
+            </svg>
+            <figcaption>Figura 2 – Pontos a $3$ cm de $O$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Mediatriz: Outro Lugar Geométrico</h4>
+        <p>Os pontos que estão à <strong>mesma distância de $A$ e de $B$</strong> formam uma reta: a <strong>mediatriz</strong> de $AB$. Ela passa pelo ponto médio e é perpendicular ao segmento. Com o compasso: abra mais que a metade de $AB$, trace arcos com centro em $A$ e em $B$, e ligue os pontos onde os arcos se cruzam.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 216" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Segmento AB com arcos de compasso e a mediatriz passando pelo ponto médio" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Mediatriz: pontos equidistantes de A e B</text><path d="M175.8 29.6 A125 125 0 0 1 175.8 190.4" fill="none" stroke="#1E6FD9" stroke-width="2" stroke-dasharray="5 3"/><path d="M204.2 29.6 A125 125 0 0 0 204.2 190.4" fill="none" stroke="#F57C00" stroke-width="2" stroke-dasharray="5 3"/><line x1="80.0" y1="110.0" x2="300.0" y2="110.0" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round"/><line x1="190.0" y1="26.0" x2="190.0" y2="196.0" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/><line x1="80.0" y1="110.0" x2="190.0" y2="80.0" stroke="#90A4AE" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="300.0" y1="110.0" x2="190.0" y2="80.0" stroke="#90A4AE" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="80.0" cy="110.0" r="6" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><circle cx="300.0" cy="110.0" r="6" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="190.0" cy="110.0" r="5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="190.0" cy="80.0" r="6" fill="#C62828" stroke="#fff" stroke-width="1.2"/><circle cx="190.0" cy="50.6" r="4" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><circle cx="190.0" cy="169.4" r="4" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/><text x="80.0" y="132.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">A</text><text x="300.0" y="132.0" font-size="14" font-weight="bold" fill="#F57C00" text-anchor="middle">B</text><text x="198.0" y="126.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="start">M</text><text x="198.0" y="76.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="start">P</text><polyline points="198,110 198,102 190,102" fill="none" stroke="#1E3A5F" stroke-width="2"/><text x="190.0" y="210.0" font-size="12.5" font-weight="bold" fill="#C62828" text-anchor="middle">PA = PB para todo ponto P da mediatriz</text></g>
+            </svg>
+            <figcaption>Figura 3 – Construção da mediatriz.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Duas Condições ao Mesmo Tempo</h4>
+        <p>Quando o ponto deve cumprir <strong>duas condições</strong>, encontramos o lugar geométrico de cada uma e olhamos onde elas se <strong>cruzam</strong>. Para os pontos a $2$ cm de $A$ <strong>e</strong> a $3$ cm de $B$, as circunferências se cortam em $P$ e $Q$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 204" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Duas circunferências de raios 2 e 3 cm que se cortam em dois pontos P e Q" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="12.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A 2 cm de A e a 3 cm de B (AB = 4 cm)</text><circle cx="70" cy="110" r="52" fill="none" stroke="#1E6FD9" stroke-width="2.5"/><circle cx="174" cy="110" r="78" fill="none" stroke="#F57C00" stroke-width="2.5"/><line x1="70.0" y1="110.0" x2="174.0" y2="110.0" stroke="#90A4AE" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/><circle cx="70.0" cy="110.0" r="5" fill="#1E6FD9" stroke="#fff" stroke-width="1.2"/><circle cx="174.0" cy="110.0" r="5" fill="#F57C00" stroke="#fff" stroke-width="1.2"/><circle cx="105.8" cy="72.2" r="6" fill="#C62828" stroke="#fff" stroke-width="1.2"/><circle cx="105.8" cy="147.8" r="6" fill="#C62828" stroke="#fff" stroke-width="1.2"/><text x="66.0" y="128.0" font-size="13" font-weight="bold" fill="#1E6FD9" text-anchor="end">A</text><text x="178.0" y="128.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="start">B</text><text x="114.8" y="68.2" font-size="13" font-weight="bold" fill="#C62828" text-anchor="start">P</text><text x="114.8" y="161.8" font-size="13" font-weight="bold" fill="#C62828" text-anchor="start">Q</text><text x="274.0" y="70.0" font-size="12.5" font-weight="bold" fill="#C62828" text-anchor="start">dois pontos</text><text x="274.0" y="88.0" font-size="12.5" font-weight="bold" fill="#C62828" text-anchor="start">servem: P e Q</text><text x="274.0" y="122.0" font-size="11.5" font-weight="normal" fill="#1E6FD9" text-anchor="start">raio 2 cm em A</text><text x="274.0" y="140.0" font-size="11.5" font-weight="normal" fill="#F57C00" text-anchor="start">raio 3 cm em B</text></g>
+            </svg>
+            <figcaption>Figura 4 – Interseção de dois lugares geométricos.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Quantas Interseções?</h4>
+        <p>Duas circunferências de raios $r_1$ e $r_2$ com centros a uma distância $d$:</p>
+        <ul>
+          <li>$d>r_1+r_2$: <strong>nenhum</strong> ponto em comum (afastadas).</li>
+          <li>$d=r_1+r_2$: <strong>um</strong> ponto (tangentes por fora).</li>
+          <li>$|r_1-r_2|\lt d\lt r_1+r_2$: <strong>dois</strong> pontos.</li>
+        </ul>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>📍 Tesouro</h4>
+            <p>Pistas como "a 5 passos da árvore" definem circunferências.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>📡 Antenas</h4>
+            <p>O alcance de uma antena é uma circunferência ao redor dela.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🏫 Localização</h4>
+            <p>Um ponto equidistante de duas escolas está na mediatriz.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Raio e Diâmetro</h4>
+        <p><strong>Enunciado:</strong> O raio de uma circunferência mede $5$ cm. Qual o diâmetro?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $d=2r=\mathbf{10}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Raio e Diâmetro</h4>
+        <p><strong>Enunciado:</strong> O diâmetro mede $14$ cm. Qual o raio?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $r=14\div2=\mathbf{7}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Lugar Geométrico</h4>
+        <p><strong>Enunciado:</strong> Qual o lugar geométrico dos pontos que estão a $4$ cm de um ponto $O$?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            A <strong>circunferência de centro $O$ e raio $4$ cm</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Mediatriz</h4>
+        <p><strong>Enunciado:</strong> $P$ está na mediatriz de $AB$ e $PA=5$ cm. Quanto vale $PB$?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Equidistante: $PB=\mathbf{5}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Duas Condições</h4>
+        <p><strong>Enunciado:</strong> Com $AB=4$ cm, quantos pontos estão a $2$ cm de $A$ e a $3$ cm de $B$?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $|3-2|=1<4<5=3+2$: as circunferências se cortam em <strong>2 pontos</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Raio e Diâmetro</h4>
+        <p><strong>Enunciado:</strong> O raio de uma circunferência mede $8$ cm. Qual o diâmetro?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{16}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Raio e Diâmetro</h4>
+        <p><strong>Enunciado:</strong> O diâmetro mede $9$ cm. Qual o raio?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{4{,}5}$ cm.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Lugar Geométrico</h4>
+        <p><strong>Enunciado:</strong> O que formam os pontos que estão a <strong>menos</strong> de $3$ cm de $O$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            O <strong>interior</strong> da circunferência de raio $3$ cm (o círculo, sem a borda).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Interseções</h4>
+        <p><strong>Enunciado:</strong> Circunferências de raios $3$ e $2$ têm centros a $7$ cm. Quantos pontos em comum?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $7>3+2=5$: <strong>nenhum</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Interseções</h4>
+        <p><strong>Enunciado:</strong> Circunferências de raios $3$ e $2$ têm centros a $5$ cm. Quantos pontos em comum?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $5=3+2$: <strong>um</strong> (tangentes por fora).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Interseções</h4>
+        <p><strong>Enunciado:</strong> Circunferências de raios $3$ e $2$ têm centros a $4$ cm. Quantos pontos em comum?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $1<4<5$: <strong>dois</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Mediatriz</h4>
+        <p><strong>Enunciado:</strong> $AB=8$ cm. A que distância de $A$ a mediatriz cruza o segmento? Que ângulo forma com $AB$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Passa pelo ponto médio: $\mathbf{4}$ cm de $A$; forma ângulo de $\mathbf{90^\circ}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Poço</h4>
+        <p><strong>Enunciado:</strong> Duas árvores $A$ e $B$ estão a $20$ m uma da outra. Em que linha pode ficar um poço equidistante delas? Qual a menor distância do poço a cada árvore?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Na <strong>mediatriz de $AB$</strong>. O ponto mais próximo é o ponto médio, a $\mathbf{10}$ m de cada árvore.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Tesouro</h4>
+        <p><strong>Enunciado:</strong> Um tesouro está a $5$ m de uma árvore e a $5$ m de outra, e as árvores estão a $6$ m uma da outra. Quantos locais são possíveis?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            As circunferências se cortam em <strong>2 pontos</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) O diâmetro é o dobro do raio. &nbsp; b) Corda que passa pelo centro é diâmetro. &nbsp; c) Todo ponto da mediatriz é equidistante de $A$ e $B$. &nbsp; d) Duas circunferências diferentes sempre se cortam em $2$ pontos.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Verdadeiro</strong>.<br>c) <strong>Verdadeiro</strong>.<br>d) <strong>Falso</strong>: podem ter $0$, $1$ ou $2$ pontos em comum.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Raio e Diâmetro</h4>
+        <p>Uma circunferência de raio $6$ cm tem diâmetro de</p>
+        <p>A) $3$ cm<br>B) $6$ cm<br>C) $12$ cm<br>D) $36$ cm</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Lugar Geométrico</h4>
+        <p>O lugar geométrico dos pontos a $5$ cm de um ponto $O$ é</p>
+        <p>A) uma reta que passa por $O$<br>B) uma circunferência de centro $O$ e raio $5$ cm<br>C) um segmento de $5$ cm<br>D) apenas o ponto $O$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Mediatriz</h4>
+        <p>Os pontos equidistantes de $A$ e $B$ formam</p>
+        <p>A) a reta que passa por $A$ e $B$<br>B) uma circunferência de centro $A$<br>C) a mediatriz de $AB$<br>D) o ponto médio apenas</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Interseções</h4>
+        <p>Circunferências de raios $4$ e $3$ com centros a $10$ cm têm quantos pontos em comum?</p>
+        <p>A) $0$<br>B) $1$<br>C) $2$<br>D) infinitos</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$10>4+3=7$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Raio e Diâmetro</h4>
+        <p>Uma circunferência de diâmetro $18$ cm tem raio de</p>
+        <p>A) $9$ cm<br>B) $18$ cm<br>C) $36$ cm<br>D) $6$ cm</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6º Ano: Aula 30 - Probabilidade Clássica e Frequentista</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>6º Ano | Aula 30: Probabilidade Clássica e Frequentista</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você calcula a <strong>probabilidade</strong> de um evento aleatório como fração, decimal e porcentagem, e compara com os resultados de <strong>experimentos</strong> (probabilidade frequentista).</p>
+        <p>(BNCC: EF06MA30.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. Evento Aleatório e Probabilidade</h4>
+        <p>Um experimento é <strong>aleatório</strong> quando não podemos prever o resultado, mas sabemos quais são os resultados possíveis (lançar um dado, uma moeda, girar uma roleta). A <strong>probabilidade</strong> mede a chance de um evento acontecer.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Probabilidade Clássica</h4>
+        <p>Quando todos os resultados têm a <strong>mesma chance</strong>, a probabilidade é
+        $$P=\frac{\text{casos favoráveis}}{\text{casos possíveis}}.$$
+        Ela pode ser escrita como <strong>fração</strong>, <strong>decimal</strong> ou <strong>porcentagem</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Seis faces de um dado, com as faces pares destacadas e a probabilidade 3 sobre 6" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Lançar um dado: sair número par</text><rect x="33.0" y="28.0" width="44.0" height="44.0" rx="6" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><text x="55.0" y="57.0" font-size="20" font-weight="bold" fill="#78909C" text-anchor="middle">1</text><rect x="87.0" y="28.0" width="44.0" height="44.0" rx="6" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><text x="109.0" y="57.0" font-size="20" font-weight="bold" fill="#F57C00" text-anchor="middle">2</text><rect x="141.0" y="28.0" width="44.0" height="44.0" rx="6" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><text x="163.0" y="57.0" font-size="20" font-weight="bold" fill="#78909C" text-anchor="middle">3</text><rect x="195.0" y="28.0" width="44.0" height="44.0" rx="6" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><text x="217.0" y="57.0" font-size="20" font-weight="bold" fill="#F57C00" text-anchor="middle">4</text><rect x="249.0" y="28.0" width="44.0" height="44.0" rx="6" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2"/><text x="271.0" y="57.0" font-size="20" font-weight="bold" fill="#78909C" text-anchor="middle">5</text><rect x="303.0" y="28.0" width="44.0" height="44.0" rx="6" fill="#FFE0B2" stroke="#F57C00" stroke-width="2"/><text x="325.0" y="57.0" font-size="20" font-weight="bold" fill="#F57C00" text-anchor="middle">6</text><text x="190.0" y="98.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">casos favoráveis (2, 4 e 6): 3</text><text x="190.0" y="118.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">casos possíveis (1 a 6): 6</text><text x="190.0" y="148.0" font-size="15" font-weight="bold" fill="#2E7D32" text-anchor="middle">P(par) = 3/6 = 1/2 = 0,5 = 50%</text></g>
+            </svg>
+            <figcaption>Figura 1 – $P(\text{par})=\dfrac36=0{,}5=50\%$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Outro Exemplo: a Roleta</h4>
+        <p>Numa roleta com $4$ partes iguais, $3$ azuis e $1$ laranja, a chance de cair no azul é $\dfrac34=0{,}75=75\%$.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Roleta com quatro partes iguais, três azuis e uma laranja" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><path d="M110.0 100.0 L110.0 34.0 A66 66 0 0 1 176.0 100.0 Z" fill="#F57C00" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M110.0 100.0 L176.0 100.0 A66 66 0 0 1 110.0 166.0 Z" fill="#1E6FD9" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M110.0 100.0 L110.0 166.0 A66 66 0 0 1 44.0 100.0 Z" fill="#1E6FD9" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M110.0 100.0 L44.0 100.0 A66 66 0 0 1 110.0 34.0 Z" fill="#1E6FD9" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><circle cx="110" cy="100" r="6" fill="#1E3A5F"/><polygon points="101,16 119,16 110,36" fill="#C62828"/><text x="144.0" y="74.0" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">1</text><text x="144.0" y="134.0" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">2</text><text x="76.0" y="134.0" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">3</text><text x="76.0" y="74.0" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">4</text><text x="215.0" y="56.0" font-size="12" font-weight="bold" fill="#1E3A5F" text-anchor="start">roleta com 4 partes iguais</text><text x="215.0" y="76.0" font-size="12" font-weight="normal" fill="#1E3A5F" text-anchor="start">3 azuis e 1 laranja</text><text x="215.0" y="106.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="start">P(azul) = 3/4</text><text x="215.0" y="126.0" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="start">= 0,75 = 75%</text><text x="215.0" y="152.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="start">P(laranja) = 1/4 = 25%</text></g>
+            </svg>
+            <figcaption>Figura 2 – $P(\text{azul})=\dfrac34$.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Valores da Probabilidade</h4>
+        <p>A probabilidade vai de $0$ a $1$ (de $0\%$ a $100\%$). Evento <strong>impossível</strong>: $0$. Evento <strong>certo</strong>: $1$. Quanto mais perto de $1$, mais provável.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 144" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Escala de probabilidade de 0 a 1 com impossível, igual chance e certo" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">A escala da probabilidade</text><rect x="30" y="52" width="64" height="18" fill="#EF5350"/><rect x="94" y="52" width="64" height="18" fill="#FF8A65"/><rect x="158" y="52" width="64" height="18" fill="#FFD54F"/><rect x="222" y="52" width="64" height="18" fill="#AED581"/><rect x="286" y="52" width="64" height="18" fill="#66BB6A"/><rect x="30" y="52" width="320" height="18" fill="none" stroke="#1E3A5F" stroke-width="2.5"/><line x1="30.0" y1="46.0" x2="30.0" y2="78.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><line x1="190.0" y1="46.0" x2="190.0" y2="78.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><line x1="350.0" y1="46.0" x2="350.0" y2="78.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><text x="30.0" y="92.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">0 = 0%</text><text x="190.0" y="92.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">0,5 = 50%</text><text x="350.0" y="92.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">1 = 100%</text><text x="14.0" y="40.0" font-size="13" font-weight="bold" fill="#C62828" text-anchor="start">impossível</text><text x="190.0" y="40.0" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">igual chance</text><text x="366.0" y="40.0" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="end">certo</text><text x="14.0" y="118.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">sair 7 num dado</text><text x="14.0" y="132.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="start">comum de 6 faces</text><text x="190.0" y="118.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">cara ao lançar</text><text x="190.0" y="132.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">uma moeda</text><text x="366.0" y="118.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="end">sair de 1 a 6 num</text><text x="366.0" y="132.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="end">dado comum</text></g>
+            </svg>
+            <figcaption>Figura 3 – Escala da probabilidade.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Probabilidade Frequentista</h4>
+        <p>Também podemos <strong>experimentar</strong>: lançar muitas vezes e calcular a <strong>frequência relativa</strong> (vezes que o evento ocorreu dividido pelo total). Com muitos lançamentos, ela tende a ficar perto da probabilidade clássica.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Barras com frequência de caras em 10, 100 e 1000 lançamentos, tendendo a 0,5" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Moeda: frequência de caras (exemplo)</text><line x1="52.0" y1="150.0" x2="364.0" y2="150.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><line x1="52.0" y1="30.0" x2="52.0" y2="150.0" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/><text x="46.0" y="154.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">0</text><text x="46.0" y="94.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">0,5</text><text x="46.0" y="34.0" font-size="11" font-weight="bold" fill="#1E3A5F" text-anchor="end">1</text><rect x="70" y="66.0" width="70" height="84.0" rx="4" fill="#1E6FD9"/><text x="105.0" y="85.0" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">0,70</text><text x="105.0" y="166.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">10 lançamentos</text><rect x="175" y="85.2" width="70" height="64.8" rx="4" fill="#F57C00"/><text x="210.0" y="104.2" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">0,54</text><text x="210.0" y="166.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">100 lançamentos</text><rect x="280" y="89.6" width="70" height="60.4" rx="4" fill="#2E7D32"/><text x="315.0" y="108.6" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">0,503</text><text x="315.0" y="166.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">1 000 lançamentos</text><line x1="52.0" y1="90.0" x2="364.0" y2="90.0" stroke="#C62828" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/><text x="364.0" y="82.0" font-size="10.5" font-weight="bold" fill="#C62828" text-anchor="end">0,5 (valor esperado)</text><text x="190.0" y="184.0" font-size="10.5" font-weight="normal" fill="#1E3A5F" text-anchor="middle">com mais lançamentos, a frequência se aproxima de 0,5</text></g>
+            </svg>
+            <figcaption>Figura 4 – Experimento com moeda (exemplo ilustrativo).</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🎲 Jogos</h4>
+            <p>Dados, roletas e cartas usam probabilidade para saber as chances.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🌦️ Previsão do tempo</h4>
+            <p>"70% de chance de chuva" é uma probabilidade.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>⚽ Sorteios</h4>
+            <p>Sorteios justos dão a mesma chance a todos.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Dado</h4>
+        <p><strong>Enunciado:</strong> Qual a probabilidade de sair $5$ ao lançar um dado comum?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $P=\dfrac16$ (um caso favorável entre seis).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Moeda</h4>
+        <p><strong>Enunciado:</strong> Qual a probabilidade de sair cara ao lançar uma moeda? Dê em fração, decimal e porcentagem.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $P=\dfrac12=\mathbf{0{,}5}=\mathbf{50\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Número Par</h4>
+        <p><strong>Enunciado:</strong> Qual a probabilidade de sair número par no dado?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Favoráveis: $2,4,6$ ($3$). $P=\dfrac36=\dfrac12=\mathbf{50\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Urna</h4>
+        <p><strong>Enunciado:</strong> Uma urna tem $3$ bolas vermelhas e $2$ azuis. Qual a probabilidade de sortear vermelha?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $P=\dfrac35=\mathbf{0{,}6}=\mathbf{60\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Frequentista</h4>
+        <p><strong>Enunciado:</strong> Lançou-se uma moeda $20$ vezes e saíram $12$ caras. Qual a frequência relativa de caras? Compare com $50\%$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{12}{20}=0{,}6=\mathbf{60\%}$. Está próxima, mas acima, de $50\%$. Com mais lançamentos, tende a se aproximar de $50\%$.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Dado</h4>
+        <p><strong>Enunciado:</strong> Qual a probabilidade de sair um número maior que $4$ no dado?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Favoráveis: $5,6$ ($2$). $P=\dfrac26=\dfrac13$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Impossível</h4>
+        <p><strong>Enunciado:</strong> Qual a probabilidade de sair $7$ num dado comum?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{0}$ (evento impossível).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Certo</h4>
+        <p><strong>Enunciado:</strong> Qual a probabilidade de sair número menor que $7$ no dado?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac66=\mathbf{1}=100\%$ (evento certo).</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Sacola</h4>
+        <p><strong>Enunciado:</strong> Uma sacola tem $4$ bolas verdes e $6$ amarelas. Qual a probabilidade de tirar verde?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac4{10}=\mathbf{0{,}4}=\mathbf{40\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Roleta</h4>
+        <p><strong>Enunciado:</strong> Uma roleta tem $8$ partes iguais e $2$ estão pintadas. Qual a probabilidade de parar numa parte pintada?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac28=\dfrac14=\mathbf{25\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Frequentista</h4>
+        <p><strong>Enunciado:</strong> Em $50$ lançamentos de uma moeda saíram $27$ caras. Qual a frequência relativa?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{27}{50}=0{,}54=\mathbf{54\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Sorteio</h4>
+        <p><strong>Enunciado:</strong> Numa turma de $30$ alunos há $12$ meninos. Qual a probabilidade de sortear um menino?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\dfrac{12}{30}=\dfrac25=\mathbf{40\%}$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Complemento</h4>
+        <p><strong>Enunciado:</strong> Qual a probabilidade de <strong>não</strong> sair $6$ no dado?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Favoráveis: $1,2,3,4,5$. $P=\dfrac56$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Comparando</h4>
+        <p><strong>Enunciado:</strong> Qual é mais provável no dado: sair par ou sair maior que $4$?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Par: $\dfrac36$. Maior que $4$: $\dfrac26$. É mais provável <strong>sair par</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) A probabilidade nunca é maior que $1$. &nbsp; b) Evento impossível tem probabilidade $1$. &nbsp; c) $\dfrac12=50\%$. &nbsp; d) Em $10$ lançamentos, sempre saem exatamente $5$ caras.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Falso</strong>: é $0$.<br>c) <strong>Verdadeiro</strong>.<br>d) <strong>Falso</strong>: a frequência pode variar.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Dado</h4>
+        <p>A probabilidade de sair $3$ num dado é</p>
+        <p>A) $\dfrac13$<br>B) $\dfrac16$<br>C) $\dfrac12$<br>D) $\dfrac36$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>Um caso favorável em seis.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Ímpar</h4>
+        <p>A probabilidade de sair número ímpar num dado é</p>
+        <p>A) $\dfrac16$<br>B) $\dfrac13$<br>C) $\dfrac12$<br>D) $\dfrac23$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$\dfrac36=\dfrac12$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Urna</h4>
+        <p>Numa urna há $2$ bolas azuis e $8$ vermelhas. A probabilidade de sortear azul é</p>
+        <p>A) $2\%$<br>B) $20\%$<br>C) $25\%$<br>D) $80\%$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$\dfrac2{10}=0{,}2=20\%$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Evento Certo</h4>
+        <p>A probabilidade de um evento certo é</p>
+        <p>A) $0$<br>B) $0{,}5$<br>C) $1$<br>D) $100$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>Certo é $1$ ($100\%$).</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Frequência</h4>
+        <p>Em $100$ lançamentos, saíram $48$ caras. A frequência relativa é</p>
+        <p>A) $0{,}48$<br>B) $4{,}8$<br>C) $0{,}52$<br>D) $48$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>A</strong>.<br>$\dfrac{48}{100}=0{,}48$.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

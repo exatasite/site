@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 25 - Rigidez Geométrica do Triângulo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 25: Rigidez Geométrica do Triângulo</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você reconhece a <strong>rigidez geométrica dos triângulos</strong> e suas aplicações na construção de <strong>estruturas</strong>, como telhados, estruturas metálicas e pontes.</p>
+        <p>(BNCC: EF07MA25.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. O que é Rigidez Geométrica</h4>
+        <p>Uma figura é <strong>rígida</strong> quando, mesmo com as peças articuladas nos vértices, ela <strong>não muda de forma</strong> ao ser empurrada. O quadrilátero é <strong>deformável</strong>: com os mesmos quatro lados, ele pode "tombar" e virar outro quadrilátero. O <strong>triângulo</strong> é a única figura que é <strong>rígida</strong>.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Um quadrilátero articulado que se deforma e um triângulo que mantém a forma" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Quadrilátero articulado e triângulo</text><rect x="10" y="26" width="170" height="150" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><rect x="200" y="26" width="170" height="150" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><polygon points="40.0,150.0 130.0,150.0 160.0,86.0 70.0,86.0" fill="#FFF3E0" stroke="#F57C00" stroke-width="2.5" stroke-dasharray="6 4" stroke-linejoin="round"/><polygon points="40.0,150.0 130.0,150.0 130.0,86.0 40.0,86.0" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="3" stroke-linejoin="round"/><circle cx="40.0" cy="150.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="130.0" cy="150.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="130.0" cy="86.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="40.0" cy="86.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><line x1="136.0" y1="70.0" x2="153.0" y2="70.0" stroke="#F57C00" stroke-width="2.5" stroke-linecap="round"/><polygon points="160.0,70.0 153.0,74.2 153.0,65.8" fill="#F57C00"/><text x="100.0" y="66.0" font-size="11" font-weight="normal" fill="#F57C00" text-anchor="middle">empurra</text><text x="95.0" y="170.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">quadrilátero: deforma</text><polygon points="240.0,150.0 330.0,150.0 285.0,86.0" fill="#E8F5E9" stroke="#2E7D32" stroke-width="3" stroke-linejoin="round"/><circle cx="240.0" cy="150.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="330.0" cy="150.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="285.0" cy="86.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="285.0" y="70.0" font-size="20" font-weight="bold" fill="#C62828" text-anchor="middle">×</text><text x="285.0" y="170.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">triângulo: não deforma</text></g>
+            </svg>
+            <figcaption>Figura 1 – Quadrilátero × triângulo.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Por que o Triângulo?</h4>
+        <p>Conhecidos os <strong>três lados</strong>, só existe <strong>um</strong> triângulo possível: os ângulos ficam determinados. Já com quatro lados iguais dá para formar infinitos losangos com ângulos diferentes. Por isso, para um triângulo mudar de forma, é preciso mudar o comprimento de um lado.</p>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. Reforçando com uma Diagonal</h4>
+        <p>Para tornar rígida uma figura deformável, <strong>divida-a em triângulos</strong>. Um portão retangular com uma <strong>diagonal</strong> fica firme: o retângulo vira $2$ triângulos. Num polígono de $n$ lados, as diagonais de um só vértice formam $n-2$ triângulos.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portão retangular que balança sem diagonal e fica firme com uma diagonal que forma dois triângulos" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Portão: com e sem diagonal</text><rect x="10" y="26" width="170" height="150" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><rect x="200" y="26" width="170" height="150" rx="10" fill="#fff" stroke="#B0BEC5" stroke-width="2"/><polygon points="30.0,146.0 130.0,146.0 156.0,76.0 56.0,76.0" fill="#FFF3E0" stroke="#F57C00" stroke-width="2.5" stroke-dasharray="6 4" stroke-linejoin="round"/><polygon points="30.0,146.0 130.0,146.0 130.0,76.0 30.0,76.0" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="3" stroke-linejoin="round"/><circle cx="30.0" cy="146.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="130.0" cy="146.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="130.0" cy="76.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="30.0" cy="76.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="95.0" y="170.0" font-size="12" font-weight="bold" fill="#F57C00" text-anchor="middle">sem diagonal: balança</text><polygon points="230.0,146.0 330.0,146.0 330.0,76.0" fill="#BBDEFB" stroke="#1E6FD9" stroke-width="2.5" stroke-linejoin="round"/><polygon points="230.0,146.0 330.0,76.0 230.0,76.0" fill="#FFE0B2" stroke="#F57C00" stroke-width="2.5" stroke-linejoin="round"/><line x1="230.0" y1="146.0" x2="330.0" y2="76.0" stroke="#C62828" stroke-width="5" stroke-linecap="round"/><circle cx="230.0" cy="146.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="330.0" cy="146.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="330.0" cy="76.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="230.0" cy="76.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="285.0" y="128.0" font-size="16" font-weight="bold" fill="#1E6FD9" text-anchor="middle">△</text><text x="250.0" y="100.0" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="middle">△</text><text x="285.0" y="170.0" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">com diagonal: firme</text></g>
+            </svg>
+            <figcaption>Figura 2 – Contraventamento.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Telhados</h4>
+        <p>A <strong>tesoura</strong> do telhado é uma armação feita de triângulos de madeira ou de aço. Ela sustenta o peso das telhas sem se deformar.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 192" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tesoura de telhado formada por quatro triângulos pequenos dentro de um triângulo grande" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Tesoura de telhado</text><polygon points="40.0,150.0 115.0,100.0 190.0,150.0" fill="#E3F2FD" stroke="#E3F2FD" stroke-width="1" stroke-linejoin="round"/><polygon points="115.0,100.0 190.0,50.0 190.0,150.0" fill="#FFF3E0" stroke="#FFF3E0" stroke-width="1" stroke-linejoin="round"/><polygon points="190.0,50.0 265.0,100.0 190.0,150.0" fill="#E3F2FD" stroke="#E3F2FD" stroke-width="1" stroke-linejoin="round"/><polygon points="265.0,100.0 340.0,150.0 190.0,150.0" fill="#FFF3E0" stroke="#FFF3E0" stroke-width="1" stroke-linejoin="round"/><line x1="40.0" y1="150.0" x2="190.0" y2="50.0" stroke="#8D6E63" stroke-width="6" stroke-linecap="round"/><line x1="190.0" y1="50.0" x2="340.0" y2="150.0" stroke="#8D6E63" stroke-width="6" stroke-linecap="round"/><line x1="40.0" y1="150.0" x2="340.0" y2="150.0" stroke="#8D6E63" stroke-width="6" stroke-linecap="round"/><line x1="190.0" y1="50.0" x2="190.0" y2="150.0" stroke="#8D6E63" stroke-width="6" stroke-linecap="round"/><line x1="115.0" y1="100.0" x2="190.0" y2="150.0" stroke="#8D6E63" stroke-width="6" stroke-linecap="round"/><line x1="265.0" y1="100.0" x2="190.0" y2="150.0" stroke="#8D6E63" stroke-width="6" stroke-linecap="round"/><circle cx="40.0" cy="150.0" r="4.5" fill="#4E342E" stroke="#fff" stroke-width="1.2"/><circle cx="340.0" cy="150.0" r="4.5" fill="#4E342E" stroke="#fff" stroke-width="1.2"/><circle cx="190.0" cy="50.0" r="4.5" fill="#4E342E" stroke="#fff" stroke-width="1.2"/><circle cx="190.0" cy="150.0" r="4.5" fill="#4E342E" stroke="#fff" stroke-width="1.2"/><circle cx="115.0" cy="100.0" r="4.5" fill="#4E342E" stroke="#fff" stroke-width="1.2"/><circle cx="265.0" cy="100.0" r="4.5" fill="#4E342E" stroke="#fff" stroke-width="1.2"/><text x="190.0" y="182.0" font-size="12.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">só triângulos: a estrutura não deforma</text></g>
+            </svg>
+            <figcaption>Figura 3 – Tesoura de telhado.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Pontes, Torres e Bicicletas</h4>
+        <p>Pontes de ferro (<strong>treliças</strong>), torres de energia, guindastes e o quadro da bicicleta usam triângulos. Eles distribuem os esforços pelas barras e evitam que a estrutura se torça ou desabe.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 194" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ponte de treliça formada por uma sequência de triângulos entre duas vigas" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Ponte treliçada</text><polygon points="40.0,140.0 75.0,80.0 110.0,140.0" fill="#E3F2FD" stroke="#E3F2FD" stroke-width="1" stroke-linejoin="round"/><polygon points="110.0,140.0 145.0,80.0 180.0,140.0" fill="#E3F2FD" stroke="#E3F2FD" stroke-width="1" stroke-linejoin="round"/><polygon points="180.0,140.0 215.0,80.0 250.0,140.0" fill="#E3F2FD" stroke="#E3F2FD" stroke-width="1" stroke-linejoin="round"/><polygon points="250.0,140.0 285.0,80.0 320.0,140.0" fill="#E3F2FD" stroke="#E3F2FD" stroke-width="1" stroke-linejoin="round"/><polygon points="75.0,80.0 110.0,140.0 145.0,80.0" fill="#FFF3E0" stroke="#FFF3E0" stroke-width="1" stroke-linejoin="round"/><polygon points="145.0,80.0 180.0,140.0 215.0,80.0" fill="#FFF3E0" stroke="#FFF3E0" stroke-width="1" stroke-linejoin="round"/><polygon points="215.0,80.0 250.0,140.0 285.0,80.0" fill="#FFF3E0" stroke="#FFF3E0" stroke-width="1" stroke-linejoin="round"/><line x1="40.0" y1="140.0" x2="75.0" y2="80.0" stroke="#1E6FD9" stroke-width="4" stroke-linecap="round"/><line x1="75.0" y1="80.0" x2="110.0" y2="140.0" stroke="#1E6FD9" stroke-width="4" stroke-linecap="round"/><line x1="110.0" y1="140.0" x2="145.0" y2="80.0" stroke="#1E6FD9" stroke-width="4" stroke-linecap="round"/><line x1="145.0" y1="80.0" x2="180.0" y2="140.0" stroke="#1E6FD9" stroke-width="4" stroke-linecap="round"/><line x1="180.0" y1="140.0" x2="215.0" y2="80.0" stroke="#1E6FD9" stroke-width="4" stroke-linecap="round"/><line x1="215.0" y1="80.0" x2="250.0" y2="140.0" stroke="#1E6FD9" stroke-width="4" stroke-linecap="round"/><line x1="250.0" y1="140.0" x2="285.0" y2="80.0" stroke="#1E6FD9" stroke-width="4" stroke-linecap="round"/><line x1="285.0" y1="80.0" x2="320.0" y2="140.0" stroke="#1E6FD9" stroke-width="4" stroke-linecap="round"/><line x1="40.0" y1="140.0" x2="320.0" y2="140.0" stroke="#1E3A5F" stroke-width="6" stroke-linecap="round"/><line x1="75.0" y1="80.0" x2="285.0" y2="80.0" stroke="#1E3A5F" stroke-width="6" stroke-linecap="round"/><polygon points="40.0,140.0 26.0,162.0 54.0,162.0" fill="#90A4AE" stroke="#1E3A5F" stroke-width="2" stroke-linejoin="round"/><polygon points="320.0,140.0 306.0,162.0 334.0,162.0" fill="#90A4AE" stroke="#1E3A5F" stroke-width="2" stroke-linejoin="round"/><circle cx="40.0" cy="140.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="110.0" cy="140.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="180.0" cy="140.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="250.0" cy="140.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="320.0" cy="140.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="75.0" cy="80.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="145.0" cy="80.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="215.0" cy="80.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><circle cx="285.0" cy="80.0" r="4.5" fill="#1E3A5F" stroke="#fff" stroke-width="1.2"/><text x="190.0" y="184.0" font-size="12.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">a carga se distribui pelos triângulos</text></g>
+            </svg>
+            <figcaption>Figura 4 – Ponte treliçada.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>🏠 Casas</h4>
+            <p>Telhados usam tesouras de triângulos.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🌉 Pontes</h4>
+            <p>Treliças de aço são redes de triângulos.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🚲 Bicicletas</h4>
+            <p>O quadro tem triângulos para não entortar.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Por que Triângulos?</h4>
+        <p><strong>Enunciado:</strong> Por que se usam triângulos nas estruturas de telhados?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Porque o triângulo é <strong>rígido</strong>: não se deforma quando recebe peso.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Portão</h4>
+        <p><strong>Enunciado:</strong> Um portão retangular balança. Como reforçá-lo?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Colocando uma <strong>tábua na diagonal</strong>, que divide o retângulo em $2$ triângulos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Triângulos</h4>
+        <p><strong>Enunciado:</strong> Quantos triângulos aparecem num retângulo com uma diagonal?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{2}$ triângulos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Três Lados</h4>
+        <p><strong>Enunciado:</strong> Com três barras de $3$, $4$ e $5$ cm, quantos triângulos diferentes podem ser formados?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            Apenas <strong>um</strong>: o triângulo fica determinado pelos lados.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Quadrilátero</h4>
+        <p><strong>Enunciado:</strong> Quatro barras de $5$ cm formam um losango rígido?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            <strong>Não</strong>: o ângulo pode variar e o losango muda de forma.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Diagonais</h4>
+        <p><strong>Enunciado:</strong> Um retângulo com as <strong>duas</strong> diagonais forma quantos triângulos?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{4}$ triângulos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Pentágono</h4>
+        <p><strong>Enunciado:</strong> Quantas diagonais saindo de um só vértice tornam rígido um pentágono? Quantos triângulos se formam?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{2}$ diagonais e $5-2=\mathbf{3}$ triângulos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Hexágono</h4>
+        <p><strong>Enunciado:</strong> Quantas diagonais saindo de um só vértice e quantos triângulos num hexágono?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{3}$ diagonais e $6-2=\mathbf{4}$ triângulos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Exemplos</h4>
+        <p><strong>Enunciado:</strong> Cite três lugares onde os triângulos são usados para dar rigidez.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Resposta pessoal. Exemplos: telhados, pontes de ferro, torres de energia, guindastes, quadro de bicicleta, prateleiras com mão-francesa.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Bicicleta</h4>
+        <p><strong>Enunciado:</strong> Por que o quadro de uma bicicleta tem formato de triângulos?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Para ser <strong>rígido</strong> e não se deformar com o peso e as pedaladas.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Mudando de Forma</h4>
+        <p><strong>Enunciado:</strong> Um triângulo de lados $4$, $5$ e $6$ cm pode mudar o ângulo sem mudar os lados?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            <strong>Não</strong>: lados fixos determinam os ângulos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Quadrilátero</h4>
+        <p><strong>Enunciado:</strong> Com quatro barras de $5$ cm articuladas, quantas formas de losango são possíveis?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            <strong>Infinitas</strong>: o ângulo pode ter muitos valores.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Estante</h4>
+        <p><strong>Enunciado:</strong> Uma estante balança para os lados. Qual a solução?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Fixar uma <strong>tábua na diagonal</strong> nas costas (ou uma mão-francesa), criando triângulos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Tesoura</h4>
+        <p><strong>Enunciado:</strong> Quantos triângulos pequenos formam a tesoura de telhado da Figura 3?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $\mathbf{4}$ triângulos pequenos dentro do triângulo grande.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) O triângulo é rígido. &nbsp; b) Um quadrado articulado é rígido. &nbsp; c) Um retângulo com uma diagonal fica rígido. &nbsp; d) Dados os três lados, existe um só triângulo.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Falso</strong>.<br>c) <strong>Verdadeiro</strong>.<br>d) <strong>Verdadeiro</strong> (quando o triângulo existe).</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Rigidez</h4>
+        <p>O polígono que é rígido, mesmo com os vértices articulados, é o</p>
+        <p>A) quadrado<br>B) retângulo<br>C) triângulo<br>D) pentágono</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Portão</h4>
+        <p>Para reforçar um portão retangular que balança, deve-se</p>
+        <p>A) tirar uma tábua<br>B) colocar uma diagonal<br>C) pintar o portão<br>D) aumentar o portão</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Triangulação</h4>
+        <p>Quantas diagonais saindo de um vértice dividem um hexágono em triângulos?</p>
+        <p>A) $2$<br>B) $3$<br>C) $4$<br>D) $6$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.<br>$6-3=3$ diagonais.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Triângulos</h4>
+        <p>Um retângulo com uma diagonal fica dividido em</p>
+        <p>A) $1$ triângulo<br>B) $2$ triângulos<br>C) $3$ triângulos<br>D) $4$ triângulos</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Aplicação</h4>
+        <p>As torres de alta tensão têm muitos triângulos principalmente por causa da</p>
+        <p>A) beleza<br>B) rigidez<br>C) cor<br>D) leveza apenas</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7º Ano: Aula 26 - Algoritmo e Fluxograma: Triângulo dados os Lados</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+    <link rel="stylesheet" href="tema_infantil.css">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<nav id="menu-principal" class="nav-global">
+    <ul>
+        <li><a href="../index.html">🏠 Início</a></li>
+        <li><a href="../ensino_fundamental_II.html">📘 Ensino Fundamental II</a></li>
+        <li><a href="../fisica_home.html">⚛️ Física</a></li>
+        <li><a href="../matematica_home.html">📐 Matemática</a></li>
+        <li><a href="../simulacoes_home.html">💻 Simulações</a></li>
+    </ul>
+</nav>
+
+<header id="topo">
+    <h1>MATEMÁTICA NO FUNDAMENTAL II</h1>
+    <p>7º Ano | Aula 26: Algoritmo e Fluxograma: Triângulo dados os Lados</p>
+    <button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button>
+</header>
+
+<div class="container">
+
+<main class="conteudo-principal">
+
+<div class="secao-aula">
+ <div class="container-resumo" id="resumo">
+    <h3>📚 Resumo </h3>
+    <section class="resumo-conteudo">
+        <p>Você descreve, <strong>por escrito e por fluxograma</strong>, um <strong>algoritmo</strong> para construir um triângulo qualquer, conhecidas as medidas dos três lados.</p>
+        <p>(BNCC: EF07MA26.)</p>
+    </section>
+</div>
+
+<section class="conteudo-teorico-completo" id="teoria">
+    <div class="passo-teoria">
+        <h3>📖 Conceitos Fundamentais</h3>
+        <h4>1. O que é um Algoritmo</h4>
+        <p>Algoritmo é uma <strong>sequência finita de passos</strong>, claros e na ordem certa, para resolver um problema. Podemos descrevê-lo <strong>por escrito</strong> ou por meio de um <strong>fluxograma</strong>. Para construir um triângulo dados os lados $a$, $b$ e $c$:</p>
+        <ol>
+          <li>Leia $a$, $b$ e $c$.</li>
+          <li>Se cada lado for menor que a soma dos outros dois, continue; senão, escreva "não existe" e pare.</li>
+          <li>Trace $AB=c$.</li>
+          <li>Com o compasso, trace um arco de raio $b$ com centro em $A$.</li>
+          <li>Trace um arco de raio $a$ com centro em $B$.</li>
+          <li>Marque $C$ no cruzamento dos arcos e ligue $C$ a $A$ e a $B$.</li>
+        </ol>
+    </div>
+    <div class="passo-teoria">
+        <h4>2. Fluxograma: os Símbolos</h4>
+        <ul>
+          <li><strong>Oval</strong>: início e fim.</li>
+          <li><strong>Retângulo</strong>: uma ação ou instrução.</li>
+          <li><strong>Losango</strong>: uma decisão, com duas saídas, <strong>sim</strong> e <strong>não</strong>.</li>
+          <li><strong>Setas</strong>: a ordem dos passos.</li>
+        </ul>
+        <p>Primeiro o fluxograma verifica se o triângulo pode existir:</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 254" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fluxograma que lê os lados e verifica se cada lado é menor que a soma dos outros dois" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><rect x="150.0" y="8.0" width="80.0" height="24.0" rx="12.0" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/><text x="190.0" y="24.2" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">Início</text><line x1="190.0" y1="32.0" x2="190.0" y2="43.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="190.0,50.0 185.8,43.0 194.2,43.0" fill="#1E3A5F"/><rect x="95.0" y="50.0" width="190.0" height="28.0" rx="4" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2.5"/><text x="190.0" y="68.2" font-size="12" font-weight="bold" fill="#1E6FD9" text-anchor="middle">Ler os lados a, b e c</text><line x1="190.0" y1="78.0" x2="190.0" y2="83.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="190.0,90.0 185.8,83.0 194.2,83.0" fill="#1E3A5F"/><polygon points="190.0,90.0 308.0,122.0 190.0,154.0 72.0,122.0" fill="#FFF3E0" stroke="#F57C00" stroke-width="2.5"/><text x="190.0" y="119.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">cada lado é menor que</text><text x="190.0" y="133.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">a soma dos outros dois?</text><line x1="72.0" y1="122.0" x2="72.0" y2="171.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="72.0,178.0 67.8,171.0 76.2,171.0" fill="#1E3A5F"/><text x="84.0" y="150.0" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="middle">Sim</text><line x1="308.0" y1="122.0" x2="308.0" y2="171.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="308.0,178.0 303.8,171.0 312.2,171.0" fill="#1E3A5F"/><text x="296.0" y="150.0" font-size="11" font-weight="bold" fill="#7C4DFF" text-anchor="middle">Não</text><rect x="6.0" y="178.0" width="132.0" height="32.0" rx="4" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/><text x="72.0" y="197.7" font-size="10.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">construir o triângulo</text><rect x="242.0" y="178.0" width="132.0" height="32.0" rx="4" fill="#FFEBEE" stroke="#7C4DFF" stroke-width="2.5"/><text x="308.0" y="197.7" font-size="10.5" font-weight="bold" fill="#7C4DFF" text-anchor="middle">não existe triângulo</text><line x1="72.0" y1="210.0" x2="72.0" y2="236.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><line x1="72.0" y1="236.0" x2="139.0" y2="236.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="146.0,236.0 139.0,240.2 139.0,231.8" fill="#1E3A5F"/><line x1="308.0" y1="210.0" x2="308.0" y2="236.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><line x1="308.0" y1="236.0" x2="241.0" y2="236.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="234.0,236.0 241.0,231.8 241.0,240.2" fill="#1E3A5F"/><rect x="150.0" y="224.0" width="80.0" height="24.0" rx="12.0" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/><text x="190.0" y="240.2" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">Fim</text></g>
+            </svg>
+            <figcaption>Figura 1 – Verificando a existência.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>3. O Fluxograma da Construção</h4>
+        <p>Depois de verificar, os passos de construção seguem em sequência, sem decisões, com régua e compasso.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 214" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fluxograma com os passos de construção do triângulo dados os três lados" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="12.0" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Algoritmo de construção (lados a = BC, b = AC, c = AB)</text><rect x="24.0" y="35.0" width="76.0" height="26.0" rx="13.0" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/><text x="62.0" y="52.2" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">Início</text><line x1="100.0" y1="48.0" x2="131.0" y2="48.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="138.0,48.0 131.0,52.2 131.0,43.8" fill="#1E3A5F"/><rect x="140.0" y="28.0" width="100.0" height="40.0" rx="4" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2.5"/><text x="190.0" y="46.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">Traçar o lado</text><text x="190.0" y="60.0" font-size="11" font-weight="bold" fill="#1E6FD9" text-anchor="middle">AB = c</text><line x1="240.0" y1="48.0" x2="261.0" y2="48.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="268.0,48.0 261.0,52.2 261.0,43.8" fill="#1E3A5F"/><rect x="266.0" y="28.0" width="104.0" height="40.0" rx="4" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2.5"/><text x="318.0" y="46.0" font-size="10.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">Arco de raio b</text><text x="318.0" y="60.0" font-size="10.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">com centro em A</text><line x1="318.0" y1="68.0" x2="318.0" y2="91.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="318.0,98.0 313.8,91.0 322.2,91.0" fill="#1E3A5F"/><rect x="266.0" y="98.0" width="104.0" height="40.0" rx="4" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2.5"/><text x="318.0" y="116.0" font-size="10.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">Arco de raio a</text><text x="318.0" y="130.0" font-size="10.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">com centro em B</text><line x1="266.0" y1="118.0" x2="249.0" y2="118.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="242.0,118.0 249.0,113.8 249.0,122.2" fill="#1E3A5F"/><rect x="140.0" y="98.0" width="100.0" height="40.0" rx="4" fill="#FFF3E0" stroke="#F57C00" stroke-width="2.5"/><text x="190.0" y="116.0" font-size="10.5" font-weight="bold" fill="#F57C00" text-anchor="middle">Marcar C no</text><text x="190.0" y="130.0" font-size="10.5" font-weight="bold" fill="#F57C00" text-anchor="middle">cruzamento</text><line x1="140.0" y1="118.0" x2="123.0" y2="118.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="116.0,118.0 123.0,113.8 123.0,122.2" fill="#1E3A5F"/><rect x="10.0" y="98.0" width="104.0" height="40.0" rx="4" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2.5"/><text x="62.0" y="116.0" font-size="10.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">Ligar C a A</text><text x="62.0" y="130.0" font-size="10.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">e a B</text><line x1="62.0" y1="138.0" x2="62.0" y2="159.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="62.0,166.0 57.8,159.0 66.2,159.0" fill="#1E3A5F"/><rect x="24.0" y="169.0" width="76.0" height="26.0" rx="13.0" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/><text x="62.0" y="186.2" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">Fim</text><text x="150.0" y="182.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">a, b e c: medidas dos</text><text x="150.0" y="198.0" font-size="11" font-weight="normal" fill="#1E3A5F" text-anchor="start">três lados dados</text></g>
+            </svg>
+            <figcaption>Figura 2 – Construindo o triângulo.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>4. Teste de Mesa</h4>
+        <p>O <strong>teste de mesa</strong> é simular o algoritmo, no papel, com valores. Para cada trio, comparamos a soma dos dois menores lados com o maior.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 202" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela de teste de mesa com quatro trios de lados e o resultado de cada um" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><text x="190.0" y="14.0" font-size="13" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Teste de mesa</text><rect x="14.0" y="24.0" width="40.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="34.0" y="41.0" font-size="11.5" font-weight="bold" fill="#fff" text-anchor="middle">a</text><rect x="58.0" y="24.0" width="40.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="78.0" y="41.0" font-size="11.5" font-weight="bold" fill="#fff" text-anchor="middle">b</text><rect x="102.0" y="24.0" width="40.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="122.0" y="41.0" font-size="11.5" font-weight="bold" fill="#fff" text-anchor="middle">c</text><rect x="146.0" y="24.0" width="96.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="194.0" y="41.0" font-size="11.5" font-weight="bold" fill="#fff" text-anchor="middle">2 menores</text><rect x="246.0" y="24.0" width="48.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="270.0" y="41.0" font-size="11.5" font-weight="bold" fill="#fff" text-anchor="middle">maior</text><rect x="298.0" y="24.0" width="70.0" height="26.0" rx="6" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/><text x="333.0" y="41.0" font-size="11.5" font-weight="bold" fill="#fff" text-anchor="middle">resultado</text><rect x="14.0" y="58.0" width="40.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="34.0" y="75.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3</text><rect x="58.0" y="58.0" width="40.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="78.0" y="75.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">4</text><rect x="102.0" y="58.0" width="40.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="122.0" y="75.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">5</text><rect x="146.0" y="58.0" width="96.0" height="26.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="194.0" y="75.5" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">3+4 = 7</text><rect x="246.0" y="58.0" width="48.0" height="26.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="270.0" y="75.5" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">5</text><rect x="298.0" y="58.0" width="70.0" height="26.0" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/><text x="333.0" y="74.7" font-size="10.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">triângulo</text><rect x="14.0" y="90.0" width="40.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="34.0" y="107.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">2</text><rect x="58.0" y="90.0" width="40.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="78.0" y="107.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">3</text><rect x="102.0" y="90.0" width="40.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="122.0" y="107.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">6</text><rect x="146.0" y="90.0" width="96.0" height="26.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="194.0" y="107.5" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">2+3 = 5</text><rect x="246.0" y="90.0" width="48.0" height="26.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="270.0" y="107.5" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">6</text><rect x="298.0" y="90.0" width="70.0" height="26.0" rx="6" fill="#FFEBEE" stroke="#7C4DFF" stroke-width="2"/><text x="333.0" y="106.7" font-size="10.5" font-weight="bold" fill="#7C4DFF" text-anchor="middle">não existe</text><rect x="14.0" y="122.0" width="40.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="34.0" y="139.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">5</text><rect x="58.0" y="122.0" width="40.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="78.0" y="139.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">5</text><rect x="102.0" y="122.0" width="40.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="122.0" y="139.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">10</text><rect x="146.0" y="122.0" width="96.0" height="26.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="194.0" y="139.6" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">5+5 = 10</text><rect x="246.0" y="122.0" width="48.0" height="26.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="270.0" y="139.6" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">10</text><rect x="298.0" y="122.0" width="70.0" height="26.0" rx="6" fill="#FFEBEE" stroke="#7C4DFF" stroke-width="2"/><text x="333.0" y="138.7" font-size="10.5" font-weight="bold" fill="#7C4DFF" text-anchor="middle">não existe</text><rect x="14.0" y="154.0" width="40.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="34.0" y="171.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">6</text><rect x="58.0" y="154.0" width="40.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="78.0" y="171.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">7</text><rect x="102.0" y="154.0" width="40.0" height="26.0" rx="6" fill="#fff" stroke="#1E6FD9" stroke-width="2"/><text x="122.0" y="171.9" font-size="14" font-weight="bold" fill="#1E6FD9" text-anchor="middle">9</text><rect x="146.0" y="154.0" width="96.0" height="26.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="194.0" y="171.6" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">6+7 = 13</text><rect x="246.0" y="154.0" width="48.0" height="26.0" rx="6" fill="#fff" stroke="#F57C00" stroke-width="2"/><text x="270.0" y="171.6" font-size="13" font-weight="bold" fill="#F57C00" text-anchor="middle">9</text><rect x="298.0" y="154.0" width="70.0" height="26.0" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/><text x="333.0" y="170.7" font-size="10.5" font-weight="bold" fill="#2E7D32" text-anchor="middle">triângulo</text><text x="190.0" y="196.0" font-size="10" font-weight="normal" fill="#1E3A5F" text-anchor="middle">o resultado é "triângulo" só quando a soma dos 2 menores é maior que o maior</text></g>
+            </svg>
+            <figcaption>Figura 3 – Teste de mesa.</figcaption>
+        </figure>
+    </div>
+    <div class="passo-teoria">
+        <h4>5. Indo Além: Classificando</h4>
+        <p>Podemos ampliar o algoritmo: depois de confirmar que o triângulo existe, ele <strong>classifica</strong> pelos lados em equilátero, isósceles ou escaleno.</p>
+        <figure class="figura-aula">
+            <svg viewBox="0 0 380 262" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fluxograma que classifica o triângulo em equilátero, isósceles ou escaleno" style="width:100%; max-width:440px; display:block; margin:0 auto;">
+<g font-family="Arial, sans-serif"><rect x="42.0" y="4.0" width="76.0" height="24.0" rx="12.0" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/><text x="80.0" y="20.2" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">Início</text><line x1="80.0" y1="28.0" x2="80.0" y2="37.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="80.0,44.0 75.8,37.0 84.2,37.0" fill="#1E3A5F"/><rect x="5.0" y="44.0" width="150.0" height="28.0" rx="4" fill="#E3F2FD" stroke="#1E6FD9" stroke-width="2.5"/><text x="80.0" y="62.0" font-size="11.5" font-weight="bold" fill="#1E6FD9" text-anchor="middle">Ler a, b e c (existe)</text><line x1="80.0" y1="72.0" x2="80.0" y2="79.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="80.0,86.0 75.8,79.0 84.2,79.0" fill="#1E3A5F"/><polygon points="80.0,86.0 150.0,112.0 80.0,138.0 10.0,112.0" fill="#FFF3E0" stroke="#F57C00" stroke-width="2.5"/><text x="80.0" y="116.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">a = b = c ?</text><line x1="80.0" y1="138.0" x2="80.0" y2="151.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="80.0,158.0 75.8,151.0 84.2,151.0" fill="#1E3A5F"/><text x="90.0" y="150.0" font-size="11" font-weight="bold" fill="#7C4DFF" text-anchor="start">Não</text><line x1="150.0" y1="112.0" x2="189.0" y2="112.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="196.0,112.0 189.0,116.2 189.0,107.8" fill="#1E3A5F"/><text x="168.0" y="106.0" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="middle">Sim</text><rect x="198.0" y="97.0" width="148.0" height="30.0" rx="4" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/><text x="272.0" y="116.2" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">equilátero</text><polygon points="80.0,158.0 150.0,186.0 80.0,214.0 10.0,186.0" fill="#FFF3E0" stroke="#F57C00" stroke-width="2.5"/><text x="80.0" y="183.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">há dois lados</text><text x="80.0" y="197.0" font-size="11" font-weight="bold" fill="#F57C00" text-anchor="middle">iguais?</text><line x1="80.0" y1="214.0" x2="80.0" y2="225.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="80.0,232.0 75.8,225.0 84.2,225.0" fill="#1E3A5F"/><text x="90.0" y="226.0" font-size="11" font-weight="bold" fill="#7C4DFF" text-anchor="start">Não</text><line x1="150.0" y1="186.0" x2="189.0" y2="186.0" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/><polygon points="196.0,186.0 189.0,190.2 189.0,181.8" fill="#1E3A5F"/><text x="168.0" y="180.0" font-size="11" font-weight="bold" fill="#2E7D32" text-anchor="middle">Sim</text><rect x="198.0" y="171.0" width="148.0" height="30.0" rx="4" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/><text x="272.0" y="190.2" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">isósceles</text><rect x="20.0" y="232.0" width="120.0" height="28.0" rx="4" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/><text x="80.0" y="250.2" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">escaleno</text></g>
+            </svg>
+            <figcaption>Figura 4 – Classificando pelos lados.</figcaption>
+        </figure>
+    </div>
+
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes">
+    <h3>💡 Matemática em Ação</h3>
+    <div class="cards-aplicacao">
+        <div class="card">
+            <h4>📱 Aplicativos</h4>
+            <p>Programas de desenho seguem algoritmos como esse.</p>
+        </div>
+        <div class="card" style="border-left-color: #43A047;">
+            <h4>🤖 Robôs</h4>
+            <p>Robôs desenham figuras seguindo passos exatos.</p>
+        </div>
+        <div class="card" style="border-left-color: #7C4DFF;">
+            <h4>🍳 Receitas</h4>
+            <p>Uma receita é um algoritmo: passos na ordem certa.</p>
+        </div>
+    </div>
+</section>
+
+<section class="questoes-resolvidas" id="resolvidas">
+    <h3>✅ 5 Questões Resolvidas (R 1 a 5)</h3>
+
+    <article class="questao">
+        <h4>R 1: Símbolos</h4>
+        <p><strong>Enunciado:</strong> Qual símbolo do fluxograma indica uma decisão?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            O <strong>losango</strong>, com saídas "sim" e "não".</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 2: Teste de Mesa</h4>
+        <p><strong>Enunciado:</strong> Faça o teste de mesa com $a=3$, $b=4$ e $c=5$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $3+4=7>5$: o triângulo <strong>existe</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 3: Teste de Mesa</h4>
+        <p><strong>Enunciado:</strong> Faça o teste de mesa com $a=2$, $b=3$ e $c=6$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $2+3=5\lt6$: <strong>não existe</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 4: Ordem dos Passos</h4>
+        <p><strong>Enunciado:</strong> Ponha em ordem: arco de raio $a$ em $B$; traçar $AB=c$; ligar $C$ a $A$ e $B$; arco de raio $b$ em $A$; marcar $C$.</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            1) traçar $AB=c$; 2) arco de raio $b$ em $A$; 3) arco de raio $a$ em $B$; 4) marcar $C$; 5) ligar $C$ a $A$ e $B$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>R 5: Classificando</h4>
+        <p><strong>Enunciado:</strong> Para $a=6$, $b=6$, $c=6$, como o algoritmo classifica o triângulo?</p>
+        <div class="resolucao-bloco">
+            <p><strong>Resolução:</strong><br>
+            $a=b=c$: <strong>equilátero</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="questoes-propostas" id="propostas">
+    <h3>✍️ 10 Questões Propostas (P 6 a 15)</h3>
+
+    <article class="questao">
+        <h4>P 6: Teste de Mesa</h4>
+        <p><strong>Enunciado:</strong> Faça o teste de mesa com $a=5$, $b=7$ e $c=10$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $5+7=12>10$: <strong>existe</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 7: Teste de Mesa</h4>
+        <p><strong>Enunciado:</strong> Faça o teste de mesa com $a=4$, $b=4$ e $c=8$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $4+4=8$, não é maior que $8$: <strong>não existe</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 8: Classificando</h4>
+        <p><strong>Enunciado:</strong> Para $a=7$, $b=7$, $c=3$ o triângulo existe? Como é classificado?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $7+3>7$ e $7+7>3$: existe. Dois lados iguais: <strong>isósceles</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 9: Classificando</h4>
+        <p><strong>Enunciado:</strong> Para $a=3$, $b=4$, $c=6$ o triângulo existe? Como é classificado?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $3+4=7>6$: existe. Lados diferentes: <strong>escaleno</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 10: Escrevendo</h4>
+        <p><strong>Enunciado:</strong> Escreva um algoritmo por passos para construir um triângulo equilátero de lado $5$ cm.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            1) Trace $AB=5$ cm. 2) Com centro em $A$ e raio $5$ cm, trace um arco. 3) Com centro em $B$ e raio $5$ cm, trace outro arco. 4) Marque $C$ no cruzamento. 5) Ligue $C$ a $A$ e a $B$.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 11: Fluxograma</h4>
+        <p><strong>Enunciado:</strong> Por que o losango do fluxograma tem duas saídas?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            Porque a decisão tem duas respostas possíveis, <strong>sim</strong> ou <strong>não</strong>, e cada uma leva a um caminho.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 12: Teste de Mesa</h4>
+        <p><strong>Enunciado:</strong> Faça o teste com $a=10$, $b=6$, $c=5$. Existe? Como é classificado?</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $6+5=11>10$: existe. Lados diferentes: <strong>escaleno</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 13: Teste de Mesa</h4>
+        <p><strong>Enunciado:</strong> Faça o teste com $a=1$, $b=1$, $c=2$.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            $1+1=2$, não é maior que $2$: <strong>não existe</strong>.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 14: Ordem</h4>
+        <p><strong>Enunciado:</strong> A ordem dos passos importa? Dê um exemplo.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            <strong>Sim</strong>. Por exemplo, não dá para marcar $C$ antes de traçar os dois arcos.</p>
+        </div>
+    </article>
+    <article class="questao">
+        <h4>P 15: Verdadeiro ou Falso</h4>
+        <p><strong>Enunciado:</strong> a) Algoritmo é uma sequência finita de passos. &nbsp; b) O losango indica uma decisão. &nbsp; c) Para construir o triângulo não é preciso verificar nada. &nbsp; d) Se $a=b=c$, o triângulo é equilátero.</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao">
+            <p><strong>Resolução:</strong><br>
+            a) <strong>Verdadeiro</strong>.<br>b) <strong>Verdadeiro</strong>.<br>c) <strong>Falso</strong>: é preciso conferir a existência.<br>d) <strong>Verdadeiro</strong>.</p>
+        </div>
+    </article>
+</section>
+
+<section class="TESTE" id="testes">
+    <h3>🎓 TESTES (T 11 a 15)</h3>
+
+    <article class="questao">
+        <h4>T 11: (Autoral) Símbolos</h4>
+        <p>No fluxograma, o losango indica</p>
+        <p>A) o início<br>B) uma ação<br>C) uma decisão<br>D) o fim</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 12: (Autoral) Teste de Mesa</h4>
+        <p>Para $a=2$, $b=2$ e $c=5$, o algoritmo responde</p>
+        <p>A) triângulo isósceles<br>B) triângulo equilátero<br>C) não existe triângulo<br>D) triângulo escaleno</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$2+2=4\lt5$.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 13: (Autoral) Ordem</h4>
+        <p>O primeiro passo da construção é</p>
+        <p>A) ligar $C$ a $A$<br>B) traçar $AB=c$<br>C) o arco em $B$<br>D) marcar $C$</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>B</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 14: (Autoral) Classificando</h4>
+        <p>Para $a=5$, $b=5$, $c=5$, o triângulo é</p>
+        <p>A) escaleno<br>B) isósceles<br>C) equilátero<br>D) inexistente</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.</p></div>
+    </article>
+    <article class="questao">
+        <h4>T 15: (Autoral) Classificando</h4>
+        <p>Para $a=3$, $b=5$, $c=7$, o triângulo é</p>
+        <p>A) equilátero<br>B) isósceles<br>C) escaleno<br>D) inexistente</p>
+        <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+        <div class="gabarito-resolucao"><p><strong>Resolução:</strong> Alternativa <strong>C</strong>.<br>$3+5=8>7$ e os lados são diferentes.</p></div>
+    </article>
+</section>
+
+</div>
+</main>
+
+<aside class="menu-lateral">
+    <iframe src="../menu_matematica_fundamental.html" style="width:100%; border:none; height:600px;"></iframe>
+</aside>
+
+</div>
+
+<script>
+function toggleGabarito(botao) {
+    const gabarito = botao.nextElementSibling;
+    if (gabarito.style.display === "none" || gabarito.style.display === "") {
+        gabarito.style.display = "block";
+        botao.textContent = "Esconder Gabarito e Resolução";
+        botao.style.backgroundColor = "#2c3e50";
+    } else {
+        gabarito.style.display = "none";
+        botao.textContent = "Ver Gabarito e Resolução";
+        botao.style.backgroundColor = "#3498db";
+    }
+}
+
+function toggleMenu() {
+    const menuGlobal = document.getElementById("menu-principal");
+    if (menuGlobal) menuGlobal.classList.toggle("ativo");
+}
+
+let slideAtual = 0;
+let slides = [];
+
+function prepararSlides() {
+    const seletores = '.container-resumo, .passo-teoria, .aplicacoes-reais, .questao';
+    slides = document.querySelectorAll(seletores);
+}
+
+function toggleSlides() {
+    prepararSlides();
+    const body = document.body;
+    if (!body.classList.contains('modo-slides')) {
+        body.classList.add('modo-slides');
+        slideAtual = 0;
+        mostrarSlide(slideAtual);
+    } else {
+        body.classList.remove('modo-slides');
+        window.location.reload();
+    }
+}
+
+function mostrarSlide(n) {
+    slides.forEach(s => {
+        s.classList.remove('slide-ativo');
+        s.style.display = 'none';
+    });
+    const slide = slides[n];
+    slide.classList.add('slide-ativo');
+    slide.style.display = 'flex';
+
+    if (slide.classList.contains('questao') && !slide.querySelector('.btn-gabarito')) {
+        const resolucoes = slide.querySelectorAll('.resolucao-bloco');
+        resolucoes.forEach(r => r.style.display = 'block');
+    } else {
+        const gabaritos = slide.querySelectorAll('.gabarito-resolucao');
+        gabaritos.forEach(g => g.style.display = 'none');
+        const botoes = slide.querySelectorAll('.btn-gabarito');
+        botoes.forEach(b => {
+            b.textContent = "Ver Gabarito e Resolução";
+            b.style.backgroundColor = "#3498db";
+        });
+    }
+
+    const pHeader = document.querySelector('header p').innerText;
+    const partes = pHeader.split('|');
+    if(partes.length > 1) {
+        document.getElementById('slide-info-serie').innerText = partes[0].trim();
+        document.getElementById('slide-info-aula').innerText = partes[1].trim();
+    }
+    document.getElementById('contador-slide').innerText = (n + 1) + " / " + slides.length;
+    if (window.MathJax) MathJax.typesetPromise();
+}
+
+function mudarSlide(direcao) {
+    slideAtual += direcao;
+    if (slideAtual >= slides.length) slideAtual = 0;
+    if (slideAtual < 0) slideAtual = slides.length - 1;
+    mostrarSlide(slideAtual);
+}
+
+document.addEventListener('keydown', function(event) {
+    if (document.body.classList.contains('modo-slides')) {
+        switch(event.key) {
+            case 'ArrowRight':
+            case 'PageDown':
+            case 'Enter':
+            case ' ':
+                mudarSlide(1);
+                break;
+
+            case 'ArrowLeft':
+            case 'PageUp':
+                mudarSlide(-1);
+                break;
+
+            case 'Escape':
+                toggleSlides();
+                break;
+        }
+    }
+});
+</script>
+
+<style>
+    body.modo-slides { overflow: hidden; background-color: #1a1a1a; }
+    body.modo-slides .menu-lateral, body.modo-slides header, body.modo-slides .menu-toggle, body.modo-slides #btn-slides { display: none !important; }
+    .slide-ativo {
+        display: flex !important; flex-direction: column; align-items: center; justify-content: flex-start;
+        position: fixed; top: 0; left: 0; width: 100vw; height: calc(100vh - 70px);
+        background: #ffffff; padding: 40px; z-index: 999; overflow-y: auto !important;
+        box-sizing: border-box; text-align: center;
+    }
+    .controles-slides {
+        position: fixed; bottom: 0; left: 0; width: 100%; height: 70px;
+        background: #2c3e50; color: white; display: none;
+        justify-content: space-between; align-items: center; padding: 0 20px; z-index: 1001; box-sizing: border-box;
+    }
+    body.modo-slides .controles-slides { display: flex; }
+    .info-lateral { flex: 1; font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: #bdc3c7; }
+    .botoes-centrais { display: flex; align-items: center; gap: 15px; justify-content: center; flex: 2; }
+    .btn-nav { padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    #contador-slide { font-family: 'Oswald', sans-serif; min-width: 60px; text-align: center; }
+</style>
+
+<div class="controles-slides">
+    <div id="slide-info-serie" class="info-lateral"></div>
+    <div class="botoes-centrais">
+        <button class="btn-nav" onclick="mudarSlide(-1)">⬅ Anterior</button>
+        <span id="contador-slide"></span>
+        <button class="btn-nav" onclick="mudarSlide(1)">Próximo ➡</button>
+        <button class="btn-nav" onclick="toggleSlides()" style="background:#e74c3c;">Sair</button>
+    </div>
+    <div id="slide-info-aula" class="info-lateral" style="text-align: right;"></div>
+</div>
+</body>
+</html>
