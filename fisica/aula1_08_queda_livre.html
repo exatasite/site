@@ -99,10 +99,10 @@
             </li>
 <li><strong>Descida:</strong> Movimento acelerado ($v &lt; 0$ e $a = -g$), idêntico à queda livre.</li>
 <li><strong>Propriedades de Simetria:</strong>
-<br/>1. O tempo de subida é igual ao tempo de descida ($t_s = t_d$).
-                <br/>2. O módulo da velocidade ao retornar ao ponto de partida é igual ao módulo da velocidade de lançamento ($|v| = v_0$).
-            </li>
-</ul>
+    <br/>Para lançamentos verticais em que o ponto de chegada está no mesmo nível (altura) do ponto de partida:
+    <br/>1. O tempo de subida é igual ao tempo de descida ($t_s = t_d$).
+    <br/>2. O módulo da velocidade ao retornar ao ponto de partida é igual ao módulo da velocidade de lançamento ($|v| = v_0$), mas com sentido oposto.
+</li></ul>
 <figure class="figura-aula">
     <img src="../imagens_fisica/aula1_08_lancamento_vertical.png" alt="Lançamento Vertical para Cima: comparação das convenções de eixo vertical positivo para cima e para baixo">
     <figcaption>Figura 3: Lançamento vertical para cima sob as duas convenções de orientação do eixo vertical.</figcaption>
@@ -267,14 +267,452 @@
 </section>
 <section class="TESTE" id="testes">
 <h3>🎓 TESTES (T 11 a 15)</h3>
-<div class="card" style="text-align:center; padding:60px 20px; background:#f8f9fa; border:2px dashed #3498db; border-radius:12px; margin-top:20px;">
-<h2 style="color:#3498db; font-size:2.5rem; margin-bottom:15px;">
-            🚧 EM BREVE!
-        </h2>
-<p style="font-size:1.2rem; color:#555;">
-            Questões de vestibulares serão disponibilizadas em breve.
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T 11: (ENEM/PPL 2024)</h4>
+    </div>
+
+    <div class="questao-enunciado">
+        <p>
+            Um experimento foi montado com o intuito de determinar o tempo
+            de queda livre de corpos com tamanhos e massas distintas. Para
+            isso, utilizou-se uma prateleira a 50,0 cm do chão, onde foram
+            colocadas três frutas, conforme a figura. Em um determinado
+            instante, a prateleira foi removida, liberando todas as frutas
+            simultaneamente.
         </p>
-</div>
+
+        <figure class="figura-questao">
+            <img src="../imagens_fisica/aula1_08_T11.png"
+                 alt="Três frutas, uma melancia, um melão e uma maçã, posicionadas sobre uma prateleira a 50 centímetros do chão."
+                 loading="lazy">
+        </figure>
+
+        <p>
+            Considere o tempo de queda da melancia como \(t_1\), do melão
+            como \(t_2\) e da maçã como \(t_3\).
+        </p>
+
+        <p>
+            Desprezando-se as forças dissipativas, a relação entre os
+            tempos de queda das frutas é
+        </p>
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> \(t_1 = t_2 = t_3 \).</p>
+        <p><strong>B)</strong> \(t_1 > t_2 > t_3 \).</p>
+        <p><strong>C)</strong> \(t_1 < t_2 < t_3 \).</p>
+        <p><strong>D)</strong> \(t_1 > t_2 < t_3 \).</p>
+        <p><strong>E)</strong> \(t_1 < t_2 > t_3 \).</p>
+    </div>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">
+        Ver Gabarito e Resolução
+    </button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Resposta: Alternativa A.</strong></p>
+
+        <p>
+            Desprezando a resistência do ar, todos os corpos próximos
+            à superfície da Terra apresentam a mesma aceleração
+            gravitacional, independentemente de suas massas e dimensões.
+        </p>
+
+        <p>
+            Como as três frutas são liberadas simultaneamente e partem
+            da mesma altura, todas realizam queda livre sob as mesmas
+            condições.
+        </p>
+
+        <p>
+            O tempo de queda depende da altura e da aceleração
+            gravitacional:
+        </p>
+
+        \[
+        h=\frac{gt^2}{2}
+        \]
+
+        <p>
+            Portanto, as três frutas atingem o chão simultaneamente:
+        </p>
+
+        \[
+        \boxed{t_1=t_2=t_3}
+        \]
+
+        <p><strong>Resposta: Alternativa A.</strong></p>
+    </div>
+</article>
+
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T 12: (ENEM 2023)</h4>
+    </div>
+
+    <div class="questao-enunciado">
+        <p>
+            Um professor lança uma esfera verticalmente para cima, a qual
+            retorna, depois de alguns segundos, ao ponto de lançamento.
+            Em seguida, lista em um quadro todas as possibilidades para
+            as grandezas cinemáticas.
+        </p>
+
+        <figure class="figura-questao">
+            <table style="width:100%; border-collapse:collapse; text-align:center;">
+                <thead>
+                    <tr>
+                        <th style="border:1px solid #888; padding:8px;">Grandeza cinemática</th>
+                        <th style="border:1px solid #888; padding:8px;">Módulo</th>
+                        <th style="border:1px solid #888; padding:8px;">Sentido</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="3" style="border:1px solid #888; padding:8px;">Velocidade</td>
+                        <td style="border:1px solid #888; padding:8px;">\(v \neq 0\)</td>
+                        <td style="border:1px solid #888; padding:8px;">Para cima</td>
+                    </tr>
+                    <tr>
+                        <td style="border:1px solid #888; padding:8px;">\(v \neq 0\)</td>
+                        <td style="border:1px solid #888; padding:8px;">Para baixo</td>
+                    </tr>
+                    <tr>
+                        <td style="border:1px solid #888; padding:8px;">\(v = 0\)</td>
+                        <td style="border:1px solid #888; padding:8px;">Indefinido*</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="3" style="border:1px solid #888; padding:8px;">Aceleração</td>
+                        <td style="border:1px solid #888; padding:8px;">\(a \neq 0\)</td>
+                        <td style="border:1px solid #888; padding:8px;">Para cima</td>
+                    </tr>
+                    <tr>
+                        <td style="border:1px solid #888; padding:8px;">\(a \neq 0\)</td>
+                        <td style="border:1px solid #888; padding:8px;">Para baixo</td>
+                    </tr>
+                    <tr>
+                        <td style="border:1px solid #888; padding:8px;">\(a = 0\)</td>
+                        <td style="border:1px solid #888; padding:8px;">Indefinido*</td>
+                    </tr>
+                </tbody>
+            </table>
+            <figcaption>
+                *Grandezas com módulo nulo não têm sentido definido.
+            </figcaption>
+        </figure>
+
+        <p>
+            Ele solicita aos alunos que analisem as grandezas cinemáticas
+            no instante em que a esfera atinge a altura máxima, escolhendo
+            uma combinação para os módulos e sentidos da velocidade e da
+            aceleração.
+        </p>
+
+        <p>
+            A escolha que corresponde à combinação correta é
+        </p>
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> \(v = 0\) e \(a \neq 0\) para cima.</p>
+        <p><strong>B)</strong> \(v \neq 0\) para cima e \(a = 0\).</p>
+        <p><strong>C)</strong> \(v = 0\) e \(a \neq 0\) para baixo.</p>
+        <p><strong>D)</strong> \(v \neq 0\) para cima e \(a \neq 0\) para cima.</p>
+        <p><strong>E)</strong> \(v \neq 0\) para baixo e \(a \neq 0\) para baixo.</p>
+    </div>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">
+        Ver Gabarito e Resolução
+    </button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Resposta: Alternativa C.</strong></p>
+
+        <p>
+            No ponto mais alto da trajetória, a esfera atinge
+            instantaneamente o repouso antes de iniciar a descida.
+            Portanto, sua velocidade é nula (\(v = 0\)).
+        </p>
+
+        <p>
+            Entretanto, a aceleração da gravidade continua atuando
+            durante todo o movimento, inclusive no ponto mais alto.
+            Seu módulo é diferente de zero e seu sentido é para baixo.
+        </p>
+
+        <p>
+            Assim, nesse instante, temos:
+        </p>
+
+        \[
+        v = 0 \qquad \text{e} \qquad a \neq 0
+        \]
+
+        <p>
+            A velocidade é nula e a aceleração aponta para baixo.
+        </p>
+
+        <p><strong>Resposta: Alternativa C.</strong></p>
+    </div>
+</article>
+
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T 13: (ENEM 2021)</h4>
+    </div>
+
+    <div class="questao-enunciado">
+        <p>
+            No seu estudo sobre a queda dos corpos, Aristóteles afirmava
+            que se abandonarmos corpos leves e pesados de uma mesma altura,
+            o mais pesado chegaria mais rápido ao solo. Essa ideia está
+            apoiada em algo que é difícil de refutar, a observação direta
+            da realidade baseada no senso comum.
+        </p>
+
+        <p>
+            Após uma aula de física, dois colegas estavam discutindo sobre
+            a queda dos corpos, e um tentava convencer o outro de que tinha
+            razão:
+        </p>
+
+        <p>
+            Colega A: “O corpo mais pesado cai mais rápido que um menos
+            pesado, quando largado de uma mesma altura. Eu provo, largando
+            uma pedra e uma rolha. A pedra chega antes. Pronto! Tá provado!”.
+        </p>
+
+        <p>
+            Colega B: “Eu não acho! Peguei uma folha de papel esticado e
+            deixei cair. Quando amassei, ela caiu mais rápido. Como isso é
+            possível? Se era a mesma folha de papel, deveria cair do mesmo
+            jeito. Tem que ter outra explicação!”.
+        </p>
+
+        <p>
+            HÜLSENDEGER, M. Uma análise das concepções dos alunos sobre a
+            queda dos corpos. <strong>Caderno Brasileiro de Ensino de Física</strong>,
+            n. 3, dez. 2004 (adaptado).
+        </p>
+
+        <p>
+            O aspecto físico comum que explica a diferença de comportamento
+            dos corpos em queda nessa discussão é o(a)
+        </p>
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> peso dos corpos.</p>
+        <p><strong>B)</strong> resistência do ar.</p>
+        <p><strong>C)</strong> massa dos corpos.</p>
+        <p><strong>D)</strong> densidade dos corpos.</p>
+        <p><strong>E)</strong> aceleração da gravidade.</p>
+    </div>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">
+        Ver Gabarito e Resolução
+    </button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Resposta: Alternativa B.</strong></p>
+
+        <p>
+            A diferença no tempo de queda dos corpos é explicada pela
+            resistência do ar, uma força que se opõe ao movimento e
+            influencia a queda dos objetos.
+        </p>
+
+        <p>
+            No caso da pedra e da rolha, a resistência do ar produz efeitos
+            diferentes em cada corpo. Da mesma forma, uma folha de papel
+            esticada sofre maior influência dessa força do que a mesma
+            folha amassada, devido à diferença na área de contato com o ar.
+        </p>
+
+        <p>
+            Quando desprezamos a resistência do ar, todos os corpos
+            abandonados da mesma altura e em repouso caem com a mesma
+            aceleração gravitacional, independentemente de suas massas.
+        </p>
+
+        <p><strong>Resposta: Alternativa B.</strong></p>
+    </div>
+</article>
+
+
+
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T 14: (PUC-MG)</h4>
+    </div>
+
+    <div class="questao-enunciado">
+        <p>
+            Um helicóptero está descendo verticalmente e, quando está
+            a 100 m de altura, um pequeno objeto se solta dele e cai
+            em direção ao solo, levando 4 s para atingi-lo.
+        </p>
+
+        <figure class="figura-questao">
+            <img src="../imagens_fisica/aula1_08_T14.png"
+                 alt="Helicóptero descendo verticalmente a 100 metros do solo e objeto sendo liberado, com tempo de queda de 4 segundos."
+                 loading="lazy">
+        </figure>
+
+        <p>
+            Considerando-se \(g = 10\,\text{m/s}^2\), a velocidade
+            de descida do helicóptero, no momento em que o objeto
+            se soltou, vale em km/h:
+        </p>
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> 25 km/h.</p>
+        <p><strong>B)</strong> 144 km/h.</p>
+        <p><strong>C)</strong> 108 km/h.</p>
+        <p><strong>D)</strong> 18 km/h.</p>
+    </div>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">
+        Ver Gabarito e Resolução
+    </button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Resposta: Alternativa D.</strong></p>
+
+        <p>
+            No instante em que o objeto se solta, ele possui a mesma
+            velocidade vertical do helicóptero. Como o helicóptero
+            está descendo, essa velocidade inicial é orientada para
+            baixo.
+        </p>
+
+        <p>
+            Adotando o sentido para baixo como positivo, utilizamos
+            a equação horária do movimento uniformemente variado:
+        </p>
+
+        \[
+        \Delta S=v_0t+\frac{gt^2}{2}
+        \]
+
+        <p>Substituindo os valores:</p>
+
+        \[
+        100=4v_0+\frac{10\cdot 4^2}{2}
+        \]
+
+        \[
+        100=4v_0+80
+        \]
+
+        \[
+        4v_0=20
+        \]
+
+        \[
+        v_0=5\,\text{m/s}
+        \]
+
+        <p>
+            Convertendo para km/h:
+        </p>
+
+        \[
+        v_0=5\cdot 3,6=18\,\text{km/h}
+        \]
+
+        <p>
+            Portanto, a velocidade de descida do helicóptero era
+            de 18 km/h.
+        </p>
+
+        <p><strong>Resposta: Alternativa D.</strong></p>
+    </div>
+</article>
+
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T 15: (UERJ)</h4>
+    </div>
+
+    <div class="questao-enunciado">
+        <p>
+            Um motorista observa um menino arremessando uma bola para o ar.
+        </p>
+
+        <p>
+            Suponha que a altura alcançada por essa bola, a partir do
+            ponto em que é lançada, seja de 50 cm.
+        </p>
+
+        <p>
+            A velocidade, em m/s, com que o menino arremessa essa bola
+            pode ser estimada em (considere \(g = 10\,\text{m/s}^2\)):
+        </p>
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> 1,4 m/s.</p>
+        <p><strong>B)</strong> 3,2 m/s.</p>
+        <p><strong>C)</strong> 5,0 m/s.</p>
+        <p><strong>D)</strong> 9,8 m/s.</p>
+        <p><strong>E)</strong> 4,7 m/s.</p>
+    </div>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">
+        Ver Gabarito e Resolução
+    </button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Resposta: Alternativa B.</strong></p>
+
+        <p>
+            No ponto mais alto da trajetória, a velocidade da bola
+            é nula (\(v = 0\)). A aceleração da gravidade atua para
+            baixo durante todo o movimento.
+        </p>
+
+        <p>
+            Convertendo a altura para metros:
+        </p>
+
+        \[
+        \Delta S = 50\,\text{cm} = 0,5\,\text{m}
+        \]
+
+        <p>
+            Aplicando a equação de Torricelli, considerando o sentido
+            para cima como positivo:
+        </p>
+
+        \[
+        v^2=v_0^2+2a\Delta S
+        \]
+
+        \[
+        0^2=v_0^2+2(-10)(0,5)
+        \]
+
+        \[
+        v_0^2=10
+        \]
+
+        \[
+        v_0=\sqrt{10}\approx 3,16\,\text{m/s}
+        \]
+
+        <p>
+            Aproximando, a velocidade inicial é de \(3,2\,\text{m/s}\).
+        </p>
+
+        <p><strong>Resposta: Alternativa B.</strong></p>
+    </div>
+</article>
+
+
 </section>
 </div>
 </main>
