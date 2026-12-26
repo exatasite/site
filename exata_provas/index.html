@@ -61,6 +61,7 @@ input[type=text],select,textarea{width:100%;padding:6px 8px;border:1px solid var
 .cols2 .qs{display:grid;grid-template-columns:1fr 1fr;column-gap:26px;align-items:start}.cols2 .pq{border-bottom:1px dotted #bbb;padding-bottom:6px}
 .pq{break-inside:avoid;margin-bottom:14px;font-size:13px}
 .pq .nm{font-weight:bold}
+.pq .resp div{height:26px;border-bottom:1px solid #bbb}
 .pq .alt{margin:6px 0 6px 2px;line-height:1.9}.pq img{max-width:100%;max-height:8.5cm;width:auto;height:auto;object-fit:contain;display:block;margin:6px auto}
 .pq table{border-collapse:collapse}.pq td,.pq th{border:1px solid #666;padding:2px 6px;font-size:12px}
 .gabpg{page-break-before:always;padding-top:10px}
@@ -98,6 +99,8 @@ input[type=text],select,textarea{width:100%;padding:6px 8px;border:1px solid var
     <div class="chips" id="fSerie"></div>
     <label class="l">Dificuldade</label>
     <div class="chips" id="fDif"></div>
+    <label class="l">Tipo</label>
+    <div class="chips" id="fTipo"></div>
     <label class="l">Prova</label>
     <div class="chips" id="fBanca"></div>
     <label class="l">Ano</label>
@@ -232,6 +235,7 @@ function montaFiltros(){
   $('fAssunto').innerHTML=h;
   $('fSerie').innerHTML=[1,2,3].map(s=>'<label><input type="checkbox" data-f="serie" value="'+s+'"><span>'+s+'º ano</span></label>').join('');
   $('fDif').innerHTML=DIFS.map(s=>'<label><input type="checkbox" data-f="dif" value="'+s+'"><span>'+s+'</span></label>').join('');
+  $('fTipo').innerHTML=[['objetiva','Objetiva'],['discursiva','Discursiva']].map(s=>'<label><input type="checkbox" data-f="tipo" value="'+s[0]+'"><span>'+s[1]+'</span></label>').join('');
   const bancas=[...new Set(QD.map(q=>q.banca||'ENEM'))].sort();
   $('fBanca').innerHTML=bancas.map(s=>'<label><input type="checkbox" data-f="banca" value="'+s+'"><span>'+s+'</span></label>').join('');
   const anos=[...new Set(QD.map(q=>q.ano))].filter(Boolean).sort();
@@ -259,7 +263,7 @@ function marcarTodos(f,v){if(f==='arv')document.querySelectorAll('.gchk').forEac
 function limparFiltros(){document.querySelectorAll('[data-f],.gchk,#fFig,#fSemFig,#fAnul').forEach(e=>e.checked=false);$('busca').value='';aplicar()}
 const plain=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 function aplicar(){
-  const A=vals('arv'),S=vals('serie').map(Number),D=vals('dif'),Y=vals('ano').map(Number),BC=vals('banca');
+  const A=vals('arv'),S=vals('serie').map(Number),D=vals('dif'),Y=vals('ano').map(Number),BC=vals('banca'),TP=vals('tipo');
   const b=plain($('busca').value.trim());
   const fig=$('fFig').checked,sfig=$('fSemFig').checked,anul=$('fAnul').checked;
   filtrados=Q.filter(q=>{
@@ -270,6 +274,7 @@ function aplicar(){
     if(D.length&&!D.includes(q.dificuldade))return false;
     if(Y.length&&!Y.includes(q.ano))return false;
     if(BC.length&&!BC.includes(q.banca||'ENEM'))return false;
+    if(TP.length&&!TP.includes(q.tipo||'objetiva'))return false;
     const tf=(q.figuras&&q.figuras.length)||q.alternativas_imagem;
     if(fig&&!tf)return false;if(sfig&&tf)return false;
     if(b&&!plain(q.enunciado+' '+q.topico+' '+q.assunto).includes(b))return false;
@@ -285,6 +290,7 @@ function corpo(q,paraProva){
   if(!paraProva&&q.fonte_figura)h+='<div class="fonte">'+q.fonte_figura+'</div>';
   if(q.alternativas){for(const k of Object.keys(q.alternativas))h+='<div class="alt"><b>'+k+')</b> '+mdi(q.alternativas[k])+'</div>'}
   if(q.alternativas_imagem)h+='<img src="'+q.alternativas_imagem+'" alt="alternativas">';
+  if(paraProva&&q.tipo==='discursiva')h+='<div class="resp">'+'<div></div>'.repeat(12)+'</div>';
   return h;
 }
 const resDe=q=>q.resol_txt!==undefined?q.resol_txt:RES[q.id];
@@ -394,7 +400,7 @@ function htmlVersao(v,multi){
      ($('cInst').value?'<div style="text-align:center;font-size:13px">'+esc($('cInst').value)+'</div>':'')+
      '<div class="row"><div>Aluno(a): </div><div style="flex:.5">Nº: </div></div>'+
      '<div class="row"><div>Professor(a): '+esc($('cProf').value)+'</div><div>Turma: '+esc($('cTurma').value)+'</div><div>Data: '+esc($('cData').value)+'</div><div style="flex:.5">Nota: </div></div></div>';
-  if($('cInstr').value.trim())h+='<p class="pg-inst">'+esc($('cInstr').value)+'</p>';
+  if(instrucoes(qs))h+='<p class="pg-inst">'+esc(instrucoes(qs))+'</p>';
   h+='<div class="qs">';
   qs.forEach((q,i)=>{
     h+='<div class="pq"><div><span class="nm">QUESTÃO '+(i+1)+'</span>'+($('oOrigem').checked?' <small>('+q.origem+')</small>':'')+'</div>'+corpo(q,true)+'</div>';
@@ -412,6 +418,11 @@ function htmlVersao(v,multi){
         (r?'<div class="resb">'+Tx.html(r,false,[])+'</div>':'<p><i>Resolução não disponível para esta questão.</i></p>')+'</div>'}).join('')+'</div>';
   }
   return h;
+}
+function instrucoes(qs){
+  const t=$('cInstr').value.trim();
+  if(!qs.some(q=>q.tipo==='discursiva'))return t;
+  return t.replace('Cada questão tem apenas uma alternativa correta.','Nas questões objetivas, há apenas uma alternativa correta. Nas discursivas, apresente os cálculos.');
 }
 function gabaritoMestre(vs){
   const n=vs[0].qs.length;
@@ -441,7 +452,7 @@ async function baixarWord(btn){
   try{
     const vs=versoes(),multi=vs.length>1;
     for(const v of vs){
-      const arqs=await WordExport.gerar({titulo:$('cTit').value+(multi?' - Versao '+v.letra:''),inst:$('cInst').value,prof:$('cProf').value,turma:$('cTurma').value,data:$('cData').value,instr:$('cInstr').value,
+      const arqs=await WordExport.gerar({titulo:$('cTit').value+(multi?' - Versao '+v.letra:''),inst:$('cInst').value,prof:$('cProf').value,turma:$('cTurma').value,data:$('cData').value,instr:instrucoes(v.qs),
         origem:$('oOrigem').checked,col2:$('o2col').checked,gab:$('oGab').checked,resol:$('oResol').checked,gabSep:$('oGabSep').checked,questoes:v.qs});
       for(const a of arqs){const u=URL.createObjectURL(a.blob);const l=document.createElement('a');l.href=u;l.download=a.nome;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
       if(multi)await new Promise(r=>setTimeout(r,700));
@@ -457,7 +468,7 @@ function abrirEditor(id){
   reg(id);const q=porId[id];if(!q)return;edId=id;
   $('edEnun').value=q.enunciado;
   const tem=!!q.alternativas;
-  $('edAltBox').style.display=tem?'block':'none';$('edAltImg').style.display=tem?'none':'block';
+  $('edAltBox').style.display=tem?'block':'none';$('edAltImg').style.display=tem||!q.alternativas_imagem?'none':'block';
   if(tem){const ks=Object.keys(q.alternativas).sort();
     $('edAlts').innerHTML=ks.map(k=>'<div style="display:flex;gap:6px;margin:3px 0"><b style="width:22px">'+k+')</b><input type="text" class="edA" data-k="'+k+'" style="flex:1" value=""></div>').join('');
     document.querySelectorAll('.edA').forEach(e=>e.value=q.alternativas[e.dataset.k]);

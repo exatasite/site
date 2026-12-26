@@ -154,6 +154,7 @@ window.WordExport=(function(){
       const ctx={maths:[],figs:[q.alternativas_imagem],maxW:o.maxW,maxH:o.maxH};
       x+=P(this.drawing(q.alternativas_imagem,o.maxW,o.maxH),{jc:'center',after:100});
     }
+    if(q.tipo==='discursiva'){for(let k=0;k<12;k++)x+=P(run('_'.repeat(opt.col2?36:80),{sz:18}),{after:120});}
     return x;
   };
 
@@ -174,11 +175,12 @@ window.WordExport=(function(){
   }
 
   function gabarito(qs,o){
+    const lr=qs.some(q=>q.tipo==='discursiva')?5200:1800;
     let x=P(run('Gabarito – '+(o.titulo||''),{b:1,sz:28}),{jc:'center',after:160});
     const bd='<w:tcBorders>'+['top','left','bottom','right'].map(b=>'<w:'+b+' w:val="single" w:sz="6" w:space="0" w:color="000000"/>').join('')+'</w:tcBorders>';
     const c=(t,f,w,fill)=>'<w:tc><w:tcPr><w:tcW w:w="'+w+'" w:type="dxa"/>'+bd+(fill?'<w:shd w:val="clear" w:color="auto" w:fill="'+fill+'"/>':'')+'</w:tcPr>'+P(run(t,f||{}),{jc:'center',after:30,before:30})+'</w:tc>';
-    x+='<w:tbl><w:tblPr><w:jc w:val="center"/></w:tblPr><w:tblGrid><w:gridCol w:w="1500"/><w:gridCol w:w="1800"/><w:gridCol w:w="3000"/></w:tblGrid><w:tr>'+c('Questão',{b:1},1500,'D9E2F3')+c('Resposta',{b:1},1800,'D9E2F3')+c('Origem',{b:1},3000,'D9E2F3')+'</w:tr>';
-    qs.forEach((q,i)=>{x+='<w:tr>'+c(String(i+1),{},1500)+c(q.anulada?'ANULADA':(q.gabarito||'—'),{b:1},1800)+c(q.origem+' Q'+q.numero_original,{},3000)+'</w:tr>'});
+    x+='<w:tbl><w:tblPr><w:jc w:val="center"/></w:tblPr><w:tblGrid><w:gridCol w:w="1500"/><w:gridCol w:w="'+lr+'"/><w:gridCol w:w="3000"/></w:tblGrid><w:tr>'+c('Questão',{b:1},1500,'D9E2F3')+c('Resposta',{b:1},lr,'D9E2F3')+c('Origem',{b:1},3000,'D9E2F3')+'</w:tr>';
+    qs.forEach((q,i)=>{x+='<w:tr>'+c(String(i+1),{},1500)+c(q.anulada?'ANULADA':(q.gabarito||'—'),{b:1},lr)+c(q.origem+' Q'+q.numero_original,{},3000)+'</w:tr>'});
     x+='</w:tbl>';
     if(qs.some(q=>q.gabarito_oficial===false))x+=P(run('Atenção: há respostas de 2026 calculadas, ainda não oficiais.',{i:1,sz:18}),{before:120});
     return x;
