@@ -21,7 +21,7 @@
 <section class="conteudo-teorico-completo" id="teoria">
 <div class="passo-teoria"><h3>📖 Lançamento Horizontal</h3><h4>1. O que caracteriza o lançamento horizontal?</h4><p>Um corpo realiza lançamento horizontal quando deixa uma superfície ou dispositivo com velocidade inicial dirigida horizontalmente, sem componente vertical inicial. Depois de abandonar o lançador, se a resistência do ar for desprezada, a única aceleração é a da gravidade, vertical e para baixo.</p><p>O movimento não é horizontal durante toda a trajetória: a gravidade faz surgir uma componente vertical de velocidade, enquanto a componente horizontal permanece constante. A trajetória, portanto, é parabólica.</p></div>
 <div class="passo-teoria"><h4>2. Decomposição do movimento</h4><p>Para estudar o fenômeno, adotamos o eixo $x$ horizontal, positivo no sentido do lançamento, e o eixo $y$ vertical, positivo para cima. A origem pode ser colocada no solo diretamente abaixo do ponto de lançamento ou no próprio ponto de lançamento; as equações mudam conforme a origem escolhida. Aqui, usamos $x=0$ no ponto de lançamento e medimos a altura $y$ a partir do solo.</p><ul><li><strong>Eixo horizontal:</strong> a força gravitacional não possui componente horizontal. Assim, $a_x=0$ e $v_x=v_0$.</li><li><strong>Eixo vertical:</strong> a velocidade vertical inicial é zero, $v_{y0}=0$, e a aceleração é $a_y=-g$.</li></ul>
-<figure class="figura-aula figura-grande"><img src="../imagens_fisica/aula1_11_trajetoria_lancamento_horizontal.png" alt="Trajetória parabólica de um projétil lançado horizontalmente, com componentes horizontal e vertical"><figcaption>Figura 1: A componente horizontal da velocidade é constante; a componente vertical aumenta em módulo devido à gravidade. Esquema ilustrativo, não necessariamente em escala.</figcaption></figure></div>
+<figure class="figura-aula figura-grande"><img src="../imagens_fisica/aula1_11_trajetoria_lancamento_horizontal.png" alt="Trajetória parabólica de um projétil lançado horizontalmente, com componentes horizontal e vertical"><figcaption>Lançamento horizontal no vácuo. Esquema ilustrativo, não necessariamente em escala.</figcaption></figure></div>
 <div class="passo-teoria"><h4>3. Equações do movimento horizontal</h4><p>Como a aceleração horizontal é nula, aplicamos as equações do movimento uniforme:</p><p>$$x=x_0+v_0t$$</p><p>Como escolhemos $x_0=0$, fica $\boxed{x=v_0t}$. Nessa expressão, $x$ é a posição horizontal (m), $v_0$ é a velocidade inicial horizontal (m/s) e $t$ é o tempo (s). A relação vale enquanto o corpo está em voo e a resistência do ar é desprezada.</p></div>
 <div class="passo-teoria"><h4>4. Equações do movimento vertical</h4><p>O movimento vertical é uma queda livre a partir do repouso vertical. Com o eixo positivo para cima, a aceleração é $-g$:</p><p>$$y=h-\frac{gt^2}{2} \qquad v_y=-gt$$</p><p>$y$ e $h$ são alturas em metros, $g$ é o módulo da aceleração da gravidade (em problemas próximos à superfície terrestre, costuma-se usar $9,8\,\text{m/s}^2$ ou, quando indicado, $10\,\text{m/s}^2$). A velocidade vertical inicial é zero. A expressão da altura é válida até o instante em que o corpo atinge o nível considerado como solo.</p><figure class="figura-aula figura-grande"><img src="../imagens_fisica/aula1_11_componentes_movimento.png" alt="Gráficos da posição horizontal linear e da altura parabólica em função do tempo"><figcaption>Figura 2: As posições horizontal e vertical variam de formas diferentes, embora compartilhem o mesmo tempo de voo.</figcaption></figure></div>
 <div class="passo-teoria"><h4>5. Tempo de queda e alcance horizontal</h4><p>Quando o corpo chega ao solo, sua altura é $y=0$. Substituindo na equação vertical:</p><p>$$0=h-\frac{gt_q^2}{2}\quad\Rightarrow\quad t_q=\sqrt{\frac{2h}{g}}$$</p><p>O tempo de queda depende da altura e da gravidade, mas não da velocidade horizontal. O alcance é a distância horizontal percorrida durante esse tempo:</p><p>$$\boxed{R=v_0\sqrt{\frac{2h}{g}}}$$</p><p>Essa conclusão supõe solo horizontal no nível de referência, velocidade inicial estritamente horizontal e ausência de resistência do ar. Para uma mesma altura, duplicar $v_0$ duplica o alcance; para uma mesma velocidade, quadruplicar a altura duplica o tempo de queda e o alcance.</p></div>
@@ -30,8 +30,8 @@
 </section>
 <section class="aplicacoes-reais" id="aplicacoes"><h3>💡 Física em Ação</h3><div class="cards-aplicacao"><div class="card"><h4>Jato de água saindo de uma bancada</h4><p>Ao sair horizontalmente de uma abertura, a água começa a cair enquanto avança. A curvatura do jato ilustra a combinação entre movimento horizontal e queda vertical.</p></div><div class="card" style="border-left-color:#2ecc71;"><h4>Robótica e transporte de objetos</h4><p>Em modelos simplificados, prever onde um objeto lançado de uma plataforma atingirá o chão exige estimar sua velocidade horizontal e o tempo de queda determinado pela altura.</p></div></div></section>
 <section class="questoes-resolvidas" id="resolvidas"><h3>✅ Exercícios Resolvidos (R1 a R5)</h3>
-<article class="questao"><h4>R1: Tempo de queda</h4><p><strong>Enunciado:</strong> Uma esfera sai horizontalmente de uma mesa de $1,25\,\text{m}$ de altura. Despreze a resistência do ar e adote $g=10\,\text{m/s}^2$. Determine o tempo até tocar o chão.</p><div class="resolucao-bloco"><p><strong>Dados:</strong> $h=1,25\,\text{m}$; $g=10\,\text{m/s}^2$; $v_{y0}=0$. Solicita-se $t_q$.</p><p>Usamos a equação vertical, pois a altura depende da aceleração gravitacional e não da velocidade horizontal:</p>$$t_q=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2(1,25)}{10}}=\sqrt{0,25}=\mathbf{0,50\,\text{s}}$$<p><strong>Interpretação:</strong> a esfera permanece em voo por meio segundo, qualquer que seja sua velocidade horizontal inicial, dentro do modelo adotado.</p></div></article>
-<article class="questao"><h4>R2: Alcance horizontal</h4><p><strong>Enunciado:</strong> Uma bolinha deixa uma plataforma de $0,80\,\text{m}$ de altura com velocidade horizontal de $3,0\,\text{m/s}$. Adote $g=10\,\text{m/s}^2$. A que distância horizontal da borda ela atinge o chão?</p><div class="resolucao-bloco"><p><strong>Dados:</strong> $h=0,80\,\text{m}$; $v_0=3,0\,\text{m/s}$; $g=10\,\text{m/s}^2$.</p><p>Primeiro calculamos o tempo de queda: $t_q=\sqrt{2h/g}=\sqrt{1,6/10}=\sqrt{0,16}=0,40\,\text{s}$. No eixo horizontal, $R=v_0t_q$.</p>$$R=3,0\times0,40=\mathbf{1,2\,\text{m}}$$<p>O alcance previsto é $1,2\,\text{m}$, supondo que o chão esteja no nível indicado e que o ar não altere o movimento.</p></div></article>
+<article class="questao"><h4>R1: Tempo de queda</h4><p><strong>Enunciado:</strong> Uma esfera sai horizontalmente de uma mesa de $1,25\,\text{m}$ de altura. Despreze a resistência do ar e adote $g=10\,\text{m/s}^2$. Determine o tempo até tocar o chão.</p><figure class="figura-aula figura-grande"><img src="../imagens_fisica/aula1_11_R1_tempo_queda.png" alt="Esfera lançada horizontalmente de mesa de 1,25 m." loading="lazy"></figure><div class="resolucao-bloco"><p><strong>Dados:</strong> $h=1,25\,\text{m}$; $g=10\,\text{m/s}^2$; $v_{y0}=0$. Solicita-se $t_q$.</p><p>Usamos a equação vertical, pois a altura depende da aceleração gravitacional e não da velocidade horizontal:</p>$$t_q=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2(1,25)}{10}}=\sqrt{0,25}=\mathbf{0,50\,\text{s}}$$<p><strong>Interpretação:</strong> a esfera permanece em voo por meio segundo, qualquer que seja sua velocidade horizontal inicial, dentro do modelo adotado.</p></div></article>
+<article class="questao"><h4>R2: Alcance horizontal</h4><p><strong>Enunciado:</strong> Uma bolinha deixa uma plataforma de $0,80\,\text{m}$ de altura com velocidade horizontal de $3,0\,\text{m/s}$. Adote $g=10\,\text{m/s}^2$. A que distância horizontal da borda ela atinge o chão?</p><figure class="figura-aula figura-grande"><img src="../imagens_fisica/aula1_11_R2_alcance.png" alt="Bolinha lançada de plataforma de 0,80 m com velocidade inicial de 3,0 m/s." loading="lazy"></figure><div class="resolucao-bloco"><p><strong>Dados:</strong> $h=0,80\,\text{m}$; $v_0=3,0\,\text{m/s}$; $g=10\,\text{m/s}^2$.</p><p>Primeiro calculamos o tempo de queda: $t_q=\sqrt{2h/g}=\sqrt{1,6/10}=\sqrt{0,16}=0,40\,\text{s}$. No eixo horizontal, $R=v_0t_q$.</p>$$R=3,0\times0,40=\mathbf{1,2\,\text{m}}$$<p>O alcance previsto é $1,2\,\text{m}$, supondo que o chão esteja no nível indicado e que o ar não altere o movimento.</p></div></article>
 <article class="questao"><h4>R3: Determinação da velocidade inicial</h4><p><strong>Enunciado:</strong> Um objeto lançado horizontalmente de uma altura de $5,0\,\text{m}$ cai a $6,0\,\text{m}$ da vertical da borda. Considerando $g=10\,\text{m/s}^2$, determine sua velocidade horizontal inicial.</p><div class="resolucao-bloco"><p><strong>Dados:</strong> $h=5,0\,\text{m}$; $R=6,0\,\text{m}$; $g=10\,\text{m/s}^2$.</p><p>O tempo é obtido pela queda vertical: $t_q=\sqrt{2(5,0)/10}=\sqrt{1}=1,0\,\text{s}$. No eixo horizontal, $R=v_0t_q$, portanto $v_0=R/t_q$.</p>$$v_0=\frac{6,0}{1,0}=\mathbf{6,0\,\text{m/s}}$$<p>A velocidade inicial era horizontal e tinha módulo de $6,0\,\text{m/s}$.</p></div></article>
 <article class="questao"><h4>R4: Velocidade vertical e velocidade resultante</h4><p><strong>Enunciado:</strong> Um projétil é lançado horizontalmente a $8,0\,\text{m/s}$ de uma altura de $20\,\text{m}$. Adote $g=10\,\text{m/s}^2$. Determine (a) o tempo de queda, (b) a componente vertical da velocidade no impacto e (c) o módulo da velocidade resultante imediatamente antes de tocar o solo.</p><div class="resolucao-bloco"><p><strong>Dados:</strong> $v_0=8,0\,\text{m/s}$; $h=20\,\text{m}$; $g=10\,\text{m/s}^2$.</p><p><strong>(a) Tempo:</strong> $t_q=\sqrt{2h/g}=\sqrt{40/10}=2,0\,\text{s}$.</p><p><strong>(b) Componente vertical:</strong> $v_y=-gt=-10(2,0)=\mathbf{-20\,\text{m/s}}$. O sinal negativo indica sentido para baixo.</p><p><strong>(c) Módulo da velocidade resultante:</strong> a componente horizontal continua sendo $v_x=8,0\,\text{m/s}$.</p>$$v=\sqrt{v_x^2+v_y^2}=\sqrt{8^2+20^2}=\sqrt{464}\approx\mathbf{21,5\,\text{m/s}}$$<p>A velocidade de impacto aponta para a frente e para baixo; seu módulo é maior que cada componente isoladamente.</p></div></article>
 <article class="questao"><h4>R5: Comparação entre duas alturas</h4><p><strong>Enunciado:</strong> Duas esferas são lançadas horizontalmente com a mesma velocidade de $4,0\,\text{m/s}$, uma de uma altura de $5,0\,\text{m}$ e outra de $20\,\text{m}$. Com $g=10\,\text{m/s}^2$, determine o tempo de queda e o alcance de cada esfera. Compare os resultados.</p><div class="resolucao-bloco"><p><strong>Esfera A:</strong> $h_A=5,0\,\text{m}$. $t_A=\sqrt{2(5)/10}=1,0\,\text{s}$; $R_A=4,0(1,0)=\mathbf{4,0\,\text{m}}$.</p><p><strong>Esfera B:</strong> $h_B=20\,\text{m}$. $t_B=\sqrt{2(20)/10}=2,0\,\text{s}$; $R_B=4,0(2,0)=\mathbf{8,0\,\text{m}}$.</p><p>A altura da segunda esfera é quatro vezes maior; por isso, seu tempo de queda é duas vezes maior, e o alcance também dobra. Isso decorre da dependência $t_q\propto\sqrt{h}$, não de uma relação linear entre altura e tempo.</p></div></article>
@@ -40,20 +40,425 @@
 <article class="questao"><h4>P6: Tempo de queda</h4><p><strong>Enunciado:</strong> Uma moeda é lançada horizontalmente de uma altura de $3,2\,\text{m}$. Use $g=10\,\text{m/s}^2$. Quanto tempo ela leva para chegar ao chão?</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> $$t=\sqrt{\frac{2h}{g}}=\sqrt{\frac{6,4}{10}}=\sqrt{0,64}=\mathbf{0,80\,\text{s}}$$</p></div></article>
 <article class="questao"><h4>P7: Alcance de um objeto</h4><p><strong>Enunciado:</strong> Uma bolinha sai horizontalmente de uma prateleira de $1,25\,\text{m}$ de altura a $2,0\,\text{m/s}$. Adote $g=10\,\text{m/s}^2$. Calcule o alcance.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> O tempo é $t=\sqrt{2(1,25)/10}=0,50\,\text{s}$. Assim, $R=v_0t=2,0(0,50)=\mathbf{1,0\,\text{m}}$.</p></div></article>
 <article class="questao"><h4>P8: Encontrando a velocidade horizontal</h4><p><strong>Enunciado:</strong> Um objeto cai de uma altura de $7,2\,\text{m}$ e atinge o solo a $9,0\,\text{m}$ da base. Considere $g=10\,\text{m/s}^2$. Determine $v_0$.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> O tempo é $t=\sqrt{2(7,2)/10}=\sqrt{1,44}=1,2\,\text{s}$. Logo, $v_0=R/t=9,0/1,2=\mathbf{7,5\,\text{m/s}}$.</p></div></article>
-<article class="questao"><h4>P9: Componente vertical após certo tempo</h4><p><strong>Enunciado:</strong> Um corpo é lançado horizontalmente. Qual é sua componente vertical da velocidade após $1,5\,\text{s}$? Adote $g=9,8\,\text{m/s}^2$.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> Com o sentido para cima positivo, $v_y=-gt=-9,8(1,5)=\mathbf{-14,7\,\text{m/s}}$. O sinal negativo indica velocidade para baixo.</p></div></article>
-<article class="questao"><h4>P10: Altura a partir do tempo de voo</h4><p><strong>Enunciado:</strong> Um pequeno objeto lançado horizontalmente leva $2,4\,\text{s}$ para atingir o solo. Use $g=10\,\text{m/s}^2$. De que altura foi lançado?</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> Como $h=\frac12gt^2$, temos $h=0,5(10)(2,4)^2=5(5,76)=\mathbf{28,8\,\text{m}}$.</p></div></article>
-<article class="questao"><h4>P11: Alcance com gravidade aproximada</h4><p><strong>Enunciado:</strong> Um pacote é lançado horizontalmente a $15\,\text{m/s}$ de uma altura de $45\,\text{m}$. Adote $g=10\,\text{m/s}^2$. Determine o tempo de queda e o alcance.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> Tempo: $t=\sqrt{2(45)/10}=\sqrt9=3,0\,\text{s}$. Alcance: $R=15(3,0)=\mathbf{45\,\text{m}}$.</p></div></article>
-<article class="questao"><h4>P12: Velocidade resultante</h4><p><strong>Enunciado:</strong> Uma esfera sai de uma mesa com $v_0=6,0\,\text{m/s}$ e atinge o chão após $0,80\,\text{s}$. Adote $g=10\,\text{m/s}^2$. Determine o módulo da velocidade imediatamente antes do impacto.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> A componente horizontal é $v_x=6,0\,\text{m/s}$ e a vertical é $v_y=-gt=-8,0\,\text{m/s}$. Portanto, $v=\sqrt{6^2+8^2}=\mathbf{10\,\text{m/s}}$.</p></div></article>
-<article class="questao"><h4>P13: Comparação de alcances</h4><p><strong>Enunciado:</strong> Dois corpos são lançados horizontalmente da mesma altura, com velocidades iniciais $5\,\text{m/s}$ e $12\,\text{m/s}$. Despreze o ar. Qual é a razão entre os alcances $R_2/R_1$?</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> O tempo de queda é igual, pois as alturas são iguais. Como $R=v_0t$, $R_2/R_1=v_{02}/v_{01}=12/5=\mathbf{2,4}$.</p></div></article>
-<article class="questao"><h4>P14: Lançamento a partir de um penhasco</h4><p><strong>Enunciado:</strong> Uma pedra é lançada horizontalmente a $10\,\text{m/s}$ de um penhasco de $80\,\text{m}$. Use $g=10\,\text{m/s}^2$. Calcule o tempo de queda, o alcance e o módulo da velocidade de impacto.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> Tempo: $t=\sqrt{160/10}=4,0\,\text{s}$. Alcance: $R=10(4)=\mathbf{40\,\text{m}}$. No impacto, $v_y=-40\,\text{m/s}$ e $v=\sqrt{10^2+40^2}=\sqrt{1700}\approx\mathbf{41,2\,\text{m/s}}$.</p></div></article>
-<article class="questao"><h4>P15: Análise conceitual</h4><p><strong>Enunciado:</strong> Dois objetos idênticos são lançados horizontalmente da mesma altura no mesmo instante, um com velocidade horizontal inicial maior que a do outro. Desprezando a resistência do ar, compare o tempo de queda e o alcance. Justifique.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> O tempo de queda é igual para ambos, porque depende apenas da altura e de $g$. O objeto com maior velocidade horizontal percorre maior alcance, pois $R=v_0t_q$ e o tempo é o mesmo.</p></div></article>
+
+<article class="questao"><h4>P9: Alcance com gravidade aproximada</h4><p><strong>Enunciado:</strong> Um pacote é lançado horizontalmente a $15\,\text{m/s}$ de uma altura de $45\,\text{m}$. Adote $g=10\,\text{m/s}^2$. Determine o tempo de queda e o alcance.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> Tempo: $t=\sqrt{2(45)/10}=\sqrt9=3,0\,\text{s}$. Alcance: $R=15(3,0)=\mathbf{45\,\text{m}}$.</p></div></article>
+
+
+<article class="questao">
+    <h4>P10: Velocidade resultante</h4>
+
+    <p><strong>Enunciado:</strong> Uma esfera sai de uma mesa com
+    $v_0=6,0\,\text{m/s}$ e atinge o chão após $0,80\,\text{s}$.
+    Adote $g=10\,\text{m/s}^2$. Determine o módulo da velocidade
+    imediatamente antes do impacto.</p>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">
+        Ver Gabarito e Resolução
+    </button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Resolução:</strong> A componente horizontal é
+        $v_x=6,0\,\text{m/s}$ e a vertical é
+        $v_y=-gt=-8,0\,\text{m/s}$. Portanto,</p>
+
+        <figure class="figura-aula figura-grande">
+            <img src="../imagens_fisica/aula1_11_P10_velocidade_resultante.png"
+                 alt="Triângulo vetorial com componentes horizontal de 6 m/s, vertical de 8 m/s e velocidade resultante de 10 m/s."
+                 loading="lazy">
+            <figcaption>Composição vetorial das componentes da velocidade imediatamente antes do impacto.</figcaption>
+        </figure>
+
+        <p>O módulo da velocidade resultante é:</p>
+
+        <p>\[
+        v=\sqrt{v_x^2+v_y^2}
+        =\sqrt{6^2+8^2}
+        =\mathbf{10\,\text{m/s}}.
+        \]</p>
+    </div>
+</article>
 </section>
-<section class="TESTE" id="testes"><h3>🎓 Testes (T16 a T20)</h3>
-<article class="questao"><h4>T16: Conceito de independência dos movimentos</h4><p><strong>Enunciado:</strong> (ExataSite) Um corpo é lançado horizontalmente de uma mesa. Desprezando o ar, qual afirmação é correta?</p><p>A) A velocidade horizontal aumenta. B) A aceleração horizontal é igual a $g$. C) A componente vertical inicial da velocidade é nula. D) O corpo não sofre aceleração. E) A velocidade resultante é constante.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Gabarito: alternativa C.</strong> A componente vertical inicial é zero; após o lançamento, a gravidade faz a velocidade vertical aumentar em módulo.</p></div></article>
-<article class="questao"><h4>T17: Tempo de queda</h4><p><strong>Enunciado:</strong> (ExataSite) Uma esfera é lançada horizontalmente de uma altura de $20\,\text{m}$. Adote $g=10\,\text{m/s}^2$. O tempo de queda é:</p><p>A) $1,0\,\text{s}$; B) $2,0\,\text{s}$; C) $4,0\,\text{s}$; D) $5,0\,\text{s}$; E) $10\,\text{s}$.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Gabarito: alternativa B.</strong> Pela equação vertical, $t=\sqrt{2h/g}=\sqrt{40/10}=2,0\,\text{s}$.</p></div></article>
-<article class="questao"><h4>T18: Alcance horizontal</h4><p><strong>Enunciado:</strong> (ExataSite) Uma bola sai horizontalmente a $4,0\,\text{m/s}$ de uma altura de $1,25\,\text{m}$. Use $g=10\,\text{m/s}^2$. O alcance é:</p><p>A) $0,50\,\text{m}$; B) $1,0\,\text{m}$; C) $2,0\,\text{m}$; D) $4,0\,\text{m}$; E) $5,0\,\text{m}$.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Gabarito: alternativa C.</strong> O tempo é $t=\sqrt{2(1,25)/10}=0,50\,\text{s}$. Então $R=4,0(0,50)=2,0\,\text{m}$.</p></div></article>
-<article class="questao"><h4>T19: Comparação com queda livre</h4><p><strong>Enunciado:</strong> (ExataSite) Do mesmo ponto e no mesmo instante, uma esfera é abandonada e outra é lançada horizontalmente. Desprezando a resistência do ar, qual chega primeiro ao solo plano?</p><p>A) A abandonada. B) A lançada horizontalmente. C) As duas chegam juntas. D) Depende da massa. E) Depende da velocidade horizontal.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Gabarito: alternativa C.</strong> As duas têm velocidade vertical inicial nula e a mesma aceleração vertical. O movimento horizontal não altera o tempo de queda.</p></div></article>
-<article class="questao"><h4>T20: Velocidade no impacto</h4><p><strong>Enunciado:</strong> (ExataSite) Um projétil é lançado horizontalmente com $v_0=12\,\text{m/s}$ e cai durante $1,0\,\text{s}$. Adote $g=10\,\text{m/s}^2$. O módulo da velocidade imediatamente antes do impacto é aproximadamente:</p><p>A) $2,0\,\text{m/s}$; B) $10\,\text{m/s}$; C) $12\,\text{m/s}$; D) $15,6\,\text{m/s}$; E) $22\,\text{m/s}$.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Gabarito: alternativa D.</strong> No impacto, $v_x=12\,\text{m/s}$ e $v_y=-10\,\text{m/s}$. Assim, $v=\sqrt{12^2+10^2}=\sqrt{244}\approx15,6\,\text{m/s}$.</p></div></article>
+<section class="TESTE" id="testes"><h3>🎓 Testes (T11 a T15)</h3>
+
+
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T11: ENEM 2022</h4>
+    </div>
+
+    <div class="questao-enunciado">
+        
+        <p>Em um dia de calor intenso, dois colegas estão a brincar com a água da mangueira. Um deles quer saber até que altura o jato de água alcança, a partir da saída de água, quando a mangueira está posicionada totalmente na direção vertical. O outro colega propõe então o seguinte experimento: eles posicionarem a saída de água da mangueira na direção horizontal, a 1 m de altura em relação ao chão, e então medirem a distância horizontal entre a mangueira e o local onde a água atinge o chão. A medida dessa distância foi de 3 m e, a partir disso, eles calcularam a altura máxima do jato de água.
+
+        Considere a aceleração da gravidade de 10 m/s².</p>
+
+        <p>O resultado que eles obtiveram foi de</p>
+
+       </p>
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> 1,50 m.</p>
+        <p><strong>B)</strong> 2,25 m.</p>
+        <p><strong>C)</strong> 4,00 m.</p>
+        <p><strong>D)</strong> 4,50 m.</p>
+        <p><strong>E)</strong> 5,00 m.</p>
+    </div>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Gabarito: alternativa B.</strong></p>
+
+        <p><strong>Resolução:</strong></p>
+
+        <p>Primeiramente, calculamos o tempo de queda da água quando a mangueira está na horizontal, a 1 m de altura:</p>
+
+        <p>\[
+        h=\frac{gt^2}{2}
+        \]</p>
+
+        <p>\[
+        1=\frac{10t^2}{2}
+        \quad\Rightarrow\quad t^2=0{,}2
+        \]</p>
+
+        <p>Como o alcance horizontal foi de 3 m, a velocidade inicial de saída da água é:</p>
+
+        <p>\[
+        v_0=\frac{\Delta x}{t}
+        =\frac{3}{\sqrt{0{,}2}}
+        \]</p>
+
+        <p>Quando a mangueira é posicionada verticalmente, a água sai com essa mesma velocidade inicial. A altura máxima é determinada por:</p>
+
+        <p>\[
+        H_{\max}=\frac{v_0^2}{2g}
+        \]</p>
+
+        <p>Substituindo:</p>
+
+        <p>\[
+        H_{\max}=
+        \frac{9/0{,}2}{2\cdot10}
+        =\frac{45}{20}
+        =2{,}25\,\text{m}
+        \]</p>
+
+        <p>Portanto, a resposta correta é a <strong>alternativa B (2,25 m)</strong>.</p>
+    </div>
+</article>
+
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T12: UERJ 2015</h4>
+    </div>
+
+    <div class="questao-enunciado">
+        <p>Quatro bolas são lançadas horizontalmente no espaço, a partir da borda de uma mesa que está sobre o solo. Veja na tabela abaixo algumas características dessas bolas.</p>
+
+<div class="tabela-container">
+    <table class="tabela-dados">
+        <thead>
+            <tr>
+                <th>Bolas</th>
+                <th>Material</th>
+                <th>Velocidade inicial<br>(m/s)</th>
+                <th>Tempo de queda<br>(s)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Chumbo</td>
+                <td>4,0</td>
+                <td>\(t_1\)</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Vidro</td>
+                <td>4,0</td>
+                <td>\(t_2\)</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Madeira</td>
+                <td>2,0</td>
+                <td>\(t_3\)</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Plástico</td>
+                <td>2,0</td>
+                <td>\(t_4\)</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+
+
+        <p>A relação entre os tempos de queda de cada bola pode ser expressa como:</p>
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> $t_1 = t_2 < t_3 = t_4$.</p>
+        <p><strong>B)</strong> $t_1 = t_2 > t_3 = t_4$.</p>
+        <p><strong>C)</strong> $t_1 < t_2 < t_3 < t_4$.</p>
+        <p><strong>D)</strong> $t_1 = t_2 = t_3 = t_4$.</p>
+    </div>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Gabarito: alternativa D.</strong></p>
+
+        <p><strong>Resolução:</strong> Como as quatro bolas são lançadas horizontalmente da mesma altura, todas possuem velocidade vertical inicial nula. Portanto, o movimento vertical de cada bola corresponde a uma queda livre.</p>
+
+        <p>A equação da posição vertical é:</p>
+
+        <p>\[
+        h=\frac{gt^2}{2}
+        \]</p>
+
+        <p>Isolando o tempo de queda:</p>
+
+        <p>\[
+        t=\sqrt{\frac{2h}{g}}
+        \]</p>
+
+        <p>Observe que o tempo de queda depende apenas da altura da mesa e da aceleração da gravidade. Ele não depende da massa das bolas nem de suas velocidades horizontais.</p>
+
+        <p>Como todas partem da mesma altura e estão sujeitas à mesma aceleração gravitacional, atingem o solo simultaneamente.</p>
+
+        <p>Assim:</p>
+
+        <p>\[
+        \boxed{t_1=t_2=t_3=t_4}
+        \]</p>
+
+        <p>Portanto, a resposta correta é a <strong>alternativa D</strong>.</p>
+    </div>
+</article>
+
+
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T13: PUC-RJ 2017</h4>
+    </div>
+
+    <div class="questao-enunciado">
+        <p>Uma bola é lançada horizontalmente com uma velocidade \(v_0\) a partir de uma calha que se encontra a uma altura \(h_0\) do solo. A bola atinge o solo à distância horizontal \(L_0\) a partir do ponto de lançamento. Se a altura da calha for quadruplicada, a nova distância horizontal a partir do ponto de lançamento será</p>
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> \(4L_0\).</p>
+        <p><strong>B)</strong> \(2L_0\).</p>
+        <p><strong>C)</strong> \(L_0\).</p>
+        <p><strong>D)</strong> \(\dfrac{L_0}{2}\).</p>
+        <p><strong>E)</strong> \(\dfrac{L_0}{4}\).</p>
+    </div>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Gabarito: alternativa B.</strong></p>
+
+        <p><strong>Resolução:</strong> No lançamento horizontal, o alcance é determinado pelo produto da velocidade horizontal pelo tempo de queda:</p>
+
+        <p>\[
+        L=v_0t
+        \]</p>
+
+        <p>O tempo de queda depende da altura de lançamento. Considerando o movimento vertical:</p>
+
+        <p>\[
+        h_0=\frac{gt^2}{2}
+        \]</p>
+
+        <p>Isolando o tempo:</p>
+
+        <p>\[
+        t=\sqrt{\frac{2h_0}{g}}
+        \]</p>
+
+        <p>Substituindo na expressão do alcance:</p>
+
+        <p>\[
+        L_0=v_0\sqrt{\frac{2h_0}{g}}
+        \]</p>
+
+        <p>Quando a altura é quadruplicada, temos \(h=4h_0\). Assim, o novo alcance será:</p>
+
+        <p>\[
+        L=v_0\sqrt{\frac{2\cdot4h_0}{g}}
+        \]</p>
+
+        <p>\[
+        L=v_0\sqrt{4\cdot\frac{2h_0}{g}}
+        \]</p>
+
+        <p>\[
+        L=2v_0\sqrt{\frac{2h_0}{g}}
+        \]</p>
+
+        <p>Como \(L_0=v_0\sqrt{\dfrac{2h_0}{g}}\), concluímos que:</p>
+
+        <p>\[
+        \boxed{L=2L_0}
+        \]</p>
+
+        <p>Portanto, a resposta correta é a <strong>alternativa B (2L₀)</strong>.</p>
+    </div>
+</article>
+
+
+
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T14: FUVEST 2010</h4>
+    </div>
+
+    <div class="questao-enunciado">
+        <p>Uma menina, segurando uma bola de tênis, corre com velocidade constante, de módulo igual a 10,8 km/h, em trajetória retilínea, numa quadra plana e horizontal. Num certo instante, a menina, com o braço esticado horizontalmente ao lado do corpo, sem alterar o seu estado de movimento, solta a bola, que leva 0,5 s para atingir o solo. As distâncias percorridas, respectivamente, pela menina e pela bola, na direção horizontal, entre o instante em que a menina soltou a bola (\(t=0\,\text{s}\)) e o instante \(t=0,5\,\text{s}\), valem:</p>
+
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> 1,25 m e 0 m.</p>
+        <p><strong>B)</strong> 1,25 m e 1,50 m.</p>
+        <p><strong>C)</strong> 1,50 m e 0 m.</p>
+        <p><strong>D)</strong> 1,50 m e 1,25 m.</p>
+        <p><strong>E)</strong> 1,50 m e 1,50 m.</p>
+    </div>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Gabarito: alternativa E.</strong></p>
+
+        <p><strong>Resolução:</strong> Inicialmente, precisamos converter a velocidade da menina de km/h para m/s:</p>
+
+        <p>\[
+        v=10{,}8\cdot\frac{1000}{3600}
+        =3{,}0\,\text{m/s}
+        \]</p>
+
+        <p><strong>Distância percorrida pela menina:</strong></p>
+
+        <p>Como a menina mantém sua velocidade constante durante o intervalo de 0,5 s, seu deslocamento horizontal é:</p>
+
+        <p>\[
+        \Delta x_m=v\cdot t
+        \]</p>
+
+        <p>\[
+        \Delta x_m=3{,}0\cdot0{,}5
+        =1{,}5\,\text{m}
+        \]</p>
+
+        <p><strong>Distância horizontal percorrida pela bola:</strong></p>
+
+        <p>Ao ser solta, a bola mantém a mesma velocidade horizontal que possuía junto à menina. Desprezando a resistência do ar, sua velocidade horizontal permanece constante durante a queda.</p>
+
+        <p>Assim, o deslocamento horizontal da bola também é:</p>
+
+        <p>\[
+        \Delta x_b=v_0\cdot t
+        \]</p>
+
+        <p>\[
+        \Delta x_b=3{,}0\cdot0{,}5
+        =1{,}5\,\text{m}
+        \]</p>
+
+        <p>Portanto, as distâncias percorridas pela menina e pela bola são iguais:</p>
+
+        <p>\[
+        \boxed{\Delta x_m=1{,}50\,\text{m}
+        \quad\text{e}\quad
+        \Delta x_b=1{,}50\,\text{m}}
+        \]</p>
+
+        <p>A resposta correta é a <strong>alternativa E</strong>.</p>
+    </div>
+</article>
+
+
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T15: Lançamento horizontal de um avião</h4>
+    </div>
+
+    <div class="questao-enunciado">
+        <p>Em um campeonato recente de voo de precisão, os pilotos de avião deveriam “atirar” um saco de areia dentro de um alvo localizado no solo. Supondo que o avião voe horizontalmente a 500 m de altitude, com uma velocidade de 144 km/h, e que o saco é deixado cair do avião, ou seja, no instante do lançamento a componente vertical do vetor velocidade é zero, podemos afirmar que:</p>
+
+        <p>Considere a aceleração da gravidade \(g=10\,\text{m/s}^2\) e despreze a resistência do ar.</p>
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> O saco deve ser lançado quando o avião se encontra a 100 m do alvo.</p>
+        <p><strong>B)</strong> O saco deve ser lançado quando o avião se encontra a 200 m do alvo.</p>
+        <p><strong>C)</strong> O saco deve ser lançado quando o avião se encontra a 300 m do alvo.</p>
+        <p><strong>D)</strong> O saco deve ser lançado quando o avião se encontra a 400 m do alvo.</p>
+        <p><strong>E)</strong> O saco deve ser lançado quando o avião se encontra a 500 m do alvo.</p>
+    </div>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Gabarito: alternativa D.</strong></p>
+
+        <p><strong>Resolução:</strong> Inicialmente, convertemos a velocidade do avião para m/s:</p>
+
+        <p>\[
+        v_0=144\cdot\frac{1000}{3600}
+        =40\,\text{m/s}
+        \]</p>
+
+        <p><strong>1. Cálculo do tempo de queda</strong></p>
+
+        <p>O saco é abandonado com velocidade vertical inicial nula. Assim, seu movimento vertical corresponde a uma queda livre, a partir de uma altura de 500 m:</p>
+
+        <p>\[
+        h=\frac{gt^2}{2}
+        \]</p>
+
+        <p>Substituindo os valores:</p>
+
+        <p>\[
+        500=\frac{10t^2}{2}
+        \]</p>
+
+        <p>\[
+        500=5t^2
+        \quad\Rightarrow\quad t^2=100
+        \]</p>
+
+        <p>\[
+        t=10\,\text{s}
+        \]</p>
+
+        <p><strong>2. Cálculo da distância horizontal</strong></p>
+
+        <p>Durante a queda, a velocidade horizontal do saco permanece constante e igual à velocidade do avião no instante em que ele foi solto. Portanto:</p>
+
+        <p>\[
+        \Delta x=v_0t
+        \]</p>
+
+        <p>\[
+        \Delta x=40\cdot10
+        =400\,\text{m}
+        \]</p>
+
+        <p>Logo, o saco deve ser solto quando o avião estiver a 400 m do alvo, pois continuará avançando horizontalmente durante os 10 segundos de queda.</p>
+
+        <p>Portanto, a resposta correta é a <strong>alternativa D (400 m)</strong>.</p>
+    </div>
+</article>
+
+
 </section>
 </main><aside class="menu-lateral"><iframe src="../menu_fisica.html" style="width:100%;border:none;height:600px;"></iframe></aside></div>
 <script>
