@@ -1,48 +1,911 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>1º Ano: Aula 12 - Lançamento Oblíquo</title>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&amp;display=swap" rel="stylesheet"/>
-<link href="../estilo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../estilo.css">
 <script>MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],processEscapes:true}};</script>
-<script async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
 <body>
 <button class="menu-toggle" onclick="toggleMenu()">☰</button>
-<nav class="nav-global" id="menu-principal"><ul><li><a href="../index.html">🏠 Início</a></li><li><a href="../ensino_medio.html">📚 Ensino Médio</a></li><li><a href="../ensino_superior.html">🎓 Ensino Superior</a></li></ul></nav>
+<nav id="menu-principal" class="nav-global"><ul><li><a href="../index.html">🏠 Início</a></li><li><a href="../ensino_medio.html">📚 Ensino Médio</a></li><li><a href="../ensino_superior.html">🎓 Ensino Superior</a></li></ul></nav>
 <header id="topo"><h1>FÍSICA EM</h1><p>1º Ano | Aula 12: Lançamento Oblíquo</p><button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button></header>
-<div class="container"><main class="conteudo-principal"><section class="secao-aula"><div class="container-resumo" id="resumo"><h3>📚 Resumo</h3><section class="resumo-conteudo"><p>O <strong>lançamento oblíquo</strong> ocorre quando um corpo é lançado com velocidade inicial inclinada em relação à horizontal. Desprezando a resistência do ar, o movimento combina movimento uniforme no eixo horizontal e movimento uniformemente variado no eixo vertical.</p><ul><li><strong>Componentes iniciais:</strong> $v_{0x}=v_0\cos\theta$ e $v_{0y}=v_0\sin\theta$.</li><li><strong>Posições:</strong> $x=v_0\cos\theta\,t$ e $y=v_0\sin\theta\,t-\frac12gt^2$.</li><li><strong>Velocidade:</strong> $v_x=v_0\cos\theta$ e $v_y=v_0\sin\theta-gt$.</li><li><strong>Mesmo nível de lançamento e chegada:</strong> $T=\frac{2v_0\sin\theta}{g}$ e $A=\frac{v_0^2\sin(2\theta)}{g}$.</li></ul><p>As expressões pressupõem aceleração gravitacional constante e resistência do ar desprezível. As fórmulas de tempo total e alcance indicadas valem quando o projétil retorna à mesma altura de lançamento.</p></section></div></section><section class="conteudo-teorico-completo" id="teoria"><div class="passo-teoria">
-<h2>1. O que é lançamento oblíquo?</h2>
-<p>É o movimento de um corpo lançado com velocidade inicial inclinada em relação à horizontal. Desprezando a resistência do ar e considerando a aceleração da gravidade constante, o movimento pode ser decomposto em dois movimentos independentes: horizontal uniforme e vertical uniformemente variado.</p>
-<p>Adotamos o eixo $x$ horizontal, positivo para a frente, e o eixo $y$ vertical, positivo para cima. A origem fica no ponto de lançamento, de modo que $x_0=y_0=0$.</p>
-<figure class="figura-aula figura-grande"><img alt="Trajetória parabólica de um projétil lançado em ângulo, com componentes horizontal e vertical da velocidade inicial" src="../imagens_fisica/aula1_12_trajetoria_lancamento_obliquo.png"/><figcaption>Figura 1: Trajetória ideal parabólica e decomposição da velocidade inicial em componentes horizontal e vertical. O desenho é ilustrativo, não uma escala universal.</figcaption></figure>
-</div><div class="passo-teoria">
-<h2>2. Decomposição da velocidade inicial</h2>
-<p>Se a velocidade inicial tem módulo $v_0$ e forma ângulo $\theta$ com a horizontal, suas componentes são:</p>
-<div class="formula">$$v_{0x}=v_0\cos\theta \qquad v_{0y}=v_0\sin\theta$$</div>
-<p>As componentes são medidas em m/s. O ângulo deve ser medido a partir da horizontal. No modelo ideal, a gravidade atua somente na direção vertical, portanto a componente horizontal da velocidade permanece constante.</p>
-<div class="formula">$$x(t)=v_0\cos\theta\,t$$</div>
-<div class="formula">$$y(t)=v_0\sin\theta\,t-\frac{gt^2}{2}$$</div>
-<p>Nessas expressões, $t$ é o tempo em segundos, $g$ é o módulo da aceleração gravitacional (aproximadamente $9{,}8\\,\\text{m/s}^2$, ou $10\\,\\text{m/s}^2$ em exercícios que adotem essa aproximação), e $x,y$ são posições em metros.</p>
-</div><div class="passo-teoria">
-<h2>3. Velocidade e ponto mais alto</h2>
-<div class="formula">$$v_x=v_0\cos\theta \qquad v_y=v_0\sin\theta-gt$$</div>
-<p>No ponto mais alto, a componente vertical da velocidade é zero ($v_y=0$), mas a componente horizontal continua diferente de zero, desde que $v_0\cos\theta\\ne0$. Isso significa que o corpo não fica parado no ponto mais alto.</p>
-<figure class="figura-aula figura-grande"><img alt="Gráfico das componentes horizontal e vertical da velocidade durante o voo" src="../imagens_fisica/aula1_12_componentes_velocidade.png"/><figcaption>Figura 2: A componente horizontal da velocidade permanece constante; a vertical diminui até zero no ápice e depois se torna negativa.</figcaption></figure>
-<div class="formula">$$t_{\\text{subida}}=\\frac{v_0\\sin\\theta}{g} \\qquad H_{\\max}=\\frac{v_0^2\\sin^2\\theta}{2g}$$</div>
-<p>As expressões de tempo total e alcance a seguir valem quando o projétil retorna à mesma altura de onde foi lançado:</p>
-<div class="formula">$$T=\\frac{2v_0\\sin\\theta}{g} \\qquad A=\\frac{v_0^2\\sin(2\\theta)}{g}$$</div>
-<p>O alcance $A$ é a distância horizontal entre lançamento e aterrissagem. Para uma mesma velocidade inicial e alturas iguais, o alcance máximo ocorre em $45^\\circ$ no modelo sem resistência do ar. Ângulos complementares (como $30^\\circ$ e $60^\\circ$) produzem o mesmo alcance ideal.</p>
-<p class="nota"><strong>Atenção:</strong> se o corpo aterrissa em altura diferente da inicial, não use automaticamente as fórmulas de tempo total e alcance acima; determine o tempo pela equação vertical e depois calcule $x(t)$.</p>
-</div><div class="passo-teoria">
-<h2>4. Equação da trajetória e erros comuns</h2>
-<p>Eliminando o tempo das equações horárias, obtemos:</p>
-<div class="formula">$$y=x\\tan\\theta-\\frac{gx^2}{2v_0^2\\cos^2\\theta}$$</div>
-<p>Como a equação é quadrática em $x$, a trajetória é parabólica nas condições ideais. Erros frequentes: usar seno e cosseno trocados; supor que a velocidade total é zero no ápice; esquecer que a gravidade aponta para baixo; usar alcance de alturas iguais em lançamento de uma plataforma; misturar unidades.</p>
-</div></section><section class="aplicacoes-reais" id="aplicacoes"><h3>💡 Física em Ação: onde aparece o lançamento oblíquo?</h3><div class="cards-aplicacao"><div class="card"><h4>Esportes</h4><p>Trajetórias de bolas em chutes, arremessos e lançamentos podem ser aproximadas pelo modelo de projétil, especialmente em trajetos curtos.</p></div><div class="card"><h4>Jatos e fontes</h4><p>A água que sai inclinada de um bocal descreve uma trajetória curvada pela gravidade, embora a resistência do ar e a interação com o fluido possam alterar o movimento real.</p></div><div class="card"><h4>Limites do modelo</h4><p>O modelo ideal ignora o arrasto do ar e considera $g$ constante. Em situações reais, essas aproximações podem não ser suficientes.</p></div></div></section><section class="questoes-resolvidas" id="resolvidas"><h2 class="">Exercícios resolvidos (R1 a R5)</h2>
-<article class="questao"><h4>R1 — Componentes da velocidade</h4><p><strong>Enunciado:</strong> Uma bola é lançada a 20 m/s, formando 30° com a horizontal. Determine as componentes iniciais. Adote $g=10\,\text{m/s}^2$.</p><div class="resolucao-bloco" style="display:block"><p><strong>Resolução:</strong> Dados: $v_0=20\,\text{m/s}$ e $\theta=30^\circ$. $v_{0x}=20\cos30^\circ=10\sqrt3\approx17{,}3\,\text{m/s}$ e $v_{0y}=20\sin30^\circ=10\,\text{m/s}$.</p></div></article><article class="questao"><h4>R2 — Tempo de subida e altura máxima</h4><p><strong>Enunciado:</strong> Um projétil é lançado a 20 m/s com ângulo de 30°. Calcule o tempo de subida e a altura máxima, com $g=10\,\text{m/s}^2$.</p><div class="resolucao-bloco" style="display:block"><p><strong>Resolução:</strong> A componente vertical inicial é $10\,\text{m/s}$. $t_s=v_{0y}/g=10/10=1\,\text{s}$. $H=v_{0y}^2/(2g)=100/20=5\,\text{m}$.</p></div></article><article class="questao"><h4>R3 — Tempo de voo e alcance</h4><p><strong>Enunciado:</strong> Um objeto parte do solo a 25 m/s e 53° com a horizontal. Use $\sin53^\circ=0{,}8$, $\cos53^\circ=0{,}6$ e $g=10\,\text{m/s}^2$. Calcule tempo total e alcance.</p><div class="resolucao-bloco" style="display:block"><p><strong>Resolução:</strong> $v_{0y}=25(0{,}8)=20\,\text{m/s}$ e $v_{0x}=25(0{,}6)=15\,\text{m/s}$. Como retorna à mesma altura, $T=2(20)/10=4\,\text{s}$. O alcance é $A=v_{0x}T=15(4)=60\,\text{m}$.</p></div></article><article class="questao"><h4>R4 — Posição em um instante</h4><p><strong>Enunciado:</strong> Um projétil é lançado a 10 m/s sob 30°. Determine suas posições horizontal e vertical após 1 s. Use $g=10\,\text{m/s}^2$.</p><div class="resolucao-bloco" style="display:block"><p><strong>Resolução:</strong> $v_{0x}=10\cos30^\circ=5\sqrt3\,\text{m/s}$ e $v_{0y}=5\,\text{m/s}$. Após 1 s, $x=5\sqrt3(1)\approx8{,}66\,\text{m}$ e $y=5(1)-5(1)^2=0\,\text{m}$. Nesse modelo, o corpo já retornou à altura inicial.</p></div></article><article class="questao"><h4>R5 — Velocidade no ponto mais alto</h4><p><strong>Enunciado:</strong> Uma bola é lançada a 30 m/s, a 60° com a horizontal. Determine o módulo da velocidade no ponto mais alto.</p><div class="resolucao-bloco" style="display:block"><p><strong>Resolução:</strong> No ápice, $v_y=0$. A componente horizontal permanece $v_x=30\cos60^\circ=15\,\text{m/s}$. Portanto, o módulo da velocidade no ponto mais alto é $15\,\text{m/s}$, não zero.</p></div></article></section><section class="questoes-propostas" id="propostas"><h2 class="">Exercícios propostos (P6 a P15)</h2><article class="questao"><h4>P6 — Decomposição</h4><p><strong>Enunciado:</strong> Um chute imprime velocidade de 12 m/s a 30° da horizontal. Calcule $v_{0x}$ e $v_{0y}$.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> $v_{0x}=12\cos30^\circ=6\sqrt3\approx10{,}4\,\text{m/s}$; $v_{0y}=12\sin30^\circ=6\,\text{m/s}$.</p></div></article><article class="questao"><h4>P7 — Tempo de subida</h4><p><strong>Enunciado:</strong> Um projétil tem componente vertical inicial de 15 m/s. Com $g=10\,\text{m/s}^2$, qual é o tempo de subida?</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> $t_s=v_{0y}/g=15/10=1{,}5\,\text{s}$.</p></div></article><article class="questao"><h4>P8 — Altura máxima</h4><p><strong>Enunciado:</strong> A componente vertical inicial de um lançamento é 20 m/s. Calcule a altura máxima para $g=10\,\text{m/s}^2$.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> $H=v_{0y}^2/(2g)=400/20=20\,\text{m}$.</p></div></article><article class="questao"><h4>P9 — Conceito no ápice</h4><p><strong>Enunciado:</strong> No ponto mais alto da trajetória, a velocidade do projétil é nula? Explique.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> Não. Apenas $v_y=0$ instantaneamente; $v_x$ permanece constante e, em geral, não nula.</p></div></article><article class="questao"><h4>P10 — Alcance</h4><p><strong>Enunciado:</strong> Um projétil é lançado a 20 m/s sob 45° e retorna à altura inicial. Use $g=10\,\text{m/s}^2$. Calcule o alcance.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> $A=v_0^2\sin90^\circ/g=400/10=40\,\text{m}$.</p></div></article><article class="questao"><h4>P11 — Tempo total</h4><p><strong>Enunciado:</strong> Uma bola é lançada do solo com $v_0=25\,\text{m/s}$ e ângulo de 37°. Use $\sin37^\circ=0{,}6$ e $g=10\,\text{m/s}^2$. Determine o tempo total.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> $v_{0y}=25(0{,}6)=15\,\text{m/s}$; $T=2v_{0y}/g=30/10=3\,\text{s}$.</p></div></article><article class="questao"><h4>P12 — Componente vertical</h4><p><strong>Enunciado:</strong> Um projétil tem $v_{0y}=18\,\text{m/s}$. Qual é $v_y$ após 2 s, adotando $g=10\,\text{m/s}^2$?</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> $v_y=v_{0y}-gt=18-20=-2\,\text{m/s}$. O sinal negativo indica movimento vertical descendente.</p></div></article><article class="questao"><h4>P13 — Alcances iguais</h4><p><strong>Enunciado:</strong> Em condições ideais, lançamentos com mesma velocidade inicial e ângulos de 30° e 60° retornam à mesma altura. Compare os alcances.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> São iguais, pois $\sin(2\cdot30^\circ)=\sin60^\circ$ e $\sin(2\cdot60^\circ)=\sin120^\circ=\sin60^\circ$.</p></div></article><article class="questao"><h4>P14 — Altura em instante</h4><p><strong>Enunciado:</strong> Um objeto é lançado com $v_{0y}=14\,\text{m/s}$. Calcule sua altura após 1 s, com $g=10\,\text{m/s}^2$.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> $y=v_{0y}t-gt^2/2=14-5=9\,\text{m}$.</p></div></article><article class="questao"><h4>P15 — Verdadeiro ou falso</h4><p><strong>Enunciado:</strong> Avalie: (a) $v_x$ varia pela gravidade; (b) a trajetória ideal é parabólica; (c) no ápice $v_y=0$.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Resolução:</strong> (a) Falso: sem resistência do ar, $v_x$ é constante. (b) Verdadeiro. (c) Verdadeiro.</p></div></article></section><section class="TESTE" id="testes"><h2 class="">Testes (T16 a T20)</h2><article class="questao"><h4>T16 — (ExataSite) Componentes</h4><p>Um projétil é lançado a 10 m/s e 30° da horizontal. A componente vertical inicial vale:</p><p>A) 5 m/s<br/>B) 5√3 m/s<br/>C) 10 m/s<br/>D) 20 m/s<br/>E) 0 m/s</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Gabarito: A.</strong> $v_{0y}=v_0\sin30^\circ=10(0{,}5)=5\,\text{m/s}$.</p></div></article><article class="questao"><h4>T17 — (ExataSite) Ápice</h4><p>No ponto mais alto de um lançamento oblíquo ideal:</p><p>A) $v_x=0$ e $v_y=0$<br/>B) $v_y=0$ e $v_x$ constante<br/>C) a aceleração é zero<br/>D) a velocidade é vertical<br/>E) a gravidade aponta para cima</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Gabarito: B.</strong> No ápice, a componente vertical é nula por um instante; a componente horizontal permanece constante e a aceleração continua sendo a gravidade para baixo.</p></div></article><article class="questao"><h4>T18 — (ExataSite) Alcance</h4><p>Um projétil retorna à altura de lançamento com velocidade inicial de 20 m/s a 45°. Use $g=10\,\text{m/s}^2$. Seu alcance é:</p><p>A) 10 m<br/>B) 20 m<br/>C) 30 m<br/>D) 40 m<br/>E) 80 m</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Gabarito: D.</strong> $A=v_0^2\sin90^\circ/g=400/10=40\,\text{m}$.</p></div></article><article class="questao"><h4>T19 — (ExataSite) Movimento horizontal</h4><p>Desprezando o ar, a componente horizontal da velocidade de um projétil durante o voo:</p><p>A) aumenta uniformemente<br/>B) diminui uniformemente<br/>C) permanece constante<br/>D) é sempre nula<br/>E) muda de sinal no ápice</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Gabarito: C.</strong> A aceleração gravitacional é vertical. Não há aceleração horizontal no modelo ideal, então $v_x$ permanece constante.</p></div></article><article class="questao"><h4>T20 — (ExataSite) Tempo de voo</h4><p>Um projétil é lançado do solo com componente vertical inicial de 20 m/s e retorna ao mesmo nível. Para $g=10\,\text{m/s}^2$, o tempo total é:</p><p>A) 1 s<br/>B) 2 s<br/>C) 3 s<br/>D) 4 s<br/>E) 5 s</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p><strong>Gabarito: D.</strong> $T=2v_{0y}/g=40/10=4\,\text{s}$.</p></div></article></section></main><aside class="menu-lateral"><iframe src="../menu_fisica.html" style="width:100%;border:none;height:600px;"></iframe></aside></div>
+<div class="container"><main class="conteudo-principal">
+<section class="secao-aula"><div class="container-resumo" id="resumo"><h3>📚 Resumo</h3><section class="resumo-conteudo">
+<p>O <strong>lançamento oblíquo</strong> ocorre quando um corpo é lançado com velocidade inicial inclinada em relação à horizontal. Desprezando a resistência do ar, o movimento é decomposto em dois movimentos independentes: horizontal uniforme (MU) e vertical uniformemente variado (MUV).</p>
+<ul>
+<li><strong>Componente horizontal:</strong> $v_{0x}=v_0\cos\theta$, $a_x=0$ e $x=v_0\cos\theta\,t$.</li>
+<li><strong>Componente vertical:</strong> $v_{0y}=v_0\operatorname{sen}\theta$, $a_y=-g$, $v_y=v_0\operatorname{sen}\theta-gt$ e $y=y_0+v_0\operatorname{sen}\theta\,t-\frac12gt^2$.</li>
+<li><strong>Tempo de subida:</strong> $t_s=\frac{v_0\operatorname{sen}\theta}{g}$.</li>
+<li><strong>Altura máxima em relação ao lançamento:</strong> $H_{\max}=\frac{v_0^2\operatorname{sen}^2\theta}{2g}$.</li>
+<li><strong>Se o corpo retorna ao mesmo nível:</strong> $T=\frac{2v_0\operatorname{sen}\theta}{g}$ e $A=\frac{v_0^2\operatorname{sen}(2\theta)}{g}$.</li>
+</ul>
+<p>As expressões de tempo total e alcance pressupõem que o lançamento e a chegada ocorram no mesmo nível. Em todos os casos, considera-se $g$ constante e resistência do ar desprezível.</p></section></div></section>
+
+<section class="conteudo-teorico-completo" id="teoria">
+<div class="passo-teoria">
+<h3>📖 Lançamento Oblíquo</h3>
+<h4>1. Características do lançamento oblíquo</h4>
+<p>Um corpo realiza lançamento oblíquo quando é projetado com velocidade inicial $\vec v_0$ formando um ângulo $\theta$ com a horizontal. Depois de deixar o lançador, e desprezando a resistência do ar, a única força que atua sobre o corpo é a força gravitacional. Consequentemente, sua aceleração é vertical e dirigida para baixo.</p>
+<p>O movimento resultante combina um deslocamento horizontal com um movimento vertical acelerado. A componente horizontal da velocidade permanece constante, enquanto a componente vertical varia devido à gravidade. A trajetória descrita é uma parábola.</p>
+<figure class="figura-aula figura-grande"><img src="../imagens_fisica/aula1_12_trajetoria_lancamento_obliquo.png" alt="Trajetória parabólica de um projétil lançado obliquamente, com ângulo, componentes da velocidade, altura máxima e alcance" loading="lazy"><figcaption>Figura 1: Lançamento oblíquo. A trajetória é parabólica no modelo ideal, e a velocidade no ponto mais alto possui apenas componente horizontal.</figcaption></figure>
+</div>
+
+<div class="passo-teoria">
+<h4>2. Decomposição da velocidade inicial</h4>
+<p>Para estudar o movimento, adotamos um sistema de coordenadas com o eixo $x$ horizontal e positivo no sentido do lançamento, e o eixo $y$ vertical e positivo para cima. A velocidade inicial $\vec v_0$ é decomposta em duas componentes perpendiculares:</p>
+<figure class="figura-aula"><img src="../imagens_fisica/aula1_12_decomposicao_velocidade.png" alt="Decomposição da velocidade inicial oblíqua em componentes horizontal e vertical" loading="lazy"><figcaption>Figura 2: Decomposição da velocidade inicial em componentes ortogonais.</figcaption></figure>
+<p>Como o ângulo $\theta$ é medido a partir da horizontal, a componente horizontal corresponde ao cateto adjacente e a vertical ao cateto oposto. Assim:</p>
+<p>\[
+v_{0x}=v_0\cos\theta
+\qquad\text{e}\qquad
+v_{0y}=v_0\operatorname{sen}\theta.
+\]</p>
+<p>As componentes têm unidade de velocidade (m/s). Para um lançamento no primeiro quadrante, ambas são positivas. Se o lançamento ocorrer para a esquerda ou para baixo, os sinais deverão ser ajustados de acordo com os eixos escolhidos.</p>
+</div>
+
+<div class="passo-teoria">
+<h4>3. Movimento horizontal: movimento uniforme</h4>
+<p>Na direção horizontal, a força gravitacional não possui componente. Desprezando forças de resistência, a aceleração horizontal é nula:</p>
+<p>\[
+a_x=0.
+\]</p>
+<p>Portanto, a componente horizontal da velocidade permanece constante e igual à componente horizontal inicial:</p>
+<p>\[
+v_x=v_{0x}=v_0\cos\theta.
+\]</p>
+<p>Aplicando a função horária do movimento uniforme, obtemos:</p>
+<p>\[
+x=x_0+v_0\cos\theta\,t.
+\]</p>
+<p>Se a origem horizontal for escolhida no ponto de lançamento ($x_0=0$), a equação fica:</p>
+<p>\[
+\boxed{x(t)=v_0\cos\theta\,t}.
+\]</p>
+<p>Nessa expressão, $x$ é a posição horizontal, em metros, e $t$ é o tempo, em segundos. A velocidade horizontal constante é determinada pelo módulo da velocidade inicial e pelo ângulo de lançamento.</p>
+</div>
+
+<div class="passo-teoria">
+<h4>4. Movimento vertical: movimento uniformemente variado</h4>
+<p>Na direção vertical, a aceleração da gravidade atua durante todo o voo. Como o eixo positivo foi orientado para cima, a aceleração é negativa:</p>
+<p>\[
+a_y=-g.
+\]</p>
+<p>A velocidade vertical em qualquer instante é dada pela função horária do MUV:</p>
+<p>\[
+\boxed{v_y(t)=v_0\operatorname{sen}\theta-gt}.
+\]</p>
+<p>A posição vertical, tomando $y_0$ como a altura inicial, é:</p>
+<p>\[
+\boxed{y(t)=y_0+v_0\operatorname{sen}\theta\,t-\frac{gt^2}{2}}.
+\]</p>
+<p>$y$ e $y_0$ são medidos em metros, $v_0$ em m/s, $t$ em segundos e $g$ em m/s². Próximo à superfície terrestre, utiliza-se frequentemente $g=9,8\,\text{m/s}^2$ ou $10\,\text{m/s}^2$, conforme o enunciado.</p>
+<p>Durante a subida, $v_y$ é positiva e diminui. No ponto mais alto, $v_y=0$. Na descida, $v_y$ é negativa e seu módulo aumenta. A aceleração, entretanto, permanece igual a $-g$ em todos os pontos.</p>
+<figure class="figura-aula"><img src="../imagens_fisica/aula1_12_componentes_velocidade.png" alt="Variação das componentes da velocidade durante a subida, no ponto mais alto e na descida" loading="lazy"><figcaption>Figura 3: A componente horizontal permanece constante; a componente vertical diminui na subida, zera no ponto mais alto e torna-se negativa na descida.</figcaption></figure>
+</div>
+
+<div class="passo-teoria">
+<h4>5. Equação da trajetória</h4>
+<p>A equação da trajetória relaciona diretamente a posição vertical $y$ com a posição horizontal $x$, eliminando o tempo das equações horárias. Para simplificar, adotamos a origem no ponto de lançamento, de modo que $x_0=0$ e $y_0=0$.</p>
+<p>Da equação horizontal:</p>
+<p>\[
+x=v_0\cos\theta\,t
+\quad\Rightarrow\quad
+t=\frac{x}{v_0\cos\theta}.
+\]</p>
+<p>Substituímos essa expressão na equação vertical:</p>
+<p>\[
+y=v_0\operatorname{sen}\theta\left(\frac{x}{v_0\cos\theta}\right)
+-\frac{g}{2}\left(\frac{x}{v_0\cos\theta}\right)^2.
+\]</p>
+<p>Organizando os termos e utilizando $\operatorname{tg}\theta=\frac{\operatorname{sen}\theta}{\cos\theta}$:</p>
+<p>\[
+\boxed{y=x\operatorname{tg}\theta-\frac{g}{2v_0^2\cos^2\theta}\,x^2}.
+\]</p>
+<p>Essa expressão é uma função quadrática de $x$, cujo coeficiente do termo $x^2$ é negativo. Por isso, a trajetória é uma parábola com concavidade voltada para baixo. A conclusão vale para o modelo ideal de aceleração gravitacional constante e resistência do ar desprezível.</p>
+</div>
+
+<div class="passo-teoria">
+<h4>6. Tempo de subida e altura máxima</h4>
+<p>No ponto mais alto da trajetória, a componente vertical da velocidade é instantaneamente nula. Isso não significa que o corpo pare: sua componente horizontal continua diferente de zero, exceto no caso particular de lançamento vertical.</p>
+<p>Partimos da equação da velocidade vertical e fazemos $v_y=0$:</p>
+<p>\[
+0=v_0\operatorname{sen}\theta-gt_s
+\quad\Rightarrow\quad
+\boxed{t_s=\frac{v_0\operatorname{sen}\theta}{g}}.
+\]</p>
+<p>Para determinar a altura máxima em relação ao ponto de lançamento, aplicamos a equação de Torricelli ao movimento vertical:</p>
+<p>\[
+v_y^2=v_{0y}^2+2a_y\Delta y.
+\]</p>
+<p>No ponto mais alto, $v_y=0$, $v_{0y}=v_0\operatorname{sen}\theta$ e $a_y=-g$. Logo:</p>
+<p>\[
+0=(v_0\operatorname{sen}\theta)^2-2gH_{\max}
+\quad\Rightarrow\quad
+\boxed{H_{\max}=\frac{v_0^2\operatorname{sen}^2\theta}{2g}}.
+\]</p>
+<p>Se o lançamento ocorre a uma altura inicial $y_0$ em relação ao solo, a altura máxima em relação ao solo será $y_0+H_{\max}$.</p>
+</div>
+
+<div class="passo-teoria">
+<h4>7. Tempo total de voo e alcance horizontal</h4>
+<p>Quando o projétil retorna ao mesmo nível de onde foi lançado, sua posição vertical final é igual à inicial. Tomando o ponto de lançamento como origem, temos $y(T)=0$:</p>
+<p>\[
+0=v_0\operatorname{sen}\theta\,T-\frac{gT^2}{2}.
+\]</p>
+<p>Colocando $T$ em evidência:</p>
+<p>\[
+T\left(v_0\operatorname{sen}\theta-\frac{gT}{2}\right)=0.
+\]</p>
+<p>A solução $T=0$ representa o instante inicial. A solução não nula fornece o tempo total de voo:</p>
+<p>\[
+\boxed{T=\frac{2v_0\operatorname{sen}\theta}{g}}.
+\]</p>
+<p>O alcance horizontal é a posição horizontal no instante do impacto. Como o movimento horizontal é uniforme:</p>
+<p>\[
+A=v_0\cos\theta\,T.
+\]</p>
+<p>Substituindo o tempo total:</p>
+<p>\[
+A=v_0\cos\theta\left(\frac{2v_0\operatorname{sen}\theta}{g}\right).
+\]</p>
+<p>Utilizando a identidade $\operatorname{sen}(2\theta)=2\operatorname{sen}\theta\cos\theta$, resulta:</p>
+<p>\[
+\boxed{A=\frac{v_0^2\operatorname{sen}(2\theta)}{g}}.
+\]</p>
+<p><strong>Condição de validade:</strong> as expressões de tempo total e alcance desta seção só podem ser utilizadas diretamente quando o projétil retorna à mesma altura de lançamento. Se o lançamento ocorrer de uma plataforma elevada, deve-se determinar o tempo resolvendo a equação vertical com a altura inicial e a altura final do problema.</p>
+</div>
+
+<div class="passo-teoria">
+<h4>8. Influência do ângulo de lançamento</h4>
+<p>Para uma velocidade inicial fixa e lançamento e chegada no mesmo nível, o alcance depende do seno do dobro do ângulo:</p>
+<p>\[
+A=\frac{v_0^2}{g}\operatorname{sen}(2\theta).
+\]</p>
+<p>Como o maior valor possível do seno é 1, o alcance máximo ocorre quando $2\theta=90^\circ$, ou seja:</p>
+<p>\[
+\boxed{\theta=45^\circ}.
+\]</p>
+<p>Além disso, ângulos complementares produzem o mesmo alcance, pois $\operatorname{sen}[2(90^\circ-\theta)]=\operatorname{sen}(180^\circ-2\theta)=\operatorname{sen}(2\theta)$. Assim, para a mesma velocidade inicial, lançamentos a $30^\circ$ e $60^\circ$ possuem o mesmo alcance ideal, embora o lançamento a $60^\circ$ atinja maior altura e permaneça mais tempo no ar.</p>
+<figure class="figura-aula figura-grande"><img src="../imagens_fisica/aula1_12_comparacao_angulos.png" alt="Comparação das trajetórias de lançamentos com ângulos de 30, 45 e 60 graus" loading="lazy"><figcaption>Figura 4: Para a mesma velocidade inicial, os ângulos de 30° e 60° produzem o mesmo alcance; 45° produz o alcance máximo.</figcaption></figure>
+</div>
+
+<div class="passo-teoria">
+<h4>9. Velocidade resultante</h4>
+<p>A velocidade instantânea é a soma vetorial das componentes horizontal e vertical. Como essas componentes são perpendiculares, o módulo da velocidade é calculado pelo Teorema de Pitágoras:</p>
+<p>\[
+v=\sqrt{v_x^2+v_y^2}.
+\]</p>
+<p>Substituindo as expressões das componentes:</p>
+<p>\[
+\boxed{v=\sqrt{(v_0\cos\theta)^2+(v_0\operatorname{sen}\theta-gt)^2}}.
+\]</p>
+<p>Na subida, a rapidez diminui até atingir um valor mínimo no ponto mais alto; nesse ponto, $v=v_x=v_0\cos\theta$. Na descida, a rapidez aumenta novamente. Quando o projétil retorna ao mesmo nível de lançamento, o módulo da velocidade final é igual ao inicial, embora a direção e o sentido sejam diferentes.</p>
+</div>
+
+<div class="passo-teoria">
+<h4>10. Erros comuns e limites do modelo</h4>
+<ul>
+<li>Confundir velocidade vertical nula no ponto mais alto com velocidade total nula. A componente horizontal continua existindo.</li>
+<li>Considerar que a aceleração se anula no ponto mais alto. A aceleração gravitacional permanece igual a $-g$ durante todo o voo.</li>
+<li>Trocar seno e cosseno na decomposição da velocidade. O ângulo é medido a partir da horizontal: cosseno na componente horizontal e seno na vertical.</li>
+<li>Aplicar a expressão do alcance máximo em 45° quando o projétil chega a uma altura diferente da altura de lançamento.</li>
+<li>Desprezar os sinais algébricos das grandezas verticais. Com o eixo positivo para cima, a aceleração é negativa e a velocidade vertical é negativa na descida.</li>
+</ul>
+<p>Na realidade, a resistência do ar pode alterar a trajetória, reduzir o alcance e quebrar a simetria entre subida e descida. O modelo parabólico é uma aproximação adequada quando esses efeitos podem ser desprezados.</p>
+</div>
+</section>
+
+<section class="aplicacoes-reais" id="aplicacoes"><h3>💡 Física em Ação</h3><div class="cards-aplicacao">
+<div class="card"><h4>⚽ Esportes</h4><p>Chutes, arremessos e lançamentos de objetos podem ser aproximados pelo modelo do lançamento oblíquo. O ângulo e a velocidade inicial influenciam a altura, o tempo de voo e o alcance. Em situações reais, rotação da bola e resistência do ar também podem modificar a trajetória.</p></div>
+<div class="card" style="border-left-color:#2ecc71;"><h4>🚀 Engenharia e balística</h4><p>O estudo de trajetórias é importante em aplicações de engenharia, análise de lançamentos e planejamento de movimentos. Modelos mais completos incorporam resistência do ar, vento e variação da gravidade quando esses efeitos não podem ser ignorados.</p></div>
+</div></section>
+
+<section class="questoes-resolvidas" id="resolvidas"><h3>✅ Exercícios Resolvidos (R1 a R5)</h3>
+<article class="questao"><h4>R1: Decomposição da velocidade inicial</h4><p><strong>Enunciado:</strong> Uma bola é lançada com velocidade inicial de $20\,\text{m/s}$, formando um ângulo de $30^\circ$ com a horizontal. Determine as componentes horizontal e vertical da velocidade inicial. Considere $\cos30^\circ=0,866$ e $\operatorname{sen}30^\circ=0,5$.</p><div class="resolucao-bloco"><p><strong>Dados:</strong> $v_0=20\,\text{m/s}$; $\theta=30^\circ$. Solicitam-se $v_{0x}$ e $v_{0y}$.</p><p>Componente horizontal:</p><p>\[v_{0x}=v_0\cos\theta=20(0,866)=\mathbf{17,32\,\text{m/s}}.\]</p><p>Componente vertical:</p><p>\[v_{0y}=v_0\operatorname{sen}\theta=20(0,5)=\mathbf{10,0\,\text{m/s}}.\]</p><p>As componentes são perpendiculares e, juntas, reproduzem a velocidade inicial.</p></div></article>
+
+<article class="questao"><h4>R2: Tempo de subida e altura máxima</h4><p><strong>Enunciado:</strong> Um projétil é lançado do solo com velocidade inicial de $25\,\text{m/s}$, formando $53^\circ$ com a horizontal. Adote $g=10\,\text{m/s}^2$ e $\operatorname{sen}53^\circ=0,8$. Determine o tempo de subida e a altura máxima.</p><div class="resolucao-bloco"><p><strong>Dados:</strong> $v_0=25\,\text{m/s}$; $\operatorname{sen}\theta=0,8$; $g=10\,\text{m/s}^2$.</p><p>Tempo de subida:</p><p>\[t_s=\frac{v_0\operatorname{sen}\theta}{g}=\frac{25(0,8)}{10}=\mathbf{2,0\,\text{s}}.\]</p><p>Altura máxima:</p><p>\[H_{\max}=\frac{v_0^2\operatorname{sen}^2\theta}{2g}=\frac{25^2(0,8)^2}{20}=\frac{400}{20}=\mathbf{20\,\text{m}}.\]</p></div></article>
+
+<article class="questao"><h4>R3: Tempo total e alcance horizontal</h4><p><strong>Enunciado:</strong> Uma bola é lançada do solo com velocidade inicial de $20\,\text{m/s}$ e ângulo de $30^\circ$. Considere $g=10\,\text{m/s}^2$ e que a bola retorna ao mesmo nível. Determine o tempo total de voo e o alcance horizontal.</p><div class="resolucao-bloco"><p><strong>Tempo total:</strong></p><p>\[T=\frac{2v_0\operatorname{sen}\theta}{g}=\frac{2(20)(0,5)}{10}=\mathbf{2,0\,\text{s}}.\]</p><p><strong>Alcance:</strong> usando $\cos30^\circ=0,866$:</p><p>\[A=v_0\cos\theta\,T=20(0,866)(2)=\mathbf{34,64\,\text{m}}.\]</p><p>O resultado representa o deslocamento horizontal total durante os 2,0 s de voo.</p></div></article>
+
+<article class="questao"><h4>R4: Ângulo de alcance máximo</h4><p><strong>Enunciado:</strong> Um atleta lança um objeto com velocidade inicial de módulo fixo, em terreno plano. Desprezando a resistência do ar, determine o ângulo que maximiza o alcance horizontal.</p><div class="resolucao-bloco"><p>Para lançamento e chegada no mesmo nível:</p><p>\[A=\frac{v_0^2}{g}\operatorname{sen}(2\theta).\]</p><p>Como $v_0^2/g$ é constante, o alcance será máximo quando $\operatorname{sen}(2\theta)=1$:</p><p>\[2\theta=90^\circ\quad\Rightarrow\quad\boxed{\theta=45^\circ}.\]</p><p>Essa conclusão não é geral para lançamentos que começam e terminam em alturas diferentes.</p></div></article>
+
+<article class="questao"><h4>R5: Lançamento a partir de uma plataforma</h4><p><strong>Enunciado:</strong> Uma esfera é lançada de uma plataforma situada $15\,\text{m}$ acima do solo, com velocidade inicial de $10\,\text{m/s}$ e ângulo de $30^\circ$. Adote $g=10\,\text{m/s}^2$, $\operatorname{sen}30^\circ=0,5$ e $\cos30^\circ=0,866$. Determine o tempo até atingir o solo e o alcance horizontal.</p><div class="resolucao-bloco"><p>Na vertical, $y_0=15\,\text{m}$ e $y=0$ no solo:</p><p>\[0=15+10(0,5)t-5t^2\quad\Rightarrow\quad t^2-t-3=0.\]</p><p>A solução física positiva é:</p><p>\[t=\frac{1+\sqrt{13}}{2}\approx\mathbf{2,30\,\text{s}}.\]</p><p>A componente horizontal é $v_{0x}=10(0,866)=8,66\,\text{m/s}$. Assim:</p><p>\[A=v_{0x}t=8,66(2,30)\approx\mathbf{19,9\,\text{m}}.\]</p><p>Como o lançamento ocorre acima do solo, o tempo total não é o dobro do tempo de subida.</p></div></article>
+</section>
+
+<section class="questoes-propostas" id="propostas"><h3>✍️ Exercícios Propostos (P6 a P15)</h3>
+<article class="questao"><h4>P6: Componentes da velocidade</h4><p><strong>Enunciado:</strong> Um corpo é lançado com velocidade inicial de $30\,\text{m/s}$, formando $60^\circ$ com a horizontal. Determine as componentes horizontal e vertical. Utilize $\cos60^\circ=0,5$ e $\operatorname{sen}60^\circ=0,866$.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p>$v_{0x}=30(0,5)=\mathbf{15\,\text{m/s}}$ e $v_{0y}=30(0,866)=\mathbf{25,98\,\text{m/s}}$.</p></div></article>
+<article class="questao"><h4>P7: Tempo de subida</h4><p><strong>Enunciado:</strong> Uma bola é lançada com velocidade de $40\,\text{m/s}$ sob ângulo de $30^\circ$. Adote $g=10\,\text{m/s}^2$. Determine o tempo necessário para atingir a altura máxima.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p>$t_s=40(0,5)/10=\mathbf{2,0\,\text{s}}$.</p></div></article>
+<article class="questao"><h4>P8: Altura máxima</h4><p><strong>Enunciado:</strong> Um projétil é lançado do solo a $20\,\text{m/s}$ e $30^\circ$ da horizontal. Considere $g=10\,\text{m/s}^2$. Determine a altura máxima.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p>$H_{\max}=[20(0,5)]^2/(2\cdot10)=\mathbf{5,0\,\text{m}}$.</p></div></article>
+<article class="questao"><h4>P9: Alcance horizontal</h4><p><strong>Enunciado:</strong> Um objeto é lançado do solo com velocidade de $20\,\text{m/s}$ sob ângulo de $45^\circ$. Adote $g=10\,\text{m/s}^2$. Determine o alcance.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p>$A=20^2\operatorname{sen}90^\circ/10=\mathbf{40\,\text{m}}$.</p></div></article>
+<article class="questao"><h4>P10: Ângulos complementares</h4><p><strong>Enunciado:</strong> Dois projéteis são lançados com a mesma velocidade inicial, um sob ângulo de $25^\circ$ e outro sob ângulo de $65^\circ$. Ambos partem e chegam ao mesmo nível. Compare seus alcances.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p>Os ângulos são complementares. Como $\operatorname{sen}50^\circ=\operatorname{sen}130^\circ$, os alcances são <strong>iguais</strong>.</p></div></article>
+<article class="questao"><h4>P11: Velocidade no ponto mais alto</h4><p><strong>Enunciado:</strong> Um projétil é lançado com $v_0=20\,\text{m/s}$ e $\theta=60^\circ$. Determine o módulo da velocidade no ponto mais alto.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p>No ponto mais alto, $v_y=0$ e $v=v_x=v_0\cos60^\circ=20(0,5)=\mathbf{10\,\text{m/s}}$.</p></div></article>
+<article class="questao"><h4>P12: Componente vertical da velocidade</h4><p><strong>Enunciado:</strong> Um corpo é lançado com $v_0=25\,\text{m/s}$ e $\theta=53^\circ$. Adote $\operatorname{sen}53^\circ=0,8$ e $g=10\,\text{m/s}^2$. Determine $v_y$ após 1,0 s.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p>$v_y=25(0,8)-10(1)=\mathbf{10\,\text{m/s}}$, ainda para cima.</p></div></article>
+<article class="questao"><h4>P13: Tempo de voo</h4><p><strong>Enunciado:</strong> Um projétil é lançado do solo com $v_0=30\,\text{m/s}$ e $\theta=30^\circ$. Adote $g=10\,\text{m/s}^2$. Determine o tempo total de voo.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p>$T=2(30)(0,5)/10=\mathbf{3,0\,\text{s}}$.</p></div></article>
+<article class="questao"><h4>P14: Lançamento de uma plataforma</h4><p><strong>Enunciado:</strong> Um objeto é lançado de uma plataforma de 5,0 m com velocidade vertical inicial de 10 m/s para cima. Adote $g=10\,\text{m/s}^2$. Determine o tempo até atingir o solo.</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p>$0=5+10t-5t^2$, logo $t=1+\sqrt2\approx\mathbf{2,41\,\text{s}}$.</p></div></article>
+<article class="questao"><h4>P15: Interpretação do movimento</h4><p><strong>Enunciado:</strong> No ponto mais alto da trajetória de um projétil lançado obliquamente, qual é a aceleração do corpo, desprezando a resistência do ar?</p><button class="btn-gabarito" onclick="toggleGabarito(this)">Ver Gabarito e Resolução</button><div class="gabarito-resolucao"><p>A aceleração continua sendo a aceleração gravitacional, vertical e para baixo: $a_y=-g$.</p></div></article>
+</section>
+
+<section class="TESTE" id="testes"><h3>🎓 Testes (T16 a T20)</h3>
+
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T16 – (ENEM 2021)</h4>
+    </div>
+
+    <div class="questao-enunciado">
+        <p>A figura foi extraída de um antigo jogo para computadores, chamado <em>Bang! Bang!</em></p>
+
+        <figure class="figura-questao">
+            <img
+                src="https://arquivos.qconcursos.com/images/provas/85794/86d1cc1ffa1a24077c85.png"
+                alt="Dois canhões A e B separados horizontalmente por 120 metros. O canhão A está 35 metros acima do nível de B. Entre eles há uma elevação cujo ponto mais alto é P, situado 10 metros acima do nível de A. O canhão B dispara um projétil formando ângulo theta com a horizontal."
+                loading="lazy">
+        </figure>
+
+        <p>No jogo, dois competidores controlam os canhões <strong>A</strong> e <strong>B</strong>, disparando balas alternadamente com o objetivo de atingir o canhão do adversário; para isso, atribuem valores estimados para o módulo da velocidade inicial de disparo ($|\vec{v}_0|$) e para o ângulo de disparo ($\theta$).</p>
+
+        <p>Em determinado momento de uma partida, o competidor <strong>B</strong> deve disparar; ele sabe que a bala disparada anteriormente, com $\theta = 53^\circ$, passou tangenciando o ponto <strong>P</strong>.</p>
+
+        <p>No jogo, $|\vec{g}|$ é igual a $10\text{ m/s}^2$. Considere $\operatorname{sen} 53^\circ = 0,8$, $\cos 53^\circ = 0,6$ e desprezível a ação de forças dissipativas.</p>
+
+        <p>Disponível em: <a href="http://mebdownloads.butzke.net.br" target="_blank" rel="noopener noreferrer">http://mebdownloads.butzke.net.br</a>. Acesso em: 18 abr. 2015 (adaptado).</p>
+
+        <p>Com base nas distâncias dadas e mantendo o último ângulo de disparo, qual deveria ser, aproximadamente, o menor valor de $|\vec{v}_0|$ que permitiria ao disparo efetuado pelo canhão <strong>B</strong> atingir o canhão <strong>A</strong>?</p>
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> 30 m/s.</p>
+        <p><strong>B)</strong> 35 m/s.</p>
+        <p><strong>C)</strong> 40 m/s.</p>
+        <p><strong>D)</strong> 45 m/s.</p>
+        <p><strong>E)</strong> 50 m/s.</p>
+    </div>
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">
+        Ver Gabarito e Resolução
+    </button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Gabarito: C) 40 m/s.</strong></p>
+
+        <p><strong>Resolução:</strong></p>
+
+        <p>
+            O movimento do projétil é uma composição de dois movimentos
+            independentes: na direção horizontal, um movimento uniforme;
+            na direção vertical, um movimento uniformemente variado,
+            sujeito à aceleração da gravidade.
+        </p>
+
+        <p><strong>1. Decomposição da velocidade inicial</strong></p>
+
+        <p>
+            Como o ângulo de disparo é de $53^\circ$, as componentes
+            horizontal e vertical da velocidade inicial são:
+        </p>
+
+        \[
+        \begin{aligned}
+        v_{0x} &= v_0\cos 53^\circ = 0,6v_0\\
+        v_{0y} &= v_0\operatorname{sen}53^\circ = 0,8v_0
+        \end{aligned}
+        \]
+
+        <p><strong>2. Movimento horizontal</strong></p>
+
+        <p>
+            Para que o projétil atinja o canhão A, deve percorrer
+            horizontalmente $120\text{ m}$. Como não há aceleração
+            horizontal, temos:
+        </p>
+
+        \[
+        \Delta x=v_{0x}t
+        \]
+
+        \[
+        120=0,6v_0t
+        \]
+
+        \[
+        t=\frac{200}{v_0}
+        \]
+
+        <p><strong>3. Movimento vertical</strong></p>
+
+        <p>
+            O canhão A está $35\text{ m}$ acima do canhão B.
+            Adotando o nível de B como referência, a posição vertical
+            do projétil é descrita por:
+        </p>
+
+        \[
+        \Delta y=v_{0y}t-\frac{gt^2}{2}
+        \]
+
+        <p>
+            Substituindo os valores conhecidos e considerando
+            $\Delta y=35\text{ m}$:
+        </p>
+
+        \[
+        35=0,8v_0t-\frac{10t^2}{2}
+        \]
+
+        <p>
+            Substituindo o tempo encontrado no movimento horizontal,
+            $t=\dfrac{200}{v_0}$:
+        </p>
+
+        \[
+        35=0,8v_0\left(\frac{200}{v_0}\right)
+        -5\left(\frac{200}{v_0}\right)^2
+        \]
+
+        \[
+        35=160-\frac{200\,000}{v_0^2}
+        \]
+
+        \[
+        \frac{200\,000}{v_0^2}=125
+        \]
+
+        \[
+        v_0^2=\frac{200\,000}{125}=1600
+        \]
+
+        \[
+        \boxed{v_0=40\text{ m/s}}
+        \]
+
+        <p>
+            Portanto, o módulo da velocidade inicial necessário para
+            que o projétil alcance o canhão A, mantendo o ângulo de
+            disparo de $53^\circ$, é de <strong>40 m/s</strong>.
+        </p>
+    </div>
+</article>
+
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T17 – (CEFET) </h4>
+    </div>
+
+    <div class="questao-enunciado">
+        <p>
+            Duas pedras são lançadas do mesmo ponto no solo, no mesmo sentido.
+            A primeira tem velocidade inicial de módulo $20\text{ m/s}$ e forma
+            um ângulo de $60^\circ$ com a horizontal, enquanto, para a outra
+            pedra, o ângulo é de $30^\circ$.
+            O módulo da velocidade inicial da segunda pedra, de modo que ambas
+            tenham o mesmo alcance, é:
+        </p>
+
+        <p><strong>Despreze a resistência do ar.</strong></p>
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> $10\text{ m/s}$.</p>
+        <p><strong>B)</strong> $10\sqrt{3}\text{ m/s}$.</p>
+        <p><strong>C)</strong> $15\text{ m/s}$.</p>
+        <p><strong>D)</strong> $20\text{ m/s}$.</p>
+        <p><strong>E)</strong> $20\sqrt{3}\text{ m/s}$.</p>
+    </div>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">
+        Ver Gabarito e Resolução
+    </button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Gabarito: D) $20\text{ m/s}$.</strong></p>
+
+        <p><strong>Resolução:</strong></p>
+
+        <p>
+            Para um lançamento oblíquo realizado a partir do solo e com chegada
+            ao mesmo nível de lançamento, o alcance horizontal é dado por:
+        </p>
+
+        \[
+        A=\frac{v_0^2\operatorname{sen}(2\theta)}{g}
+        \]
+
+        <p>
+            Como as duas pedras devem apresentar o mesmo alcance e estão
+            submetidas à mesma aceleração da gravidade, podemos igualar
+            suas expressões.
+        </p>
+
+        <p><strong>1. Alcance da primeira pedra</strong></p>
+
+        <p>
+            Para a primeira pedra, temos $v_{01}=20\text{ m/s}$ e
+            $\theta_1=60^\circ$:
+        </p>
+
+        \[
+        A_1=\frac{20^2\operatorname{sen}(2\cdot60^\circ)}{g}
+        \]
+
+        \[
+        A_1=\frac{400\operatorname{sen}(120^\circ)}{g}
+        \]
+
+        <p><strong>2. Alcance da segunda pedra</strong></p>
+
+        <p>
+            Para a segunda pedra, cuja velocidade inicial é $v_{02}$ e
+            cujo ângulo é $\theta_2=30^\circ$:
+        </p>
+
+        \[
+        A_2=\frac{v_{02}^2\operatorname{sen}(2\cdot30^\circ)}{g}
+        \]
+
+        \[
+        A_2=\frac{v_{02}^2\operatorname{sen}(60^\circ)}{g}
+        \]
+
+        <p><strong>3. Igualdade dos alcances</strong></p>
+
+        <p>
+            Como $A_1=A_2$ e os ângulos $120^\circ$ e $60^\circ$ possuem
+            o mesmo seno:
+        </p>
+
+        \[
+        \frac{400\operatorname{sen}(120^\circ)}{g}
+        =
+        \frac{v_{02}^2\operatorname{sen}(60^\circ)}{g}
+        \]
+
+        \[
+        400\operatorname{sen}(60^\circ)
+        =
+        v_{02}^2\operatorname{sen}(60^\circ)
+        \]
+
+        <p>
+            Simplificando:
+        </p>
+
+        \[
+        v_{02}^2=400
+        \]
+
+        \[
+        \boxed{v_{02}=20\text{ m/s}}
+        \]
+
+        <p>
+            Portanto, as duas pedras terão o mesmo alcance quando forem
+            lançadas com velocidades iniciais de mesmo módulo,
+            <strong>$20\text{ m/s}$</strong>, mas com ângulos
+            complementares ($60^\circ$ e $30^\circ$).
+        </p>
+    </div>
+</article>
+
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T18 – (PUC Campinas-SP)</h4>
+    </div>
+
+    <div class="questao-enunciado">
+        <p>
+            Observando a parábola do dardo arremessado por um atleta, um matemático
+            resolveu obter uma expressão que lhe permitisse calcular a altura
+            $y$, em metros, do dardo em relação ao solo, decorridos $t$ segundos
+            do instante de seu lançamento ($t=0$).
+        </p>
+
+        <p>
+            Se o dardo chegou à altura máxima de $20\text{ m}$ e atingiu o solo
+            $4$ segundos após o seu lançamento, então, desprezada a altura do
+            atleta e considerando $g=10\text{ m/s}^2$, a expressão que o
+            matemático encontrou foi:
+        </p>
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> $y=-5t^2+20t$.</p>
+        <p><strong>B)</strong> $y=-5t^2+10t$.</p>
+        <p><strong>C)</strong> $y=-5t^2+t$.</p>
+        <p><strong>D)</strong> $y=-10t^2+50$.</p>
+        <p><strong>E)</strong> $y=-10t^2+10$.</p>
+    </div>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">
+        Ver Gabarito e Resolução
+    </button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Gabarito: A) $y=-5t^2+20t$.</strong></p>
+
+        <p><strong>Resolução:</strong></p>
+
+        <p>
+            Como o dardo realiza um lançamento vertical para cima, sua altura
+            em função do tempo é descrita pela função horária da posição
+            do movimento uniformemente variado:
+        </p>
+
+        \[
+        y=y_0+v_0t+\frac{at^2}{2}
+        \]
+
+        <p>
+            Adotando o solo como origem do referencial, temos $y_0=0$.
+            Como o sentido positivo é para cima, a aceleração da gravidade
+            é negativa: $a=-10\text{ m/s}^2$. Portanto:
+        </p>
+
+        \[
+        y=v_0t-5t^2
+        \]
+
+        <p><strong>1. Determinação da velocidade inicial</strong></p>
+
+        <p>
+            O dardo retorna ao solo após $4\text{ s}$. Nesse instante,
+            sua altura é nula ($y=0$). Substituindo esses valores na
+            equação:
+        </p>
+
+        \[
+        0=4v_0-5(4)^2
+        \]
+
+        \[
+        4v_0=80
+        \]
+
+        \[
+        \boxed{v_0=20\text{ m/s}}
+        \]
+
+        <p><strong>2. Determinação da função horária</strong></p>
+
+        <p>
+            Substituindo a velocidade inicial encontrada na equação
+            da posição:
+        </p>
+
+        \[
+        y=20t-5t^2
+        \]
+
+        <p>
+            Organizando os termos:
+        </p>
+
+        \[
+        \boxed{y=-5t^2+20t}
+        \]
+
+        <p><strong>3. Verificação da altura máxima</strong></p>
+
+        <p>
+            No ponto mais alto da trajetória, a velocidade vertical
+            é nula. Utilizando a função horária da velocidade:
+        </p>
+
+        \[
+        v=v_0-gt
+        \]
+
+        \[
+        0=20-10t
+        \]
+
+        \[
+        t=2\text{ s}
+        \]
+
+        <p>
+            Substituindo esse instante na função da posição:
+        </p>
+
+        \[
+        y=-5(2)^2+20(2)
+        \]
+
+        \[
+        y=-20+40
+        \]
+
+        \[
+        \boxed{y_{\text{máx}}=20\text{ m}}
+        \]
+
+        <p>
+            O resultado confirma que o dardo atinge a altura máxima de
+            $20\text{ m}$ e retorna ao solo em $4\text{ s}$.
+            Portanto, a alternativa correta é <strong>A</strong>.
+        </p>
+    </div>
+</article>
+
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T19 – (FGV 2026)</h4>
+    </div>
+
+    <div class="questao-enunciado">
+                <p>
+            Um projétil é lançado do solo com velocidade inicial de
+            $16\text{ m/s}$, formando um ângulo de $53^\circ$ com a horizontal.
+        </p>
+
+        <p>
+            Considere: $g=10\text{ m/s}^2$,
+            $\operatorname{sen}53^\circ=0,8$,
+            $\cos53^\circ=0,6$ e despreze a resistência do ar.
+        </p>
+
+        <p>
+            O módulo da velocidade do projétil após $1\text{ s}$ de movimento é:
+        </p>
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> $6\text{ m/s}$.</p>
+        <p><strong>B)</strong> $8\text{ m/s}$.</p>
+        <p><strong>C)</strong> $10\text{ m/s}$.</p>
+        <p><strong>D)</strong> $12\text{ m/s}$.</p>
+        <p><strong>E)</strong> $16\text{ m/s}$.</p>
+    </div>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">
+        Ver Gabarito e Resolução
+    </button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Gabarito: C) $10\text{ m/s}$.</strong></p>
+
+        <p><strong>Resolução:</strong></p>
+
+        <p>
+            No lançamento oblíquo, a velocidade do projétil possui duas
+            componentes perpendiculares: uma horizontal, que permanece
+            constante, e outra vertical, que varia devido à aceleração
+            da gravidade.
+        </p>
+
+        <p><strong>1. Componente horizontal da velocidade</strong></p>
+
+        <p>
+            A componente horizontal é constante durante todo o movimento:
+        </p>
+
+        \[
+        v_x=v_0\cos\theta
+        \]
+
+        \[
+        v_x=16\cdot0,6
+        \]
+
+        \[
+        \boxed{v_x=9,6\text{ m/s}}
+        \]
+
+        <p><strong>2. Componente vertical da velocidade após 1 s</strong></p>
+
+        <p>
+            Inicialmente, a componente vertical da velocidade é:
+        </p>
+
+        \[
+        v_{0y}=v_0\operatorname{sen}\theta
+        \]
+
+        \[
+        v_{0y}=16\cdot0,8=12,8\text{ m/s}
+        \]
+
+        <p>
+            Como a aceleração da gravidade aponta para baixo, adotando
+            o sentido positivo para cima, temos:
+        </p>
+
+        \[
+        v_y=v_{0y}-gt
+        \]
+
+        \[
+        v_y=12,8-10\cdot1
+        \]
+
+        \[
+        \boxed{v_y=2,8\text{ m/s}}
+        \]
+
+        <p><strong>3. Cálculo do módulo da velocidade resultante</strong></p>
+
+        <p>
+            As componentes horizontal e vertical são perpendiculares.
+            Portanto, aplicamos o teorema de Pitágoras:
+        </p>
+
+        \[
+        v=\sqrt{v_x^2+v_y^2}
+        \]
+
+        \[
+        v=\sqrt{9,6^2+2,8^2}
+        \]
+
+        \[
+        v=\sqrt{92,16+7,84}
+        \]
+
+        \[
+        v=\sqrt{100}
+        \]
+
+        \[
+        \boxed{v=10\text{ m/s}}
+        \]
+
+        <p>
+            Portanto, o módulo da velocidade do projétil após
+            $1\text{ s}$ de movimento é <strong>$10\text{ m/s}$</strong>,
+            correspondente à alternativa <strong>C</strong>.
+        </p>
+    </div>
+</article>
+
+<article class="questao">
+    <div class="questao-cabecalho">
+        <h4>T20 – (UFRGS 2025) </h4>
+    </div>
+
+    <div class="questao-enunciado">
+        
+
+        <figure class="figura-questao">
+            <img src="../imagens_fisica/aula1_12_T20.png"
+                 alt="Trajetória parabólica de um objeto lançado obliquamente, passando pelos pontos A, B e C. O ponto B corresponde à altura máxima, e A e C estão na mesma altura."
+                 loading="lazy">
+        </figure>
+
+        <p>
+            As posições indicadas por A e C têm a mesma coordenada vertical,
+            e a posição B assinala o ponto mais alto da trajetória.
+        </p>
+
+        <p>
+            Desprezando a resistência do ar, assinale a alternativa que
+            preenche corretamente as lacunas do enunciado abaixo, na ordem
+            em que aparecem.
+        </p>
+
+        <p>
+            Nos pontos A e C, o objeto possui velocidades com o mesmo
+            ........ .
+        </p>
+
+        <p>
+            No ponto B, o módulo da velocidade é ........ , e o módulo
+            da aceleração é ........ . A componente ........ da velocidade
+            permanece constante durante todo o movimento. No ponto C,
+            o vetor aceleração aponta ........ .
+        </p>
+    </div>
+
+    <div class="alternativas">
+        <p><strong>A)</strong> módulo – mínimo – não nulo – horizontal – para baixo.</p>
+        <p><strong>B)</strong> módulo – constante – nulo – horizontal – para baixo.</p>
+        <p><strong>C)</strong> módulo – mínimo – não nulo – vertical – para baixo.</p>
+        <p><strong>D)</strong> sentido – mínimo – nulo – vertical – tangencialmente à trajetória.</p>
+        <p><strong>E)</strong> sentido – constante – nulo – vertical – tangencialmente à trajetória.</p>
+    </div>
+
+    <button class="btn-gabarito" onclick="toggleGabarito(this)">
+        Ver Gabarito e Resolução
+    </button>
+
+    <div class="gabarito-resolucao">
+        <p><strong>Gabarito: A.</strong></p>
+
+        <p><strong>Resolução:</strong></p>
+
+        <p>
+            No lançamento oblíquo, desprezando a resistência do ar, a única
+            força que atua sobre o objeto durante o voo é a força
+            gravitacional. Consequentemente, sua aceleração é constante,
+            vertical e dirigida para baixo.
+        </p>
+
+        <p><strong>1. Velocidade nos pontos A e C</strong></p>
+
+        <p>
+            Como os pontos A e C estão na mesma altura, os módulos das
+            velocidades nesses pontos são iguais. Isso ocorre porque,
+            desprezando a resistência do ar, a energia mecânica se conserva.
+            Entretanto, as componentes verticais das velocidades possuem
+            sentidos opostos: em A, o objeto está subindo; em C, está descendo.
+        </p>
+
+        <p>
+            Portanto, a primeira lacuna deve ser preenchida por
+            <strong>módulo</strong>.
+        </p>
+
+        <p><strong>2. Velocidade e aceleração no ponto B</strong></p>
+
+        <p>
+            No ponto mais alto da trajetória, a componente vertical da
+            velocidade é nula:
+        </p>
+
+        \[
+        v_y=0
+        \]
+
+        <p>
+            Entretanto, a componente horizontal permanece diferente de zero,
+            pois não existe aceleração nessa direção. Assim, no ponto B,
+            o módulo da velocidade é mínimo, mas não nulo:
+        </p>
+
+        \[
+        v_B=|v_x|=v_0\cos\theta_0
+        \]
+
+        <p>
+            A aceleração continua sendo a aceleração da gravidade, inclusive
+            no ponto mais alto. Logo, seu módulo é <strong>não nulo</strong>:
+        </p>
+
+        \[
+        |\vec{a}|=g
+        \]
+
+        <p><strong>3. Componente constante da velocidade</strong></p>
+
+        <p>
+            Como a resistência do ar é desprezada, não há força horizontal
+            atuando sobre o objeto. Portanto, a componente horizontal da
+            velocidade permanece constante durante todo o movimento:
+        </p>
+
+        \[
+        v_x=v_0\cos\theta_0=\text{constante}
+        \]
+
+        <p>
+            A quarta lacuna deve ser preenchida por
+            <strong>horizontal</strong>.
+        </p>
+
+        <p><strong>4. Direção e sentido da aceleração no ponto C</strong></p>
+
+        <p>
+            A aceleração da gravidade atua durante toda a trajetória,
+            independentemente de o objeto estar subindo ou descendo.
+            Portanto, no ponto C, o vetor aceleração aponta verticalmente
+            para baixo, e não tangencialmente à trajetória.
+        </p>
+
+        <p>
+            Assim, a sequência correta é:
+            <strong>módulo – mínimo – não nulo – horizontal – para baixo</strong>.
+        </p>
+
+        <p>
+            Portanto, a alternativa correta é <strong>A</strong>.
+        </p>
+    </div>
+</article>
+
+
+</section>
+</main><aside class="menu-lateral"><iframe src="../menu_fisica.html" style="width:100%;border:none;height:600px;"></iframe></aside></div>
 <script>
 function toggleGabarito(botao){const g=botao.nextElementSibling;if(g.style.display==="none"||g.style.display===""){g.style.display="block";botao.textContent="Esconder Gabarito e Resolução";botao.style.backgroundColor="#2c3e50";}else{g.style.display="none";botao.textContent="Ver Gabarito e Resolução";botao.style.backgroundColor="#3498db";}}
 function toggleMenu(){const m=document.getElementById("menu-principal");if(m)m.classList.toggle("ativo");}
