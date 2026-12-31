@@ -14,21 +14,140 @@
 <nav id="menu-principal" class="nav-global"><ul><li><a href="../index.html">🏠 Início</a></li><li><a href="../ensino_medio.html">📚 Ensino Médio</a></li><li><a href="../ensino_superior.html">🎓 Ensino Superior</a></li></ul></nav>
 <header id="topo"><h1>FÍSICA EM</h1><p>1º Ano | Aula 11: Lançamento Horizontal</p><button id="btn-slides" onclick="toggleSlides()">📺 Iniciar Modo Slides</button></header>
 <div class="container"><main class="conteudo-principal">
+
 <section class="secao-aula"><div class="container-resumo" id="resumo"><h3>📚 Resumo</h3><section class="resumo-conteudo">
-<p>O <strong>lançamento horizontal</strong> é o movimento de um corpo lançado com velocidade inicial horizontal a partir de certa altura. Desprezando a resistência do ar, o movimento pode ser decomposto em dois movimentos independentes: horizontal uniforme e vertical em queda livre.</p>
-<ul><li><strong>Horizontal:</strong> $a_x=0$, $v_x=v_0$ e $x=v_0t$.</li><li><strong>Vertical:</strong> tomando o sentido para cima como positivo, $a_y=-g$, $v_y=-gt$ e $y=h-\frac12gt^2$.</li><li><strong>Tempo de queda:</strong> $t_q=\sqrt{\frac{2h}{g}}$.</li><li><strong>Alcance horizontal:</strong> $R=v_0t_q=v_0\sqrt{\frac{2h}{g}}$.</li></ul>
-<p>As expressões pressupõem lançamento horizontal, aceleração gravitacional constante e resistência do ar desprezível.</p></section></div></section>
+<p>O <strong>lançamento horizontal</strong> ocorre quando um corpo é lançado com velocidade inicial horizontal a partir de certa altura. Desprezando a resistência do ar, o movimento pode ser decomposto em dois movimentos independentes: movimento uniforme na horizontal e queda livre na vertical.</p>
+<ul>
+<li><strong>Movimento horizontal:</strong> $a_x=0$, $v_x=v_0$ e $x=v_0t$.</li>
+<li><strong>Movimento vertical:</strong> tomando o sentido para cima como positivo, $a_y=-g$, $v_y=-gt$ e $y=h-\frac12gt^2$.</li>
+<li><strong>Tempo de queda:</strong> $t_q=\sqrt{\frac{2h}{g}}$.</li>
+<li><strong>Alcance horizontal:</strong> $A=v_0t_q=v_0\sqrt{\frac{2h}{g}}$.</li>
+</ul>
+<p>O tempo de queda depende da altura e da gravidade, mas não da velocidade horizontal inicial. As expressões pressupõem lançamento estritamente horizontal, solo no nível de referência, aceleração gravitacional constante e resistência do ar desprezível.</p>
+</section></div></section>
+
 <section class="conteudo-teorico-completo" id="teoria">
-<div class="passo-teoria"><h3>📖 Lançamento Horizontal</h3><h4>1. O que caracteriza o lançamento horizontal?</h4><p>Um corpo realiza lançamento horizontal quando deixa uma superfície ou dispositivo com velocidade inicial dirigida horizontalmente, sem componente vertical inicial. Depois de abandonar o lançador, se a resistência do ar for desprezada, a única aceleração é a da gravidade, vertical e para baixo.</p><p>O movimento não é horizontal durante toda a trajetória: a gravidade faz surgir uma componente vertical de velocidade, enquanto a componente horizontal permanece constante. A trajetória, portanto, é parabólica.</p></div>
-<div class="passo-teoria"><h4>2. Decomposição do movimento</h4><p>Para estudar o fenômeno, adotamos o eixo $x$ horizontal, positivo no sentido do lançamento, e o eixo $y$ vertical, positivo para cima. A origem pode ser colocada no solo diretamente abaixo do ponto de lançamento ou no próprio ponto de lançamento; as equações mudam conforme a origem escolhida. Aqui, usamos $x=0$ no ponto de lançamento e medimos a altura $y$ a partir do solo.</p><ul><li><strong>Eixo horizontal:</strong> a força gravitacional não possui componente horizontal. Assim, $a_x=0$ e $v_x=v_0$.</li><li><strong>Eixo vertical:</strong> a velocidade vertical inicial é zero, $v_{y0}=0$, e a aceleração é $a_y=-g$.</li></ul>
-<figure class="figura-aula figura-grande"><img src="../imagens_fisica/aula1_11_trajetoria_lancamento_horizontal.png" alt="Trajetória parabólica de um projétil lançado horizontalmente, com componentes horizontal e vertical"><figcaption>Lançamento horizontal no vácuo. Esquema ilustrativo, não necessariamente em escala.</figcaption></figure></div>
-<div class="passo-teoria"><h4>3. Equações do movimento horizontal</h4><p>Como a aceleração horizontal é nula, aplicamos as equações do movimento uniforme:</p><p>$$x=x_0+v_0t$$</p><p>Como escolhemos $x_0=0$, fica $\boxed{x=v_0t}$. Nessa expressão, $x$ é a posição horizontal (m), $v_0$ é a velocidade inicial horizontal (m/s) e $t$ é o tempo (s). A relação vale enquanto o corpo está em voo e a resistência do ar é desprezada.</p></div>
-<div class="passo-teoria"><h4>4. Equações do movimento vertical</h4><p>O movimento vertical é uma queda livre a partir do repouso vertical. Com o eixo positivo para cima, a aceleração é $-g$:</p><p>$$y=h-\frac{gt^2}{2} \qquad v_y=-gt$$</p><p>$y$ e $h$ são alturas em metros, $g$ é o módulo da aceleração da gravidade (em problemas próximos à superfície terrestre, costuma-se usar $9,8\,\text{m/s}^2$ ou, quando indicado, $10\,\text{m/s}^2$). A velocidade vertical inicial é zero. A expressão da altura é válida até o instante em que o corpo atinge o nível considerado como solo.</p><figure class="figura-aula figura-grande"><img src="../imagens_fisica/aula1_11_componentes_movimento.png" alt="Gráficos da posição horizontal linear e da altura parabólica em função do tempo"><figcaption>Figura 2: As posições horizontal e vertical variam de formas diferentes, embora compartilhem o mesmo tempo de voo.</figcaption></figure></div>
-<div class="passo-teoria"><h4>5. Tempo de queda e alcance horizontal</h4><p>Quando o corpo chega ao solo, sua altura é $y=0$. Substituindo na equação vertical:</p><p>$$0=h-\frac{gt_q^2}{2}\quad\Rightarrow\quad t_q=\sqrt{\frac{2h}{g}}$$</p><p>O tempo de queda depende da altura e da gravidade, mas não da velocidade horizontal. O alcance é a distância horizontal percorrida durante esse tempo:</p><p>$$\boxed{R=v_0\sqrt{\frac{2h}{g}}}$$</p><p>Essa conclusão supõe solo horizontal no nível de referência, velocidade inicial estritamente horizontal e ausência de resistência do ar. Para uma mesma altura, duplicar $v_0$ duplica o alcance; para uma mesma velocidade, quadruplicar a altura duplica o tempo de queda e o alcance.</p></div>
-<div class="passo-teoria"><h4>6. Velocidade resultante ao longo da trajetória</h4><p>A velocidade total é a soma vetorial das componentes horizontal e vertical. Como elas são perpendiculares, seu módulo é:</p><p>$$v=\sqrt{v_x^2+v_y^2}=\sqrt{v_0^2+(gt)^2}$$</p><p>Logo, a rapidez aumenta durante a queda: a componente horizontal permanece constante e a componente vertical cresce em módulo. No instante do lançamento, $v_y=0$ e a velocidade resultante é horizontal; pouco antes do impacto, ela aponta para a frente e para baixo.</p></div>
-<div class="passo-teoria"><h4>7. Erros comuns e limites do modelo</h4><ul><li>Não confundir o tempo de queda com o tempo necessário para percorrer o alcance horizontal.</li><li>Não supor que a velocidade total é constante: somente $v_x$ é constante no modelo ideal.</li><li>Não usar a velocidade horizontal na equação vertical, nem a aceleração da gravidade na equação horizontal.</li><li>O tempo de queda é o mesmo de um corpo abandonado do repouso verticalmente da mesma altura, desde que ambos estejam sob a mesma gravidade e a resistência do ar seja desprezível.</li><li>Em situações reais, resistência do ar, vento e variações de altura podem alterar a trajetória.</li></ul></div>
+<div class="passo-teoria">
+<h3>📖 Lançamento Horizontal</h3>
+<h4>1. O que caracteriza o lançamento horizontal?</h4>
+<p>O lançamento horizontal acontece quando um corpo deixa uma superfície ou dispositivo com velocidade inicial dirigida horizontalmente. No instante em que abandona o lançador, sua velocidade vertical é nula, mas sua velocidade horizontal possui módulo diferente de zero.</p>
+<p>Depois do lançamento, se a resistência do ar for desprezada, a única força que atua sobre o corpo é a força gravitacional. A aceleração é, portanto, vertical e dirigida para baixo. Enquanto o corpo avança horizontalmente, sua posição vertical diminui, e a trajetória resultante é uma parábola.</p>
+<figure class="figura-aula figura-grande"><img src="../imagens_fisica/aula1_11_trajetoria_lancamento_horizontal.png" alt="Trajetória parabólica de um corpo lançado horizontalmente de uma altura h, com indicação da velocidade inicial e do alcance A" loading="lazy"><figcaption>Figura 1: Lançamento horizontal. A componente horizontal da velocidade permanece constante, enquanto a gravidade produz a queda vertical.</figcaption></figure>
+</div>
+
+<div class="passo-teoria">
+<h4>2. Decomposição do movimento</h4>
+<p>O movimento é analisado por meio de dois eixos perpendiculares: o eixo $x$, horizontal e positivo no sentido do lançamento, e o eixo $y$, vertical e positivo para cima. Adotamos a origem horizontal no ponto de lançamento e o nível do solo como referência para a altura. Assim, no instante inicial, $x_0=0$ e $y_0=h$.</p>
+<p>A velocidade inicial é inteiramente horizontal. Logo, suas componentes são:</p>
+<p>\[
+v_{0x}=v_0\qquad\text{e}\qquad v_{0y}=0.
+\]</p>
+<p>Na horizontal, a aceleração é nula, pois a gravidade não possui componente nessa direção. Na vertical, a aceleração é $-g$. Portanto:</p>
+<p>\[
+a_x=0\qquad\text{e}\qquad a_y=-g.
+\]</p>
+<figure class="figura-aula"><img src="../imagens_fisica/aula1_11_componentes_velocidade.png" alt="Decomposição da velocidade durante o lançamento horizontal em componente horizontal constante e componente vertical para baixo" loading="lazy"><figcaption>Figura 2: A velocidade resultante é composta por uma componente horizontal e outra vertical, perpendiculares entre si.</figcaption></figure>
+<p>Essa decomposição não significa que o corpo realiza dois movimentos em sequência. Os movimentos horizontal e vertical ocorrem simultaneamente e compartilham o mesmo tempo.</p>
+</div>
+
+<div class="passo-teoria">
+<h4>3. Movimento horizontal: movimento uniforme</h4>
+<p>Como $a_x=0$, a componente horizontal da velocidade não varia durante o voo. O movimento horizontal é, portanto, uniforme:</p>
+<p>\[
+v_x=v_0=\text{constante}.
+\]</p>
+<p>Aplicando a função horária do movimento uniforme, $x=x_0+v_xt$, e considerando $x_0=0$, obtemos:</p>
+<p>\[
+\boxed{x(t)=v_0t}.
+\]</p>
+<p>Nessa equação, $x$ é a posição horizontal, medida em metros; $v_0$ é o módulo da velocidade inicial horizontal, em metros por segundo; e $t$ é o tempo decorrido desde o lançamento, em segundos. A posição horizontal cresce linearmente com o tempo.</p>
+<figure class="figura-aula"><img src="../imagens_fisica/aula1_11_movimentos_independentes.png" alt="Gráficos da posição horizontal linear e da altura vertical quadrática em função do tempo no lançamento horizontal" loading="lazy"><figcaption>Figura 3: O movimento horizontal é uniforme, enquanto o movimento vertical é uniformemente variado.</figcaption></figure>
+</div>
+
+<div class="passo-teoria">
+<h4>4. Movimento vertical: queda livre</h4>
+<p>Na direção vertical, o corpo parte com velocidade inicial nula e aceleração constante $-g$. Trata-se de uma queda livre. Aplicando as equações do movimento uniformemente variado:</p>
+<p>\[
+\boxed{v_y(t)=-gt}
+\]</p>
+<p>e</p>
+<p>\[
+\boxed{y(t)=h-\frac{gt^2}{2}}.
+\]</p>
+<p>Na expressão da posição, $y$ e $h$ são alturas medidas em metros, $g$ é o módulo da aceleração da gravidade, em metros por segundo ao quadrado, e $t$ é o tempo em segundos. O sinal negativo indica que a velocidade vertical aponta para baixo, de acordo com a convenção de eixo adotada.</p>
+<p>Durante a queda, o módulo da velocidade vertical aumenta. A aceleração permanece constante e igual a $-g$, mesmo que a velocidade resultante esteja inclinada em relação à vertical.</p>
+</div>
+
+<div class="passo-teoria">
+<h4>5. Tempo de queda</h4>
+<p>O tempo de queda é o intervalo entre o lançamento e o instante em que o corpo atinge o solo. Como escolhemos o solo como nível $y=0$, basta substituir essa condição na equação vertical:</p>
+<p>\[
+0=h-\frac{gt_q^2}{2}.
+\]</p>
+<p>Isolando o tempo e escolhendo a raiz positiva, que representa o tempo físico decorrido:</p>
+<p>\[
+\frac{gt_q^2}{2}=h
+\quad\Rightarrow\quad
+\boxed{t_q=\sqrt{\frac{2h}{g}}}.
+\]</p>
+<p>O resultado mostra que o tempo de queda depende apenas da altura inicial e da aceleração da gravidade. No modelo ideal, ele não depende da massa do corpo nem do valor da velocidade horizontal.</p>
+<p>Por isso, dois corpos lançados horizontalmente da mesma altura, ainda que com velocidades horizontais diferentes, atingem o solo simultaneamente, desde que a resistência do ar seja desprezível.</p>
+</div>
+
+<div class="passo-teoria">
+<h4>6. Alcance horizontal</h4>
+<p>O <strong>alcance horizontal</strong>, representado nesta aula pela letra $A$, é a distância horizontal entre a vertical do ponto de lançamento e o ponto em que o corpo atinge o solo. Como o movimento horizontal é uniforme, o alcance é obtido multiplicando a velocidade horizontal pelo tempo de queda:</p>
+<p>\[
+A=v_0t_q.
+\]</p>
+<p>Substituindo a expressão do tempo de queda, encontramos:</p>
+<p>\[
+\boxed{A=v_0\sqrt{\frac{2h}{g}}}.
+\]</p>
+<p>A equação é válida para um lançamento horizontal com chegada ao nível do solo usado como referência. Ela evidencia que, para uma mesma altura, o alcance é diretamente proporcional à velocidade inicial. Para uma mesma velocidade, o alcance é proporcional à raiz quadrada da altura.</p>
+<p>Assim, se a velocidade horizontal for duplicada, o alcance também será duplicado. Se a altura for quadruplicada, o tempo de queda e o alcance serão duplicados.</p>
+</div>
+
+<div class="passo-teoria">
+<h4>7. Velocidade resultante durante o voo</h4>
+<p>Embora a componente horizontal permaneça constante, a componente vertical aumenta em módulo durante a queda. A velocidade resultante é a soma vetorial dessas componentes. Como elas são perpendiculares, seu módulo é calculado pelo teorema de Pitágoras:</p>
+<p>\[
+v=\sqrt{v_x^2+v_y^2}.
+\]</p>
+<p>Usando $v_x=v_0$ e $v_y=-gt$, obtemos:</p>
+<p>\[
+\boxed{v(t)=\sqrt{v_0^2+g^2t^2}}.
+\]</p>
+<p>No instante inicial, $v_y=0$ e a velocidade resultante é horizontal. Ao longo da queda, a direção da velocidade se inclina progressivamente para baixo e seu módulo aumenta.</p>
+<figure class="figura-aula"><img src="../imagens_fisica/aula1_11_evolucao_velocidade.png" alt="Trajetória do lançamento horizontal com vetores indicando componente horizontal constante e componente vertical crescente em módulo" loading="lazy"><figcaption>Figura 4: Durante a queda, a componente horizontal permanece constante, enquanto a componente vertical aumenta em módulo.</figcaption></figure>
+</div>
+
+<div class="passo-teoria">
+<h4>8. Independência dos movimentos e comparação com a queda livre</h4>
+<p>A independência dos movimentos horizontal e vertical permite estudar cada direção separadamente, sem perder a simultaneidade entre elas. A velocidade horizontal determina quanto o corpo avança, enquanto a queda livre determina quanto tempo ele permanece no ar.</p>
+<p>Se um corpo for abandonado do repouso e outro for lançado horizontalmente da mesma altura, ambos terão o mesmo movimento vertical: velocidade vertical inicial nula e aceleração gravitacional igual. Portanto, atingirão o solo no mesmo instante, no modelo sem resistência do ar.</p>
+<p>Essa conclusão é uma aplicação do princípio da independência dos movimentos. Ela não afirma que as trajetórias são iguais: o corpo abandonado cai verticalmente, enquanto o corpo lançado horizontalmente descreve uma trajetória parabólica.</p>
+</div>
+
+<div class="passo-teoria">
+<h4>9. Hipóteses e limites do modelo</h4>
+<p>As equações apresentadas descrevem o modelo ideal de lançamento horizontal. Para utilizá-las, consideramos:</p>
+<ul>
+<li>velocidade inicial exclusivamente horizontal, isto é, $v_{0y}=0$;</li>
+<li>aceleração gravitacional constante durante o movimento;</li>
+<li>resistência do ar e ação do vento desprezíveis;</li>
+<li>solo horizontal e nível de chegada definido como $y=0$.</li>
+</ul>
+<p>Em situações reais, a resistência do ar pode reduzir a velocidade horizontal e modificar o tempo de queda. O vento também pode alterar o deslocamento. Além disso, em grandes alturas ou distâncias, a curvatura da Terra e a variação da gravidade podem exigir modelos mais completos.</p>
+</div>
 </section>
-<section class="aplicacoes-reais" id="aplicacoes"><h3>💡 Física em Ação</h3><div class="cards-aplicacao"><div class="card"><h4>Jato de água saindo de uma bancada</h4><p>Ao sair horizontalmente de uma abertura, a água começa a cair enquanto avança. A curvatura do jato ilustra a combinação entre movimento horizontal e queda vertical.</p></div><div class="card" style="border-left-color:#2ecc71;"><h4>Robótica e transporte de objetos</h4><p>Em modelos simplificados, prever onde um objeto lançado de uma plataforma atingirá o chão exige estimar sua velocidade horizontal e o tempo de queda determinado pela altura.</p></div></div></section>
+
+<section class="aplicacoes-reais" id="aplicacoes"><h3>💡 Física em Ação</h3><div class="cards-aplicacao">
+<div class="card"><h4>Jato de água saindo de uma bancada</h4><p>Ao sair horizontalmente de uma abertura, a água avança enquanto cai. A curvatura do jato é uma manifestação da combinação entre movimento uniforme na horizontal e queda livre na vertical.</p></div>
+<div class="card" style="border-left-color:#2ecc71;"><h4>Robótica e transporte de objetos</h4><p>Em sistemas de transporte, robôs e esteiras podem liberar objetos em movimento. Estimar o ponto de chegada exige conhecer a velocidade horizontal do objeto e o tempo de queda determinado pela altura.</p></div>
+<div class="card"><h4>Aviação e lançamento de cargas</h4><p>Quando uma carga é liberada de uma aeronave em voo horizontal, ela conserva inicialmente a velocidade horizontal da aeronave. O cálculo do deslocamento durante a queda é essencial para compreender o movimento relativo entre a carga e o solo.</p></div>
+</div></section>
+
 <section class="questoes-resolvidas" id="resolvidas"><h3>✅ Exercícios Resolvidos (R1 a R5)</h3>
 <article class="questao"><h4>R1: Tempo de queda</h4><p><strong>Enunciado:</strong> Uma esfera sai horizontalmente de uma mesa de $1,25\,\text{m}$ de altura. Despreze a resistência do ar e adote $g=10\,\text{m/s}^2$. Determine o tempo até tocar o chão.</p><figure class="figura-aula figura-grande"><img src="../imagens_fisica/aula1_11_R1_tempo_queda.png" alt="Esfera lançada horizontalmente de mesa de 1,25 m." loading="lazy"></figure><div class="resolucao-bloco"><p><strong>Dados:</strong> $h=1,25\,\text{m}$; $g=10\,\text{m/s}^2$; $v_{y0}=0$. Solicita-se $t_q$.</p><p>Usamos a equação vertical, pois a altura depende da aceleração gravitacional e não da velocidade horizontal:</p>$$t_q=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2(1,25)}{10}}=\sqrt{0,25}=\mathbf{0,50\,\text{s}}$$<p><strong>Interpretação:</strong> a esfera permanece em voo por meio segundo, qualquer que seja sua velocidade horizontal inicial, dentro do modelo adotado.</p></div></article>
 <article class="questao"><h4>R2: Alcance horizontal</h4><p><strong>Enunciado:</strong> Uma bolinha deixa uma plataforma de $0,80\,\text{m}$ de altura com velocidade horizontal de $3,0\,\text{m/s}$. Adote $g=10\,\text{m/s}^2$. A que distância horizontal da borda ela atinge o chão?</p><figure class="figura-aula figura-grande"><img src="../imagens_fisica/aula1_11_R2_alcance.png" alt="Bolinha lançada de plataforma de 0,80 m com velocidade inicial de 3,0 m/s." loading="lazy"></figure><div class="resolucao-bloco"><p><strong>Dados:</strong> $h=0,80\,\text{m}$; $v_0=3,0\,\text{m/s}$; $g=10\,\text{m/s}^2$.</p><p>Primeiro calculamos o tempo de queda: $t_q=\sqrt{2h/g}=\sqrt{1,6/10}=\sqrt{0,16}=0,40\,\text{s}$. No eixo horizontal, $R=v_0t_q$.</p>$$R=3,0\times0,40=\mathbf{1,2\,\text{m}}$$<p>O alcance previsto é $1,2\,\text{m}$, supondo que o chão esteja no nível indicado e que o ar não altere o movimento.</p></div></article>
